@@ -1,0 +1,674 @@
+{
+  "id": "11e",
+  "judul": "Protista",
+  "soal": [
+    {
+      "id": "11e-01",
+      "level": "OSK",
+      "teks": "Seorang siswa mengamati protista bersel satu berbentuk seperti telapak sandal. Seluruh permukaannya dipenuhi rambut getar, dan di dalamnya terdapat satu inti besar serta satu inti kecil.\nProtista tersebut termasuk kelompok ...",
+      "opsi": [
+        "Ciliata",
+        "Rhizopoda",
+        "Flagellata",
+        "Sporozoa"
+      ],
+      "kunci": 0,
+      "pembahasan": "Rambut getar (silia) di seluruh permukaan dan dua jenis inti, yaitu makronukleus dan mikronukleus, adalah ciri Ciliata seperti Paramecium. Rhizopoda bergerak dengan kaki semu, Flagellata dengan flagel, sedangkan Sporozoa tidak memiliki alat gerak pada tahap dewasa."
+    },
+    {
+      "id": "11e-02",
+      "level": "OSK",
+      "teks": "Euglena viridis sering dibahas sebagai protista peralihan antara tumbuhan dan hewan.\nPasangan ciri yang mendasari pernyataan tersebut adalah ...",
+      "opsi": [
+        "memiliki dinding sel selulosa, tetapi tidak memiliki membran inti",
+        "berkembang biak dengan spora, tetapi memiliki jaringan sejati",
+        "memiliki kloroplas untuk berfotosintesis, tetapi bergerak dengan flagel dan tidak berdinding sel",
+        "bersel banyak seperti tumbuhan, tetapi menelan makanan dengan kaki semu"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kloroplas dan fotosintesis adalah ciri tumbuhan, sedangkan bergerak aktif dengan flagel tanpa dinding sel menyerupai hewan. Euglena juga dapat hidup heterotrof dalam gelap. Euglena bersel satu, memiliki membran inti, tidak berdinding selulosa, dan tidak bergerak dengan kaki semu."
+    },
+    {
+      "id": "11e-03",
+      "level": "OSK",
+      "teks": "Di sebuah desa dekat rawa banyak warga menderita demam berkala. Pemeriksaan darah menemukan Plasmodium di dalam sel darah merah.\nHewan yang perlu dikendalikan untuk memutus penularan penyakit ini adalah ...",
+      "opsi": [
+        "nyamuk Anopheles betina",
+        "nyamuk Aedes aegypti betina",
+        "nyamuk Anopheles jantan",
+        "lalat tsetse"
+      ],
+      "kunci": 0,
+      "pembahasan": "Plasmodium penyebab malaria ditularkan oleh nyamuk Anopheles betina, yang mengisap darah untuk mematangkan telurnya. Nyamuk jantan tidak mengisap darah. Aedes aegypti menularkan virus dengue, sedangkan lalat tsetse menularkan Trypanosoma penyebab penyakit tidur."
+    },
+    {
+      "id": "11e-04",
+      "level": "OSK",
+      "teks": "Agar-agar dan karagenan yang dipakai dalam industri makanan diperoleh dari alga laut seperti Gracilaria dan Eucheuma.\nPigmen yang paling khas pada kelompok alga tersebut adalah ...",
+      "opsi": [
+        "fukosantin",
+        "fikoeritrin",
+        "peridinin",
+        "klorofil b"
+      ],
+      "kunci": 1,
+      "pembahasan": "Gracilaria, Gelidium, dan Eucheuma termasuk alga merah (Rhodophyta) yang khas dengan pigmen fikoeritrin. Fukosantin khas alga cokelat dan diatom, peridinin khas Dinoflagellata, sedangkan klorofil b dimiliki alga hijau dan Euglena, tidak dimiliki alga merah."
+    },
+    {
+      "id": "11e-05",
+      "level": "OSK",
+      "teks": "Seorang anak menderita diare berlendir dan berdarah. Pemeriksaan tinjanya menemukan Entamoeba histolytica.\nCara pencegahan yang paling tepat untuk memutus penularan penyakit ini adalah ...",
+      "opsi": [
+        "meminum air yang sudah dimasak dan mencuci tangan dengan sabun karena penyakit menular melalui kista dalam air atau makanan tercemar tinja",
+        "memakai kelambu saat tidur karena penyakit ini ditularkan gigitan nyamuk",
+        "memakai masker karena kista menyebar melalui percikan batuk",
+        "meminum antibiotik setiap hari karena penyebabnya bakteri"
+      ],
+      "kunci": 0,
+      "pembahasan": "Disentri amoeba menular ketika kista Entamoeba histolytica tertelan bersama air atau makanan yang tercemar tinja. Air matang, cuci tangan dengan sabun, dan jamban sehat memutus jalur itu. Penyakit ini tidak ditularkan nyamuk atau percikan batuk, dan penyebabnya protista, bukan bakteri."
+    },
+    {
+      "id": "11e-06",
+      "level": "OSK",
+      "teks": "Phytophthora infestans penyebab hawar daun kentang memiliki tubuh berupa benang mirip hifa, tetapi tidak dimasukkan ke kingdom Fungi.\nAlasan yang paling tepat adalah ...",
+      "opsi": [
+        "Ia menyebabkan penyakit pada tumbuhan, sedangkan jamur tidak pernah merugikan tumbuhan",
+        "Ia berfotosintesis dengan klorofil seperti alga hijau",
+        "Dinding selnya tersusun dari selulosa dan sporanya berflagel, berbeda dari jamur sejati yang berdinding kitin",
+        "Ia tidak memiliki membran inti sehingga termasuk prokariot"
+      ],
+      "kunci": 2,
+      "pembahasan": "Oomycota seperti Phytophthora berdinding selulosa dan menghasilkan zoospora berflagel dua, sedangkan jamur sejati berdinding kitin. Data DNA juga menunjukkan Oomycota sekerabat dengan alga cokelat dan diatom. Banyak jamur sejati merugikan tumbuhan, dan Phytophthora adalah eukariot heterotrof tanpa klorofil."
+    },
+    {
+      "id": "11e-07",
+      "level": "OSP",
+      "teks": "Grafik berikut menunjukkan suhu tubuh seorang penderita malaria selama 9 hari. Demam muncul setiap kali banyak eritrosit terinfeksi pecah secara bersamaan.\nSpesies Plasmodium yang paling mungkin menginfeksi penderita adalah ...",
+      "opsi": [
+        "Plasmodium vivax",
+        "Plasmodium falciparum",
+        "Plasmodium malariae",
+        "Plasmodium knowlesi"
+      ],
+      "kunci": 2,
+      "pembahasan": "Puncak demam terjadi pada hari ke-1, ke-4, dan ke-7, sehingga jaraknya 72 jam atau demam setiap hari ke-4 (malaria kuartana). Pola ini khas Plasmodium malariae. P. vivax bersiklus 48 jam (tertiana), P. knowlesi 24 jam, sedangkan P. falciparum sering menimbulkan demam yang tidak teratur.",
+      "gambar": {
+        "file": "11e-07.png",
+        "alt": "Grafik suhu tubuh terhadap waktu selama 9 hari. Suhu dasar sekitar 37 °C dengan puncak demam sekitar 40 °C pada hari ke-1, ke-4, dan ke-7."
+      }
+    },
+    {
+      "id": "11e-08",
+      "level": "OSP",
+      "teks": "Paramecium caudatum dimasukkan ke dalam air dengan kadar NaCl yang berbeda, lalu denyut vakuola kontraktilnya dihitung. Hasilnya tampak pada grafik.\nPenjelasan yang paling tepat untuk pola tersebut adalah ...",
+      "opsi": [
+        "Vakuola kontraktil bertugas memompa garam keluar sehingga denyutnya melambat saat garam habis",
+        "Makin pekat air di sekitarnya, makin kecil selisih kepekatan dengan sitoplasma sehingga air yang masuk secara osmosis berkurang",
+        "Makin pekat air di sekitarnya, makin banyak air yang masuk ke sel sehingga vakuola kelelahan",
+        "Garam merusak membran vakuola kontraktil sehingga vakuola berhenti bekerja"
+      ],
+      "kunci": 1,
+      "pembahasan": "Sitoplasma Paramecium lebih pekat daripada air tawar sehingga air terus masuk secara osmosis dan harus dipompa keluar oleh vakuola kontraktil. Saat kadar garam lingkungan naik, selisih kepekatan mengecil, air yang masuk berkurang, dan vakuola makin jarang berdenyut. Vakuola kontraktil membuang air, bukan garam.",
+      "gambar": {
+        "file": "11e-08.png",
+        "alt": "Grafik garis denyut vakuola kontraktil terhadap kadar NaCl. Pada 0% sekitar 12 kali per menit, 0,25% sekitar 9,5, 0,5% sekitar 6,5, 0,75% sekitar 3,5, dan 1% sekitar 1,5 kali per menit."
+      }
+    },
+    {
+      "id": "11e-09",
+      "level": "OSP",
+      "teks": "Perhatikan pernyataan tentang siklus hidup Plasmodium berikut.\n(1) Skizogoni terjadi di sel hati dan sel darah merah manusia.\n(2) Peleburan gamet terjadi di dalam tubuh nyamuk, sehingga nyamuk disebut inang definitif.\n(3) Sporozoit masuk ke tubuh manusia bersama air liur nyamuk saat menggigit.\n(4) Gametosit dibentuk di kelenjar ludah nyamuk, lalu disuntikkan ke manusia.\nPernyataan yang benar adalah ...",
+      "opsi": [
+        "(1) dan (4)",
+        "(2) dan (4)",
+        "(2), (3), dan (4)",
+        "(1), (2), dan (3)"
+      ],
+      "kunci": 3,
+      "pembahasan": "Fase aseksual skizogoni berlangsung di hati dan eritrosit manusia. Perkawinan gamet terjadi di lambung nyamuk, sehingga nyamuk menjadi inang definitif dan manusia inang perantara. Sporozoit dari kelenjar ludah nyamuk masuk saat menggigit. Pernyataan (4) salah karena gametosit terbentuk di darah manusia lalu terisap oleh nyamuk."
+    },
+    {
+      "id": "11e-10",
+      "level": "OSP",
+      "teks": "Di perairan laut yang jernih, alga hijau banyak ditemukan dekat permukaan, sedangkan alga merah masih dapat hidup di bagian yang jauh lebih dalam.\nPenjelasan yang paling tepat adalah ...",
+      "opsi": [
+        "Alga merah tidak memerlukan cahaya karena hidup sebagai parasit di dasar laut",
+        "Alga merah menyerap cahaya merah yang paling banyak tersedia di laut dalam",
+        "Alga hijau tidak tahan tekanan air sehingga hanya hidup di permukaan",
+        "Cahaya merah cepat diserap air, sedangkan cahaya hijau-biru menembus lebih dalam dan dapat diserap oleh fikoeritrin pada alga merah"
+      ],
+      "kunci": 3,
+      "pembahasan": "Air laut menyerap cahaya merah paling cepat, sehingga di kedalaman hanya tersisa cahaya hijau-biru. Fikoeritrin pada alga merah menyerap cahaya hijau-biru itu dan meneruskan energinya untuk fotosintesis. Alga merah tetap fotoautotrof, dan cahaya merah justru paling sedikit di laut dalam."
+    },
+    {
+      "id": "11e-11",
+      "level": "OSP",
+      "teks": "Dinding diatom terdiri atas dua katup silika yang saling menutup seperti kotak dan tutupnya. Saat membelah, setiap sel anak mewarisi satu katup induk sebagai katup luar, lalu membuat katup baru yang 2 µm lebih kecil di dalamnya. Ukuran sel ditentukan oleh katup luarnya.\nSebuah diatom berukuran 50 µm (katup dalamnya 48 µm) membelah dua kali secara aseksual. Rata-rata ukuran keempat sel yang dihasilkan adalah ...",
+      "opsi": [
+        "46 µm",
+        "50 µm",
+        "48 µm",
+        "47 µm"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pembelahan pertama menghasilkan sel 50 µm (mewarisi katup 50) dan sel 48 µm (mewarisi katup 48). Pembelahan kedua menghasilkan 50 dan 48 dari sel pertama, serta 48 dan 46 dari sel kedua. Rata-ratanya (50 + 48 + 48 + 46) ÷ 4 = 48 µm. Jawaban 46 µm muncul jika semua sel dianggap mengecil setiap pembelahan, padahal satu sel anak selalu mempertahankan ukuran induknya."
+    },
+    {
+      "id": "11e-12",
+      "level": "OSP",
+      "teks": "Setelah terjadi pasang merah di suatu teluk, sejumlah warga yang memakan kerang hasil tangkapan dari teluk itu mengalami kesemutan dan kelumpuhan.\nPenjelasan yang paling tepat adalah ...",
+      "opsi": [
+        "Ledakan populasi Dinoflagellata menghasilkan saksitoksin yang menumpuk di tubuh kerang karena kerang menyaring plankton sebagai makanan",
+        "Ledakan populasi alga merah menghasilkan agar-agar yang menyumbat saluran pencernaan kerang",
+        "Kerang kekurangan oksigen sehingga dagingnya berubah menjadi racun",
+        "Warna merah air laut berasal dari darah ikan mati yang mencemari kerang"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pasang merah disebabkan oleh ledakan populasi Dinoflagellata seperti Alexandrium atau Pyrodinium. Racun saksitoksin yang dihasilkannya ikut tersaring dan menumpuk di tubuh kerang, lalu melumpuhkan saraf orang yang memakannya. Alga merah Rhodophyta tidak menyebabkan pasang merah, dan warna merah berasal dari pigmen Dinoflagellata itu sendiri."
+    },
+    {
+      "id": "11e-13",
+      "level": "OSN",
+      "teks": "Seorang pekerja tambang di Papua didiagnosis malaria vivax. Ia diobati hanya dengan obat yang membunuh Plasmodium di darah, dan pemeriksaan darahnya menjadi negatif. Lima bulan kemudian, ketika sudah tinggal di kota tanpa malaria dan tidak pernah bepergian, ia kembali menderita malaria vivax.\nPenjelasan dan tindakan pengobatan yang paling tepat adalah ...",
+      "opsi": [
+        "Ia tertular melalui gigitan Aedes aegypti di kota, sehingga perlu vaksin dengue",
+        "Hipnozoit yang dorman di sel hati aktif kembali, sehingga pengobatan perlu ditambah obat yang membasmi hipnozoit seperti primakuin",
+        "Plasmodium bersembunyi sebagai kista di usus, sehingga perlu obat cacing",
+        "Plasmodium vivax menempel di pembuluh darah otak, sehingga perlu obat penurun demam saja"
+      ],
+      "kunci": 1,
+      "pembahasan": "P. vivax membentuk hipnozoit, tahap dorman di sel hati yang tidak terbunuh oleh obat yang hanya bekerja di darah. Berbulan-bulan kemudian hipnozoit dapat aktif dan menimbulkan kekambuhan tanpa gigitan nyamuk baru. Karena itu pengobatan malaria vivax di Indonesia ditambah primakuin. Aedes tidak menularkan malaria, dan penempelan di pembuluh otak adalah ciri P. falciparum."
+    },
+    {
+      "id": "11e-14",
+      "level": "OSN",
+      "teks": "Euglena ditumbuhkan pada empat tabung selama dua minggu.\nTabung 1: terang, medium tanpa zat organik: tumbuh, sel hijau.\nTabung 2: gelap, medium tanpa zat organik: tidak tumbuh.\nTabung 3: gelap, medium berisi zat organik: tumbuh, sel pucat dengan kloroplas mengecil.\nTabung 4: terang, medium berisi zat organik: tumbuh, sel hijau.\nKesimpulan yang paling didukung data adalah ...",
+      "opsi": [
+        "Euglena autotrof obligat karena tidak dapat tumbuh dalam gelap",
+        "Euglena heterotrof obligat karena selalu memerlukan zat organik",
+        "Cahaya tidak berpengaruh pada Euglena karena ia tumbuh di tabung terang dan gelap",
+        "Euglena miksotrof: berfotosintesis jika ada cahaya dan dapat menyerap zat organik jika gelap"
+      ],
+      "kunci": 3,
+      "pembahasan": "Tabung 1 menunjukkan Euglena mampu hidup autotrof dengan cahaya. Tabung 3 menunjukkan Euglena tetap tumbuh dalam gelap jika ada zat organik, sedangkan tabung 2 menunjukkan tanpa keduanya ia tidak tumbuh. Jadi Euglena miksotrof. Kesimpulan autotrof obligat mengabaikan tabung 3, dan heterotrof obligat bertentangan dengan tabung 1."
+    },
+    {
+      "id": "11e-15",
+      "level": "OSN",
+      "teks": "Pada fase eritrosit, setiap skizon Plasmodium vivax pecah setiap 48 jam. Anggap setiap skizon menghasilkan 16 merozoit, setiap merozoit berhasil menginfeksi satu eritrosit baru, dan tidak ada parasit yang dihancurkan sistem imun.\nPada awal pengamatan terdapat 1.000 eritrosit yang baru saja dimasuki merozoit. Berapa eritrosit terinfeksi yang terbentuk tepat setelah 96 jam, dan berapa kali penderita mengalami puncak demam selama 96 jam itu?",
+      "opsi": [
+        "16.000 eritrosit; 1 kali puncak demam",
+        "256.000 eritrosit; 2 kali puncak demam",
+        "64.000 eritrosit; 4 kali puncak demam",
+        "4.096.000 eritrosit; 3 kali puncak demam"
+      ],
+      "kunci": 1,
+      "pembahasan": "Eritrosit pecah serentak pada jam ke-48 dan ke-96, jadi terjadi 96 ÷ 48 = 2 siklus. Jumlah eritrosit terinfeksi = 1.000 × 16 × 16 = 256.000. Setiap pecahnya eritrosit secara serentak memicu satu puncak demam, sehingga terjadi 2 kali puncak. Angka 64.000 muncul jika 16 dikalikan dengan 4 hari, padahal pertambahannya berlipat setiap siklus."
+    },
+    {
+      "id": "11e-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Amoeba proteus bergerak sekaligus menangkap makanannya dengan cara menjulurkan ....",
+      "opsi": [
+        "silia",
+        "pseudopodia",
+        "flagel",
+        "kompleks apikal"
+      ],
+      "kunci": 1,
+      "pembahasan": "Amoeba termasuk Rhizopoda yang bergerak dengan pseudopodia atau kaki semu. Sitoplasma mengalir dan menjulur untuk bergerak serta mengepung mangsa sebelum ditelan dengan fagositosis. Silia dimiliki Ciliata, flagel dimiliki Flagellata, dan kompleks apikal adalah perangkat Sporozoa untuk menembus sel inang."
+    },
+    {
+      "id": "11e-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Penyakit tidur di Afrika disebabkan oleh Trypanosoma brucei. Hewan yang menularkan parasit ini kepada manusia adalah ....",
+      "opsi": [
+        "nyamuk Anopheles betina",
+        "lalat pasir Phlebotomus",
+        "lalat tsetse Glossina",
+        "kepik Triatoma"
+      ],
+      "kunci": 2,
+      "pembahasan": "Trypanosoma brucei ditularkan melalui gigitan lalat tsetse (Glossina). Nyamuk Anopheles menularkan Plasmodium, lalat pasir menularkan Leishmania, dan kepik Triatoma menularkan Trypanosoma cruzi penyebab penyakit Chagas."
+    },
+    {
+      "id": "11e-18",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang ciri umum protista berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Semua protista tergolong eukariot karena memiliki inti bermembran.",
+        "Semua protista bersel banyak dan memiliki jaringan sejati.",
+        "Sebagian protista dapat membentuk kista yang tahan kering.",
+        "Semua protista bersifat heterotrof dan menelan makanannya."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar, semua protista memiliki inti bermembran. Pernyataan (2) salah karena sebagian besar protista uniseluler dan yang multiseluler pun belum memiliki jaringan sejati. Pernyataan (3) benar, banyak protista membentuk kista berdinding tebal. Pernyataan (4) salah karena ada protista autotrof seperti alga dan miksotrof seperti Euglena. Jadi (1) dan (3) benar."
+    },
+    {
+      "id": "11e-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Paramecium memiliki dua jenis inti. Inti yang berperan dalam reproduksi seksual melalui konjugasi adalah ....",
+      "opsi": [
+        "mikronukleus",
+        "makronukleus",
+        "vakuola kontraktil",
+        "vakuola makanan"
+      ],
+      "kunci": 0,
+      "pembahasan": "Mikronukleus yang kecil berperan dalam reproduksi seksual dan dipertukarkan saat konjugasi. Makronukleus yang besar mengatur kegiatan sehari-hari sel. Vakuola kontraktil membuang kelebihan air dan vakuola makanan mencerna makanan, keduanya bukan inti."
+    },
+    {
+      "id": "11e-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ibu hamil disarankan memakai sarung tangan saat membersihkan kotoran kucing dan memasak daging sampai benar-benar matang. Kedua anjuran ini terutama untuk mencegah ....",
+      "opsi": [
+        "malaria",
+        "disentri amoeba",
+        "giardiasis",
+        "toksoplasmosis"
+      ],
+      "kunci": 3,
+      "pembahasan": "Toxoplasma gondii berkembang biak secara seksual di usus kucing, dan manusia tertular dari ookista di tinja kucing atau dari daging yang kurang matang. Infeksi baru saat hamil dapat menyebabkan keguguran atau cacat janin. Malaria ditularkan nyamuk, sedangkan disentri amoeba dan giardiasis menular lewat kista dalam air atau makanan yang tercemar tinja manusia."
+    },
+    {
+      "id": "11e-21",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Alga cokelat seperti Sargassum tampak berwarna cokelat walaupun memiliki klorofil.",
+      "alasan": "Pigmen fukosantin yang banyak terdapat pada alga cokelat menutupi warna hijau klorofil.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: Sargassum berklorofil a dan c tetapi tampak cokelat. Alasan juga benar, fukosantin adalah pigmen karotenoid cokelat keemasan yang dominan pada alga cokelat. Fukosantin inilah yang menutupi warna hijau klorofil, sehingga alasan menjelaskan pernyataan."
+    },
+    {
+      "id": "11e-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Endapan cangkang silika diatom di dasar perairan membentuk tanah diatom. Tanah diatom dimanfaatkan sebagai ....",
+      "opsi": [
+        "bahan pembuat agar-agar",
+        "bahan penyaring dan penggosok",
+        "bahan pengental es krim",
+        "petunjuk letak minyak bumi"
+      ],
+      "kunci": 1,
+      "pembahasan": "Cangkang silika diatom yang mengendap membentuk tanah diatom, yang dipakai sebagai bahan penyaring air, penggosok, dan isolator. Agar-agar berasal dari alga merah, pengental es krim berupa karagenan dari Eucheuma, dan petunjuk minyak bumi adalah fosil Foraminifera."
+    },
+    {
+      "id": "11e-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Cadangan makanan yang khas pada alga hijau (Chlorophyta) adalah ....",
+      "opsi": [
+        "pati atau amilum",
+        "laminarin",
+        "pati floridea",
+        "paramilon"
+      ],
+      "kunci": 0,
+      "pembahasan": "Alga hijau menyimpan cadangan makanan berupa pati (amilum), sama seperti tumbuhan. Laminarin adalah cadangan makanan alga cokelat, pati floridea milik alga merah, dan paramilon milik Euglena."
+    },
+    {
+      "id": "11e-24",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang pemanfaatan alga berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Agar-agar diperoleh dari alga cokelat Sargassum.",
+        "Karagenan untuk pengental makanan diperoleh dari alga merah Eucheuma.",
+        "Alginat untuk pasta gigi diperoleh dari alga merah Gracilaria.",
+        "Chlorella dimanfaatkan sebagai suplemen yang kaya protein."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena agar-agar diperoleh dari alga merah seperti Gracilaria dan Gelidium. Pernyataan (2) benar. Pernyataan (3) salah karena alginat berasal dari alga cokelat seperti Sargassum dan Laminaria, sedangkan Gracilaria menghasilkan agar-agar. Pernyataan (4) benar. Jadi (2) dan (4) benar."
+    },
+    {
+      "id": "11e-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang pendaki minum air sungai tanpa dimasak, lalu mengalami diare dan perut kembung. Pemeriksaan tinjanya menemukan protista berflagel dengan dua inti dan cakram isap. Protista penyebab penyakit itu adalah ....",
+      "opsi": [
+        "Entamoeba histolytica",
+        "Trichomonas vaginalis",
+        "Giardia lamblia",
+        "Balantidium coli"
+      ],
+      "kunci": 2,
+      "pembahasan": "Giardia lamblia adalah flagellata dengan dua inti dan cakram isap untuk menempel di usus halus, menular lewat kista dalam air minum yang tercemar. Entamoeba histolytica bergerak dengan pseudopodia, Balantidium coli bersilia, dan Trichomonas vaginalis menular lewat hubungan seksual."
+    },
+    {
+      "id": "11e-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Di batang kayu lapuk ditemukan massa lendir kuning berinti banyak tanpa sekat yang bergerak perlahan sambil menelan bakteri. Organisme tersebut termasuk ....",
+      "opsi": [
+        "Oomycota",
+        "Acrasiomycota",
+        "Rhodophyta",
+        "Myxomycota"
+      ],
+      "kunci": 3,
+      "pembahasan": "Massa sitoplasma berinti banyak tanpa sekat yang bergerak seperti lendir disebut plasmodium, ciri Myxomycota atau jamur lendir plasmodial, contohnya Physarum. Acrasiomycota tersusun atas sel-sel amoeboid yang tetap terpisah, Oomycota berupa hifa, dan Rhodophyta adalah alga merah yang berfotosintesis."
+    },
+    {
+      "id": "11e-27",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Konjugasi pada Paramecium menghasilkan individu baru sehingga jumlah sel bertambah.",
+      "alasan": "Pada konjugasi, dua sel Paramecium saling menukar materi inti.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena dua sel yang berkonjugasi berpisah lagi sebagai dua sel dengan susunan inti baru; jumlah sel bertambah karena pembelahan biner sesudahnya. Alasan benar karena konjugasi adalah pertukaran materi inti. Jadi pernyataan salah dan alasan benar."
+    },
+    {
+      "id": "11e-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ahli geologi memakai fosil cangkang kapur berlubang-lubang dari protista tertentu sebagai petunjuk umur lapisan batuan dan lokasi minyak bumi. Protista tersebut adalah ....",
+      "opsi": [
+        "Foraminifera",
+        "Radiolaria",
+        "diatom",
+        "Dinoflagellata"
+      ],
+      "kunci": 0,
+      "pembahasan": "Foraminifera memiliki cangkang kapur (CaCO₃) berlubang tempat pseudopodia menjulur, dan fosilnya dipakai sebagai petunjuk lapisan batuan serta minyak bumi. Radiolaria dan diatom memiliki rangka silika, sedangkan Dinoflagellata berdinding lempeng selulosa."
+    },
+    {
+      "id": "11e-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Cara yang paling tepat untuk mencegah gigitan nyamuk Anopheles di daerah endemis malaria adalah ....",
+      "opsi": [
+        "meminum air yang sudah dimasak matang",
+        "mencuci tangan sebelum makan",
+        "tidur memakai kelambu berinsektisida",
+        "memasak daging sampai benar-benar matang"
+      ],
+      "kunci": 2,
+      "pembahasan": "Anopheles menggigit pada malam hari, sehingga tidur memakai kelambu berinsektisida melindungi dari gigitan nyamuk penular Plasmodium. Air matang, cuci tangan, dan daging matang mencegah penyakit yang menular lewat makanan dan minuman, bukan lewat gigitan nyamuk."
+    },
+    {
+      "id": "11e-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Protista P memiliki ciri berikut: dinding berupa lempeng selulosa (teka), dua flagel yang terletak di dua alur, serta pigmen klorofil a, klorofil c, dan peridinin. Jika populasinya meledak, air laut dapat tampak kemerahan. Protista P termasuk divisi ....",
+      "opsi": [
+        "Chrysophyta",
+        "Pyrrophyta",
+        "Euglenophyta",
+        "Phaeophyta"
+      ],
+      "kunci": 1,
+      "pembahasan": "Teka dari lempeng selulosa, dua flagel di alur melintang dan membujur, serta pigmen peridinin adalah ciri Pyrrophyta (Dinoflagellata), penyebab pasang merah. Chrysophyta seperti diatom berdinding silika, Euglenophyta tidak berdinding sel, dan Phaeophyta adalah alga cokelat multiseluler tanpa flagel pada talusnya."
+    },
+    {
+      "id": "11e-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Di antara jenis malaria, malaria tropika akibat Plasmodium falciparum dianggap paling berbahaya. Penyebab utamanya adalah ....",
+      "opsi": [
+        "parasit membentuk hipnozoit sehingga penyakit selalu kambuh",
+        "siklus eritrositnya 72 jam sehingga demam berlangsung sangat lama",
+        "parasit ditularkan oleh semua nyamuk, termasuk Aedes aegypti",
+        "eritrosit terinfeksi menempel di pembuluh darah kecil otak"
+      ],
+      "kunci": 3,
+      "pembahasan": "Eritrosit yang terinfeksi P. falciparum menempel di pembuluh darah kecil otak dan organ lain, sehingga aliran darah terganggu dan dapat terjadi malaria serebral. Hipnozoit dibentuk P. vivax dan P. ovale, siklus 72 jam dimiliki P. malariae, dan hanya Anopheles betina yang menularkan Plasmodium."
+    },
+    {
+      "id": "11e-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Plasmodium dan Toxoplasma sama-sama dikelompokkan dalam Sporozoa (Apicomplexa). Pasangan ciri yang mendasari pengelompokan tersebut adalah ....",
+      "opsi": [
+        "tidak beralat gerak saat dewasa dan memiliki kompleks apikal",
+        "bergerak dengan pseudopodia dan hidup bebas di air tawar",
+        "memiliki kloroplas dan berfotosintesis di dalam sel inang",
+        "bergerak dengan silia dan memiliki dua jenis inti sel"
+      ],
+      "kunci": 0,
+      "pembahasan": "Sporozoa tidak memiliki alat gerak pada tahap dewasa dan memiliki kompleks apikal, kumpulan organel untuk menembus sel inang. Semuanya parasit dengan siklus aseksual dan seksual bergiliran. Pseudopodia adalah ciri Rhizopoda, silia dan dua inti adalah ciri Ciliata, dan keduanya tidak berfotosintesis."
+    },
+    {
+      "id": "11e-33",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang Plasmodium dan Toxoplasma berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kucing adalah inang definitif Toxoplasma gondii karena fase seksualnya terjadi di usus kucing.",
+        "Manusia adalah inang perantara Plasmodium karena di tubuh manusia hanya terjadi fase aseksual.",
+        "Toxoplasma dapat menular ke manusia melalui daging yang dimasak kurang matang.",
+        "Toxoplasma ditularkan ke manusia melalui gigitan nyamuk Anopheles betina."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar, fase seksual Toxoplasma terjadi di usus kucing. Pernyataan (2) benar, skizogoni aseksual terjadi di tubuh manusia, sedangkan peleburan gamet terjadi di nyamuk. Pernyataan (3) benar, daging kurang matang adalah salah satu jalur penularan. Pernyataan (4) salah karena Toxoplasma tidak ditularkan nyamuk; yang ditularkan Anopheles adalah Plasmodium. Jadi (1), (2), dan (3) benar."
+    },
+    {
+      "id": "11e-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Data hasil pengamatan suatu alga laut:\nPigmen: klorofil a, klorofil c, fukosantin\nCadangan makanan: laminarin dan manitol\nDinding sel: selulosa dan asam alginat\nTalus memiliki gelembung udara sehingga terapung dekat permukaan.\nAlga yang sesuai dengan data tersebut adalah ....",
+      "opsi": [
+        "Gracilaria",
+        "Ulva",
+        "Sargassum",
+        "Navicula"
+      ],
+      "kunci": 2,
+      "pembahasan": "Fukosantin, cadangan laminarin, dinding berasam alginat, dan gelembung udara pada talus adalah ciri alga cokelat (Phaeophyta) seperti Sargassum. Gracilaria adalah alga merah berpigmen fikoeritrin, Ulva adalah alga hijau berklorofil a dan b, dan Navicula adalah diatom bersel satu yang berdinding silika."
+    },
+    {
+      "id": "11e-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Jamur lendir Dictyostelium dan Physarum sama-sama melewati fase yang tampak seperti massa lendir. Perbedaan utama kedua fase tersebut adalah ....",
+      "opsi": [
+        "Physarum berdinding kitin, sedangkan Dictyostelium berdinding selulosa",
+        "Physarum tanpa sekat sel, sedangkan Dictyostelium tersusun atas sel terpisah",
+        "Physarum berfotosintesis, sedangkan Dictyostelium menelan bakteri sebagai makanan",
+        "massa Physarum berupa hifa bersekat, sedangkan Dictyostelium berupa talus"
+      ],
+      "kunci": 1,
+      "pembahasan": "Plasmodium Physarum adalah satu massa sitoplasma berinti banyak tanpa sekat, sedangkan pseudoplasmodium Dictyostelium terbentuk dari ribuan sel amoeboid yang berkumpul tetapi tetap terpisah. Keduanya heterotrof yang menelan bakteri, dan keduanya tidak berupa hifa atau berdinding kitin pada fase makannya."
+    },
+    {
+      "id": "11e-36",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Trypanosoma evansi penyebab surra dapat ditemukan pada ternak di Indonesia.",
+      "alasan": "Trypanosoma evansi ditularkan oleh nyamuk Anopheles betina.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena surra pada kuda, sapi, dan kerbau juga ditemukan di Indonesia. Alasan salah karena Trypanosoma evansi ditularkan lalat penghisap darah seperti Tabanus, bukan nyamuk Anopheles yang menularkan Plasmodium. Jadi pernyataan benar dan alasan salah."
+    },
+    {
+      "id": "11e-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Perhatikan tahap perkembangan Plasmodium di tubuh manusia berikut.\n(1) Merozoit menginfeksi sel darah merah.\n(2) Sporozoit masuk ke aliran darah bersama air liur nyamuk.\n(3) Sebagian merozoit berkembang menjadi gametosit.\n(4) Skizogoni terjadi di dalam sel hati.\nUrutan yang benar adalah ....",
+      "opsi": [
+        "(2), (1), (4), (3)",
+        "(4), (2), (1), (3)",
+        "(2), (4), (3), (1)",
+        "(2), (4), (1), (3)"
+      ],
+      "kunci": 3,
+      "pembahasan": "Setelah nyamuk menggigit, sporozoit masuk ke darah lalu menuju hati dan menjalani skizogoni. Merozoit yang dilepaskan sel hati menginfeksi sel darah merah, dan sebagian merozoit kemudian berkembang menjadi gametosit yang siap diisap nyamuk. Jadi urutannya (2), (4), (1), (3). Merozoit tidak dapat menginfeksi sel darah merah sebelum dibentuk di hati."
+    },
+    {
+      "id": "11e-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Karang yang kehilangan dinoflagellata simbionnya (zooxanthellae) akibat suhu laut yang naik akan memutih dan lambat laun dapat mati. Penyebab utama kematian karang tersebut adalah ....",
+      "opsi": [
+        "karang kehilangan pasokan makanan hasil fotosintesis simbionnya",
+        "zooxanthellae menghasilkan saksitoksin saat meninggalkan karang",
+        "karang kehilangan dinding selulosa yang dibuat oleh zooxanthellae",
+        "suhu tinggi mengubah zooxanthellae menjadi parasit pemakan karang"
+      ],
+      "kunci": 0,
+      "pembahasan": "Zooxanthellae hidup di jaringan karang dan memberinya makanan hasil fotosintesis. Tanpa simbion ini karang kehilangan sumber makanan utamanya sehingga melemah dan dapat mati. Saksitoksin berkaitan dengan pasang merah, karang tidak berdinding selulosa, dan zooxanthellae tidak berubah menjadi parasit."
+    },
+    {
+      "id": "11e-39",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang protista bercangkang atau berdinding keras berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Dinding diatom tersusun atas lempeng selulosa yang disebut teka.",
+        "Dinoflagellata hanya memiliki satu flagel yang melilit tubuhnya.",
+        "Radiolaria memiliki cangkang dari kapur (CaCO₃) yang berlubang-lubang.",
+        "Foraminifera memiliki cangkang kapur berlubang tempat pseudopodia menjulur."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena dinding diatom berupa dua katup silika, sedangkan teka selulosa adalah dinding Dinoflagellata. Pernyataan (2) salah karena Dinoflagellata memiliki dua flagel. Pernyataan (3) salah karena rangka Radiolaria tersusun atas silika. Pernyataan (4) benar. Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "11e-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pencemaran di sebuah teluk membuat populasi fitoplankton, terutama diatom dan dinoflagellata, berkurang drastis. Dampak yang paling mungkin terjadi di teluk itu adalah ....",
+      "opsi": [
+        "populasi zooplankton bertambah karena pesaingnya berkurang",
+        "kadar oksigen terlarut naik karena fitoplankton tidak lagi bernapas",
+        "populasi zooplankton dan ikan menurun karena produsen utama berkurang",
+        "ikan beralih memakan alga merah di dasar laut tanpa ada perubahan populasi"
+      ],
+      "kunci": 2,
+      "pembahasan": "Fitoplankton adalah produsen utama di perairan dan menjadi makanan zooplankton, yang selanjutnya dimakan ikan dan udang. Berkurangnya produsen membuat populasi konsumen di atasnya ikut menurun. Fitoplankton justru penghasil oksigen, sehingga kadar oksigen cenderung turun, dan zooplankton tidak bersaing dengan fitoplankton melainkan memakannya."
+    },
+    {
+      "id": "11e-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dalam populasi diatom yang terus membelah secara aseksual, ukuran rata-rata sel makin lama makin kecil. Ukuran sel diatom dapat kembali maksimal melalui ....",
+      "opsi": [
+        "pembelahan biner melintang berulang kali",
+        "pembentukan auksospora secara seksual",
+        "pembentukan kista yang tahan kering",
+        "pembelahan ganda atau skizogoni"
+      ],
+      "kunci": 1,
+      "pembahasan": "Saat membelah, setiap sel anak membuat katup baru yang lebih kecil di dalam katup induk, sehingga ukuran rata-rata populasi mengecil. Ukuran dipulihkan melalui reproduksi seksual yang menghasilkan auksospora. Pembelahan aseksual justru menjadi penyebab pengecilan, dan kista adalah bentuk bertahan, bukan cara memulihkan ukuran."
+    },
+    {
+      "id": "11e-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Agar-agar dipakai sebagai bahan medium biakan mikroba di laboratorium.",
+      "alasan": "Agar-agar diperoleh dari alga merah seperti Gracilaria dan Gelidium.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena agar-agar dapat membentuk medium padat untuk menumbuhkan mikroba. Alasan juga benar karena agar-agar diekstrak dari dinding alga merah. Namun, asal agar-agar dari alga merah tidak menjelaskan mengapa ia cocok sebagai medium; yang menjelaskan adalah sifatnya yang membentuk gel padat. Jadi keduanya benar tetapi tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "11e-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Ikan dan telur ikan di sebuah kolam budidaya ditumbuhi benang-benang putih seperti kapas. Benang tersebut adalah hifa tanpa sekat yang berdinding selulosa. Organisme penyebabnya adalah ....",
+      "opsi": [
+        "Phytophthora palmivora",
+        "Pythium",
+        "Physarum polycephalum",
+        "Saprolegnia"
+      ],
+      "kunci": 3,
+      "pembahasan": "Saprolegnia adalah Oomycota yang hidup di air dan menyerang ikan serta telurnya, menimbulkan bercak putih seperti kapas. Phytophthora palmivora menyebabkan busuk buah kakao, Pythium menyebabkan rebah semai pada kecambah, dan Physarum adalah jamur lendir yang tidak membentuk hifa."
+    },
+    {
+      "id": "11e-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Engelmann menyinari filamen alga hijau dengan spektrum cahaya dari prisma, lalu menambahkan bakteri aerob yang bergerak menuju oksigen. Bakteri paling banyak berkumpul di bagian filamen yang terkena cahaya biru dan merah, dan paling sedikit di bagian yang terkena cahaya hijau. Kesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "fotosintesis paling giat pada cahaya biru dan merah sehingga oksigen paling banyak di sana",
+        "bakteri aerob tertarik pada warna biru dan merah, bukan pada oksigen yang dihasilkan",
+        "cahaya hijau paling banyak diserap klorofil sehingga fotosintesis di bagian itu berhenti",
+        "alga hijau melepaskan zat makanan bagi bakteri hanya ketika disinari cahaya biru dan merah"
+      ],
+      "kunci": 0,
+      "pembahasan": "Bakteri aerob berkumpul di tempat yang kaya oksigen, dan oksigen dihasilkan fotosintesis. Jadi bagian yang disinari cahaya biru dan merah berfotosintesis paling giat, sesuai dengan klorofil yang paling banyak menyerap kedua warna itu. Cahaya hijau justru paling sedikit diserap klorofil, sehingga dipantulkan dan membuat alga tampak hijau."
+    },
+    {
+      "id": "11e-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Di suatu perairan laut jernih, intensitas cahaya biru-hijau berkurang menjadi setengahnya setiap kedalaman bertambah 20 m. Suatu alga merah masih dapat tumbuh selama intensitas cahaya biru-hijau paling sedikit 1/32 intensitas di permukaan. Dengan model sederhana ini, kedalaman maksimum tempat alga merah itu dapat tumbuh adalah ....",
+      "opsi": [
+        "80 m",
+        "640 m",
+        "100 m",
+        "160 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Intensitas 1/32 = (1/2)⁵, artinya cahaya telah berkurang setengahnya sebanyak 5 kali. Kedalamannya = 5 × 20 m = 100 m. Jawaban 640 m muncul jika 32 dikalikan langsung dengan 20 m, sedangkan 80 m hanya menghitung 4 kali pengurangan. Alga merah mampu hidup sedalam ini karena fikoeritrin menyerap cahaya biru-hijau yang masih tersisa."
+    },
+    {
+      "id": "11e-46",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang pigmen fotosintesis alga berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Jika percobaan Engelmann diulang dengan alga merah, bakteri aerob juga akan banyak berkumpul di daerah cahaya hijau.",
+        "Klorofil sedikit menyerap cahaya hijau sehingga alga hijau tampak berwarna hijau.",
+        "Fikoeritrin membantu alga merah memanfaatkan cahaya yang tersisa di perairan dalam.",
+        "Fukosantin pada alga cokelat dan diatom ikut menangkap cahaya untuk fotosintesis."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena fikoeritrin menyerap cahaya hijau, sehingga alga merah tetap berfotosintesis dan melepaskan oksigen di daerah itu. Pernyataan (2) benar karena cahaya hijau yang tidak diserap dipantulkan ke mata kita. Pernyataan (3) benar sesuai teori adaptasi kromatik. Pernyataan (4) benar karena fukosantin adalah pigmen pelengkap penangkap cahaya. Jadi keempat pernyataan benar."
+    },
+    {
+      "id": "11e-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Perhatikan kunci determinasi berikut.\n1a. Memiliki kloroplas → 2\n1b. Tidak memiliki kloroplas → 3\n2a. Berflagel dan tidak berdinding sel → Euglena\n2b. Tidak berflagel, dinding berupa dua katup silika → diatom\n3a. Bergerak dengan silia → 4\n3b. Bergerak dengan pseudopodia → Amoeba\n4a. Berbentuk lonceng, melekat dengan tangkai yang dapat mengerut → Vorticella\n4b. Berbentuk sandal dan berenang bebas → Paramecium\nOrganisme X tidak berkloroplas, bersilia, dan melekat pada substrat dengan tangkai yang dapat mengerut. Organisme Y berkloroplas dan berdinding silika dua katup. Nama X dan Y berturut-turut adalah ....",
+      "opsi": [
+        "Paramecium dan Euglena",
+        "Vorticella dan diatom",
+        "Vorticella dan Euglena",
+        "Paramecium dan diatom"
+      ],
+      "kunci": 1,
+      "pembahasan": "X mengikuti jalur 1b → 3a → 4a sehingga X adalah Vorticella. Y mengikuti jalur 1a → 2b sehingga Y adalah diatom. Paramecium juga bersilia tetapi berenang bebas, dan Euglena berkloroplas tetapi tidak berdinding sel sehingga tidak cocok dengan Y."
+    },
+    {
+      "id": "11e-48",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Membasmi seluruh nyamuk jantan Anopheles di suatu daerah akan langsung menghentikan penularan malaria di daerah itu.",
+      "alasan": "Nyamuk jantan Anopheles mengisap darah manusia untuk mematangkan telurnya.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena Plasmodium ditularkan oleh nyamuk Anopheles betina yang mengisap darah, sehingga membasmi nyamuk jantan tidak langsung memutus penularan selama nyamuk betina terinfeksi masih ada. Alasan juga salah karena nyamuk jantan tidak mengisap darah; nyamuk betinalah yang memerlukan darah untuk mematangkan telurnya. Jadi pernyataan dan alasan keduanya salah."
+    },
+    {
+      "id": "11e-49",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Survei pada ibu hamil di suatu kota menghasilkan data persentase yang positif terinfeksi Toxoplasma berikut.\nSering makan daging kurang matang: 30%\nJarang makan daging kurang matang: 8%\nMemelihara kucing: 12%\nTidak memelihara kucing: 11%\nKesimpulan yang paling didukung data tersebut adalah ....",
+      "opsi": [
+        "memelihara kucing adalah faktor risiko utama pada populasi ini",
+        "Toxoplasma terbukti tidak dapat menular dari kucing ke manusia",
+        "daging kurang matang tidak berhubungan dengan toksoplasmosis",
+        "makan daging kurang matang lebih berkaitan dengan infeksi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Persentase infeksi pada kelompok yang sering makan daging kurang matang (30%) jauh lebih tinggi daripada yang jarang (8%), sedangkan perbedaan antara pemilik dan bukan pemilik kucing sangat kecil (12% dan 11%). Jadi pada populasi ini konsumsi daging kurang matang lebih berkaitan dengan infeksi. Data tidak membuktikan kucing sama sekali tidak menularkan Toxoplasma; data hanya menunjukkan bahwa memelihara kucing bukan faktor utama di populasi ini."
+    },
+    {
+      "id": "11e-50",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seekor kerang menyaring 2 L air laut per jam. Saat pasang merah, air laut berisi 5 × 10⁵ sel dinoflagellata per liter, dan setiap sel mengandung 2 × 10⁻⁶ µg saksitoksin. Anggap semua sel tersaring dan racunnya tidak dibuang. Setelah 10 jam, banyaknya kerang yang bersama-sama mengandung 200 µg saksitoksin adalah ....",
+      "opsi": [
+        "10 kerang",
+        "100 kerang",
+        "1 kerang",
+        "20 kerang"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dalam 10 jam seekor kerang menyaring 2 L × 10 = 20 L air, berisi 20 × 5 × 10⁵ = 10⁷ sel. Racun per kerang = 10⁷ × 2 × 10⁻⁶ µg = 20 µg, sehingga 200 µg terkandung dalam 200 ÷ 20 = 10 kerang. Jawaban 100 kerang muncul jika hanya dihitung penyaringan selama 1 jam, dan 20 kerang jika volume 2 L per jam terlupa."
+    }
+  ]
+}

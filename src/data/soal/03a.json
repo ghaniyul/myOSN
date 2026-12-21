@@ -1,0 +1,674 @@
+{
+  "id": "03a",
+  "judul": "Usaha dan Energi",
+  "soal": [
+    {
+      "id": "03a-01",
+      "level": "OSK",
+      "teks": "Seorang anak menarik kotak di lantai datar dengan gaya 50 N yang membentuk sudut 60° terhadap arah mendatar. Kotak berpindah sejauh 4 m. Usaha yang dilakukan gaya tarik anak adalah ....",
+      "opsi": [
+        "200 J",
+        "173 J",
+        "50 J",
+        "100 J"
+      ],
+      "kunci": 3,
+      "pembahasan": "Hanya komponen gaya yang searah perpindahan yang melakukan usaha: W = F cos θ × s = 50 × cos 60° × 4 = 50 × 0,5 × 4 = 100 J. Jawaban 200 J mengabaikan sudut, sedangkan 173 J memakai sin 60° yang merupakan komponen vertikal."
+    },
+    {
+      "id": "03a-02",
+      "level": "OSK",
+      "teks": "Gaya yang TIDAK melakukan usaha pada peristiwa berikut adalah ....",
+      "opsi": [
+        "gaya gesek lantai pada lemari yang didorong mendatar",
+        "gaya normal lantai pada lemari yang didorong mendatar",
+        "gaya berat pada buah kelapa yang jatuh dari pohon",
+        "gaya dorong mesin pada mobil yang melaju"
+      ],
+      "kunci": 1,
+      "pembahasan": "Usaha bernilai nol jika gaya tegak lurus perpindahan. Gaya normal arahnya vertikal, sedangkan lemari berpindah mendatar, sehingga usahanya nol. Gaya gesek melakukan usaha negatif karena berlawanan dengan perpindahan, sedangkan gaya berat pada kelapa jatuh dan gaya dorong mesin melakukan usaha positif."
+    },
+    {
+      "id": "03a-03",
+      "level": "OSK",
+      "teks": "Sebuah mobil direm dengan gaya pengereman yang sama besar. Pada kelajuan v, mobil berhenti setelah menempuh jarak d. Jika kelajuan mobil 2v, jarak pengeremannya menjadi ....",
+      "opsi": [
+        "4d",
+        "2d",
+        "8d",
+        "√2 d"
+      ],
+      "kunci": 0,
+      "pembahasan": "Usaha gaya rem menghabiskan seluruh energi kinetik: F × d = ½mv². Jarak pengereman sebanding dengan v². Menggandakan kelajuan membuat energi kinetik dan jarak pengereman menjadi 2² = 4 kali. Jawaban 2d menganggap jarak sebanding lurus dengan kelajuan."
+    },
+    {
+      "id": "03a-04",
+      "level": "OSK",
+      "teks": "Sebuah bola dijatuhkan dari ketinggian 20 m tanpa kecepatan awal. Jika g = 10 m/s² dan hambatan udara diabaikan, kelajuan bola saat berada 5 m di atas tanah adalah ....",
+      "opsi": [
+        "10 m/s",
+        "20 m/s",
+        "10√3 m/s",
+        "15 m/s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Bola sudah turun 20 − 5 = 15 m. Energi potensial yang berubah menjadi energi kinetik: ½v² = g × 15, sehingga v = √(2 × 10 × 15) = √300 = 10√3 m/s ≈ 17,3 m/s. Jawaban 10 m/s memakai ketinggian 5 m sebagai jarak jatuh, padahal 5 m adalah posisinya dari tanah."
+    },
+    {
+      "id": "03a-05",
+      "level": "OSK",
+      "teks": "Seorang siswa bermassa 60 kg menaiki tangga setinggi 3 m dalam waktu 6 s. Jika g = 10 m/s², daya rata-rata siswa untuk melawan gaya berat adalah ....",
+      "opsi": [
+        "30 W",
+        "300 W",
+        "1.800 W",
+        "3.000 W"
+      ],
+      "kunci": 1,
+      "pembahasan": "Usaha melawan gaya berat W = mgh = 60 × 10 × 3 = 1.800 J. Daya P = W/t = 1.800 ÷ 6 = 300 W. Jawaban 30 W lupa mengalikan massa dengan g, sedangkan 1.800 W adalah usahanya, belum dibagi waktu."
+    },
+    {
+      "id": "03a-06",
+      "level": "OSK",
+      "teks": "Sebuah pegas dengan konstanta 200 N/m ditekan sehingga memendek 10 cm. Energi potensial yang tersimpan dalam pegas adalah ....",
+      "opsi": [
+        "2 J",
+        "10 J",
+        "10.000 J",
+        "1 J"
+      ],
+      "kunci": 3,
+      "pembahasan": "Ep = ½kx² = ½ × 200 × (0,1)² = 1 J. Pemendekan harus diubah ke meter (10 cm = 0,1 m). Jawaban 2 J lupa faktor ½, sedangkan 10.000 J muncul karena x dimasukkan dalam sentimeter."
+    },
+    {
+      "id": "03a-07",
+      "level": "OSP",
+      "teks": "Sebuah benda bermassa 2 kg mula-mula diam di lantai licin. Benda didorong gaya mendatar yang besarnya berubah terhadap posisi seperti pada grafik. Kelajuan benda di posisi s = 8 m sekitar ....",
+      "opsi": [
+        "13 m/s",
+        "8,9 m/s",
+        "7,7 m/s",
+        "11 m/s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Usaha sama dengan luas di bawah grafik F terhadap s: segitiga 0 sampai 2 m (½ × 2 × 20 = 20 J), persegi panjang 2 sampai 6 m (4 × 20 = 80 J), dan segitiga 6 sampai 8 m (20 J), totalnya 120 J. Menurut teorema usaha dan energi, ½ × 2 × v² = 120, sehingga v = √120 ≈ 11 m/s. Jawaban 13 m/s menganggap gaya 20 N bekerja sepanjang 8 m (160 J).",
+      "gambar": {
+        "file": "03a-07.png",
+        "alt": "Grafik gaya terhadap posisi berbentuk trapesium: naik dari 0 ke 20 N pada 0 sampai 2 m, tetap 20 N sampai 6 m, lalu turun ke 0 pada 8 m"
+      }
+    },
+    {
+      "id": "03a-08",
+      "level": "OSP",
+      "teks": "Balok bermassa 2 kg dilepas dari puncak bidang miring yang tingginya 3 m dan panjang lintasannya 5 m. Koefisien gesek kinetis antara balok dan bidang 0,25 dan g = 10 m/s². Kelajuan balok di dasar bidang miring sekitar ....",
+      "opsi": [
+        "6,3 m/s",
+        "7,7 m/s",
+        "6,7 m/s",
+        "5,9 m/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dari ukuran bidang, sin θ = 3/5 dan cos θ = 4/5. Gaya gesek = μmg cos θ = 0,25 × 20 × 0,8 = 4 N, sehingga usaha gesek = 4 × 5 = 20 J. Energi kinetik di dasar = mgh − 20 = 60 − 20 = 40 J, sehingga v = √(2 × 40/2) = √40 ≈ 6,3 m/s. Jawaban 7,7 m/s mengabaikan gesekan, sedangkan 6,7 m/s memakai sin θ untuk gaya normal."
+    },
+    {
+      "id": "03a-09",
+      "level": "OSP",
+      "teks": "Mobil bermassa 1.000 kg melaju 72 km/jam di jalan datar, lalu direm dengan gaya pengereman tetap 5.000 N. Jarak yang ditempuh mobil sejak direm sampai berhenti adalah ....",
+      "opsi": [
+        "4 m",
+        "80 m",
+        "40 m",
+        "518 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Ubah kelajuan ke SI: 72 km/jam = 20 m/s. Energi kinetik ½ × 1.000 × 20² = 200.000 J habis oleh usaha gaya rem: 5.000 × d = 200.000, sehingga d = 40 m. Jawaban 518 m muncul jika 72 km/jam dipakai langsung tanpa diubah ke m/s, dan 80 m lupa faktor ½ pada energi kinetik."
+    },
+    {
+      "id": "03a-10",
+      "level": "OSP",
+      "teks": "Bandul bermassa 0,5 kg digantung dengan tali sepanjang 0,8 m. Bandul ditarik sampai tali membentuk sudut 60° terhadap vertikal, lalu dilepas. Jika g = 10 m/s², kelajuan bandul di titik terendah adalah ....",
+      "opsi": [
+        "4 m/s",
+        "2√2 m/s",
+        "2√3 m/s",
+        "2 m/s"
+      ],
+      "kunci": 1,
+      "pembahasan": "Ketinggian awal bandul di atas titik terendah h = L(1 − cos 60°) = 0,8 × 0,5 = 0,4 m. Dengan kekekalan energi mekanik, v = √(2gh) = √8 = 2√2 m/s ≈ 2,8 m/s. Jawaban 4 m/s berlaku jika bandul dilepas dari posisi mendatar (h = 0,8 m). Massa bandul tidak memengaruhi kelajuan."
+    },
+    {
+      "id": "03a-11",
+      "level": "OSP",
+      "teks": "Sebuah PLTA memanfaatkan air terjun setinggi 20 m dengan debit 10 m³/s. Efisiensi generator 80%, massa jenis air 1.000 kg/m³, dan g = 10 m/s². Daya listrik yang dihasilkan adalah ....",
+      "opsi": [
+        "2,0 MW",
+        "16 MW",
+        "0,16 MW",
+        "1,6 MW"
+      ],
+      "kunci": 3,
+      "pembahasan": "Massa air yang jatuh tiap detik = 1.000 × 10 = 10.000 kg. Daya air = mgh/t = 10.000 × 10 × 20 = 2.000.000 W = 2,0 MW. Daya listrik = 80% × 2,0 MW = 1,6 MW. Jawaban 2,0 MW belum memperhitungkan efisiensi generator."
+    },
+    {
+      "id": "03a-12",
+      "level": "OSP",
+      "teks": "Sebuah rumah memakai 5 lampu 10 W yang menyala 10 jam sehari, kulkas 100 W yang menyala 24 jam sehari, dan TV 80 W yang menyala 5 jam sehari. Tarif listrik Rp1.500 per kWh. Biaya listrik selama 30 hari adalah ....",
+      "opsi": [
+        "Rp148.500",
+        "Rp130.500",
+        "Rp4.950",
+        "Rp1.485.000"
+      ],
+      "kunci": 0,
+      "pembahasan": "Energi per hari: lampu 5 × 10 × 10 = 500 Wh, kulkas 100 × 24 = 2.400 Wh, dan TV 80 × 5 = 400 Wh, totalnya 3.300 Wh = 3,3 kWh. Selama 30 hari: 99 kWh × Rp1.500 = Rp148.500. Jawaban Rp130.500 hanya menghitung satu lampu, sedangkan Rp4.950 adalah biaya satu hari."
+    },
+    {
+      "id": "03a-13",
+      "level": "OSN",
+      "teks": "Kereta roller coaster bermassa 500 kg dilepas tanpa kecepatan awal dari ketinggian 6 m, lalu memasuki lintasan melingkar vertikal berjari-jari 2 m seperti pada gambar. Gesekan diabaikan dan g = 10 m/s². Gunakan hubungan gaya sentripetal F = mv²/R. Gaya yang diberikan lintasan pada kereta di titik tertinggi A adalah ....",
+      "opsi": [
+        "0 N",
+        "10.000 N",
+        "5.000 N",
+        "15.000 N"
+      ],
+      "kunci": 2,
+      "pembahasan": "Titik A berada 4 m di atas dasar, jadi kereta turun 6 − 4 = 2 m dan v² = 2 × 10 × 2 = 40 m²/s². Di titik A, gaya berat dan gaya normal sama-sama mengarah ke pusat: N + mg = mv²/R = 500 × 40/2 = 10.000 N. Jadi N = 10.000 − 5.000 = 5.000 N. Jawaban 10.000 N adalah gaya sentripetal totalnya, belum dikurangi berat kereta.",
+      "gambar": {
+        "file": "03a-13.png",
+        "alt": "Lintasan roller coaster: kereta di puncak lintasan setinggi 6 m, turun ke dasar, lalu masuk lingkaran vertikal berjari-jari 2 m dengan titik A di puncak lingkaran"
+      }
+    },
+    {
+      "id": "03a-14",
+      "level": "OSN",
+      "teks": "Balok 0,5 kg menekan pegas (k = 800 N/m) sejauh 10 cm di ujung kiri lantai, lalu dilepas. Lantai licin kecuali bagian AB sepanjang 1,5 m yang kasar (μ = 0,2). Di kanan B terdapat lintasan miring yang licin dan cukup tinggi. Titik A adalah ujung bagian kasar yang dekat pegas. Jika g = 10 m/s², balok akhirnya berhenti di ....",
+      "opsi": [
+        "bagian kasar, 0,5 m dari A",
+        "titik B",
+        "bagian kasar, 1,0 m dari A",
+        "titik A"
+      ],
+      "kunci": 2,
+      "pembahasan": "Energi pegas = ½ × 800 × 0,1² = 4 J dan gaya gesek = 0,2 × 0,5 × 10 = 1 N, sehingga balok hanya dapat menempuh total 4 m di bagian kasar. Lintasan lain licin dan tidak menghabiskan energi: balok melewati AB (1,5 m), naik lalu turun lintasan miring, melewati BA (1,5 m), memantul dari pegas, lalu menempuh 1,0 m lagi dari A. Jadi balok berhenti 1,0 m dari A. Jawaban 0,5 m dari A tertukar dengan jarak dari B."
+    },
+    {
+      "id": "03a-15",
+      "level": "OSN",
+      "teks": "Mobil bermassa 1.000 kg menanjak dengan kelajuan tetap 20 m/s di jalan yang kemiringannya sin θ = 0,1. Gaya hambat udara dan gesekan total 500 N. Efisiensi mesin 25% dan g = 10 m/s². Laju energi bahan bakar yang dibakar mesin adalah ....",
+      "opsi": [
+        "120 kW",
+        "30 kW",
+        "80 kW",
+        "40 kW"
+      ],
+      "kunci": 0,
+      "pembahasan": "Karena kelajuan tetap, gaya dorong = mg sin θ + gaya hambat = 1.000 × 10 × 0,1 + 500 = 1.500 N. Daya keluaran mesin = F × v = 1.500 × 20 = 30 kW. Dengan efisiensi 25%, daya bahan bakar = 30 ÷ 0,25 = 120 kW. Jawaban 80 kW mengabaikan gaya hambat, sedangkan 30 kW lupa memperhitungkan efisiensi."
+    },
+    {
+      "id": "03a-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah kotak bermassa 5 kg ditarik dengan gaya mendatar 40 N di lantai kasar. Gaya gesek kinetis pada kotak 15 N, dan kotak berpindah sejauh 4 m. Usaha total yang dilakukan pada kotak adalah ....",
+      "opsi": [
+        "160 J",
+        "220 J",
+        "60 J",
+        "100 J"
+      ],
+      "kunci": 3,
+      "pembahasan": "Usaha gaya tarik 40 × 4 = 160 J dan usaha gaya gesek −15 × 4 = −60 J, sedangkan gaya berat dan gaya normal tidak melakukan usaha. Usaha total = 160 − 60 = 100 J, sama dengan gaya resultan (40 − 15) × 4. Jawaban 160 J hanya menghitung usaha gaya tarik, dan 220 J menjumlahkan usaha gesek sebagai positif."
+    },
+    {
+      "id": "03a-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah bola bermassa 0,5 kg dilempar vertikal ke atas dan mencapai titik tertinggi 6 m di atas titik lemparnya. Jika g = 10 m/s², usaha yang dilakukan gaya berat selama bola bergerak naik adalah ....",
+      "opsi": [
+        "30 J",
+        "−30 J",
+        "0 J",
+        "−3 J"
+      ],
+      "kunci": 1,
+      "pembahasan": "W berat = m g (h₁ − h₂) = 0,5 × 10 × (0 − 6) = −30 J. Usahanya negatif karena gaya berat ke bawah, berlawanan dengan arah perpindahan bola yang ke atas. Usaha gaya berat baru bernilai nol jika bola kembali ke titik lempar."
+    },
+    {
+      "id": "03a-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Mobil P bermassa 2m bergerak dengan kelajuan v, sedangkan mobil Q bermassa m bergerak dengan kelajuan 2v. Perbandingan energi kinetik mobil P terhadap mobil Q adalah ....",
+      "opsi": [
+        "1 : 2",
+        "2 : 1",
+        "1 : 1",
+        "1 : 4"
+      ],
+      "kunci": 0,
+      "pembahasan": "Ek P = ½ (2m) v² = m v². Ek Q = ½ m (2v)² = 2 m v². Perbandingannya 1 : 2. Kelajuan berpengaruh lebih besar daripada massa karena muncul dalam bentuk kuadrat, jadi jawaban 1 : 1 keliru."
+    },
+    {
+      "id": "03a-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah buku bermassa 2 kg terletak di atas rak setinggi 1,8 m dari lantai. Di dekatnya ada meja setinggi 0,8 m. Jika g = 10 m/s², energi potensial buku terhadap permukaan meja adalah ....",
+      "opsi": [
+        "36 J",
+        "16 J",
+        "20 J",
+        "52 J"
+      ],
+      "kunci": 2,
+      "pembahasan": "Ketinggian buku di atas permukaan meja adalah 1,8 − 0,8 = 1,0 m, sehingga Ep = m g h = 2 × 10 × 1,0 = 20 J. Jawaban 36 J memakai lantai sebagai acuan, dan 16 J memakai tinggi meja sebagai h."
+    },
+    {
+      "id": "03a-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Benda bermassa 4 kg mula-mula diam di lantai licin, lalu didorong gaya mendatar tetap 20 N sejauh 10 m. Kelajuan akhir benda adalah ....",
+      "opsi": [
+        "10 m/s",
+        "50 m/s",
+        "7,1 m/s",
+        "100 m/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Usaha gaya dorong W = 20 × 10 = 200 J, dan menurut teorema usaha-energi W = ½ m v². Jadi 200 = ½ × 4 × v², v² = 100, dan v = 10 m/s. Jawaban 50 m/s lupa mengakarkan, sedangkan 100 m/s adalah nilai v²."
+    },
+    {
+      "id": "03a-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah setrika 400 W dipakai 30 menit setiap hari. Energi listrik yang digunakan setrika selama 30 hari adalah ....",
+      "opsi": [
+        "360 kWh",
+        "6.000 kWh",
+        "6 kWh",
+        "0,2 kWh"
+      ],
+      "kunci": 2,
+      "pembahasan": "Energi per hari = 0,4 kW × 0,5 jam = 0,2 kWh, sehingga selama 30 hari = 0,2 × 30 = 6 kWh. Jawaban 360 kWh memakai 30 menit sebagai 30 jam, dan 0,2 kWh hanya pemakaian satu hari."
+    },
+    {
+      "id": "03a-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah motor listrik menyerap daya 500 W dan mampu mengangkat beban 30 kg setinggi 10 m dalam waktu 10 s dengan kelajuan tetap. Jika g = 10 m/s², efisiensi motor tersebut adalah ....",
+      "opsi": [
+        "40%",
+        "30%",
+        "167%",
+        "60%"
+      ],
+      "kunci": 3,
+      "pembahasan": "Daya keluaran = m g h / t = 30 × 10 × 10 / 10 = 300 W. Efisiensi = 300/500 × 100% = 60%. Jawaban 40% adalah persentase energi yang terbuang, sedangkan 167% membalik perbandingannya dan mustahil karena efisiensi tidak mungkin lebih dari 100%."
+    },
+    {
+      "id": "03a-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah sepeda motor melaju dengan kelajuan tetap 15 m/s di jalan datar. Total gaya hambat udara dan gesekan jalan 200 N. Daya mesin yang diperlukan adalah ....",
+      "opsi": [
+        "13,3 W",
+        "3 kW",
+        "1,5 kW",
+        "30 kW"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kelajuan tetap berarti gaya dorong mesin sama dengan gaya hambat, yaitu 200 N. Daya P = F v = 200 × 15 = 3.000 W = 3 kW. Jawaban 13,3 W membagi gaya dengan kelajuan, sedangkan 1,5 kW keliru mengalikan setengah."
+    },
+    {
+      "id": "03a-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Urutan perubahan energi yang terjadi pada pembangkit listrik tenaga air (PLTA) adalah ....",
+      "opsi": [
+        "energi kinetik, energi potensial, energi listrik",
+        "energi potensial, energi kinetik, energi listrik",
+        "energi kimia, energi kinetik, energi listrik",
+        "energi potensial, energi kalor, energi listrik"
+      ],
+      "kunci": 1,
+      "pembahasan": "Air di bendungan memiliki energi potensial karena berada di ketinggian. Saat dialirkan turun, energi potensial berubah menjadi energi kinetik yang memutar turbin, lalu generator mengubahnya menjadi energi listrik. Energi kimia berperan pada pembangkit berbahan bakar, bukan PLTA."
+    },
+    {
+      "id": "03a-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Karet ketapel berperilaku seperti pegas dengan konstanta 500 N/m. Karet ditarik sejauh 10 cm lalu dilepas untuk melontarkan batu bermassa 50 g. Jika semua energi pegas berpindah ke batu, kelajuan batu adalah ....",
+      "opsi": [
+        "100 m/s",
+        "7,1 m/s",
+        "1 m/s",
+        "10 m/s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Ep pegas = ½ k x² = ½ × 500 × (0,1)² = 2,5 J. Dari ½ m v² = 2,5 diperoleh v² = 2 × 2,5 / 0,05 = 100, sehingga v = 10 m/s. Jawaban 100 m/s lupa mengakarkan, dan 7,1 m/s lupa faktor 2 saat menghitung v²."
+    },
+    {
+      "id": "03a-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang gaya konservatif dan gaya tak konservatif berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Gaya berat termasuk gaya konservatif.",
+        "Usaha gaya gesek pada lintasan tertutup bernilai nol.",
+        "Usaha gaya berat dari satu titik ke titik lain tidak bergantung pada bentuk lintasan.",
+        "Gaya hambat udara memiliki energi potensial."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar, gaya berat adalah gaya konservatif. Pernyataan (2) salah, gesekan selalu melakukan usaha negatif sehingga pada lintasan tertutup usahanya tidak nol. Pernyataan (3) benar karena usaha gaya berat hanya bergantung pada beda tinggi. Pernyataan (4) salah karena gaya tak konservatif seperti hambatan udara tidak memiliki energi potensial. Jadi (1) dan (3) benar."
+    },
+    {
+      "id": "03a-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang energi berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Energi kinetik suatu benda tidak pernah bernilai negatif.",
+        "Energi potensial gravitasi dapat bernilai negatif jika benda berada di bawah bidang acuan.",
+        "Jika kelajuan benda menjadi 3 kali semula, energi kinetiknya menjadi 9 kali semula.",
+        "Kilowatt-jam (kWh) adalah satuan daya listrik."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena m dan v² selalu positif. Pernyataan (2) benar, misalnya ember di dasar sumur jika acuannya bibir sumur. Pernyataan (3) benar karena Ek sebanding dengan v², jadi 3² = 9 kali. Pernyataan (4) salah, kWh adalah daya × waktu sehingga merupakan satuan energi. Jadi (1), (2), dan (3) benar."
+    },
+    {
+      "id": "03a-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Usaha yang dilakukan seorang satpam yang menahan pintu gerbang agar tetap diam adalah nol.",
+      "alasan": "Pintu gerbang tersebut tidak mengalami perpindahan.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar walaupun satpam merasa lelah. Alasan benar, pintu tetap diam. Karena usaha W = F s cos θ dan perpindahan s = 0, usaha pada pintu bernilai nol, jadi alasan menjelaskan pernyataan. Rasa lelah berasal dari otot yang terus berkontraksi, bukan dari usaha pada pintu."
+    },
+    {
+      "id": "03a-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Anak kecil dan orang dewasa yang meluncur dari puncak perosotan licin yang sama tiba di bawah dengan kelajuan yang sama.",
+      "alasan": "Benda yang massanya lebih besar mengalami percepatan gravitasi yang lebih besar.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena dari m g h = ½ m v², massa saling coret sehingga v = √(2 g h) tidak bergantung pada massa. Alasan salah karena percepatan gravitasi sama untuk semua benda di tempat yang sama. Jika alasan itu benar, orang dewasa justru akan tiba lebih cepat."
+    },
+    {
+      "id": "03a-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Gaya mendatar pada sebuah benda berubah terhadap posisi sebagai berikut.\nDari s = 0 sampai s = 4 m: F tetap 10 N.\nDari s = 4 m sampai s = 6 m: F turun beraturan dari 10 N menjadi 0.\nDari s = 6 m sampai s = 8 m: F tetap −5 N (berlawanan arah gerak).\nUsaha total gaya tersebut dari s = 0 sampai s = 8 m adalah ....",
+      "opsi": [
+        "60 J",
+        "50 J",
+        "40 J",
+        "30 J"
+      ],
+      "kunci": 2,
+      "pembahasan": "Usaha sama dengan luas di bawah grafik F terhadap s. Persegi panjang 10 × 4 = 40 J, segitiga ½ × 2 × 10 = 10 J, dan bagian di bawah sumbu −5 × 2 = −10 J. Totalnya 40 + 10 − 10 = 40 J. Jawaban 60 J menganggap bagian negatif sebagai positif, sedangkan 50 J lupa bagian negatif."
+    },
+    {
+      "id": "03a-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Peluru bermassa 20 g melesat dengan kelajuan 300 m/s, menembus papan setebal 10 cm, dan keluar dengan kelajuan 100 m/s. Gaya hambat rata-rata papan pada peluru adalah ....",
+      "opsi": [
+        "8.000 N",
+        "4.000 N",
+        "800 N",
+        "80.000 N"
+      ],
+      "kunci": 0,
+      "pembahasan": "Perubahan energi kinetik ΔEk = ½ × 0,02 × (100² − 300²) = 0,01 × (−80.000) = −800 J. Usaha gaya hambat −F × 0,1 = −800 J, sehingga F = 8.000 N. Jawaban 800 N adalah besar energinya, bukan gaya, sedangkan 80.000 N memakai tebal 1 cm."
+    },
+    {
+      "id": "03a-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Balok bermassa 2 kg meluncur dengan kelajuan 10 m/s, lalu melewati lantai kasar sepanjang 4 m dengan koefisien gesek kinetis 0,5. Setelah itu balok menaiki bidang miring yang licin. Jika g = 10 m/s², ketinggian maksimum yang dicapai balok adalah ....",
+      "opsi": [
+        "5 m",
+        "2 m",
+        "3 m",
+        "4 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Energi kinetik awal ½ × 2 × 10² = 100 J. Energi yang hilang di lantai kasar μ m g s = 0,5 × 20 × 4 = 40 J, sehingga tersisa 60 J. Di bidang licin, 60 = m g h = 20h, jadi h = 3 m. Jawaban 5 m mengabaikan gesekan di lantai kasar."
+    },
+    {
+      "id": "03a-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah pompa mengangkat 1.200 liter air ke tandon setinggi 15 m dalam waktu 10 menit. Efisiensi pompa 75%, massa 1 liter air 1 kg, dan g = 10 m/s². Daya listrik yang diserap pompa adalah ....",
+      "opsi": [
+        "400 W",
+        "300 W",
+        "225 W",
+        "24 kW"
+      ],
+      "kunci": 0,
+      "pembahasan": "Usaha mengangkat air W = m g h = 1.200 × 10 × 15 = 180.000 J. Daya keluaran = 180.000 / 600 s = 300 W, sehingga daya masukan = 300 / 0,75 = 400 W. Jawaban 300 W belum memperhitungkan efisiensi, dan 225 W mengalikan efisiensi alih-alih membaginya."
+    },
+    {
+      "id": "03a-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah mobil bermassa 800 kg dipercepat dari diam sampai 20 m/s dalam waktu 8 s di jalan datar. Jika hambatan diabaikan, daya rata-rata mesin selama selang waktu tersebut adalah ....",
+      "opsi": [
+        "40 kW",
+        "20 kW",
+        "2 kW",
+        "160 kW"
+      ],
+      "kunci": 1,
+      "pembahasan": "Usaha mesin sama dengan perubahan energi kinetik: ½ × 800 × 20² = 160.000 J. Daya rata-rata = 160.000 / 8 = 20.000 W = 20 kW. Jawaban 40 kW adalah daya sesaat F v pada akhir selang (gaya 2.000 N × 20 m/s), bukan daya rata-rata, sedangkan 160 kW lupa membagi energi dengan waktu 8 s."
+    },
+    {
+      "id": "03a-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Bandul bermassa 0,2 kg diikat pada tali sepanjang 1 m. Bandul ditarik sampai tali mendatar, lalu dilepas tanpa kecepatan awal. Jika g = 10 m/s², tegangan tali saat bandul melewati titik terendah adalah ....",
+      "opsi": [
+        "2 N",
+        "4 N",
+        "8 N",
+        "6 N"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kekekalan energi: v² = 2 g L = 2 × 10 × 1 = 20 m²/s². Di titik terendah T − m g = m v²/L, sehingga T = 0,2 × 10 + 0,2 × 20 / 1 = 2 + 4 = 6 N. Jawaban 2 N hanya berat bandul, sedangkan 4 N hanya gaya sentripetalnya."
+    },
+    {
+      "id": "03a-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kereta mainan meluncur tanpa gesekan menuju lintasan loop vertikal berjari-jari 4 m. Ketinggian minimum tempat kereta harus dilepas dari keadaan diam agar dapat melewati puncak loop adalah ....",
+      "opsi": [
+        "8 m",
+        "12 m",
+        "4 m",
+        "10 m"
+      ],
+      "kunci": 3,
+      "pembahasan": "Di puncak loop kelajuan minimum memenuhi v² = g R. Dari kekekalan energi m g h = m g (2R) + ½ m g R diperoleh h = 2,5 R = 2,5 × 4 = 10 m. Jawaban 8 m (setinggi puncak loop) keliru karena di puncak kereta masih harus bergerak agar tetap menempel pada lintasan."
+    },
+    {
+      "id": "03a-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang anak bermassa 30 kg meluncur dari puncak perosotan setinggi 3 m tanpa kecepatan awal dan tiba di bawah dengan kelajuan 6 m/s. Jika g = 10 m/s², energi yang berubah menjadi kalor akibat gesekan adalah ....",
+      "opsi": [
+        "540 J",
+        "900 J",
+        "360 J",
+        "1.440 J"
+      ],
+      "kunci": 2,
+      "pembahasan": "Energi mekanik awal m g h = 30 × 10 × 3 = 900 J, dan energi kinetik di bawah ½ × 30 × 6² = 540 J. Selisihnya 900 − 540 = 360 J berubah menjadi kalor. Jawaban 540 J adalah energi kinetik akhir, bukan energi yang hilang."
+    },
+    {
+      "id": "03a-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Lampu pijar 60 W diganti dengan lampu LED 10 W yang terangnya setara. Lampu menyala 10 jam setiap hari. Energi yang dihemat selama 30 hari adalah ....",
+      "opsi": [
+        "15 kWh atau 5,4 × 10⁷ J",
+        "15 kWh atau 5,4 × 10⁴ J",
+        "1,5 kWh atau 5,4 × 10⁶ J",
+        "150 kWh atau 5,4 × 10⁸ J"
+      ],
+      "kunci": 0,
+      "pembahasan": "Selisih daya 60 − 10 = 50 W, sehingga energi yang dihemat = 50 W × 10 jam × 30 = 15.000 Wh = 15 kWh. Karena 1 kWh = 3,6 × 10⁶ J, maka 15 kWh = 5,4 × 10⁷ J. Jawaban 5,4 × 10⁴ J keliru memakai 1 kWh = 3.600 J."
+    },
+    {
+      "id": "03a-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Balok bermassa 1 kg dilepas dari ketinggian 0,8 m pada lintasan lengkung yang licin. Di dasar lintasan, balok bergerak di lantai licin lalu menumbuk pegas mendatar dengan konstanta 400 N/m. Jika g = 10 m/s², pemampatan maksimum pegas adalah ....",
+      "opsi": [
+        "4 cm",
+        "20 cm",
+        "2 cm",
+        "10 cm"
+      ],
+      "kunci": 1,
+      "pembahasan": "Energi potensial awal m g h = 1 × 10 × 0,8 = 8 J berubah seluruhnya menjadi energi pegas ½ k x². Jadi 8 = ½ × 400 × x², x² = 0,04, dan x = 0,2 m = 20 cm. Jawaban 4 cm adalah nilai x² yang lupa diakarkan."
+    },
+    {
+      "id": "03a-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Sebuah bola dilempar vertikal ke atas. Hambatan udara diabaikan dan acuan energi potensial adalah titik lempar. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Di titik tertinggi, energi mekanik bola bernilai nol.",
+        "Usaha gaya berat selama bola bergerak naik bernilai positif.",
+        "Energi kinetik bola saat kembali ke titik lempar lebih kecil daripada saat dilempar.",
+        "Di setengah ketinggian maksimum, energi kinetik bola sama dengan energi potensialnya."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah, di titik tertinggi energi kinetik nol tetapi energi potensial maksimum, sehingga energi mekanik tetap sama dengan energi awal. Pernyataan (2) salah karena gaya berat berlawanan arah dengan perpindahan saat naik. Pernyataan (3) salah karena tanpa hambatan udara energi mekanik kekal, sehingga kelajuan saat kembali sama. Pernyataan (4) benar: di setengah tinggi maksimum Ep = ½ EM, sehingga Ek = ½ EM juga. Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "03a-41",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Sebuah kotak bermassa 10 kg ditarik dengan gaya 50 N yang membentuk sudut 37° di atas arah mendatar sehingga kotak berpindah 10 m di lantai kasar (μk = 0,2). Gunakan g = 10 m/s², sin 37° = 0,6, dan cos 37° = 0,8. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Gaya normal lantai pada kotak sebesar 100 N.",
+        "Usaha yang dilakukan gaya tarik sebesar 400 J.",
+        "Usaha yang dilakukan gaya gesek sebesar −200 J.",
+        "Usaha total pada kotak sebesar 260 J."
+      ],
+      "kunci": 2,
+      "pembahasan": "Komponen tegak gaya tarik 50 × 0,6 = 30 N mengurangi tekanan kotak ke lantai, sehingga N = 100 − 30 = 70 N dan pernyataan (1) salah. Usaha gaya tarik 50 × 0,8 × 10 = 400 J, jadi (2) benar. Gaya gesek 0,2 × 70 = 14 N sehingga usahanya −140 J, jadi (3) salah. Usaha total 400 − 140 = 260 J karena gaya berat dan normal tidak melakukan usaha, jadi (4) benar. Jadi (2) dan (4) benar."
+    },
+    {
+      "id": "03a-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Pada bandul sederhana, tegangan tali melakukan usaha positif ketika bandul bergerak turun.",
+      "alasan": "Arah tegangan tali selalu tegak lurus terhadap arah gerak bandul.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah. Alasan benar, tegangan tali selalu mengarah ke titik gantung sehingga tegak lurus terhadap lintasan busur bandul. Akibatnya cos 90° = 0 dan tegangan tali tidak melakukan usaha sama sekali. Yang melakukan usaha positif saat bandul turun adalah gaya berat."
+    },
+    {
+      "id": "03a-43",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Daya mesin mobil yang melaju dengan kelajuan tetap di jalan datar sama dengan hasil kali gaya hambat total dan kelajuannya.",
+      "alasan": "Satu horsepower (hp) setara dengan sekitar 746 watt.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena pada kelajuan tetap gaya dorong mesin sama dengan gaya hambat, sehingga P = F v. Alasan juga benar, 1 hp ≈ 746 W. Namun konversi satuan daya tidak menjelaskan mengapa P = F v, jadi keduanya tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "03a-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Bola bermassa 0,5 kg dijatuhkan dari ketinggian 1,5 m di atas ujung atas pegas vertikal yang berdiri di lantai. Konstanta pegas 200 N/m, g = 10 m/s², dan hambatan udara diabaikan. Pemampatan maksimum pegas adalah ....",
+      "opsi": [
+        "30 cm",
+        "27 cm",
+        "2,5 cm",
+        "60 cm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada pemampatan maksimum x, bola diam sesaat dan sudah turun sejauh 1,5 + x. Kekekalan energi: m g (1,5 + x) = ½ k x², atau 5(1,5 + x) = 100x². Untuk x = 0,3 m, ruas kiri 5 × 1,8 = 9 J dan ruas kanan 100 × 0,09 = 9 J, jadi x = 30 cm. Jawaban 27 cm lupa bahwa bola masih turun sejauh x selama menekan pegas, sedangkan 2,5 cm adalah posisi setimbang m g / k."
+    },
+    {
+      "id": "03a-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang anak duduk di puncak kubah berbentuk setengah bola yang licin dengan jari-jari 3 m, lalu mulai meluncur dari keadaan hampir diam. Anak tersebut akan lepas dari permukaan kubah pada ketinggian .... dari tanah.",
+      "opsi": [
+        "1 m",
+        "2 m",
+        "1,5 m",
+        "3 m"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada sudut θ dari puncak, hukum II Newton arah radial memberi m g cos θ − N = m v²/R, dan kekekalan energi memberi v² = 2 g R (1 − cos θ). Anak lepas saat N = 0, sehingga cos θ = 2(1 − cos θ) dan cos θ = 2/3. Ketinggiannya R cos θ = 3 × 2/3 = 2 m. Jawaban 1,5 m menganggap anak lepas di tengah ketinggian kubah."
+    },
+    {
+      "id": "03a-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah balok ditembakkan ke atas sepanjang bidang miring kasar dengan kelajuan awal 10 m/s. Kemiringan bidang 37° (sin 37° = 0,6; cos 37° = 0,8), koefisien gesek kinetis 0,25, dan g = 10 m/s². Balok berhenti sesaat lalu meluncur kembali. Kelajuan balok ketika tiba lagi di titik awal sekitar ....",
+      "opsi": [
+        "10 m/s",
+        "8,7 m/s",
+        "5,0 m/s",
+        "7,1 m/s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Gaya gesek per satuan massa μ g cos 37° = 2 N/kg, dan komponen berat sepanjang bidang g sin 37° = 6 N/kg. Saat naik sejauh s: ½ × 10² = (6 + 2)s, sehingga s = 6,25 m. Saat turun: ½ v² = (6 − 2) × 6,25 = 25, jadi v = √50 ≈ 7,1 m/s. Jawaban 8,7 m/s hanya memperhitungkan gesekan saat naik, padahal gesekan juga bekerja saat turun."
+    },
+    {
+      "id": "03a-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Bola bermassa 1 kg diikat pada tali sepanjang 0,5 m dan diputar pada lintasan lingkaran vertikal dengan kelajuan minimum di titik tertinggi agar tali tetap tegang. Jika g = 10 m/s², tegangan tali ketika bola berada di titik terendah adalah ....",
+      "opsi": [
+        "50 N",
+        "10 N",
+        "60 N",
+        "30 N"
+      ],
+      "kunci": 2,
+      "pembahasan": "Di puncak, kelajuan minimum memenuhi v² = g R = 5 m²/s². Dari kekekalan energi, di titik terendah v² = 5 + 2g(2R) = 5 + 20 = 25 m²/s². Tegangan T = m g + m v²/R = 10 + 25/0,5 = 60 N, yaitu 6 kali berat bola. Jawaban 50 N hanya gaya sentripetalnya tanpa berat bola."
+    },
+    {
+      "id": "03a-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah bola dijatuhkan dari ketinggian 5 m dan memantul setinggi 3,2 m. Anggap pada setiap pantulan bola kehilangan persentase energi mekanik yang sama dan hambatan udara diabaikan. Tinggi pantulan kedua sekitar ....",
+      "opsi": [
+        "2,56 m",
+        "2,05 m",
+        "1,4 m",
+        "1,6 m"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada pantulan pertama, energi yang tersisa 3,2/5 = 0,64 bagian dari energi sebelumnya, karena energi potensial sebanding dengan tinggi. Pantulan kedua menyisakan 0,64 bagian lagi, jadi tingginya 3,2 × 0,64 ≈ 2,05 m. Jawaban 2,56 m memakai perbandingan kelajuan (0,8) sebagai perbandingan tinggi, sedangkan 1,4 m menganggap tinggi berkurang 1,8 m setiap pantulan."
+    },
+    {
+      "id": "03a-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Kereta roller coaster bermassa 400 kg dilepas tanpa kecepatan awal dari ketinggian 20 m di atas dasar loop vertikal berjari-jari 4 m. Lintasan licin dan g = 10 m/s². Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kereta dapat melewati puncak loop karena tinggi awalnya lebih dari 2,5 kali jari-jari loop.",
+        "Kelajuan kereta di dasar loop adalah 20 m/s.",
+        "Gaya normal lintasan pada kereta di puncak loop adalah 20.000 N.",
+        "Jika dilepas dari ketinggian 8 m, kereta lepas dari lintasan sebelum mencapai puncak loop."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: syarat minimum 2,5 × 4 = 10 m, dan 20 m lebih tinggi. Pernyataan (2) benar: v² = 2 × 10 × 20 = 400, jadi v = 20 m/s. Pernyataan (3) benar: puncak loop setinggi 8 m, v² = 2 × 10 × 12 = 240, sehingga N = m(v²/R − g) = 400 × (60 − 10) = 20.000 N. Pernyataan (4) benar: dari ketinggian 8 m (setinggi puncak loop) kelajuan di puncak akan nol, padahal minimal √(gR) diperlukan. Semua pernyataan benar."
+    },
+    {
+      "id": "03a-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Agar kereta dapat melewati loop vertikal licin berjari-jari R, kereta cukup dilepas dari ketinggian 2R di atas dasar loop.",
+      "alasan": "Di puncak loop, kelajuan kereta boleh nol asalkan kereta sudah mencapai ketinggian 2R.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah, ketinggian minimum yang diperlukan adalah 2,5R. Alasan juga salah, di puncak loop gaya berat dan gaya normal sama-sama menuju pusat sehingga N + m g = m v²/R. Kereta tetap menempel hanya jika N ≥ 0, sehingga kelajuan di puncak minimal √(gR), tidak boleh nol."
+    }
+  ]
+}

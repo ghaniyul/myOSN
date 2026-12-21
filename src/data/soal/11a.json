@@ -1,0 +1,674 @@
+{
+  "id": "11a",
+  "judul": "Keanekaragaman Hayati",
+  "soal": [
+    {
+      "id": "11a-01",
+      "level": "OSK",
+      "teks": "Seorang petani menanam padi rojolele, pandan wangi, dan IR64 di tiga petak yang bersebelahan. Ketiganya tergolong spesies Oryza sativa, tetapi aroma nasi, tinggi tanaman, dan umur panennya berbeda.\nPerbedaan tersebut menunjukkan keanekaragaman hayati tingkat ...",
+      "opsi": [
+        "gen, karena variasi terjadi di antara individu dalam satu spesies",
+        "jenis, karena ketiganya memiliki nama varietas yang berbeda",
+        "ekosistem, karena ketiganya ditanam di petak yang berbeda",
+        "jenis, karena perbedaan aroma dan umur panen merupakan ciri yang mencolok"
+      ],
+      "kunci": 0,
+      "pembahasan": "Rojolele, pandan wangi, dan IR64 adalah varietas dari satu spesies yang sama, yaitu Oryza sativa. Variasi di antara individu dalam satu spesies termasuk keanekaragaman gen. Nama varietas yang berbeda tidak berarti spesiesnya berbeda, dan petak tanam yang bersebelahan tidak membentuk ekosistem yang berbeda."
+    },
+    {
+      "id": "11a-02",
+      "level": "OSK",
+      "teks": "Kuda dapat dikawinkan dengan keledai dan menghasilkan bagal. Bagal dapat tumbuh sehat dan kuat, tetapi umumnya mandul.\nKesimpulan yang tepat berdasarkan konsep spesies adalah ...",
+      "opsi": [
+        "kuda dan keledai merupakan satu spesies karena keduanya dapat kawin",
+        "kuda dan keledai merupakan satu spesies karena keturunannya dapat hidup sehat",
+        "kuda dan keledai merupakan dua spesies berbeda karena keturunannya tidak fertil",
+        "bagal merupakan spesies baru karena memiliki ciri campuran kedua induknya"
+      ],
+      "kunci": 2,
+      "pembahasan": "Dua individu termasuk satu spesies jika dapat kawin secara alami dan menghasilkan keturunan yang fertil. Bagal umumnya mandul, sehingga kuda dan keledai dianggap spesies berbeda. Kemampuan kawin atau keturunan yang sehat belum cukup, dan bagal tidak dapat menjadi spesies baru karena tidak mampu berketurunan."
+    },
+    {
+      "id": "11a-03",
+      "level": "OSK",
+      "teks": "Seorang peneliti menemukan di sebuah pulau di Indonesia: kanguru pohon, kuskus, dan kasuari. Di pulau itu tidak ditemukan satu pun jenis kera atau monyet asli.\nPulau yang paling mungkin diteliti adalah ...",
+      "opsi": [
+        "Sulawesi",
+        "Kalimantan",
+        "Bali",
+        "Papua"
+      ],
+      "kunci": 3,
+      "pembahasan": "Mamalia berkantung (kanguru pohon, kuskus), burung seperti kasuari, dan tidak adanya kera adalah ciri fauna Australis yang dijumpai di Papua. Sulawesi memang memiliki kuskus, tetapi juga memiliki monyet asli seperti yaki. Kalimantan dan Bali termasuk zona Asiatis yang kaya kera dan monyet."
+    },
+    {
+      "id": "11a-04",
+      "level": "OSK",
+      "teks": "Perhatikan beberapa usaha pelestarian berikut.\n(1) Perlindungan badak jawa di Taman Nasional Ujung Kulon\n(2) Koleksi tumbuhan dari berbagai daerah di Kebun Raya Bogor\n(3) Penyimpanan biji varietas padi lokal di bank biji\n(4) Perlindungan burung air di Suaka Margasatwa Muara Angke\n(5) Penangkaran jalak bali di kebun binatang\nUsaha pelestarian ex situ ditunjukkan oleh nomor ...",
+      "opsi": [
+        "(2), (3), dan (5)",
+        "(1), (2), dan (4)",
+        "(1) dan (4)",
+        "(3) dan (5)"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pelestarian ex situ dilakukan di luar habitat asli, misalnya kebun raya, bank biji, dan penangkaran di kebun binatang, yaitu nomor (2), (3), dan (5). Taman nasional dan suaka margasatwa melindungi makhluk hidup di habitat aslinya sehingga termasuk in situ. Pilihan yang hanya memuat (3) dan (5) kurang lengkap karena Kebun Raya Bogor juga ex situ."
+    },
+    {
+      "id": "11a-05",
+      "level": "OSK",
+      "teks": "Anoa hanya ditemukan secara alami di Sulawesi dan Pulau Buton. Jumlahnya terus menurun akibat perburuan dan hilangnya hutan.\nPernyataan yang tepat tentang anoa adalah ...",
+      "opsi": [
+        "Anoa langka karena hanya ditemukan di Sulawesi dan Pulau Buton",
+        "Anoa endemik karena sebarannya terbatas di wilayah itu, dan juga langka karena populasinya kecil serta terancam",
+        "Anoa endemik karena jumlahnya sedikit, sehingga setiap hewan endemik pasti langka",
+        "Anoa tidak lagi endemik karena sudah dipelihara di kebun binatang di Jawa"
+      ],
+      "kunci": 1,
+      "pembahasan": "Endemik berarti sebaran alaminya terbatas di wilayah tertentu, sedangkan langka berarti jumlahnya sedikit dan terancam punah. Anoa memenuhi keduanya, tetapi kedua istilah itu tidak selalu berjalan bersama. Sebaran terbatas bukan penyebab disebut langka, dan memelihara anoa di kebun binatang tidak mengubah sebaran alaminya."
+    },
+    {
+      "id": "11a-06",
+      "level": "OSK",
+      "teks": "Hutan hujan tropis di Kalimantan dan sabana di Nusa Tenggara Timur sama-sama terletak di dekat khatulistiwa, tetapi tipe ekosistemnya sangat berbeda.\nFaktor yang paling menentukan perbedaan kedua tipe ekosistem tersebut adalah ...",
+      "opsi": [
+        "jumlah jenis burung yang hidup di dalamnya",
+        "jenis hewan pemakan rumput yang dominan",
+        "tinggi pohon yang tumbuh di masing-masing wilayah",
+        "curah hujan dan lamanya musim kemarau"
+      ],
+      "kunci": 3,
+      "pembahasan": "Tipe ekosistem darat terutama ditentukan oleh faktor abiotik seperti curah hujan dan suhu. Suhu kedua wilayah sama-sama hangat, tetapi Nusa Tenggara Timur jauh lebih kering dengan kemarau panjang sehingga terbentuk sabana. Jenis burung, herbivora, dan tinggi pohon adalah akibat dari kondisi abiotik itu, bukan penyebabnya."
+    },
+    {
+      "id": "11a-07",
+      "level": "OSP",
+      "teks": "Hasil pencacahan tumbuhan bawah di sebuah petak hutan adalah sebagai berikut.\nSpesies P: 40 individu\nSpesies Q: 30 individu\nSpesies R: 20 individu\nSpesies S: 10 individu\nIndeks keanekaragaman Simpson dihitung dengan D = 1 − Σ(nᵢ/N)².\nNilai D petak tersebut adalah ...",
+      "opsi": [
+        "0,30",
+        "0,75",
+        "0,70",
+        "0,90"
+      ],
+      "kunci": 2,
+      "pembahasan": "N = 100, sehingga proporsi tiap spesies 0,4; 0,3; 0,2; dan 0,1. Jumlah kuadratnya 0,16 + 0,09 + 0,04 + 0,01 = 0,30, maka D = 1 − 0,30 = 0,70. Nilai 0,30 adalah Σ(nᵢ/N)² yang lupa dikurangkan dari 1, sedangkan 0,75 adalah nilai jika keempat spesies sama banyak."
+    },
+    {
+      "id": "11a-08",
+      "level": "OSP",
+      "teks": "Grafik berikut menunjukkan jumlah individu empat spesies kupu-kupu di dua komunitas.\nPernyataan yang paling tepat tentang keanekaragaman kedua komunitas adalah ...",
+      "opsi": [
+        "Keanekaragaman keduanya sama karena jumlah spesies dan jumlah total individunya sama",
+        "Komunitas Y lebih beragam karena satu spesies yang dominan membuat komunitas lebih stabil",
+        "Komunitas X lebih beragam karena kemerataannya lebih tinggi meskipun jumlah spesiesnya sama",
+        "Komunitas Y lebih beragam karena jumlah individu spesies 1 paling banyak"
+      ],
+      "kunci": 2,
+      "pembahasan": "Keanekaragaman ditentukan oleh kekayaan spesies dan kemerataan. Kedua komunitas sama-sama punya 4 spesies dan 100 individu, tetapi di komunitas X jumlahnya merata. Indeks Simpson X = 1 − 4 × (0,25)² = 0,75, sedangkan Y = 1 − (0,85² + 3 × 0,05²) ≈ 0,27. Dominasi satu spesies justru menurunkan keanekaragaman.",
+      "gambar": {
+        "file": "11a-08.png",
+        "alt": "Diagram batang dua komunitas. Komunitas X: spesies 1 sampai 4 masing-masing 25 individu. Komunitas Y: spesies 1 berjumlah 85, spesies 2, 3, dan 4 masing-masing 5 individu."
+      }
+    },
+    {
+      "id": "11a-09",
+      "level": "OSP",
+      "teks": "Kalimantan dan Sulawesi hanya dipisahkan Selat Makassar. Meski demikian, fauna Kalimantan mirip fauna daratan Asia, sedangkan Sulawesi memiliki banyak hewan endemik seperti anoa, babirusa, dan maleo.\nPenjelasan yang paling tepat adalah ...",
+      "opsi": [
+        "Sulawesi terletak lebih dekat ke benua Australia daripada ke Kalimantan",
+        "Saat zaman es permukaan laut turun sekitar 120 m sehingga Kalimantan menyatu dengan Asia, sedangkan Selat Makassar yang dalam tidak pernah kering",
+        "Iklim Sulawesi jauh lebih dingin sehingga hanya hewan tertentu yang mampu bertahan",
+        "Hewan di Sulawesi didatangkan manusia dari Australia pada masa lalu"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada zaman es, Sumatra, Jawa, Bali, dan Kalimantan menyatu dengan Asia membentuk Paparan Sunda sehingga hewan darat Asia dapat menyebar ke sana. Selat Makassar sangat dalam sehingga tetap menjadi penghalang, dan fauna Sulawesi berkembang terpisah menjadi banyak yang endemik. Jarak Sulawesi tetap lebih dekat ke Kalimantan, dan iklim keduanya sama-sama tropis."
+    },
+    {
+      "id": "11a-10",
+      "level": "OSP",
+      "teks": "Badak jawa kini tersisa kurang dari 100 ekor dan seluruhnya hidup di Taman Nasional Ujung Kulon.\n(1) Populasi kecil cenderung kehilangan variasi gen karena sering terjadi perkawinan antarkerabat.\n(2) Keanekaragaman gen yang rendah membuat populasi lebih rentan terhadap penyakit baru.\n(3) Membentuk populasi kedua di habitat lain mengurangi risiko punah akibat satu bencana, misalnya tsunami.\n(4) Selama habitatnya dilindungi, jumlah individu yang sedikit tidak memengaruhi peluang populasi bertahan.\nPernyataan yang benar adalah ...",
+      "opsi": [
+        "(1), (2), dan (3)",
+        "(1) dan (4)",
+        "(2) dan (4)",
+        "(1), (3), dan (4)"
+      ],
+      "kunci": 0,
+      "pembahasan": "Populasi kecil mudah mengalami perkawinan antarkerabat sehingga variasi gennya menyusut, dan populasi yang seragam secara genetik lebih mudah dilanda penyakit baru. Karena semua badak berada di satu lokasi, satu bencana dapat memusnahkan seluruhnya, sehingga populasi kedua mengurangi risiko itu. Pernyataan (4) salah karena perlindungan habitat tidak menghilangkan masalah genetik dan risiko bencana pada populasi yang sangat kecil."
+    },
+    {
+      "id": "11a-11",
+      "level": "OSP",
+      "teks": "Perhatikan pasangan makhluk hidup berikut.\n(1) Panthera tigris dan Panthera pardus\n(2) Mangga arumanis dan mangga gadung (keduanya Mangifera indica)\n(3) Cocos nucifera dan Areca catechu\n(4) Ayam kampung dan ayam cemani (keduanya Gallus gallus domesticus)\nPasangan yang menunjukkan keanekaragaman tingkat jenis adalah ...",
+      "opsi": [
+        "(2) dan (4)",
+        "(1) dan (2)",
+        "(1) dan (3)",
+        "(3) dan (4)"
+      ],
+      "kunci": 2,
+      "pembahasan": "Keanekaragaman jenis adalah variasi antarspesies yang berbeda. Panthera tigris dan Panthera pardus berbeda penunjuk spesies, sedangkan Cocos nucifera dan Areca catechu bahkan berbeda genus. Pasangan (2) dan (4) masih satu nama spesies sehingga variasinya termasuk tingkat gen."
+    },
+    {
+      "id": "11a-12",
+      "level": "OSP",
+      "teks": "Eceng gondok yang tumbuh tak terkendali menutupi sebagian besar permukaan sebuah danau. Beberapa bulan kemudian jumlah ikan asli di danau itu menurun tajam.\nRangkaian penyebab yang paling tepat adalah ...",
+      "opsi": [
+        "Cahaya terhalang sehingga fotosintesis fitoplankton dan tumbuhan air di bawahnya berkurang, lalu penguraian eceng gondok yang mati menghabiskan oksigen terlarut",
+        "Eceng gondok memangsa telur ikan sehingga ikan tidak dapat berkembang biak",
+        "Eceng gondok menghasilkan oksigen berlebihan sehingga ikan keracunan oksigen",
+        "Akar eceng gondok menurunkan suhu air sampai di bawah batas toleransi ikan"
+      ],
+      "kunci": 0,
+      "pembahasan": "Eceng gondok adalah spesies asing invasif. Hamparannya menghalangi cahaya sehingga produsen di bawah permukaan tidak dapat berfotosintesis dan pasokan oksigen terlarut berkurang. Saat eceng gondok mati, bakteri pengurai memakai banyak oksigen sehingga ikan kekurangan oksigen. Oksigen hasil fotosintesis eceng gondok justru sebagian besar terlepas ke udara."
+    },
+    {
+      "id": "11a-13",
+      "level": "OSN",
+      "teks": "Dua petak hutan di Kalimantan dicacah. Petak alami: spesies 1 sampai 5 masing-masing 20 individu. Petak bekas kebakaran: spesies 1 = 60, spesies 2 = 30, spesies 3 = 10 individu, sedangkan spesies 4 dan 5 tidak ditemukan.\nDengan indeks Simpson D = 1 − Σ(nᵢ/N)², pernyataan yang paling tepat adalah ...",
+      "opsi": [
+        "D turun dari 0,80 menjadi 0,54, dan penurunan itu hanya disebabkan berkurangnya kekayaan spesies",
+        "D naik dari 0,20 menjadi 0,46 karena satu spesies menjadi dominan",
+        "D tidak berubah karena jumlah total individu kedua petak sama-sama 100",
+        "D turun dari 0,80 menjadi 0,54 karena kekayaan spesies dan kemerataan sama-sama berkurang"
+      ],
+      "kunci": 3,
+      "pembahasan": "Petak alami: D = 1 − 5 × (0,2)² = 0,80. Petak bekas kebakaran: D = 1 − (0,36 + 0,09 + 0,01) = 0,54. Jumlah spesies turun dari 5 menjadi 3 dan jumlah individunya tidak lagi merata karena spesies 1 mendominasi, jadi kedua komponen keanekaragaman ikut turun. Angka 0,20 dan 0,46 adalah Σ(nᵢ/N)² yang lupa dikurangkan dari 1."
+    },
+    {
+      "id": "11a-14",
+      "level": "OSN",
+      "teks": "Seorang peneliti membandingkan asal-usul mamalia darat di tiga pulau di Indonesia, seperti pada grafik.\nBerdasarkan konsep garis Wallace dan garis Weber, urutan pulau dari barat ke timur dan pulau yang paling dekat dengan garis Weber adalah ...",
+      "opsi": [
+        "X, Y, Z; pulau yang paling dekat dengan garis Weber adalah X",
+        "X, Y, Z; pulau yang paling dekat dengan garis Weber adalah Y",
+        "Z, Y, X; pulau yang paling dekat dengan garis Weber adalah Y",
+        "Z, X, Y; pulau yang paling dekat dengan garis Weber adalah Z"
+      ],
+      "kunci": 1,
+      "pembahasan": "Fauna asal Asia makin berkurang ke arah timur, jadi urutannya dari persentase spesies Asia terbesar: X (90%), Y (55%), lalu Z (15%). Garis Weber ditarik di tempat jumlah jenis fauna Asia dan Australia kurang lebih seimbang, yaitu pulau Y. Urutan Z, Y, X terbalik karena Z yang didominasi fauna Australia justru berada paling timur.",
+      "gambar": {
+        "file": "11a-14.png",
+        "alt": "Diagram batang bertumpuk persentase spesies mamalia darat asal Asia dan Australia. Pulau Z: Asia 15%, Australia 85%. Pulau X: Asia 90%, Australia 10%. Pulau Y: Asia 55%, Australia 45%."
+      }
+    },
+    {
+      "id": "11a-15",
+      "level": "OSN",
+      "teks": "Di sebuah desa, petak 1 ditanami satu varietas padi unggul secara serentak, sedangkan petak 2 yang berdampingan ditanami campuran empat varietas padi lokal. Saat terjadi serangan wereng, 80% rumpun di petak 1 rusak, sedangkan di petak 2 hanya 25%. Kondisi tanah, air, dan pupuk kedua petak sama.\nKesimpulan yang paling didukung data adalah ...",
+      "opsi": [
+        "Varietas lokal selalu menghasilkan panen lebih tinggi daripada varietas unggul",
+        "Keragaman gen di petak 2 membuat sebagian rumpun tahan wereng sehingga serangan tidak meluas, sedangkan rumpun di petak 1 seragam sehingga sama-sama rentan",
+        "Wereng hanya menyerang petak yang luas sehingga petak 2 terhindar",
+        "Campuran varietas mengeluarkan zat beracun yang membunuh wereng di petak 2"
+      ],
+      "kunci": 1,
+      "pembahasan": "Satu-satunya perbedaan kedua petak adalah keragaman varietas, sehingga perbedaan kerusakan dikaitkan dengan keanekaragaman gen. Pada tanaman seragam, jika wereng mampu menyerang satu rumpun, ia mampu menyerang hampir semuanya. Pada campuran, rumpun yang tahan memperlambat penyebaran serangan. Data tidak membahas hasil panen, luas petak, atau zat racun, sehingga kesimpulan lain tidak didukung."
+    },
+    {
+      "id": "11a-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dua stek miana diambil dari satu induk yang sama. Stek pertama ditanam di tempat teduh dan stek kedua di tempat terbuka yang terik. Setelah dua bulan, warna daun kedua tanaman tampak berbeda. Penyebab perbedaan warna itu adalah ....",
+      "opsi": [
+        "perbedaan gen, karena kedua stek mengalami mutasi",
+        "perbedaan spesies, karena warna daunnya berlainan",
+        "pengaruh lingkungan, karena genotipe kedua stek sama",
+        "perkawinan silang, karena stek berasal dari bunga berbeda"
+      ],
+      "kunci": 2,
+      "pembahasan": "Stek adalah perbanyakan tanpa perkawinan, sehingga kedua tanaman memiliki susunan gen yang sama dengan induknya. Karena genotipenya sama, perbedaan fenotipe muncul dari lingkungan, sesuai hubungan fenotipe = genotipe + lingkungan. Mutasi pada kedua stek sekaligus sangat kecil kemungkinannya, dan perbedaan warna tidak membuat keduanya berbeda spesies."
+    },
+    {
+      "id": "11a-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah sungai di kaki gunung berarus deras dan airnya terus mengalir sepanjang tahun. Ekosistem sungai ini termasuk ....",
+      "opsi": [
+        "ekosistem air tawar lentik",
+        "ekosistem air tawar lotik",
+        "ekosistem air laut dangkal",
+        "ekosistem buatan manusia"
+      ],
+      "kunci": 1,
+      "pembahasan": "Ekosistem air tawar dibagi dua: lotik untuk air yang mengalir seperti sungai, dan lentik untuk air tenang seperti danau dan rawa. Sungai ini terbentuk secara alami dan airnya tawar, sehingga bukan ekosistem buatan atau ekosistem laut."
+    },
+    {
+      "id": "11a-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Jamur yang tumbuh pada batang kayu lapuk di hutan menguraikan kayu itu sedikit demi sedikit. Peran jamur dan manfaatnya bagi ekosistem adalah ....",
+      "opsi": [
+        "produsen; menghasilkan makanan bagi hewan lewat fotosintesis",
+        "pengurai; mengembalikan zat hara dari sisa makhluk mati ke tanah",
+        "konsumen; mengendalikan jumlah pohon yang dapat tumbuh di hutan itu",
+        "pengurai; menghasilkan oksigen untuk pernapasan hewan di hutan"
+      ],
+      "kunci": 1,
+      "pembahasan": "Jamur tidak berklorofil, sehingga tidak dapat berfotosintesis dan bukan produsen. Jamur pada kayu lapuk menguraikan sisa makhluk mati menjadi zat hara yang dapat diserap tumbuhan lagi, sehingga berperan sebagai pengurai. Pengurai tidak menghasilkan oksigen; oksigen dihasilkan produsen melalui fotosintesis."
+    },
+    {
+      "id": "11a-19",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Indonesia memiliki keanekaragaman jenis yang sangat tinggi walaupun luas daratannya hanya sekitar 1,3% daratan bumi.",
+      "alasan": "Indonesia terletak di khatulistiwa dengan iklim hangat dan lembap sepanjang tahun serta terdiri atas ribuan pulau dengan sejarah geologi yang berbeda.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: Indonesia menyimpan sekitar 17% jenis makhluk hidup dunia. Alasan juga benar dan menjelaskan pernyataan, karena iklim hangat dan lembap mendukung banyak jenis kehidupan, sedangkan pulau-pulau yang terpisah membuat banyak spesies berkembang sendiri menjadi endemik. Jadi keduanya benar dan berhubungan sebab akibat."
+    },
+    {
+      "id": "11a-20",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang hewan endemik Sulawesi berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Anoa merupakan hewan endemik Sulawesi.",
+        "Orang utan merupakan hewan endemik Sulawesi.",
+        "Maleo merupakan burung endemik Sulawesi.",
+        "Kanguru pohon merupakan hewan endemik Sulawesi."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena anoa secara alami hanya ditemukan di Sulawesi dan Pulau Buton. Pernyataan (2) salah karena orang utan hidup di Sumatra dan Kalimantan, wilayah fauna Asiatis. Pernyataan (3) benar karena maleo hanya ada di Sulawesi. Pernyataan (4) salah karena kanguru pohon adalah mamalia berkantung dari Papua, wilayah fauna Australis."
+    },
+    {
+      "id": "11a-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pasangan flora khas dan daerah asalnya yang tepat adalah ....",
+      "opsi": [
+        "kayu cendana dari Kalimantan",
+        "pala serta cengkih dari Papua",
+        "hutan meranti dari Nusa Tenggara",
+        "kayu eboni dari Sulawesi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kayu eboni adalah flora khas Sulawesi. Cendana khas Nusa Tenggara Timur, pala dan cengkih khas Maluku, sedangkan hutan meranti (suku Dipterocarpaceae) khas Indonesia bagian barat seperti Sumatra dan Kalimantan."
+    },
+    {
+      "id": "11a-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dalam Daftar Merah IUCN dikenal kategori kritis (CR), genting (EN), rentan (VU), dan risiko rendah (LC). Urutan kategori dari risiko kepunahan tertinggi ke terendah adalah ....",
+      "opsi": [
+        "EN, CR, VU, LC",
+        "VU, EN, CR, LC",
+        "CR, VU, EN, LC",
+        "CR, EN, VU, LC"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kritis (CR) adalah kategori paling terancam sebelum punah di alam, disusul genting (EN), lalu rentan (VU). Risiko rendah (LC) berarti spesies belum terancam. Kesalahan umum adalah menganggap genting lebih parah daripada kritis karena kata genting terdengar lebih mendesak."
+    },
+    {
+      "id": "11a-23",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Semua hewan yang berstatus risiko rendah (LC) dalam Daftar Merah IUCN boleh ditangkap dan diperdagangkan secara bebas di Indonesia.",
+      "alasan": "Hewan berstatus LC dalam Daftar Merah IUCN tetap dapat dilindungi oleh undang-undang Indonesia.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena status IUCN adalah penilaian risiko kepunahan tingkat dunia, bukan izin untuk menangkap. Alasan benar: perlindungan satwa di Indonesia ditetapkan oleh peraturan nasional, sehingga hewan berstatus LC pun bisa dilindungi undang-undang. Justru alasan inilah yang membantah pernyataan."
+    },
+    {
+      "id": "11a-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Alfred Russel Wallace heran karena burung di Bali dan Lombok sangat berbeda, padahal kedua pulau hanya dipisahkan selat selebar sekitar 35 km. Garis Wallace ditarik melalui ....",
+      "opsi": [
+        "Selat Lombok dan Selat Makassar",
+        "Selat Sunda dan Selat Karimata",
+        "Selat Bali dan Laut Jawa bagian timur",
+        "Laut Banda dan Laut Arafura"
+      ],
+      "kunci": 0,
+      "pembahasan": "Wallace menarik garis dari Selat Lombok ke utara melalui Selat Makassar, memisahkan Bali dan Kalimantan di barat dari Lombok dan Sulawesi di timur. Selat Bali dan Selat Sunda berada di Paparan Sunda yang dangkal, sedangkan Laut Banda dan Laut Arafura berada jauh di timur."
+    },
+    {
+      "id": "11a-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ikan sapu-sapu yang bukan ikan asli Indonesia berkembang sangat pesat di banyak sungai di Jawa dan mendesak ikan-ikan asli. Ancaman terhadap keanekaragaman hayati ini termasuk ....",
+      "opsi": [
+        "perburuan dan perdagangan liar",
+        "rusaknya habitat oleh perkebunan",
+        "pemutihan akibat perubahan iklim",
+        "spesies asing invasif"
+      ],
+      "kunci": 3,
+      "pembahasan": "Spesies asing invasif adalah spesies dari luar daerah yang berkembang tak terkendali dan mendesak spesies asli, seperti ikan sapu-sapu di sungai dan eceng gondok di danau. Perburuan, pembukaan lahan, dan perubahan iklim adalah ancaman lain yang penyebabnya berbeda."
+    },
+    {
+      "id": "11a-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang ciri fauna Asiatis di wilayah barat Indonesia berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Banyak dijumpai mamalia berkantung seperti kuskus dan kanguru pohon.",
+        "Banyak dijumpai jenis kera dan monyet.",
+        "Burungnya didominasi jenis berwarna mencolok seperti cendrawasih.",
+        "Terdapat mamalia besar seperti gajah, badak, dan harimau."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena mamalia berkantung adalah ciri fauna Australis di Papua. Pernyataan (2) benar karena wilayah barat kaya akan kera dan monyet, misalnya orang utan dan bekantan. Pernyataan (3) salah karena burung berwarna indah seperti cendrawasih adalah ciri fauna Australis. Pernyataan (4) benar karena gajah, badak, dan harimau hidup di Sumatra, Jawa, atau Kalimantan."
+    },
+    {
+      "id": "11a-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ratusan varietas padi lokal disimpan di bank biji agar sifat-sifatnya, misalnya tahan kekeringan, dapat dipakai untuk merakit varietas unggul baru. Manfaat keanekaragaman hayati ini disebut sebagai sumber ....",
+      "opsi": [
+        "energi terbarukan",
+        "jasa ekowisata",
+        "plasma nutfah",
+        "bahan sandang"
+      ],
+      "kunci": 2,
+      "pembahasan": "Plasma nutfah adalah sumber gen yang dapat dimanfaatkan untuk perakitan varietas unggul, sehingga termasuk manfaat bagi ilmu pengetahuan dan pertanian. Ekowisata memanfaatkan keindahan alam, sandang memanfaatkan serat seperti kapas, dan penyimpanan biji tidak berkaitan dengan energi."
+    },
+    {
+      "id": "11a-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah kawasan konservasi dikelola dengan sistem zonasi. Ada zona inti yang dilindungi ketat, serta zona lain untuk penelitian, pendidikan, dan wisata. Kawasan ini adalah ....",
+      "opsi": [
+        "cagar alam",
+        "hutan lindung",
+        "taman nasional",
+        "suaka margasatwa"
+      ],
+      "kunci": 2,
+      "pembahasan": "Taman nasional seperti TN Komodo dan TN Ujung Kulon dikelola dengan zonasi sehingga perlindungan dan pemanfaatan dapat berjalan bersama. Cagar alam dibiarkan berkembang alami dan hanya untuk penelitian serta pendidikan, suaka margasatwa melindungi satwa tertentu beserta habitatnya, dan hutan lindung menjaga tata air."
+    },
+    {
+      "id": "11a-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah bioma memiliki musim dingin yang panjang dan bersalju, musim panas yang singkat, serta didominasi pohon berdaun jarum seperti pinus dan cemara. Bioma tersebut adalah ....",
+      "opsi": [
+        "tundra",
+        "hutan gugur",
+        "sabana",
+        "taiga"
+      ],
+      "kunci": 3,
+      "pembahasan": "Taiga adalah hutan berdaun jarum di daerah beriklim dingin dengan musim dingin panjang. Tundra lebih dingin lagi sehingga pohon tidak dapat tumbuh dan tumbuhannya berupa lumut, lumut kerak, dan rumput pendek. Hutan gugur didominasi pohon yang menggugurkan daun saat musim dingin, sedangkan sabana adalah padang rumput tropis dengan pohon jarang."
+    },
+    {
+      "id": "11a-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah petak hanya dihuni dua spesies dengan jumlah total 10 individu. Indeks keanekaragaman Simpson petak itu D = 1 − Σ(nᵢ/N)² = 0,42. Jumlah individu kedua spesies adalah ....",
+      "opsi": [
+        "7 dan 3",
+        "6 dan 4",
+        "8 dan 2",
+        "5 dan 5"
+      ],
+      "kunci": 0,
+      "pembahasan": "D = 0,42 berarti Σ(nᵢ/N)² = 0,58. Untuk 7 dan 3 individu: 0,7² + 0,3² = 0,49 + 0,09 = 0,58, cocok. Pasangan 6 dan 4 memberi D = 1 − (0,36 + 0,16) = 0,48, pasangan 8 dan 2 memberi D = 0,32, dan pasangan 5 dan 5 memberi D = 0,50."
+    },
+    {
+      "id": "11a-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Perhatikan data iklim empat lokasi berikut.\nP: suhu rata-rata 26 °C, curah hujan 2.800 mm per tahun merata sepanjang tahun\nQ: suhu rata-rata 25 °C, curah hujan 900 mm per tahun dengan kemarau sekitar 6 bulan\nR: suhu rata-rata −12 °C, curah hujan 250 mm per tahun, tanah membeku hampir sepanjang tahun\nS: suhu rata-rata 24 °C, curah hujan 120 mm per tahun\nBioma yang paling mungkin di lokasi P, Q, R, dan S berturut-turut adalah ....",
+      "opsi": [
+        "hutan hujan tropis, sabana, tundra, gurun",
+        "hutan hujan tropis, gurun, tundra, sabana",
+        "sabana, hutan hujan tropis, taiga, gurun",
+        "hutan hujan tropis, sabana, gurun, tundra"
+      ],
+      "kunci": 0,
+      "pembahasan": "Suhu hangat dengan hujan tinggi sepanjang tahun menghasilkan hutan hujan tropis (P). Suhu hangat dengan hujan sedang dan kemarau panjang menghasilkan sabana (Q), seperti di Nusa Tenggara Timur. Suhu sangat rendah dengan tanah membeku menghasilkan tundra (R), dan curah hujan sangat rendah menghasilkan gurun (S). Pilihan lain menukar gurun dengan sabana atau tundra dengan taiga, padahal taiga cukup hangat di musim panas untuk ditumbuhi hutan berdaun jarum."
+    },
+    {
+      "id": "11a-32",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Komodo ditetapkan sebagai satwa nasional Indonesia.",
+      "alasan": "Komodo dilindungi secara in situ di Taman Nasional Komodo.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: komodo ditetapkan sebagai satwa nasional lewat Keputusan Presiden No. 4 Tahun 1993. Alasan juga benar karena komodo dilindungi di habitat aslinya di Taman Nasional Komodo. Namun, penetapan satwa nasional bertujuan menumbuhkan rasa cinta pada fauna Indonesia, bukan akibat adanya taman nasional, sehingga keduanya tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "11a-33",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Pelestarian ex situ tetap diperlukan walaupun suatu spesies sudah dilindungi di taman nasional.",
+      "alasan": "Spesies yang sudah punah sepenuhnya, tanpa satu individu pun tersisa, dapat dihidupkan kembali melalui penangkaran di kebun binatang.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena populasi cadangan di penangkaran, kebun raya, atau bank biji melindungi spesies jika habitat aslinya terkena bencana, penyakit, atau perburuan. Alasan salah karena spesies yang sudah punah sepenuhnya tidak dapat dikembalikan; penangkaran hanya dapat memperbanyak individu yang masih ada. Karena itu pelestarian harus dilakukan sebelum spesies punah."
+    },
+    {
+      "id": "11a-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Perhatikan deskripsi tiga kawasan berikut.\n(1) Lembah Anai, Sumatra Barat: alamnya dibiarkan berkembang sendiri dan hanya dipakai untuk penelitian dan pendidikan.\n(2) Muara Angke, Jakarta: melindungi burung air beserta habitatnya.\n(3) Ir. H. Djuanda, Bandung: koleksi tumbuhan dan satwa untuk penelitian, pendidikan, dan wisata.\nJenis kawasan (1), (2), dan (3) berturut-turut adalah ....",
+      "opsi": [
+        "suaka margasatwa, cagar alam, taman hutan raya",
+        "cagar alam, suaka margasatwa, taman hutan raya",
+        "cagar alam, taman nasional, kebun raya",
+        "hutan lindung, suaka margasatwa, taman nasional"
+      ],
+      "kunci": 1,
+      "pembahasan": "Cagar alam dibiarkan berkembang alami dan hanya untuk penelitian serta pendidikan, seperti Lembah Anai. Suaka margasatwa melindungi satwa tertentu beserta habitatnya, seperti burung air di Muara Angke. Taman hutan raya menyimpan koleksi tumbuhan dan satwa untuk penelitian, pendidikan, dan wisata, seperti Tahura Ir. H. Djuanda. Hutan lindung bertujuan menjaga tata air, bukan melindungi satwa tertentu."
+    },
+    {
+      "id": "11a-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang warga menangkap trenggiling di hutan Sumatra lalu menyelundupkan sisiknya ke luar negeri. Aturan nasional dan aturan internasional yang dilanggarnya berturut-turut adalah ....",
+      "opsi": [
+        "Keputusan Presiden No. 4 Tahun 1993 tentang satwa nasional, dan CITES",
+        "UU No. 5 Tahun 1990 yang diperbarui UU No. 32 Tahun 2024, dan Daftar Merah IUCN",
+        "UU No. 5 Tahun 1990 yang diperbarui UU No. 32 Tahun 2024, dan CITES",
+        "Keputusan Presiden No. 4 Tahun 1993, dan Daftar Merah IUCN"
+      ],
+      "kunci": 2,
+      "pembahasan": "Menangkap dan memperdagangkan satwa dilindungi tanpa izin adalah tindak pidana menurut UU No. 5 Tahun 1990 yang diperbarui UU No. 32 Tahun 2024. Perdagangan satwa liar antarnegara diatur CITES, yang diratifikasi Indonesia sejak 1978. Keputusan Presiden No. 4 Tahun 1993 hanya menetapkan puspa dan satwa nasional, sedangkan Daftar Merah IUCN adalah penilaian risiko kepunahan, bukan aturan hukum."
+    },
+    {
+      "id": "11a-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Batas persebaran flora di Indonesia tidak setegas garis Wallace untuk fauna, sehingga seluruh Indonesia dimasukkan ke kawasan flora Malesiana. Penjelasan yang paling masuk akal adalah ....",
+      "opsi": [
+        "tumbuhan tidak dipengaruhi faktor abiotik sehingga dapat tumbuh dengan baik di pulau mana saja",
+        "semua jenis tumbuhan di Indonesia sudah ditanam dan disebarkan oleh manusia sejak zaman dahulu",
+        "selat yang dalam baru terbentuk setelah tumbuhan selesai menyebar ke seluruh pulau",
+        "biji dan spora tumbuhan dapat terbawa angin, arus laut, atau burung menyeberangi selat yang dalam"
+      ],
+      "kunci": 3,
+      "pembahasan": "Laut dalam menjadi penghalang kuat bagi mamalia darat, tetapi biji, buah, dan spora tumbuhan dapat terbawa angin, mengapung di arus laut, atau dibawa burung dan kelelawar. Karena itu flora barat dan timur bercampur secara bertahap tanpa garis batas yang tegas. Tumbuhan tetap dipengaruhi faktor abiotik, dan sebagian besar flora tumbuh secara alami, bukan ditanam manusia."
+    },
+    {
+      "id": "11a-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Indonesia hanya menempati sekitar 1,3% luas daratan bumi, tetapi menyimpan sekitar 17% jenis makhluk hidup dunia. Dibandingkan rata-rata dunia, banyaknya jenis per satuan luas daratan di Indonesia kira-kira ....",
+      "opsi": [
+        "13 kali lebih besar",
+        "17 kali lebih besar",
+        "1,3 kali lebih besar",
+        "22 kali lebih besar"
+      ],
+      "kunci": 0,
+      "pembahasan": "Jika jenis tersebar merata, 1,3% daratan hanya akan memuat sekitar 1,3% jenis dunia. Indonesia memuat 17%, sehingga perbandingannya 17 ÷ 1,3 ≈ 13 kali. Angka 22 muncul jika 17 dikalikan 1,3, sedangkan 17 kali dan 1,3 kali hanya menyalin salah satu angka pada soal."
+    },
+    {
+      "id": "11a-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dua populasi katak dari dua pulau berbeda tampak sangat mirip. Cara yang paling tepat untuk menentukan apakah keduanya satu spesies adalah ....",
+      "opsi": [
+        "membandingkan warna dan pola kulit, karena anggota satu spesies pasti berwarna sama",
+        "mengawinkan keduanya, lalu memeriksa apakah keturunannya dapat berketurunan lagi",
+        "memeriksa apakah keduanya dapat kawin, tanpa perlu memeriksa keturunannya",
+        "membandingkan habitat keduanya, karena anggota satu spesies pasti hidup di habitat sama"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dua individu termasuk satu spesies jika dapat kawin dan menghasilkan keturunan yang fertil. Karena itu yang harus diperiksa adalah kesuburan keturunannya, bukan hanya apakah perkawinan dapat terjadi, seperti pada kuda dan keledai yang menghasilkan bagal mandul. Warna kulit dapat bervariasi dalam satu spesies, dan habitat yang sama tidak menentukan spesies."
+    },
+    {
+      "id": "11a-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Jalak bali hanya hidup alami di Bali bagian barat, dan populasinya di alam pernah tinggal sangat sedikit. Penyebab utama penurunan dan usaha pelestarian yang paling sesuai adalah ....",
+      "opsi": [
+        "spesies asing invasif yang memangsa telurnya; pemusnahan semua jenis burung lain yang ada di Bali",
+        "perubahan iklim yang mengeringkan habitatnya; pemindahan seluruh burung ke kebun binatang luar negeri",
+        "pencemaran plastik di laut; pembersihan pantai secara rutin di sepanjang pesisir Bali Barat",
+        "perburuan untuk perdagangan burung kicau; penangkaran lalu pelepasliaran di Taman Nasional Bali Barat"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jalak bali termasuk burung kicau yang terancam perburuan dan perdagangan liar. Usaha yang tepat menggabungkan pelestarian ex situ (penangkaran untuk memperbanyak individu) dan in situ (pelepasliaran ke habitat aslinya di Taman Nasional Bali Barat), disertai penegakan hukum. Memusnahkan burung lain atau memindahkan semua burung ke luar negeri tidak menyelesaikan penyebabnya."
+    },
+    {
+      "id": "11a-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Setelah survei menyeluruh selama bertahun-tahun, suatu spesies burung tidak lagi ditemukan di alam liar, tetapi masih ada sekitar 40 ekor di beberapa penangkaran. Kategori IUCN yang tepat untuk spesies ini adalah ....",
+      "opsi": [
+        "punah sepenuhnya (EX)",
+        "punah di alam (EW)",
+        "kritis (CR)",
+        "kurang data (DD)"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kategori punah di alam (EW) dipakai jika spesies hanya bertahan di penangkaran atau budi daya, sedangkan populasi liarnya sudah tidak ada. Punah (EX) berarti tidak ada satu individu pun yang tersisa. Kritis (CR) masih memiliki populasi liar, dan kurang data (DD) dipakai jika informasinya belum cukup, padahal survei di sini sudah menyeluruh."
+    },
+    {
+      "id": "11a-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Di sebuah danau terdapat komponen berikut.\n(1) suhu air\n(2) ikan mujair\n(3) bakteri pengurai di dasar danau\n(4) cahaya matahari\n(5) fitoplankton\nKomponen yang berperan sebagai produsen dan pengurai berturut-turut adalah ....",
+      "opsi": [
+        "(2) dan (3)",
+        "(5) dan (3)",
+        "(5) dan (1)",
+        "(4) dan (3)"
+      ],
+      "kunci": 1,
+      "pembahasan": "Fitoplankton berfotosintesis sehingga berperan sebagai produsen, dan bakteri di dasar danau menguraikan sisa makhluk mati sehingga berperan sebagai pengurai. Ikan mujair adalah konsumen. Suhu air dan cahaya matahari adalah komponen abiotik, sehingga tidak dapat menjadi produsen atau pengurai walaupun cahaya diperlukan produsen."
+    },
+    {
+      "id": "11a-42",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang ekosistem mangrove berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Mangrove membantu menahan abrasi pantai.",
+        "Mangrove termasuk ekosistem alami.",
+        "Salinitas dan pasang surut air laut merupakan faktor abiotik penting di mangrove.",
+        "Mangrove termasuk ekosistem air tawar lotik karena airnya selalu bergerak."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena akar mangrove meredam ombak dan menahan lumpur pantai. Pernyataan (2) benar karena mangrove terbentuk secara alami di pesisir, walaupun dapat juga ditanam untuk rehabilitasi. Pernyataan (3) benar karena tumbuhan mangrove harus tahan kadar garam dan genangan pasang surut. Pernyataan (4) salah karena air di mangrove payau bercampur air laut, bukan air tawar, dan istilah lotik dipakai untuk air tawar mengalir seperti sungai."
+    },
+    {
+      "id": "11a-43",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang usaha pelestarian berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Perbanyakan anggrek dengan kultur jaringan di laboratorium termasuk pelestarian in situ.",
+        "Cagar alam boleh dibuka untuk wisata massal karena dikelola dengan sistem zonasi.",
+        "Taman safari termasuk pelestarian in situ karena hewannya dibiarkan berkeliaran.",
+        "Bank gen menyimpan materi genetik di luar habitat aslinya sehingga termasuk pelestarian ex situ."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena kultur jaringan dilakukan di luar habitat asli sehingga termasuk ex situ. Pernyataan (2) salah karena cagar alam hanya untuk penelitian dan pendidikan; sistem zonasi dengan zona wisata adalah ciri taman nasional. Pernyataan (3) salah karena taman safari tetap berada di luar habitat asli hewannya walaupun hewan bergerak lebih bebas. Pernyataan (4) benar, sehingga hanya (4) yang benar."
+    },
+    {
+      "id": "11a-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Komunitas A terdiri atas 2 spesies, masing-masing 50 individu. Komunitas B terdiri atas 4 spesies dengan jumlah 70, 10, 10, dan 10 individu. Dengan indeks Simpson D = 1 − Σ(nᵢ/N)², pernyataan yang paling tepat adalah ....",
+      "opsi": [
+        "B lebih beragam (0,52 dibanding 0,50) karena jumlah spesies B dua kali lipat jumlah spesies A",
+        "B lebih beragam (0,75 dibanding 0,50) karena indeks hanya bergantung pada jumlah spesies",
+        "A sedikit lebih beragam (0,50 dibanding 0,48) karena dominasi satu spesies di B menekan kemerataan",
+        "keduanya sama beragam (0,50) karena jumlah total individu di kedua komunitas sama-sama 100 ekor"
+      ],
+      "kunci": 2,
+      "pembahasan": "Komunitas A: D = 1 − (0,5² + 0,5²) = 0,50. Komunitas B: D = 1 − (0,7² + 3 × 0,1²) = 1 − (0,49 + 0,03) = 0,48. Walaupun B memiliki spesies dua kali lebih banyak, satu spesies menguasai 70% individu sehingga kemerataannya rendah. Angka 0,52 adalah Σ(nᵢ/N)² komunitas B yang lupa dikurangkan dari 1, dan 0,75 adalah nilai jika keempat spesies B sama banyak."
+    },
+    {
+      "id": "11a-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Di sebuah pulau di zona Wallacea, peneliti menemukan banyak jenis kelelawar dan burung yang juga hidup di Kalimantan, tetapi hampir tidak ada mamalia darat berukuran besar yang berasal dari Asia. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "kelelawar dan burung dapat terbang menyeberangi laut dalam, sedangkan mamalia darat besar tidak",
+        "mamalia darat besar asal Asia punah karena iklim Wallacea jauh lebih dingin daripada Kalimantan",
+        "kelelawar dan burung dibawa oleh manusia, sedangkan mamalia darat besar tidak pernah ikut diangkut",
+        "pulau di Wallacea pernah menyatu dengan Kalimantan, tetapi hanya hewan kecil yang sempat menyebar"
+      ],
+      "kunci": 0,
+      "pembahasan": "Laut dalam di sekitar Wallacea tidak pernah kering, sehingga menjadi penghalang bagi hewan yang harus berjalan atau berenang jauh. Kelelawar dan burung dapat terbang menyeberangi selat, sehingga persebarannya tidak dibatasi garis Wallace sekuat mamalia darat. Iklim Wallacea sama-sama tropis, dan pulau-pulau Wallacea tidak pernah menyatu dengan Paparan Sunda."
+    },
+    {
+      "id": "11a-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang pendaki berjalan dari pantai di selatan Papua menuju Puncak Jaya. Ia melewati hutan hujan dataran rendah, hutan pegunungan, padang rumput dan semak alpin, lalu salju abadi, mirip perjalanan dari khatulistiwa menuju kutub. Faktor abiotik utama yang menyebabkan perubahan ini adalah ....",
+      "opsi": [
+        "suhu udara yang makin rendah seiring bertambahnya ketinggian",
+        "salinitas tanah yang makin tinggi seiring menjauhnya dari pantai",
+        "curah hujan yang makin tinggi seiring bertambahnya ketinggian",
+        "jarak ke garis Weber yang makin jauh seiring pendakian ke puncak"
+      ],
+      "kunci": 0,
+      "pembahasan": "Suhu udara turun sekitar 0,6 °C setiap naik 100 m, sehingga di ketinggian hampir 5.000 m suhunya cukup rendah untuk salju abadi walaupun dekat khatulistiwa. Penurunan suhu ini menghasilkan urutan ekosistem yang mirip urutan bioma dari khatulistiwa ke kutub. Salinitas hanya berpengaruh di pesisir, curah hujan tidak dapat menghasilkan salju tanpa suhu rendah, dan garis Weber adalah batas persebaran fauna, bukan faktor abiotik."
+    },
+    {
+      "id": "11a-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Mangga arumanis dan mangga gadung sama-sama varietas Mangifera indica, tetapi rasanya berbeda. Contoh buah yang dibandingkan berasal dari dua daerah yang berbeda. Rancangan yang paling tepat untuk mengetahui apakah perbedaan rasa terutama disebabkan gen atau lingkungan adalah ....",
+      "opsi": [
+        "membeli buah kedua varietas di pasar daerah asalnya masing-masing, lalu membandingkan rasa kedua buah itu",
+        "menanam bibit arumanis saja di kedua daerah, lalu menyimpulkan peran gen dari perbedaan rasa buahnya",
+        "menanam bibit kedua varietas berdampingan di satu kebun dengan perawatan sama, lalu membandingkan rasanya",
+        "membandingkan warna kulit dan bentuk buah kedua varietas, karena warna kulit menunjukkan susunan gen"
+      ],
+      "kunci": 2,
+      "pembahasan": "Sesuai hubungan fenotipe = genotipe + lingkungan, pengaruh gen hanya dapat dilihat jika lingkungannya disamakan. Jika kedua varietas ditanam di kebun dan perawatan yang sama tetapi rasanya tetap berbeda, perbedaan itu terutama berasal dari gen. Membandingkan buah dari daerah asal masing-masing mencampurkan pengaruh gen dan lingkungan, sedangkan menanam satu varietas di dua daerah hanya menguji pengaruh lingkungan."
+    },
+    {
+      "id": "11a-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah lembaga memakai kriteria sederhana berikut: penurunan populasi dalam 10 tahun minimal 80% berarti kritis (CR), minimal 50% berarti genting (EN), dan minimal 30% berarti rentan (VU).\nSpesies X: dari 2.000 menjadi 400 individu\nSpesies Y: dari 5.000 menjadi 3.000 individu\nSpesies Z: dari 800 menjadi 360 individu\nStatus spesies X, Y, dan Z berturut-turut adalah ....",
+      "opsi": [
+        "CR, VU, EN",
+        "VU, CR, EN",
+        "EN, VU, CR",
+        "CR, EN, VU"
+      ],
+      "kunci": 0,
+      "pembahasan": "Persentase penurunan dihitung dari selisih dibagi jumlah awal. X: (2.000 − 400) ÷ 2.000 = 80%, sehingga kritis. Y: (5.000 − 3.000) ÷ 5.000 = 40%, sehingga rentan. Z: (800 − 360) ÷ 800 = 55%, sehingga genting. Kesalahan umum adalah melihat jumlah akhir saja, misalnya menganggap Z paling terancam karena tinggal 360 individu."
+    },
+    {
+      "id": "11a-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Sulawesi terletak di antara garis Wallace dan garis Weber dan memiliki banyak hewan endemik seperti anoa, babirusa, maleo, dan tarsius. Perhatikan pernyataan berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Selama zaman es, Sulawesi tidak pernah menyatu dengan Paparan Sunda maupun Paparan Sahul.",
+        "Fauna Sulawesi merupakan campuran unsur Asia dan Australia, misalnya monyet yaki dan kuskus.",
+        "Tingginya endemisme di Sulawesi berkaitan dengan isolasi yang lama sehingga populasi hewannya berkembang terpisah.",
+        "Hilangnya hutan di Sulawesi lebih berisiko memusnahkan spesies secara global daripada hilangnya hutan seluas sama di wilayah yang spesiesnya tidak endemik."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena Sulawesi dikelilingi laut dalam, misalnya Selat Makassar, yang tidak pernah kering. Pernyataan (2) benar karena Sulawesi memiliki monyet asli dari unsur Asia dan kuskus dari unsur Australia, sesuai ciri zona peralihan. Pernyataan (3) benar karena populasi yang terisolasi lama berkembang menjadi spesies yang hanya ada di sana. Pernyataan (4) benar karena spesies endemik tidak memiliki populasi alami di tempat lain, sehingga hilangnya habitat di Sulawesi dapat langsung memusnahkan spesies itu dari bumi. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "11a-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Pelepasan ikan asing ke sebuah danau selalu meningkatkan keanekaragaman hayati danau tersebut.",
+      "alasan": "Spesies asing invasif biasanya memiliki banyak predator alami di habitat barunya.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena ikan asing dapat menjadi spesies invasif yang memangsa atau mengalahkan ikan asli, sehingga jumlah spesies dan kemerataan justru dapat menurun, seperti ikan sapu-sapu di sungai-sungai Jawa. Alasan juga salah: spesies asing menjadi invasif justru karena di habitat barunya hampir tidak ada predator atau pesaing alami yang mengendalikan jumlahnya."
+    }
+  ]
+}

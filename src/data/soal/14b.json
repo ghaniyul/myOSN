@@ -1,0 +1,674 @@
+{
+  "id": "14b",
+  "judul": "Pertumbuhan dan Perkembangan",
+  "soal": [
+    {
+      "id": "14b-01",
+      "level": "OSK",
+      "teks": "Seorang siswa mencatat beberapa perubahan pada tanaman cabai selama dua bulan. Perubahan manakah yang termasuk perkembangan, bukan pertumbuhan?",
+      "opsi": [
+        "Batang bertambah tinggi dari 20 cm menjadi 35 cm",
+        "Munculnya kuncup bunga pertama pada cabang tanaman",
+        "Massa kering tanaman bertambah 12 gram",
+        "Jumlah sel di ujung akar bertambah karena pembelahan"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pertumbuhan adalah pertambahan ukuran, massa, atau jumlah sel yang dapat diukur dengan angka dan tidak dapat kembali. Perkembangan adalah proses menuju kedewasaan, misalnya terbentuknya organ reproduksi seperti bunga. Pertambahan tinggi, massa kering, dan jumlah sel bersifat kuantitatif sehingga termasuk pertumbuhan."
+    },
+    {
+      "id": "14b-02",
+      "level": "OSK",
+      "teks": "Pada perkecambahan kacang hijau, kotiledon terangkat ke atas permukaan tanah. Bagian kecambah yang memanjang sehingga kotiledon terangkat adalah ...",
+      "opsi": [
+        "epikotil",
+        "radikula",
+        "plumula",
+        "hipokotil"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kacang hijau berkecambah secara epigeal: hipokotil (bagian batang di bawah kotiledon) memanjang sehingga kotiledon terdorong ke atas tanah. Pada perkecambahan hipogeal, misalnya kacang ercis, yang memanjang adalah epikotil sehingga kotiledon tetap di dalam tanah. Radikula tumbuh menjadi akar dan plumula menjadi daun pertama; keduanya tidak mengangkat kotiledon."
+    },
+    {
+      "id": "14b-03",
+      "level": "OSK",
+      "teks": "Rumput di lapangan sepak bola dipangkas setiap minggu, tetapi tetap tumbuh kembali dari bagian pangkal ruas batangnya. Jaringan yang memungkinkan hal ini adalah ...",
+      "opsi": [
+        "meristem interkalar di pangkal ruas",
+        "meristem apikal di ujung batang",
+        "kambium di antara xilem dan floem",
+        "kambium gabus di bawah epidermis"
+      ],
+      "kunci": 0,
+      "pembahasan": "Rumput memiliki meristem interkalar di pangkal ruas, sehingga batang dan daun tetap dapat memanjang walaupun bagian atasnya dipotong. Meristem apikal di ujung batang justru ikut terpangkas. Kambium dan kambium gabus menghasilkan pertumbuhan ke samping (sekunder), dan rumput sebagai tumbuhan monokotil umumnya tidak memiliki kambium."
+    },
+    {
+      "id": "14b-04",
+      "level": "OSK",
+      "teks": "Dua kelompok kecambah kacang hijau ditanam dengan media dan air yang sama. Kelompok I disimpan di ruang gelap, kelompok II di tempat terang. Setelah 7 hari, ciri kecambah kelompok I yang paling mungkin adalah ...",
+      "opsi": [
+        "lebih pendek, batangnya kokoh, daunnya hijau tua dan lebar",
+        "lebih pendek karena kecambah sama sekali tidak dapat tumbuh tanpa cahaya",
+        "lebih tinggi, batangnya kurus dan lemah, daunnya kecil dan pucat kekuningan",
+        "sama tinggi dengan kelompok II tetapi daunnya lebih hijau"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kecambah di tempat gelap mengalami etiolasi: batang memanjang lebih cepat, kurus, lemah, dan pucat karena klorofil tidak terbentuk tanpa cahaya. Cahaya justru menghambat pemanjangan batang, sehingga kecambah di tempat terang lebih pendek tetapi kokoh dan hijau. Kecambah tetap bisa tumbuh di tempat gelap selama beberapa hari karena memakai cadangan makanan di kotiledon."
+    },
+    {
+      "id": "14b-05",
+      "level": "OSK",
+      "teks": "Pedagang buah sering menyimpan mangga mentah di dalam karung bersama beberapa buah yang sudah matang agar mangga cepat matang. Zat yang dilepaskan buah matang dan berperan dalam proses ini adalah ...",
+      "opsi": [
+        "asam absisat",
+        "sitokinin",
+        "etilen",
+        "giberelin"
+      ],
+      "kunci": 2,
+      "pembahasan": "Buah yang matang melepaskan gas etilen, hormon tumbuhan yang mempercepat pematangan buah. Karena berbentuk gas, etilen dapat memengaruhi buah mentah di dekatnya dalam ruang tertutup. Asam absisat berperan dalam dormansi dan penutupan stomata, sitokinin memacu pembelahan sel, sedangkan giberelin memacu pemanjangan batang dan perkecambahan."
+    },
+    {
+      "id": "14b-06",
+      "level": "OSK",
+      "teks": "Seorang siswa mengamati hewan X. Telurnya menetas menjadi individu kecil yang bentuknya mirip induk tetapi belum bersayap. Individu ini beberapa kali berganti kulit, lalu menjadi dewasa yang bersayap. Hewan X dan tipe metamorfosisnya adalah ...",
+      "opsi": [
+        "belalang, metamorfosis tidak sempurna",
+        "kupu-kupu, metamorfosis sempurna",
+        "belalang, metamorfosis sempurna",
+        "nyamuk, metamorfosis tidak sempurna"
+      ],
+      "kunci": 0,
+      "pembahasan": "Individu muda yang mirip induk tetapi belum bersayap disebut nimfa, dan tidak ada tahap pupa. Ini ciri metamorfosis tidak sempurna (telur, nimfa, imago) seperti pada belalang. Kupu-kupu dan nyamuk mengalami metamorfosis sempurna karena larvanya (ulat dan jentik) berbentuk sangat berbeda dari hewan dewasa dan melalui tahap pupa."
+    },
+    {
+      "id": "14b-07",
+      "level": "OSP",
+      "teks": "Seorang siswa menanam kacang hijau dalam tiga pot. Setiap hari pot I disiram 50 mL air, pot II 100 mL, dan pot III 150 mL. Ketiga pot memakai jenis tanah yang sama, jumlah biji yang sama, dan diletakkan di tempat yang sama. Tinggi kecambah diukur setiap hari selama 10 hari.\nPerhatikan pernyataan berikut.\n(1) Volume air siraman adalah variabel bebas.\n(2) Tinggi kecambah adalah variabel terikat.\n(3) Jenis tanah adalah variabel kontrol.\n(4) Lama pengamatan 10 hari adalah variabel terikat.\nPernyataan yang benar adalah ...",
+      "opsi": [
+        "(1) dan (4)",
+        "(2) dan (3)",
+        "(1), (3), dan (4)",
+        "(1), (2), dan (3)"
+      ],
+      "kunci": 3,
+      "pembahasan": "Variabel bebas adalah yang sengaja dibuat berbeda, yaitu volume air siraman. Variabel terikat adalah yang diukur sebagai hasil, yaitu tinggi kecambah. Jenis tanah, jumlah biji, tempat, dan lama pengamatan dibuat sama sehingga termasuk variabel kontrol. Jadi pernyataan (4) salah, dan (1), (2), (3) semuanya benar."
+    },
+    {
+      "id": "14b-08",
+      "level": "OSP",
+      "teks": "Grafik berikut menunjukkan tinggi sebuah tanaman jagung yang diukur setiap 5 hari.\nJika dibandingkan selang hari ke-0 sampai 10, 10 sampai 20, 20 sampai 30, dan 30 sampai 40, berapakah laju pertumbuhan rata-rata pada selang ketika tanaman tumbuh paling cepat?",
+      "opsi": [
+        "3,8 cm/hari",
+        "3,2 cm/hari",
+        "1,9 cm/hari",
+        "1,5 cm/hari"
+      ],
+      "kunci": 1,
+      "pembahasan": "Laju rata-rata = perubahan tinggi ÷ selang waktu. Hari 0 sampai 10: (6 − 1) ÷ 10 = 0,5 cm/hari; hari 10 sampai 20: (38 − 6) ÷ 10 = 3,2 cm/hari; hari 20 sampai 30: (57 − 38) ÷ 10 = 1,9 cm/hari; hari 30 sampai 40: (60 − 57) ÷ 10 = 0,3 cm/hari. Laju tertinggi terjadi pada fase eksponensial, yaitu 3,2 cm/hari. Nilai 3,8 cm/hari muncul jika tinggi awal 6 cm lupa dikurangkan, sedangkan 1,5 cm/hari kira-kira laju rata-rata selama 40 hari.",
+      "gambar": {
+        "file": "14b-08.png",
+        "alt": "Grafik sigmoid tinggi tanaman jagung terhadap waktu dari hari ke-0 sampai 40, dengan nilai tinggi di setiap titik"
+      }
+    },
+    {
+      "id": "14b-09",
+      "level": "OSP",
+      "teks": "Koleoptil kecambah gandum disinari dari sisi kiri. Pada koleoptil I, sebuah lempeng mika (tidak dapat ditembus auksin) disisipkan tegak di bagian ujung sehingga memisahkan sisi kiri dan sisi kanan ujung koleoptil. Koleoptil II dibiarkan utuh. Setelah beberapa jam, hasil yang paling mungkin adalah ...",
+      "opsi": [
+        "koleoptil I tumbuh tegak, sedangkan koleoptil II membelok ke kiri",
+        "keduanya membelok ke kiri karena cahaya tetap mengenai ujungnya",
+        "koleoptil I membelok ke kanan, sedangkan koleoptil II membelok ke kiri",
+        "koleoptil I berhenti tumbuh karena auksin tidak dapat dibentuk lagi"
+      ],
+      "kunci": 0,
+      "pembahasan": "Cahaya dari satu sisi menyebabkan auksin di ujung koleoptil berpindah ke sisi yang gelap (kanan), sehingga sel di sisi kanan memanjang lebih cepat dan koleoptil membelok ke arah cahaya. Lempeng mika yang tegak menghalangi perpindahan auksin ke samping, sehingga kadar auksin di kedua sisi tetap sama dan koleoptil I tumbuh lurus. Koleoptil I tidak berhenti tumbuh karena ujungnya masih menghasilkan auksin yang mengalir ke bawah."
+    },
+    {
+      "id": "14b-10",
+      "level": "OSP",
+      "teks": "Biji jelai yang telah direndam dibelah dua, lalu diletakkan pada cawan berisi agar yang mengandung pati. Setelah dua hari, cawan ditetesi larutan iodin. Hasilnya:\n(1) separuh biji yang berembrio: muncul zona bening di sekitar biji;\n(2) separuh biji tanpa embrio: tidak ada zona bening;\n(3) separuh biji tanpa embrio + giberelin: muncul zona bening;\n(4) separuh biji tanpa embrio yang lapisan aleuronnya dibuang + giberelin: tidak ada zona bening.\nKesimpulan yang paling tepat adalah ...",
+      "opsi": [
+        "Embrio menghasilkan enzim amilase yang langsung mencerna pati di sekitarnya tanpa peran bagian lain",
+        "Giberelin sendiri menguraikan pati menjadi gula tanpa bantuan sel lain",
+        "Giberelin dari embrio merangsang lapisan aleuron menghasilkan enzim pencerna pati",
+        "Lapisan aleuron menghasilkan giberelin yang langsung mencerna pati"
+      ],
+      "kunci": 2,
+      "pembahasan": "Zona bening berarti pati di agar telah dicerna sehingga tidak bereaksi dengan iodin. Data (2) dan (3) menunjukkan giberelin dapat menggantikan peran embrio, sedangkan data (4) menunjukkan giberelin tidak berpengaruh tanpa lapisan aleuron. Jadi embrio menghasilkan giberelin, lalu giberelin memicu aleuron membentuk amilase. Anggapan bahwa giberelin langsung mencerna pati terbantah oleh data (4)."
+    },
+    {
+      "id": "14b-11",
+      "level": "OSP",
+      "teks": "Sebuah paku ditancapkan pada batang pohon mahoni muda di ketinggian 1,5 m dari tanah. Sepuluh tahun kemudian, pohon itu bertambah tinggi 6 m dan batangnya bertambah besar. Ketinggian paku dari tanah sekarang adalah ...",
+      "opsi": [
+        "sekitar 7,5 m karena seluruh batang ikut terangkat",
+        "tetap sekitar 1,5 m karena pemanjangan batang hanya terjadi di daerah ujung",
+        "sekitar 4,5 m karena batang memanjang merata di semua bagian",
+        "kurang dari 1,5 m karena batang yang membesar dan bertambah berat menekan paku ke bawah"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pertambahan tinggi batang berasal dari meristem apikal di ujung batang, sehingga bagian batang yang sudah dewasa tidak memanjang lagi. Karena itu paku tetap berada sekitar 1,5 m dari tanah. Pertumbuhan sekunder oleh kambium hanya menambah diameter batang, sehingga paku bisa tertutup jaringan kayu dan kulit batang, tetapi tidak berpindah naik atau turun."
+    },
+    {
+      "id": "14b-12",
+      "level": "OSP",
+      "teks": "Seorang peneliti memelihara berudu katak dalam tiga akuarium:\n(1) air kolam biasa;\n(2) air kolam yang ditambah hormon tiroksin;\n(3) air kolam yang ditambah zat penghambat kerja kelenjar tiroid.\nPrediksi yang paling tepat adalah ...",
+      "opsi": [
+        "Berudu (3) bermetamorfosis paling cepat karena tanpa kerja tiroid energinya dialihkan untuk metamorfosis",
+        "Ketiga kelompok bermetamorfosis bersamaan karena metamorfosis hanya ditentukan umur",
+        "Berudu (2) tetap menjadi berudu yang besar, sedangkan berudu (3) paling cepat menjadi katak kecil",
+        "Berudu (2) paling cepat menjadi katak kecil, sedangkan berudu (3) tetap menjadi berudu dan terus membesar"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada katak, tiroksin memicu metamorfosis: ekor diserap, kaki tumbuh, dan insang digantikan paru-paru. Tambahan tiroksin mempercepat metamorfosis sehingga katak yang terbentuk berukuran kecil. Jika kerja kelenjar tiroid dihambat, tiroksin tidak cukup sehingga metamorfosis tertunda dan berudu terus tumbuh tanpa menjadi katak."
+    },
+    {
+      "id": "14b-13",
+      "level": "OSN",
+      "teks": "Grafik berikut adalah kurva baku uji koleoptil: balok agar berisi auksin diletakkan menyamping di atas koleoptil yang ujungnya telah dipotong, lalu sudut lengkungannya diukur.\nUjung koleoptil dari tanaman yang sama diletakkan di atas dua balok agar berukuran sama yang dipisahkan lempeng mika.\nPercobaan I (gelap total): balok kiri dan balok kanan masing-masing menghasilkan sudut 12°.\nPercobaan II (disinari dari kiri): balok kiri (sisi terang) menghasilkan sudut 9°, balok kanan (sisi gelap) menghasilkan sudut 15°.\nKesimpulan yang paling tepat adalah ...",
+      "opsi": [
+        "Balok sisi terang berisi sekitar 0,09 mg/L karena cahaya merusak sebagian auksin",
+        "Balok sisi gelap berisi sekitar 0,25 mg/L dan sisi terang 0,15 mg/L; jumlahnya lebih kecil daripada percobaan I, jadi cahaya merusak auksin",
+        "Balok sisi gelap berisi sekitar 0,25 mg/L dan sisi terang 0,15 mg/L; jumlahnya sama dengan percobaan I, jadi auksin berpindah ke sisi gelap, bukan dirusak cahaya",
+        "Balok sisi gelap berisi sekitar 0,30 mg/L karena cahaya memacu pembentukan auksin baru di sisi gelap"
+      ],
+      "kunci": 2,
+      "pembahasan": "Dari kurva, sudut 9° setara 0,15 mg/L, 15° setara 0,25 mg/L, dan 12° setara 0,20 mg/L. Pada percobaan II jumlahnya 0,15 + 0,25 = 0,40, sama dengan percobaan I (0,20 + 0,20), sehingga auksin tidak berkurang maupun bertambah. Artinya cahaya dari samping memindahkan auksin ke sisi gelap. Angka 0,09 mg/L muncul jika sudut dibaca langsung sebagai konsentrasi.",
+      "gambar": {
+        "file": "14b-13.png",
+        "alt": "Grafik garis sudut lengkungan koleoptil terhadap konsentrasi auksin, naik lurus sampai 0,4 mg/L lalu mendatar"
+      }
+    },
+    {
+      "id": "14b-14",
+      "level": "OSN",
+      "teks": "Dua kelompok kecambah kacang hijau berasal dari biji dengan massa kering rata-rata 0,50 g per biji. Setelah 10 hari diperoleh data rata-rata per kecambah:\nTempat gelap: tinggi 18 cm, massa kering 0,35 g.\nTempat terang: tinggi 9 cm, massa kering 0,48 g.\nPernyataan yang paling tepat berdasarkan data tersebut adalah ...",
+      "opsi": [
+        "Kecambah gelap kehilangan 30% massa keringnya karena cadangan makanan dipakai respirasi tanpa diganti fotosintesis",
+        "Kecambah di tempat gelap tumbuh paling baik karena tingginya dua kali lipat kecambah di tempat terang",
+        "Massa kering kecambah di tempat terang bertambah 4% karena daunnya sudah berfotosintesis sejak hari pertama",
+        "Kedua kelompok kehilangan massa kering dalam jumlah yang sama karena laju respirasinya sama di tempat gelap maupun terang"
+      ],
+      "kunci": 0,
+      "pembahasan": "Massa kering kecambah gelap turun dari 0,50 g menjadi 0,35 g, yaitu berkurang 0,15 ÷ 0,50 = 30%. Tanpa cahaya tidak ada fotosintesis, sehingga cadangan makanan di kotiledon terus dibongkar untuk respirasi dan pemanjangan batang. Kecambah terang juga kehilangan massa kering (0,02 g atau 4%), bukan bertambah, karena fotosintesis daun muda belum mengimbangi respirasi. Data ini menunjukkan tinggi saja bukan ukuran pertumbuhan yang baik; massa kering lebih mencerminkan pertambahan bahan tubuh."
+    },
+    {
+      "id": "14b-15",
+      "level": "OSN",
+      "teks": "Pada ulat sutra, kelenjar protoraks menghasilkan ekdison dan korpora alata menghasilkan hormon juvenil. Peneliti melakukan tiga perlakuan:\nP: korpora alata diangkat pada ulat instar ke-3;\nQ: ulat instar terakhir disuntik hormon juvenil dalam jumlah banyak;\nR: kelenjar protoraks diangkat pada ulat instar ke-3.\nPrediksi yang paling tepat adalah ...",
+      "opsi": [
+        "P: tetap menjadi larva setiap berganti kulit; Q: langsung menjadi pupa lalu imago; R: tidak berganti kulit lagi",
+        "P: langsung menjadi pupa lalu imago kecil; Q: berganti kulit menjadi larva yang lebih besar; R: tidak berganti kulit lagi",
+        "P: langsung menjadi pupa lalu imago kecil; Q: menjadi pupa secara normal; R: berganti kulit menjadi pupa lebih awal",
+        "P: tidak berganti kulit lagi; Q: berganti kulit menjadi larva yang lebih besar; R: langsung menjadi pupa lalu imago kecil"
+      ],
+      "kunci": 1,
+      "pembahasan": "Ekdison memicu pergantian kulit, sedangkan hormon juvenil menentukan hasilnya: selama kadarnya tinggi, ulat tetap menjadi larva. Tanpa korpora alata (P), hormon juvenil rendah sehingga pergantian kulit berikutnya menghasilkan pupa lebih awal dan imago kecil. Tambahan hormon juvenil pada instar terakhir (Q) membuat ulat berganti kulit menjadi larva lagi yang lebih besar. Tanpa kelenjar protoraks (R), ekdison tidak ada sehingga pergantian kulit tidak terjadi."
+    },
+    {
+      "id": "14b-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang siswa ingin mencatat pertambahan tinggi tanaman kacang setiap hari dengan alat yang memakai tali, katrol, dan jarum penunjuk pada busur. Alat yang dimaksud adalah ....",
+      "opsi": [
+        "higrometer",
+        "potometer",
+        "auksanometer",
+        "termometer"
+      ],
+      "kunci": 2,
+      "pembahasan": "Auksanometer adalah alat ukur pertumbuhan tinggi tanaman: tali diikat ke pucuk lalu dililitkan pada katrol, sehingga saat tanaman memanjang jarum bergeser pada busur. Higrometer mengukur kelembapan udara, potometer mengukur laju penyerapan air, dan termometer mengukur suhu, jadi ketiganya tidak mengukur pertambahan tinggi."
+    },
+    {
+      "id": "14b-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang petani menanam beberapa jenis biji. Biji yang kotiledonnya tetap tertinggal di dalam tanah saat berkecambah adalah ....",
+      "opsi": [
+        "kacang ercis",
+        "kacang hijau",
+        "kedelai",
+        "kacang merah"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kacang ercis berkecambah secara hipogeal: epikotil memanjang sehingga kotiledon tetap di dalam tanah. Kacang hijau, kedelai, dan kacang merah berkecambah secara epigeal karena hipokotilnya memanjang dan mengangkat kotiledon ke atas tanah. Ketiganya sama-sama polong-polongan seperti ercis, jadi tipe perkecambahan tidak dapat ditebak dari kelompok tumbuhannya."
+    },
+    {
+      "id": "14b-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Biji kacang hijau direndam terus-menerus di dalam air selama lima hari. Ternyata sebagian besar biji tidak berkecambah dan membusuk. Penyebab yang paling mungkin adalah ....",
+      "opsi": [
+        "biji kekurangan air untuk imbibisi",
+        "biji kekurangan cahaya untuk fotosintesis",
+        "biji kekurangan oksigen untuk respirasi",
+        "suhu air terlalu tinggi untuk biji"
+      ],
+      "kunci": 2,
+      "pembahasan": "Biji yang berkecambah membutuhkan oksigen untuk respirasi yang menghasilkan energi bagi pembelahan sel. Biji yang terendam terlalu lama kekurangan oksigen sehingga embrionya mati dan membusuk. Air justru berlebihan, dan biji yang baru berkecambah belum berfotosintesis karena masih memakai cadangan makanan."
+    },
+    {
+      "id": "14b-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Batang pohon kelapa yang berumur 40 tahun hampir sama besar dengan batang kelapa berumur 10 tahun. Hal ini terjadi karena batang kelapa ....",
+      "opsi": [
+        "tidak memiliki kambium sehingga tidak tumbuh sekunder",
+        "tidak memiliki meristem apikal di ujung batangnya",
+        "memiliki kambium gabus yang membatasi pembesaran",
+        "memiliki meristem interkalar yang hanya memanjang"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kelapa termasuk monokotil yang umumnya tidak berkambium, sehingga batangnya tidak mengalami pertumbuhan sekunder (pertambahan diameter). Kelapa tetap punya meristem apikal, karena itu batangnya terus bertambah tinggi. Kambium gabus tidak membatasi pembesaran, malah terbentuk pada batang yang membesar."
+    },
+    {
+      "id": "14b-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada potongan melintang sebuah batang pohon jati terlihat 24 pita yang tersusun bergantian: 12 pita terang dan 12 pita gelap. Perkiraan umur pohon tersebut adalah ....",
+      "opsi": [
+        "24 tahun",
+        "6 tahun",
+        "48 tahun",
+        "12 tahun"
+      ],
+      "kunci": 3,
+      "pembahasan": "Satu lingkaran tahun terdiri atas sepasang pita: pita terang dibentuk saat air cukup dan pita gelap saat kering. Jadi 12 pasang pita menunjukkan umur sekitar 12 tahun. Jawaban 24 tahun muncul jika setiap pita dihitung sebagai satu tahun."
+    },
+    {
+      "id": "14b-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dalam kultur jaringan anggrek, media sering ditambah air kelapa muda agar sel-sel eksplan cepat membelah dan membentuk tunas. Hormon dalam air kelapa yang berperan adalah ....",
+      "opsi": [
+        "etilen",
+        "asam absisat",
+        "auksin",
+        "sitokinin"
+      ],
+      "kunci": 3,
+      "pembahasan": "Air kelapa muda kaya sitokinin alami (zeatin) yang merangsang pembelahan sel dan pembentukan tunas. Etilen berperan dalam pematangan buah, asam absisat justru menghambat pertumbuhan, dan auksin terutama memanjangkan sel serta merangsang akar."
+    },
+    {
+      "id": "14b-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Saat musim kemarau panjang, daun tanaman jagung menutup stomatanya agar tidak banyak kehilangan air. Hormon yang kadarnya meningkat dan memicu penutupan stomata adalah ....",
+      "opsi": [
+        "giberelin",
+        "asam absisat",
+        "sitokinin",
+        "auksin"
+      ],
+      "kunci": 1,
+      "pembahasan": "Asam absisat disebut hormon stres karena kadarnya naik saat tanaman kekurangan air, lalu memicu stomata menutup. Giberelin dan auksin memacu pemanjangan batang, sedangkan sitokinin merangsang pembelahan sel dan menunda penuaan daun, jadi ketiganya tidak berperan menutup stomata."
+    },
+    {
+      "id": "14b-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Embrio hewan memiliki tiga lapisan: ektoderm, mesoderm, dan endoderm. Organ berikut yang berasal dari lapisan endoderm adalah ....",
+      "opsi": [
+        "paru-paru",
+        "jantung",
+        "lensa mata",
+        "ginjal"
+      ],
+      "kunci": 0,
+      "pembahasan": "Endoderm membentuk lapisan epitel saluran pencernaan, hati, pankreas, paru-paru, kelenjar tiroid, dan kandung kemih. Jantung dan ginjal berasal dari mesoderm, sedangkan lensa mata berasal dari ektoderm."
+    },
+    {
+      "id": "14b-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seekor hewan menetas dari telur dengan bentuk yang sama seperti induknya. Hewan muda itu hanya bertambah besar sampai dewasa tanpa perubahan bentuk. Contoh hewan tersebut adalah ....",
+      "opsi": [
+        "kecoak",
+        "capung",
+        "kutu buku",
+        "nyamuk"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kutu buku (Lepisma) tidak mengalami metamorfosis (ametabola): bentuk muda sama dengan dewasa dan hanya ukurannya yang bertambah. Kecoak dan capung mengalami metamorfosis tidak sempurna karena nimfanya belum bersayap sempurna, sedangkan nyamuk mengalami metamorfosis sempurna melalui tahap jentik dan pupa."
+    },
+    {
+      "id": "14b-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seekor cicak yang ditangkap ekornya segera memutuskan ekor itu lalu lari. Beberapa minggu kemudian ekor barunya tumbuh. Peristiwa memutuskan ekor tersebut disebut ....",
+      "opsi": [
+        "autotomi",
+        "metamorfosis",
+        "ekdisis",
+        "diferensiasi"
+      ],
+      "kunci": 0,
+      "pembahasan": "Autotomi adalah kemampuan memutuskan bagian tubuh sendiri untuk menyelamatkan diri, sedangkan tumbuhnya ekor baru disebut regenerasi. Metamorfosis adalah perubahan bentuk selama perkembangan, ekdisis adalah pergantian kulit, dan diferensiasi adalah spesialisasi sel."
+    },
+    {
+      "id": "14b-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang pertumbuhan berikut.\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Pertumbuhan bersifat kuantitatif sehingga dapat dinyatakan dengan angka.",
+        "Pertumbuhan dapat balik, misalnya tanaman yang memendek lagi saat layu.",
+        "Pertumbuhan terjadi karena sel membelah dan membesar.",
+        "Balon yang makin besar ketika ditiup termasuk contoh pertumbuhan."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena pertumbuhan adalah pertambahan ukuran, massa, atau jumlah sel yang dapat diukur. Pernyataan (2) salah karena pertumbuhan bersifat tidak dapat balik (irreversibel); tanaman layu hanya kehilangan air. Pernyataan (3) benar karena pertumbuhan berasal dari pembelahan dan pembesaran sel. Pernyataan (4) salah karena balon bisa mengempis lagi dan tidak tersusun atas sel hidup."
+    },
+    {
+      "id": "14b-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang syarat perkecambahan berikut.\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Air dibutuhkan untuk imbibisi dan mengaktifkan enzim di dalam biji.",
+        "Oksigen dibutuhkan untuk respirasi yang menghasilkan energi.",
+        "Suhu harus sesuai karena enzim hanya bekerja pada kisaran suhu tertentu.",
+        "Kadar asam absisat yang tinggi di dalam biji mempercepat perkecambahan."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena biji menyerap air sehingga kulitnya pecah dan enzim aktif. Pernyataan (2) benar karena cadangan makanan dibakar lewat respirasi untuk menghasilkan ATP. Pernyataan (3) benar karena enzim punya suhu minimum, optimum, dan maksimum. Pernyataan (4) salah karena asam absisat mempertahankan dormansi, jadi kadarnya yang tinggi justru menghambat perkecambahan."
+    },
+    {
+      "id": "14b-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Tanaman di dekat jendela tumbuh membengkok ke arah datangnya cahaya.",
+      "alasan": "Auksin berpindah ke sisi batang yang teduh sehingga sisi itu memanjang lebih cepat.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: batang tanaman menunjukkan fototropisme, yaitu tumbuh ke arah cahaya. Alasan benar: auksin berpindah ke sisi teduh dan memacu pemanjangan sel di sisi itu. Alasan menjelaskan pernyataan, karena sisi teduh yang memanjang lebih cepat membuat batang membengkok ke arah sisi terang."
+    },
+    {
+      "id": "14b-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Kecambah kacang hijau yang tumbuh di tempat gelap lebih tinggi daripada kecambah yang tumbuh di tempat terang.",
+      "alasan": "Kecambah di tempat gelap membentuk klorofil lebih banyak daripada kecambah di tempat terang.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: kecambah di tempat gelap mengalami etiolasi, yaitu tumbuh panjang tetapi kurus dan lemah, karena cahaya menghambat pemanjangan batang. Alasan salah: tanpa cahaya klorofil tidak terbentuk sehingga kecambah gelap tampak pucat kekuningan."
+    },
+    {
+      "id": "14b-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada sebuah auksanometer, jarum penunjuk sepanjang 10 cm dipasang seporos dengan katrol berjari-jari 1 cm. Tali dari pucuk tanaman dililitkan pada katrol itu. Selama 5 hari, ujung jarum bergeser sejauh 15 cm pada busur. Laju pertumbuhan rata-rata tanaman tersebut adalah ....",
+      "opsi": [
+        "3,0 cm/hari",
+        "1,5 cm/hari",
+        "0,3 cm/hari",
+        "0,03 cm/hari"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jarum dan katrol berputar dengan sudut yang sama, sehingga pergeseran ujung jarum sebanding dengan panjangnya: pertambahan tinggi = 15 cm × (1 cm ÷ 10 cm) = 1,5 cm. Laju rata-rata = 1,5 cm ÷ 5 hari = 0,3 cm/hari. Jawaban 3,0 cm/hari muncul jika pergeseran jarum dianggap sama dengan pertambahan tinggi, sedangkan 1,5 cm/hari lupa membagi dengan lama pengamatan."
+    },
+    {
+      "id": "14b-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tinggi sebuah tanaman diukur setiap 5 hari dengan hasil berikut.\nHari ke-0: 2 cm\nHari ke-5: 3 cm\nHari ke-10: 6 cm\nHari ke-15: 14 cm\nHari ke-20: 24 cm\nHari ke-25: 30 cm\nHari ke-30: 32 cm\nSelang waktu dengan laju pertumbuhan tertinggi dan besar lajunya adalah ....",
+      "opsi": [
+        "hari ke-15 sampai 20, sebesar 2,0 cm/hari",
+        "hari ke-20 sampai 25, sebesar 1,2 cm/hari",
+        "hari ke-10 sampai 15, sebesar 1,6 cm/hari",
+        "hari ke-15 sampai 20, sebesar 1,2 cm/hari"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pertambahan tinggi tiap selang 5 hari adalah 1, 3, 8, 10, 6, dan 2 cm, jadi yang terbesar terjadi pada hari ke-15 sampai 20 dengan laju 10 cm ÷ 5 hari = 2,0 cm/hari. Angka 1,2 cm/hari diperoleh jika tinggi 24 cm langsung dibagi 20 hari, padahal itu laju rata-rata sejak hari ke-0. Pola lambat, cepat, lalu melambat lagi ini membentuk kurva sigmoid."
+    },
+    {
+      "id": "14b-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang peneliti memotong ujung koleoptil, lalu memasangnya kembali di atas lempeng gelatin. Saat disinari dari samping, koleoptil tetap membengkok ke arah cahaya. Jika lempeng gelatin diganti lempeng mika yang tidak dapat ditembus zat kimia, hasil yang paling mungkin adalah ....",
+      "opsi": [
+        "koleoptil tetap membengkok karena cahaya masih diterima ujungnya",
+        "koleoptil tidak membengkok karena zat dari ujung tidak dapat turun",
+        "koleoptil membengkok menjauhi cahaya karena auksin terhalang",
+        "koleoptil tumbuh lebih cepat karena auksin menumpuk di ujung"
+      ],
+      "kunci": 1,
+      "pembahasan": "Percobaan Boysen-Jensen menunjukkan bahwa sinyal dari ujung koleoptil berupa zat kimia (auksin) yang mengalir ke bawah. Gelatin dapat dilewati zat itu sehingga pembengkokan tetap terjadi, sedangkan mika menghalanginya sehingga bagian bawah tidak menerima auksin dan tidak membengkok. Ujung yang tetap menerima cahaya tidak cukup, karena perintah tumbuhnya harus sampai ke daerah pemanjangan di bawah."
+    },
+    {
+      "id": "14b-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tanaman kacang kapri varietas kerdil disemprot larutan giberelin setiap minggu. Setelah beberapa minggu, tingginya hampir sama dengan varietas normal. Kesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "giberelin mengubah gen kerdil menjadi gen tanaman normal",
+        "varietas kerdil itu kekurangan auksin untuk membentuk akar",
+        "giberelin bekerja dengan mematangkan batang lebih cepat",
+        "varietas kerdil itu kekurangan giberelin untuk memanjangkan batang"
+      ],
+      "kunci": 3,
+      "pembahasan": "Giberelin memanjangkan batang. Karena pemberian giberelin dari luar mengembalikan tinggi tanaman kerdil menjadi normal, kekerdilannya disebabkan kurangnya giberelin, bukan karena sel batangnya tidak mampu memanjang. Giberelin tidak mengubah gen, sehingga biji dari tanaman yang disemprot tetap tumbuh kerdil."
+    },
+    {
+      "id": "14b-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tiga tanaman kacang yang sama diperlakukan sebagai berikut.\nI: dibiarkan utuh\nII: pucuk batangnya dipotong\nIII: pucuk batangnya dipotong, lalu bekas potongannya diolesi pasta berisi auksin\nSetelah dua minggu, tanaman yang tunas sampingnya tumbuh banyak adalah ....",
+      "opsi": [
+        "tanaman II dan III",
+        "tanaman I dan III",
+        "tanaman III saja",
+        "tanaman II saja"
+      ],
+      "kunci": 3,
+      "pembahasan": "Auksin dari pucuk menghambat pertumbuhan tunas samping (dominansi apikal). Pada tanaman II sumber auksin dibuang, sehingga tunas samping tumbuh. Pada tanaman III auksin dari pasta menggantikan peran pucuk, sehingga tunas samping tetap terhambat seperti tanaman I."
+    },
+    {
+      "id": "14b-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Potongan akar dan batang kecambah direndam dalam larutan auksin berbagai kadar. Pertumbuhannya dibandingkan dengan kontrol (100%).\nKadar 10⁻¹⁰ mol/L: akar 140%, batang 100%\nKadar 10⁻⁸ mol/L: akar 110%, batang 110%\nKadar 10⁻⁶ mol/L: akar 60%, batang 170%\nKadar 10⁻⁴ mol/L: akar 20%, batang 120%\nKadar 10⁻² mol/L: akar 0%, batang 40%\nPernyataan yang sesuai dengan data adalah ....",
+      "opsi": [
+        "kadar optimum bagi batang justru menghambat pertumbuhan akar",
+        "akar dan batang memiliki kadar auksin optimum yang sama",
+        "makin tinggi kadar auksin, batang selalu tumbuh makin cepat",
+        "akar lebih tahan terhadap kadar auksin tinggi daripada batang"
+      ],
+      "kunci": 0,
+      "pembahasan": "Batang tumbuh paling cepat pada 10⁻⁶ mol/L (170%), sedangkan pada kadar itu akar hanya tumbuh 60% dari kontrol, jadi terhambat. Akar paling cepat tumbuh pada kadar jauh lebih rendah (10⁻¹⁰ mol/L), sehingga kadar optimumnya berbeda. Pada 10⁻² mol/L batang turun menjadi 40%, sehingga pertambahan kadar tidak selalu mempercepat pertumbuhan."
+    },
+    {
+      "id": "14b-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pohon mahoni berumur 30 tahun memiliki batang yang besar, tetapi lapisan kulit kayunya tetap tipis. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "kambium membentuk lebih banyak xilem, dan floem tua terdesak lalu mengelupas",
+        "kambium hanya membentuk floem, lalu floem tua berubah menjadi xilem",
+        "kambium membentuk xilem ke arah luar dan floem ke arah dalam batang",
+        "kambium membentuk xilem dan floem dalam jumlah yang sama banyaknya"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kambium pembuluh membentuk xilem ke arah dalam dan floem ke arah luar, dengan jumlah xilem jauh lebih banyak sehingga kayu (xilem sekunder) mengisi hampir seluruh batang. Floem yang lebih tua terdorong ke luar, tergencet, dan ikut mengelupas bersama gabus, sehingga kulit kayu tetap tipis. Arah pembentukan xilem ke luar adalah pengecoh yang membalik arah sebenarnya."
+    },
+    {
+      "id": "14b-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Menurut teori histogen, titik tumbuh ujung batang tersusun atas dermatogen, periblem, dan plerom. Jika sel-sel plerom pada titik tumbuh rusak, jaringan yang tidak dapat terbentuk adalah ....",
+      "opsi": [
+        "epidermis yang menutupi permukaan batang",
+        "silinder pusat yang berisi jaringan pembuluh",
+        "korteks yang terletak di bawah epidermis",
+        "kambium gabus yang membentuk lapisan felem"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dalam teori histogen Hanstein, dermatogen menjadi epidermis, periblem menjadi korteks, dan plerom menjadi silinder pusat (stele) yang berisi xilem dan floem. Jadi kerusakan plerom mengganggu pembentukan silinder pusat. Epidermis dan korteks tetap dapat terbentuk dari dua lapisan lainnya."
+    },
+    {
+      "id": "14b-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang pria berumur 35 tahun memperhatikan bahwa ukuran sepatunya terus bertambah, jari tangannya menebal, dan rahangnya makin menonjol, padahal tinggi badannya tidak bertambah. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "kekurangan hormon pertumbuhan setelah dewasa sehingga terjadi kretinisme",
+        "kelebihan hormon tiroksin sejak kecil sehingga terjadi gigantisme",
+        "kelebihan hormon pertumbuhan setelah dewasa sehingga terjadi akromegali",
+        "kekurangan hormon tiroksin setelah dewasa sehingga terjadi kekerdilan"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kelebihan hormon pertumbuhan (somatotropin) dari hipofisis anterior setelah dewasa menyebabkan akromegali: tulang tangan, kaki, dan rahang menebal, tetapi tinggi badan tidak bertambah lagi. Gigantisme terjadi jika kelebihan hormon pertumbuhan muncul saat masih anak-anak, bukan karena tiroksin. Kretinisme disebabkan kekurangan tiroksin sejak lahir."
+    },
+    {
+      "id": "14b-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang siswa meneliti pengaruh konsentrasi giberelin terhadap tinggi tanaman jagung. Pot dengan giberelin 0 ppm dan 50 ppm diletakkan di dalam ruangan, sedangkan pot dengan 100 ppm diletakkan di dekat jendela agar tidak berdesakan. Kelemahan utama rancangan percobaan ini adalah ....",
+      "opsi": [
+        "variabel bebasnya seharusnya tinggi tanaman jagung",
+        "variabel kontrol cahaya tidak dibuat sama pada semua pot",
+        "variabel terikatnya seharusnya konsentrasi giberelin",
+        "jumlah perlakuan konsentrasi giberelin terlalu banyak"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dalam percobaan yang baik, hanya variabel bebas (konsentrasi giberelin) yang diubah, sedangkan faktor lain seperti cahaya dibuat sama. Karena pot 100 ppm mendapat cahaya berbeda, perbedaan tinggi tidak dapat dipastikan berasal dari giberelin saja. Tinggi tanaman adalah variabel terikat dan konsentrasi giberelin adalah variabel bebas, jadi penamaan variabelnya sudah tepat."
+    },
+    {
+      "id": "14b-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang hormon tumbuhan berikut.\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Etilen menghambat pematangan buah sehingga buah tahan lama.",
+        "Sitokinin merangsang tumbuhnya tunas samping.",
+        "Asam absisat membuat stomata membuka lebar saat kekeringan.",
+        "Giberelin merangsang lapisan aleuron biji serealia membentuk amilase."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena etilen justru mematangkan buah dan merangsang gugurnya daun dan buah. Pernyataan (2) benar karena sitokinin merangsang pembelahan sel dan menumbuhkan tunas samping. Pernyataan (3) salah karena asam absisat menutup stomata saat tanaman kekurangan air. Pernyataan (4) benar karena giberelin dari embrio merangsang aleuron membuat α-amilase."
+    },
+    {
+      "id": "14b-41",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang metamorfosis serangga berikut.\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Capung mengalami metamorfosis sempurna karena nimfanya hidup di air.",
+        "Kecoak melewati tahap pupa sebelum menjadi dewasa.",
+        "Kutu buku mengalami metamorfosis tidak sempurna melalui tahap nimfa.",
+        "Larva kupu-kupu dan kupu-kupu dewasa memakan jenis makanan yang berbeda."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena capung mengalami metamorfosis tidak sempurna; tempat hidup nimfa di air tidak mengubah tipenya. Pernyataan (2) salah karena kecoak termasuk hemimetabola: telur, nimfa, lalu imago tanpa pupa. Pernyataan (3) salah karena kutu buku tidak mengalami metamorfosis (ametabola). Pernyataan (4) benar karena ulat memakan daun sedangkan kupu-kupu mengisap nektar, sehingga keduanya tidak bersaing."
+    },
+    {
+      "id": "14b-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Kacang hijau berkecambah secara epigeal.",
+      "alasan": "Kacang hijau termasuk tumbuhan dikotil.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena hipokotil kacang hijau memanjang sehingga kotiledon terangkat ke atas tanah. Alasan juga benar karena kacang hijau berbiji dua keping. Namun keduanya tidak berhubungan sebab akibat: kacang ercis juga dikotil tetapi berkecambah hipogeal, jadi tipe perkecambahan tidak ditentukan oleh status dikotil."
+    },
+    {
+      "id": "14b-43",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Pada percobaan Went, koleoptil terpenggal yang diberi balok agar berisi auksin di sisi kiri akan membengkok ke arah kiri.",
+      "alasan": "Auksin dari balok agar memacu pemanjangan sel di sisi tempat balok itu diletakkan.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah: sisi kiri yang menerima auksin memanjang lebih cepat, sehingga koleoptil membengkok ke kanan, yaitu menjauhi sisi tempat balok diletakkan. Alasan benar karena auksin berdifusi dari balok ke sel di bawahnya dan memacu pemanjangan sel di sisi itu."
+    },
+    {
+      "id": "14b-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Biji jagung dikecambahkan di tempat gelap. Massa kering endosperma dan embrio (rata-rata per biji) diukur:\nHari ke-0: endosperma 0,30 g; embrio 0,02 g\nHari ke-4: endosperma 0,20 g; embrio 0,08 g\nHari ke-8: endosperma 0,08 g; embrio 0,15 g\nPernyataan yang paling tepat adalah ....",
+      "opsi": [
+        "Embrio memperoleh massa kering dari fotosintesis sehingga massa totalnya bertambah",
+        "Seluruh cadangan endosperma diubah menjadi massa embrio tanpa ada yang hilang",
+        "Massa kering total turun sekitar 72% karena endosperma membusuk di tempat gelap",
+        "Cadangan endosperma dipindahkan ke embrio, dan sekitar 28% massa kering hilang untuk respirasi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Massa kering total turun dari 0,32 g menjadi 0,28 g lalu 0,23 g. Endosperma berkurang 0,22 g, tetapi embrio hanya bertambah 0,13 g, sehingga 0,09 g hilang; 0,09 ÷ 0,32 × 100% ≈ 28%. Bagian yang hilang dipakai respirasi menjadi CO₂ dan air, dan tidak diganti fotosintesis karena kecambah berada di tempat gelap. Angka 72% adalah massa yang tersisa, bukan yang hilang."
+    },
+    {
+      "id": "14b-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Biji selada yang telah dibasahi diberi penyinaran singkat secara berurutan, lalu disimpan di tempat gelap. Persentase biji yang berkecambah:\nTanpa penyinaran: 8%\nMerah: 70%\nMerah, lalu merah jauh: 6%\nMerah, merah jauh, lalu merah: 74%\nMerah, merah jauh, merah, lalu merah jauh: 7%\nKesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "Makin banyak penyinaran yang diterima, makin tinggi perkecambahan",
+        "Jenis cahaya terakhir yang diterima menentukan apakah biji berkecambah",
+        "Cahaya merah jauh merusak embrio sehingga biji tidak dapat tumbuh",
+        "Biji selada berkecambah baik di tempat gelap tanpa penyinaran"
+      ],
+      "kunci": 1,
+      "pembahasan": "Setiap perlakuan yang diakhiri cahaya merah menghasilkan perkecambahan tinggi (70% dan 74%), sedangkan yang diakhiri cahaya merah jauh rendah (6% dan 7%), sama seperti tanpa penyinaran. Jadi efek cahaya merah dibatalkan oleh merah jauh dan dapat dipulihkan lagi oleh merah; ini kerja pigmen fitokrom. Merah jauh tidak merusak embrio, karena biji yang sesudahnya diberi merah tetap berkecambah 74%."
+    },
+    {
+      "id": "14b-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Tanaman tomat ditanam secara hidroponik dalam tiga larutan:\nI: larutan lengkap\nII: larutan tanpa nitrogen\nIII: larutan tanpa besi\nSetelah tiga minggu, daun tua tanaman II menguning lebih dulu, sedangkan pada tanaman III daun mudanya yang menguning. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "Daun tua membutuhkan nitrogen jauh lebih banyak daripada daun muda yang masih kecil",
+        "Nitrogen dapat dipindahkan dari daun tua ke daun muda, sedangkan besi sulit dipindahkan",
+        "Besi hanya dibutuhkan oleh daun muda, sedangkan daun tua sama sekali tidak memerlukannya",
+        "Nitrogen dan besi sama-sama tidak dapat dipindahkan dari satu daun ke daun lainnya"
+      ],
+      "kunci": 1,
+      "pembahasan": "Saat kekurangan nitrogen, tanaman membongkar senyawa bernitrogen di daun tua lalu mengirimnya ke daun muda yang sedang tumbuh, sehingga daun tua menguning lebih dulu. Besi sulit dipindahkan setelah terpasang di daun tua, sehingga daun muda yang baru terbentuk tidak kebagian dan menguning. Daun tua tetap membutuhkan besi; gejalanya tidak muncul karena besinya sudah tersimpan di sana."
+    },
+    {
+      "id": "14b-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Dalam kultur jaringan tembakau, potongan kalus dipindahkan ke tiga media:\nMedia P: auksin tinggi, sitokinin rendah, terbentuk akar\nMedia Q: auksin dan sitokinin seimbang, kalus terus membesar\nMedia R: auksin rendah, sitokinin tinggi, terbentuk tunas\nUntuk memperoleh tanaman kecil yang lengkap dari kalus, urutan media yang paling tepat adalah ....",
+      "opsi": [
+        "kalus dipindah ke media Q, lalu tetap dipelihara di media Q",
+        "kalus dipindah ke media P, lalu tetap dipelihara di media P",
+        "kalus dipindah ke media R, lalu tunasnya dipindah ke media P",
+        "kalus dipindah ke media R, lalu tetap dipelihara di media R"
+      ],
+      "kunci": 2,
+      "pembahasan": "Perbandingan auksin dan sitokinin menentukan arah diferensiasi: sitokinin tinggi memacu tunas, auksin tinggi memacu akar, dan perbandingan seimbang hanya memperbanyak kalus. Karena tanaman lengkap memerlukan tunas dan akar, kalus perlu dipindah ke media R agar bertunas, lalu tunasnya ke media P agar berakar. Bertahan di satu media saja hanya menghasilkan satu jenis organ atau kalus."
+    },
+    {
+      "id": "14b-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Kecambah kacang hijau (epigeal) dan kacang ercis (hipogeal) berumur satu minggu dipotong tepat di permukaan tanah, seolah-olah dimakan hewan. Hasil yang paling mungkin adalah ....",
+      "opsi": [
+        "kecambah kacang hijau lebih mungkin bertunas lagi karena kotiledonnya sudah berfotosintesis",
+        "kedua kecambah sama-sama bertunas lagi karena meristem apikal akar masih utuh",
+        "kedua kecambah sama-sama mati karena seluruh cadangan makanan berada di batang",
+        "kecambah ercis lebih mungkin bertunas lagi karena kotiledon dan tunasnya ada di bawah tanah"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada perkecambahan hipogeal, kotiledon berisi cadangan makanan dan tunas di ketiaknya tetap berada di dalam tanah, sehingga setelah bagian atas terpotong tunas itu dapat tumbuh lagi memakai cadangan tersebut. Pada perkecambahan epigeal, kotiledon dan tunas pucuk terangkat di atas tanah sehingga ikut terbuang saat dipotong. Meristem akar hanya membentuk akar, bukan batang baru."
+    },
+    {
+      "id": "14b-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Rata-rata tinggi kecambah kacang hijau (cm) di tempat gelap dan terang tercatat sebagai berikut.\nHari ke-2: gelap 1,0; terang 1,0\nHari ke-4: gelap 4,0; terang 2,5\nHari ke-6: gelap 8,5; terang 4,0\nHari ke-8: gelap 13,0; terang 5,5\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Laju pertumbuhan rata-rata kecambah gelap dari hari ke-2 sampai ke-8 adalah 2,0 cm/hari.",
+        "Kecambah di tempat terang tumbuh dengan laju tetap sebesar 0,75 cm/hari.",
+        "Data mendukung bahwa cahaya menghambat pemanjangan batang kecambah.",
+        "Selisih tinggi kedua kelompok pada hari ke-8 adalah 7,5 cm."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: (13,0 − 1,0) cm ÷ 6 hari = 2,0 cm/hari. Pernyataan (2) benar karena kecambah terang selalu bertambah 1,5 cm setiap 2 hari, yaitu 0,75 cm/hari. Pernyataan (3) benar karena kecambah gelap selalu lebih tinggi pada kondisi lain yang sama. Pernyataan (4) benar karena 13,0 − 5,5 = 7,5 cm. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "14b-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Pohon di hutan hujan yang curah hujannya merata sepanjang tahun membentuk lingkaran tahun yang sangat jelas.",
+      "alasan": "Kambium membentuk sel xilem dengan ukuran yang sama sepanjang tahun.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: lingkaran tahun yang jelas terbentuk jika ada pergantian musim basah dan kering, sehingga pohon di daerah yang hujannya merata umumnya memiliki lingkaran samar. Alasan juga salah: lingkaran tahun justru muncul karena kambium bekerja tidak sama, membentuk sel besar berdinding tipis saat air cukup dan sel kecil berdinding tebal saat kering."
+    }
+  ]
+}

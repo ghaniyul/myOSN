@@ -1,0 +1,678 @@
+{
+  "id": "11c",
+  "judul": "Virus",
+  "soal": [
+    {
+      "id": "11c-01",
+      "level": "OSK",
+      "teks": "Seorang siswa terkena influenza lalu ingin meminum antibiotik sisa milik kakaknya agar cepat sembuh.\nAlasan antibiotik tidak efektif untuk penyakit tersebut adalah ...",
+      "opsi": [
+        "Virus influenza terlalu kecil sehingga antibiotik tidak dapat menemukannya",
+        "Antibiotik hanya bekerja jika diminum sebelum seseorang tertular",
+        "Virus influenza memiliki dinding sel yang lebih tebal daripada bakteri",
+        "Virus tidak memiliki dinding peptidoglikan dan ribosom sendiri yang menjadi sasaran antibiotik"
+      ],
+      "kunci": 3,
+      "pembahasan": "Antibiotik bekerja dengan merusak struktur khas bakteri, misalnya menghambat pembentukan dinding peptidoglikan atau ribosom 70S. Virus aseluler sehingga tidak memiliki dinding sel maupun ribosom sendiri. Ukuran virus bukan alasannya, dan virus sama sekali tidak memiliki dinding sel."
+    },
+    {
+      "id": "11c-02",
+      "level": "OSK",
+      "teks": "Virus sering disebut peralihan antara benda hidup dan benda mati.\nCiri virus yang menunjukkan sifat benda mati adalah ...",
+      "opsi": [
+        "dapat dikristalkan dan tidak melakukan metabolisme di luar sel inang",
+        "memiliki materi genetik berupa DNA atau RNA",
+        "dapat memperbanyak diri di dalam sel inang",
+        "dapat bermutasi sehingga muncul varian baru"
+      ],
+      "kunci": 0,
+      "pembahasan": "Virus yang dimurnikan dapat membentuk kristal seperti garam, dan di luar sel inang virus hanyalah partikel diam tanpa metabolisme. Memiliki materi genetik, bereplikasi di sel inang, dan bermutasi justru merupakan ciri makhluk hidup."
+    },
+    {
+      "id": "11c-03",
+      "level": "OSK",
+      "teks": "Panjang kepala bakteriofag T4 sekitar 0,1 µm, sedangkan panjang sel Escherichia coli sekitar 2 µm.\nJika kepala fag T4 dijajarkan, kira-kira berapa kepala fag yang diperlukan untuk menyamai panjang satu sel E. coli?",
+      "opsi": [
+        "2",
+        "200",
+        "2.000",
+        "20"
+      ],
+      "kunci": 3,
+      "pembahasan": "Banyaknya kepala fag = 2 µm ÷ 0,1 µm = 20. Hasil 200 dan 2.000 muncul jika salah menggeser koma, sedangkan 2 muncul jika hanya membandingkan angka tanpa memperhatikan satuannya. Perbandingan ini menunjukkan bahwa virus jauh lebih kecil daripada bakteri."
+    },
+    {
+      "id": "11c-04",
+      "level": "OSK",
+      "teks": "Perhatikan tahap-tahap replikasi bakteriofag berikut.\n(1) Perakitan kapsid dan asam nukleat menjadi virus baru\n(2) Ekor fag menempel pada reseptor dinding bakteri\n(3) Dinding sel bakteri pecah dan virus baru keluar\n(4) DNA fag disuntikkan ke dalam sel bakteri\n(5) DNA fag mengambil alih sel untuk membuat DNA dan protein virus\nUrutan siklus litik yang benar adalah ...",
+      "opsi": [
+        "(2), (4), (1), (5), (3)",
+        "(2), (4), (5), (1), (3)",
+        "(4), (2), (5), (1), (3)",
+        "(2), (5), (4), (1), (3)"
+      ],
+      "kunci": 1,
+      "pembahasan": "Siklus litik berurutan adsorpsi (menempel), penetrasi (menyuntikkan DNA), sintesis komponen virus, perakitan, lalu lisis. Jadi urutannya (2), (4), (5), (1), (3). Perakitan tidak mungkin terjadi sebelum sintesis karena bagian virus belum dibuat, dan DNA hanya dapat disuntikkan setelah fag menempel."
+    },
+    {
+      "id": "11c-05",
+      "level": "OSK",
+      "teks": "HIV dapat menginfeksi limfosit T penolong, tetapi tidak menginfeksi sel otot.\nPenyebab sifat tersebut adalah ...",
+      "opsi": [
+        "Sel otot memiliki dinding sel tebal yang tidak dapat ditembus HIV",
+        "HIV hanya dapat hidup dalam darah sehingga tidak dapat mencapai sel otot",
+        "Limfosit T penolong tidak memiliki membran sel sehingga mudah dimasuki virus",
+        "Glikoprotein pada selubung HIV hanya cocok dengan reseptor CD4 yang terdapat pada limfosit T penolong"
+      ],
+      "kunci": 3,
+      "pembahasan": "Virus bersifat spesifik inang: ia hanya menempel pada sel yang memiliki reseptor yang cocok. Glikoprotein gp120 HIV menempel pada reseptor CD4 limfosit T penolong. Sel hewan, termasuk sel otot, tidak berdinding sel, dan limfosit tetap memiliki membran sel."
+    },
+    {
+      "id": "11c-06",
+      "level": "OSK",
+      "teks": "Kelompok penyakit pada manusia yang semuanya disebabkan oleh virus adalah ...",
+      "opsi": [
+        "tuberkulosis, campak, dan polio",
+        "malaria, demam berdarah dengue, dan influenza",
+        "campak, polio, dan hepatitis B",
+        "tifus, rabies, dan cacar air"
+      ],
+      "kunci": 2,
+      "pembahasan": "Campak, polio, dan hepatitis B disebabkan oleh virus. Tuberkulosis dan tifus disebabkan bakteri (Mycobacterium tuberculosis dan Salmonella typhi), sedangkan malaria disebabkan protista Plasmodium. Setiap pengecoh memuat satu penyakit bukan virus."
+    },
+    {
+      "id": "11c-07",
+      "level": "OSP",
+      "teks": "Kultur Escherichia coli yang membawa profag lambda tumbuh normal dan keruh. Setelah kultur disinari ultraviolet, beberapa jam kemudian kultur menjadi jernih.\nPenjelasan yang paling tepat adalah ...",
+      "opsi": [
+        "Sinar ultraviolet menginduksi profag keluar dari kromosom bakteri dan memulai siklus litik sehingga sel-sel bakteri pecah",
+        "Sinar ultraviolet membuat profag makin kuat menyisip sehingga bakteri berhenti membelah",
+        "Sinar ultraviolet mengubah bakteri menjadi endospora yang tidak terlihat",
+        "Sinar ultraviolet membunuh semua virus sehingga bakteri kehilangan sumber makanan"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada siklus lisogenik, DNA fag lambda menyisip sebagai profag dan ikut diwariskan saat bakteri membelah, sehingga kultur tetap keruh. Ultraviolet adalah salah satu pemicu induksi: profag keluar dari kromosom, masuk siklus litik, dan sel-sel bakteri lisis sehingga kultur menjadi jernih. Bakteri tidak membutuhkan virus sebagai makanan."
+    },
+    {
+      "id": "11c-08",
+      "level": "OSP",
+      "teks": "Suspensi bakteriofag diencerkan bertingkat. Dari setiap pengenceran, 0,1 mL dituang ke cawan berisi hamparan bakteri. Hasilnya tampak pada gambar. Hanya cawan yang berisi 30 sampai 300 plak yang dipakai untuk perhitungan.\nTiter fag pada suspensi awal adalah ...",
+      "opsi": [
+        "1,2 × 10⁹ PFU/mL",
+        "1,2 × 10⁸ PFU/mL",
+        "1,2 × 10⁷ PFU/mL",
+        "1,2 × 10¹⁰ PFU/mL"
+      ],
+      "kunci": 0,
+      "pembahasan": "Cawan yang memenuhi syarat adalah pengenceran 10⁻⁶ dengan 120 plak. Titer = 120 ÷ (10⁻⁶ × 0,1 mL) = 1,2 × 10⁹ PFU/mL. Hasil 1,2 × 10⁸ muncul jika volume 0,1 mL tidak diperhitungkan. Cawan 10⁻⁷ memberi angka yang sama, tetapi 12 plak terlalu sedikit untuk perhitungan yang andal.",
+      "gambar": {
+        "file": "11c-08.png",
+        "alt": "Tiga cawan plak dengan volume tuang 0,1 mL. Pengenceran 10⁻⁵: plak terlalu banyak untuk dihitung. Pengenceran 10⁻⁶: 120 plak. Pengenceran 10⁻⁷: 12 plak."
+      }
+    },
+    {
+      "id": "11c-09",
+      "level": "OSP",
+      "teks": "Grafik berikut menunjukkan kadar antibodi seseorang setelah divaksin campak pada hari ke-0, lalu terpapar virus campak asli pada hari ke-35.\nPenjelasan yang paling tepat tentang perbedaan kedua respons adalah ...",
+      "opsi": [
+        "Respons kedua lebih tinggi karena virus asli lebih lemah daripada virus dalam vaksin",
+        "Respons pertama rendah karena vaksin langsung berisi antibodi siap pakai",
+        "Respons kedua lebih cepat dan lebih tinggi karena sel memori yang terbentuk saat vaksinasi langsung bekerja",
+        "Respons kedua lebih tinggi karena antibodi dari vaksin bertambah sendiri tanpa rangsangan"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada paparan pertama, tubuh membentuk antibodi secara lambat dan sedikit, tetapi juga menyimpan sel memori. Saat virus asli masuk, sel memori segera memicu pembentukan antibodi yang naik cepat dan jauh lebih tinggi, sehingga penyakit tidak sempat berkembang. Vaksin campak berisi virus yang dilemahkan, bukan antibodi, dan grafik menunjukkan antibodi vaksin justru sudah menurun sebelum hari ke-35.",
+      "gambar": {
+        "file": "11c-09.png",
+        "alt": "Grafik kadar antibodi terhadap waktu. Setelah vaksinasi hari ke-0, kadar naik perlahan sampai sekitar 5 satuan pada hari ke-10 lalu turun. Setelah terpapar virus asli hari ke-35, kadar naik tajam sampai sekitar 85 satuan dalam beberapa hari."
+      }
+    },
+    {
+      "id": "11c-10",
+      "level": "OSP",
+      "teks": "Ambang kekebalan kelompok dapat diperkirakan dengan rumus 1 − 1/R₀. Suatu virus memiliki R₀ = 10, sedangkan vaksinnya hanya melindungi 96% orang yang divaksin.\nCakupan vaksinasi minimal agar kekebalan kelompok tercapai kira-kira ...",
+      "opsi": [
+        "90%",
+        "86%",
+        "94%",
+        "10%"
+      ],
+      "kunci": 2,
+      "pembahasan": "Ambang kekebalan = 1 − 1/10 = 0,90, artinya 90% warga harus benar-benar kebal. Karena hanya 96% penerima vaksin yang terlindungi, cakupan vaksinasi = 0,90 ÷ 0,96 ≈ 0,94 atau 94%. Angka 90% belum memperhitungkan efektivitas vaksin, 86% berasal dari perkalian 0,90 × 0,96 yang keliru, dan 10% adalah 1/R₀."
+    },
+    {
+      "id": "11c-11",
+      "level": "OSP",
+      "teks": "Virus X memiliki ciri berikut: materi genetik RNA, berselubung lipid, membawa enzim transkriptase balik, dan menyerang limfosit T penolong.\nObat yang paling tepat sasaran untuk menekan perbanyakan virus X adalah ...",
+      "opsi": [
+        "penisilin yang menghambat pembentukan dinding sel",
+        "penghambat enzim transkriptase balik",
+        "streptomisin yang menghambat ribosom 70S",
+        "oseltamivir yang menghambat neuraminidase virus influenza"
+      ],
+      "kunci": 1,
+      "pembahasan": "Ciri tersebut menunjukkan retrovirus seperti HIV yang menyalin RNA-nya menjadi DNA dengan transkriptase balik, sehingga enzim ini menjadi sasaran obat antiretroviral. Penisilin dan streptomisin menyerang struktur bakteri yang tidak dimiliki virus. Oseltamivir khusus untuk influenza dan tidak bekerja pada tahap replikasi retrovirus."
+    },
+    {
+      "id": "11c-12",
+      "level": "OSP",
+      "teks": "Agen penular suatu penyakit otak pada sapi diuji dengan dua perlakuan.\n(1) Diberi enzim yang menguraikan DNA dan RNA: agen tetap menular.\n(2) Diberi enzim yang menguraikan protein: agen kehilangan daya tularnya.\nBerdasarkan hasil tersebut, agen penular itu kemungkinan besar adalah ...",
+      "opsi": [
+        "prion",
+        "viroid",
+        "virus RNA",
+        "bakteri"
+      ],
+      "kunci": 0,
+      "pembahasan": "Agen yang tetap menular setelah asam nukleatnya diurai, tetapi kehilangan daya tular setelah proteinnya diurai, tersusun dari protein tanpa asam nukleat. Itulah prion, penyebab penyakit sapi gila. Viroid dan virus RNA bergantung pada RNA sehingga akan rusak oleh enzim pengurai RNA, dan bakteri pun memiliki DNA."
+    },
+    {
+      "id": "11c-13",
+      "level": "OSN",
+      "teks": "Hershey dan Chase menginfeksi bakteri dengan dua kelompok fag T2. Kelompok 1 berprotein yang ditandai ³⁵S, sedangkan kelompok 2 ber-DNA yang ditandai ³²P. Setelah infeksi, campuran diaduk kuat agar fag yang menempel lepas, lalu disentrifugasi. Sel bakteri mengendap, sedangkan partikel fag yang lebih ringan tetap di cairan atas.\nHasil dan kesimpulan yang benar adalah ...",
+      "opsi": [
+        "³⁵S terutama di endapan dan ³²P terutama di cairan atas, sehingga protein yang menjadi materi genetik",
+        "³⁵S dan ³²P sama-sama di endapan, sehingga protein dan DNA sama-sama materi genetik",
+        "³⁵S dan ³²P sama-sama di cairan atas, sehingga fag tidak memasukkan apa pun ke dalam sel",
+        "³⁵S terutama di cairan atas dan ³²P terutama di endapan, sehingga DNA yang masuk ke sel dan menjadi materi genetik"
+      ],
+      "kunci": 3,
+      "pembahasan": "Belerang terdapat pada protein, sedangkan fosfor terdapat pada DNA. Selubung protein fag tetap di luar sel dan terlepas saat diaduk, sehingga ³⁵S tertinggal di cairan atas. DNA disuntikkan ke dalam bakteri sehingga ³²P ikut mengendap bersama sel. Karena hanya DNA yang masuk dan fag baru tetap terbentuk, DNA-lah materi genetiknya."
+    },
+    {
+      "id": "11c-14",
+      "level": "OSN",
+      "teks": "Pada percobaan pertumbuhan satu langkah, bakteri diinfeksi fag sehingga pada menit ke-0 terdapat 10⁵ sel terinfeksi per mL. Setiap sel terinfeksi membentuk satu plak, dan setelah sel pecah setiap virus bebas membentuk satu plak. Hasilnya tampak pada grafik.\nPanjang masa laten dan banyaknya virus baru yang dilepaskan setiap sel (ukuran ledakan) adalah ...",
+      "opsi": [
+        "sekitar 35 menit; sekitar 100 virus per sel",
+        "sekitar 20 menit; sekitar 100 virus per sel",
+        "sekitar 20 menit; sekitar 2 virus per sel",
+        "sekitar 20 menit; sekitar 10⁷ virus per sel"
+      ],
+      "kunci": 1,
+      "pembahasan": "Selama masa laten, virus baru dirakit di dalam sel sehingga jumlah plak tetap 10⁵; jumlah mulai naik setelah menit ke-20. Ukuran ledakan = 10⁷ ÷ 10⁵ = 100 virus per sel. Angka 2 adalah selisih pangkat pada skala logaritma, bukan perbandingan jumlah, sedangkan menit ke-35 adalah saat semua sel telah pecah.",
+      "gambar": {
+        "file": "11c-14.png",
+        "alt": "Grafik jumlah plak (PFU/mL, skala logaritma) terhadap waktu setelah infeksi. Nilai tetap 10⁵ dari menit 0 sampai 20, naik melewati menit 25 dan 30, lalu mendatar pada 10⁷ mulai menit ke-35 sampai 50."
+      }
+    },
+    {
+      "id": "11c-15",
+      "level": "OSN",
+      "teks": "Pada akhir abad ke-19, cairan daun tembakau yang terserang penyakit mosaik dilewatkan pada saringan porselen yang mampu menahan semua bakteri.\n1. Cairan hasil saringan tetap menularkan penyakit pada tanaman sehat.\n2. Cairan itu tidak menumbuhkan koloni apa pun pada medium agar.\n3. Daun tanaman yang tertular dapat dipakai lagi untuk menulari tanaman berikutnya berkali-kali tanpa daya tularnya melemah.\nKesimpulan yang paling didukung oleh ketiga hasil tersebut adalah ...",
+      "opsi": [
+        "Agen penyakit adalah racun yang dihasilkan bakteri karena dapat lolos dari saringan",
+        "Agen penyakit adalah bakteri berukuran sangat kecil yang mudah dibiakkan di medium agar",
+        "Agen penyakit lebih kecil daripada bakteri dan memperbanyak diri hanya di dalam tumbuhan hidup, sehingga bukan sekadar racun",
+        "Agen penyakit adalah zat kimia dari tanah yang terbawa air saat tanaman disiram"
+      ],
+      "kunci": 2,
+      "pembahasan": "Hasil 1 menunjukkan agen lebih kecil daripada bakteri. Hasil 3 penting: jika agen hanya racun, daya tularnya akan makin encer dan melemah setiap kali dipindahkan, tetapi kenyataannya tidak, sehingga agen pasti memperbanyak diri. Hasil 2 menunjukkan agen tidak dapat tumbuh di luar sel hidup. Gabungan ketiganya sesuai dengan sifat virus sebagai parasit intraseluler obligat."
+    },
+    {
+      "id": "11c-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Semua virus memiliki asam nukleat dan kapsid protein. Gabungan kedua bagian wajib tersebut disebut ....",
+      "opsi": [
+        "kapsomer",
+        "nukleokapsid",
+        "selubung",
+        "profag"
+      ],
+      "kunci": 1,
+      "pembahasan": "Asam nukleat yang dibungkus kapsid protein disebut nukleokapsid. Kapsomer hanyalah satuan protein penyusun kapsid, selubung adalah lapisan lipid tambahan yang hanya dimiliki sebagian virus hewan, dan profag adalah DNA fag yang menyisip ke kromosom bakteri."
+    },
+    {
+      "id": "11c-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Penyakit cadang-cadang pada kelapa disebabkan oleh agen berupa RNA melingkar pendek yang tidak memiliki kapsid protein. Agen penyakit tersebut termasuk ....",
+      "opsi": [
+        "prion",
+        "bakteriofag",
+        "viroid",
+        "retrovirus"
+      ],
+      "kunci": 2,
+      "pembahasan": "Viroid adalah RNA melingkar pendek tanpa kapsid yang hanya menyerang tumbuhan, misalnya penyebab cadang-cadang kelapa dan umbi kentang memanjang. Prion berupa protein tanpa asam nukleat, sedangkan bakteriofag dan retrovirus adalah virus yang memiliki kapsid protein."
+    },
+    {
+      "id": "11c-18",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang ciri virus berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Virus hanya mengandung satu jenis asam nukleat, yaitu DNA saja atau RNA saja.",
+        "Virus memiliki ribosom sendiri untuk menyusun protein kapsidnya.",
+        "Virus hanya dapat memperbanyak diri di dalam sel hidup yang cocok.",
+        "Virus berkembang biak dengan pembelahan biner seperti bakteri."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena virus berisi DNA atau RNA, tidak pernah keduanya. Pernyataan (2) salah karena virus tidak memiliki ribosom; protein virus disusun dengan ribosom sel inang. Pernyataan (3) benar karena virus adalah parasit intraseluler obligat. Pernyataan (4) salah karena virus tidak membelah diri, melainkan bereplikasi dengan membajak sel inang. Jadi (1) dan (3) benar."
+    },
+    {
+      "id": "11c-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Mencuci tangan dengan sabun selama 20 detik sangat efektif mencegah penularan virus influenza dan SARS-CoV-2. Penyebabnya adalah ....",
+      "opsi": [
+        "sabun merusak selubung lipid yang membungkus kedua virus tersebut",
+        "sabun menghambat ribosom virus sehingga virus berhenti membuat protein",
+        "sabun merusak dinding peptidoglikan yang melindungi kapsid virus",
+        "sabun mengubah RNA kedua virus menjadi DNA yang tidak aktif"
+      ],
+      "kunci": 0,
+      "pembahasan": "Influenza dan SARS-CoV-2 adalah virus berselubung. Selubungnya tersusun dari lipid yang mudah dirusak sabun, sehingga partikel virus tidak lagi dapat menempel pada sel. Virus tidak memiliki ribosom maupun dinding peptidoglikan, dan sabun tidak mengubah RNA menjadi DNA."
+    },
+    {
+      "id": "11c-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kasus demam berdarah dengue di suatu kelurahan selalu meningkat pada musim hujan. Upaya yang paling tepat untuk memutus jalur penularannya adalah ....",
+      "opsi": [
+        "memakai masker setiap kali berada di tempat ramai",
+        "merebus air minum sampai mendidih sebelum diminum",
+        "mencuci tangan dengan sabun sebelum makan",
+        "menguras dan menutup tempat penampungan air"
+      ],
+      "kunci": 3,
+      "pembahasan": "Virus dengue ditularkan melalui gigitan nyamuk Aedes aegypti yang bertelur di genangan air bersih. Menguras dan menutup tempat penampungan air, bagian dari 3M Plus, memutus perkembangbiakan nyamuk. Masker memutus penularan lewat udara, sedangkan air matang dan cuci tangan memutus penularan lewat makanan dan kontak, bukan lewat vektor."
+    },
+    {
+      "id": "11c-21",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Bakteriofag T4 tergolong fag virulen.",
+      "alasan": "Fag T4 hanya menjalankan siklus litik sehingga selalu memecah sel bakteri yang diinfeksinya.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: T4 disebut fag virulen. Alasan juga benar karena T4 tidak dapat menjalani siklus lisogenik, sehingga setiap infeksinya berakhir dengan lisis sel. Alasan inilah yang menjelaskan sebutan virulen, berbeda dengan fag lambda yang disebut temperat karena dapat menjalani siklus lisogenik."
+    },
+    {
+      "id": "11c-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada siklus lisogenik fag lambda, DNA virus menyisip ke dalam kromosom bakteri dan ikut disalin setiap kali bakteri membelah. DNA virus yang menyisip ini disebut ....",
+      "opsi": [
+        "plasmid",
+        "profag",
+        "kapsomer",
+        "virion"
+      ],
+      "kunci": 1,
+      "pembahasan": "DNA fag yang menyisip ke kromosom bakteri disebut profag. Plasmid adalah DNA lingkaran kecil milik bakteri yang terpisah dari kromosom, kapsomer adalah satuan protein kapsid, dan virion adalah partikel virus utuh di luar sel."
+    },
+    {
+      "id": "11c-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Edward Jenner menggoreskan cairan lepuh cacar sapi ke lengan seorang anak, lalu anak itu terbukti kebal terhadap cacar. Prinsip yang ditunjukkan percobaan ini adalah ....",
+      "opsi": [
+        "paparan agen mirip yang tidak berbahaya melatih kekebalan terhadap penyakit berat",
+        "cairan lepuh cacar sapi mengandung antibiotik yang membunuh virus cacar manusia",
+        "virus cacar sapi memakan virus cacar manusia di dalam darah anak tersebut",
+        "anak itu sudah kebal sejak lahir sehingga goresan tidak berpengaruh apa pun"
+      ],
+      "kunci": 0,
+      "pembahasan": "Virus cacar sapi mirip virus cacar manusia, tetapi hanya menimbulkan sakit ringan. Tubuh anak membentuk antibodi dan sel memori yang juga mengenali virus cacar, sehingga ia kebal. Inilah prinsip vaksinasi. Antibiotik tidak bekerja pada virus, dan virus tidak memangsa virus lain."
+    },
+    {
+      "id": "11c-24",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang penyakit pada tanaman budidaya berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Penyakit CVPD pada jeruk disebabkan oleh virus yang ditularkan kutu loncat.",
+        "Penyakit tungro pada padi disebabkan virus yang ditularkan wereng hijau.",
+        "Virus mosaik tembakau hanya dapat menular melalui gigitan serangga.",
+        "Penyakit kerdil pisang disebabkan virus yang ditularkan kutu daun."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena penyebab CVPD (huanglongbing) adalah bakteri Candidatus Liberibacter asiaticus, bukan virus. Pernyataan (2) benar, tungro ditularkan wereng hijau. Pernyataan (3) salah karena TMV menular lewat sentuhan tangan dan alat. Pernyataan (4) benar, kerdil pisang ditularkan kutu daun. Jadi (2) dan (4) benar."
+    },
+    {
+      "id": "11c-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kelompok virus berikut yang semuanya memiliki materi genetik RNA adalah ....",
+      "opsi": [
+        "virus herpes, HIV, dan virus campak",
+        "virus hepatitis B, poliovirus, dan virus rabies",
+        "virus influenza, poliovirus, dan virus dengue",
+        "adenovirus, virus influenza, dan HPV"
+      ],
+      "kunci": 2,
+      "pembahasan": "Influenza, polio, dan dengue adalah virus RNA. Herpes, hepatitis B, adenovirus, dan HPV adalah virus DNA, sehingga setiap pengecoh memuat paling sedikit satu virus DNA."
+    },
+    {
+      "id": "11c-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Vaksin hepatitis B dibuat dari protein permukaan virus yang dihasilkan oleh khamir hasil rekayasa genetika, tanpa partikel virus utuh. Vaksin ini termasuk jenis ....",
+      "opsi": [
+        "vaksin virus hidup yang dilemahkan",
+        "vaksin virus utuh yang dimatikan",
+        "vaksin mRNA berisi cetakan RNA",
+        "vaksin subunit atau rekombinan"
+      ],
+      "kunci": 3,
+      "pembahasan": "Vaksin yang hanya berisi protein tertentu dari virus, dibuat oleh khamir atau bakteri hasil rekayasa, disebut vaksin subunit atau rekombinan. Vaksin dilemahkan dan vaksin dimatikan berisi virus utuh, sedangkan vaksin mRNA berisi cetakan RNA, bukan protein."
+    },
+    {
+      "id": "11c-27",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Virus dapat dibiakkan pada medium agar bergizi seperti halnya bakteri.",
+      "alasan": "Virus merupakan parasit intraseluler obligat.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena virus tidak dapat memperbanyak diri pada medium agar tanpa sel hidup; virus dibiakkan pada sel inang, misalnya bakteri untuk fag atau telur ayam berembrio untuk virus flu. Alasan benar karena virus hanya bereplikasi di dalam sel hidup. Jadi pernyataan salah dan alasan benar."
+    },
+    {
+      "id": "11c-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang anak digigit anjing liar yang perilakunya aneh. Tindakan pertama yang paling tepat adalah ....",
+      "opsi": [
+        "mencuci luka dengan sabun di air mengalir selama 15 menit, lalu segera ke puskesmas",
+        "meminum antibiotik yang tersedia di rumah, lalu menunggu apakah muncul gejala",
+        "menutup luka rapat dengan perban tanpa dicuci agar virus tidak masuk lebih dalam",
+        "menunggu sampai muncul demam, baru kemudian memeriksakan diri ke puskesmas"
+      ],
+      "kunci": 0,
+      "pembahasan": "Gigitan anjing yang terinfeksi dapat menularkan virus rabies. Mencuci luka dengan sabun selama 15 menit membantu merusak virus, lalu korban perlu segera ke puskesmas untuk mendapat vaksin rabies. Antibiotik tidak bekerja pada virus, dan menunggu gejala sangat berbahaya karena rabies yang sudah bergejala hampir selalu berakibat fatal."
+    },
+    {
+      "id": "11c-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kegiatan berikut yang tidak menularkan HIV adalah ....",
+      "opsi": [
+        "menerima transfusi darah yang tidak diskrining",
+        "memakai jarum suntik secara bergantian",
+        "berjabat tangan dan makan bersama penderita",
+        "kehamilan dan persalinan ibu yang positif HIV"
+      ],
+      "kunci": 2,
+      "pembahasan": "HIV menular melalui darah, hubungan seksual, dari ibu ke bayi, dan jarum suntik bergantian. Virus ini tidak menular lewat sentuhan kulit utuh, berjabat tangan, atau makan bersama, sehingga penderita tidak perlu dijauhi. Ketiga pengecoh merupakan jalur penularan lewat darah atau dari ibu ke bayi."
+    },
+    {
+      "id": "11c-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Suspensi fag memiliki titer 1,5 × 10⁹ PFU/mL. Seorang siswa ingin mendapatkan sekitar 150 plak pada satu cawan dengan menuang 0,1 mL hasil pengenceran. Pengenceran yang harus dituang adalah ....",
+      "opsi": [
+        "10⁻⁵",
+        "10⁻⁶",
+        "10⁻⁷",
+        "10⁻⁸"
+      ],
+      "kunci": 1,
+      "pembahasan": "Jumlah plak = titer × faktor pengenceran × volume. Jadi 150 = 1,5 × 10⁹ × d × 0,1, sehingga d = 150 ÷ (1,5 × 10⁸) = 10⁻⁶. Pengenceran 10⁻⁵ akan menghasilkan sekitar 1.500 plak yang terlalu rapat, sedangkan 10⁻⁷ hanya sekitar 15 plak. Jawaban 10⁻⁷ muncul jika volume 0,1 mL lupa diperhitungkan."
+    },
+    {
+      "id": "11c-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah sel bakteri yang membawa profag lambda membelah sebanyak 5 kali tanpa terjadi induksi. Banyaknya sel yang membawa profag pada akhir pembelahan adalah ....",
+      "opsi": [
+        "1 sel",
+        "5 sel",
+        "16 sel",
+        "32 sel"
+      ],
+      "kunci": 3,
+      "pembahasan": "Profag menyisip pada kromosom bakteri, sehingga ikut disalin dan diwariskan ke kedua sel anak setiap kali pembelahan. Setelah 5 kali membelah, jumlah sel = 2⁵ = 32, dan semuanya membawa profag. Jawaban 1 sel menganggap profag tidak ikut diwariskan, sedangkan 16 sel adalah hasil 2⁴."
+    },
+    {
+      "id": "11c-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Salah satu obat antiretroviral bekerja dengan menghambat enzim integrase HIV. Tahap replikasi HIV yang langsung terhambat oleh obat ini adalah ....",
+      "opsi": [
+        "penyisipan DNA virus ke kromosom sel inang",
+        "penempelan gp120 pada reseptor CD4",
+        "penyalinan RNA virus menjadi DNA",
+        "pertunasan virus baru dari membran sel"
+      ],
+      "kunci": 0,
+      "pembahasan": "Integrase adalah enzim yang menyisipkan DNA hasil transkripsi balik ke kromosom sel inang sehingga terbentuk provirus. Jika enzim ini dihambat, DNA virus tidak dapat terintegrasi. Penyalinan RNA menjadi DNA dilakukan oleh transkriptase balik, bukan integrase, sedangkan penempelan dan pertunasan tidak melibatkan enzim ini."
+    },
+    {
+      "id": "11c-33",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang siklus replikasi bakteriofag berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Pada siklus lisogenik, sel inang tetap hidup dan membelah sambil membawa DNA virus.",
+        "Fag lambda dapat menjalani siklus litik maupun siklus lisogenik.",
+        "Sinar ultraviolet dapat memicu profag keluar dari kromosom dan memulai siklus litik.",
+        "Fag T4 termasuk fag temperat karena sering menyisipkan DNA-nya ke kromosom bakteri."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar, sel lisogenik tetap hidup dan setiap sel anaknya membawa profag. Pernyataan (2) benar, fag lambda adalah fag temperat. Pernyataan (3) benar, ultraviolet adalah salah satu pemicu induksi. Pernyataan (4) salah karena T4 hanya menjalani siklus litik sehingga disebut fag virulen, bukan temperat. Jadi (1), (2), dan (3) benar."
+    },
+    {
+      "id": "11c-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Perhatikan kunci determinasi sederhana berikut.\n1a. Materi genetik DNA → virus P\n1b. Materi genetik RNA → ke nomor 2\n2a. Memiliki selubung lipid → virus Q\n2b. Tidak memiliki selubung lipid → virus R\nVirus yang termasuk kelompok R adalah ....",
+      "opsi": [
+        "virus influenza",
+        "virus hepatitis B",
+        "poliovirus",
+        "adenovirus"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kelompok R adalah virus RNA yang tidak berselubung, dan poliovirus memenuhi kedua ciri itu. Influenza memang virus RNA tetapi berselubung sehingga masuk kelompok Q. Hepatitis B dan adenovirus adalah virus DNA sehingga berhenti di kelompok P."
+    },
+    {
+      "id": "11c-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tiga agen penyakit dianalisis susunannya.\nAgen K: RNA melingkar pendek tanpa pembungkus protein, menyerang tanaman kentang.\nAgen L: protein tanpa asam nukleat, menyerang otak sapi.\nAgen M: DNA yang dibungkus kapsid protein, menyerang bakteri.\nNama kelompok agen K, L, dan M berturut-turut adalah ....",
+      "opsi": [
+        "prion, viroid, bakteriofag",
+        "viroid, prion, bakteriofag",
+        "viroid, bakteriofag, prion",
+        "bakteriofag, prion, viroid"
+      ],
+      "kunci": 1,
+      "pembahasan": "RNA melingkar tanpa kapsid yang menyerang tumbuhan adalah viroid. Protein tanpa asam nukleat yang menyerang otak sapi adalah prion, penyebab sapi gila. Asam nukleat berkapsid yang menyerang bakteri adalah bakteriofag. Pengecoh pertama menukar viroid dan prion, kesalahan yang sering terjadi karena keduanya sama-sama tidak memiliki kapsid."
+    },
+    {
+      "id": "11c-36",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Vaksin campak-rubela (MR) termasuk vaksin virus hidup yang dilemahkan.",
+      "alasan": "Vaksin MR diberikan dengan cara diteteskan ke dalam mulut.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena vaksin MR berisi virus yang masih dapat bereplikasi tetapi sangat lemah. Alasan salah karena vaksin MR diberikan dengan suntikan; vaksin yang diteteskan ke mulut adalah vaksin polio tetes (OPV). Jadi pernyataan benar dan alasan salah."
+    },
+    {
+      "id": "11c-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Oseltamivir menghambat enzim neuraminidase virus influenza. Akibatnya, pada sel yang sudah terinfeksi ....",
+      "opsi": [
+        "virus tidak dapat menempel pada reseptor sel",
+        "RNA virus tidak dapat disalin menjadi DNA",
+        "selubung virus larut sehingga virus mati",
+        "virus baru sulit terlepas dari permukaan sel"
+      ],
+      "kunci": 3,
+      "pembahasan": "Neuraminidase membantu virus influenza yang baru terbentuk lepas dari permukaan sel. Jika enzim ini dihambat, virus baru tertahan dan penyebaran ke sel lain melambat. Influenza bukan retrovirus sehingga tidak menyalin RNA menjadi DNA, dan oseltamivir tidak bekerja pada tahap penempelan."
+    },
+    {
+      "id": "11c-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tiga virus memiliki daya tular (R₀) berbeda: virus P = 2, virus Q = 4, dan virus R = 10. Ambang kekebalan kelompok diperkirakan dengan rumus 1 − 1/R₀. Di sebuah kota, 80% warga sudah kebal terhadap ketiga virus. Wabah yang masih dapat meluas di kota itu adalah wabah ....",
+      "opsi": [
+        "virus R saja",
+        "virus P saja",
+        "virus Q dan virus R",
+        "ketiga virus tersebut"
+      ],
+      "kunci": 0,
+      "pembahasan": "Ambang kekebalan virus P = 1 − 1/2 = 50%, virus Q = 1 − 1/4 = 75%, dan virus R = 1 − 1/10 = 90%. Kekebalan 80% sudah melampaui ambang P dan Q, tetapi belum mencapai ambang R, sehingga hanya wabah virus R yang masih dapat meluas. Pengecoh virus Q dan virus R muncul jika ambang Q dikira lebih dari 80%."
+    },
+    {
+      "id": "11c-39",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang jenis vaksin virus berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Vaksin mRNA berisi virus utuh yang sudah dilemahkan.",
+        "Vaksin polio suntik (IPV) berisi virus hidup yang masih dapat bereplikasi.",
+        "Vaksin hepatitis B dibuat dari virus utuh yang dimatikan dengan pemanasan.",
+        "Vaksin vektor memakai virus lain yang tidak berbahaya untuk membawa gen protein virus sasaran."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena vaksin mRNA hanya berisi cetakan RNA untuk membuat protein paku virus. Pernyataan (2) salah karena IPV berisi virus yang dimatikan; yang berisi virus hidup dilemahkan adalah polio tetes (OPV). Pernyataan (3) salah karena vaksin hepatitis B adalah vaksin subunit rekombinan. Pernyataan (4) benar. Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "11c-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Penderita HIV yang rutin minum obat antiretroviral dapat memiliki jumlah virus yang sangat rendah di dalam darah, tetapi infeksinya belum dapat disembuhkan total. Penyebab utamanya adalah ....",
+      "opsi": [
+        "HIV memiliki dinding sel tebal yang tidak dapat ditembus obat",
+        "obat antiretroviral hanya membunuh virus di luar tubuh penderita",
+        "DNA virus tersimpan sebagai provirus di kromosom sel inang",
+        "HIV berubah menjadi bakteri yang kebal terhadap obat antivirus"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada tahap integrasi, DNA HIV disisipkan ke kromosom limfosit sebagai provirus. Obat antiretroviral menghambat replikasi, misalnya kerja transkriptase balik atau integrase, tetapi tidak dapat menghapus provirus yang sudah tersembunyi di kromosom. HIV tidak berdinding sel dan tidak dapat berubah menjadi bakteri."
+    },
+    {
+      "id": "11c-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Diameter virus SARS-CoV-2 sekitar 100 nm. Agar virus ini tampak berdiameter 1 mm pada layar, perbesaran minimal yang diperlukan adalah ....",
+      "opsi": [
+        "1.000 kali",
+        "10.000 kali",
+        "100.000 kali",
+        "100 kali"
+      ],
+      "kunci": 1,
+      "pembahasan": "1 mm = 1.000.000 nm, sehingga perbesaran = 1.000.000 nm ÷ 100 nm = 10.000 kali. Mikroskop cahaya sekolah umumnya hanya memperbesar sampai sekitar 1.000 kali, sehingga virus harus diamati dengan mikroskop elektron. Jawaban 100.000 kali muncul jika 1 mm dianggap sama dengan 10⁷ nm."
+    },
+    {
+      "id": "11c-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Virus influenza untuk bahan vaksin dapat dibiakkan di dalam telur ayam berembrio.",
+      "alasan": "Materi genetik virus influenza berupa RNA.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena embrio di dalam telur tersusun atas sel hidup yang dapat menjadi tempat replikasi virus influenza. Alasan juga benar karena influenza adalah virus RNA. Namun, jenis asam nukleat tidak menjelaskan mengapa virus dapat dibiakkan di telur; yang menjelaskannya adalah tersedianya sel hidup yang cocok. Jadi keduanya benar tetapi tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "11c-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Asiklovir efektif untuk mengobati infeksi virus herpes, tetapi tidak efektif untuk influenza. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "asiklovir merusak dinding sel yang hanya dimiliki virus herpes",
+        "virus influenza terlalu kecil untuk dikenali oleh asiklovir",
+        "asiklovir hanya bekerja jika diminum sebelum tertular virus",
+        "obat antivirus menyasar tahap replikasi yang khas virus tertentu"
+      ],
+      "kunci": 3,
+      "pembahasan": "Obat antivirus menyasar tahap replikasi yang khas suatu virus, misalnya enzim tertentu, sehingga setiap obat hanya untuk virus tertentu. Asiklovir mengganggu replikasi virus herpes, sedangkan influenza memerlukan obat lain seperti oseltamivir. Virus tidak memiliki dinding sel, dan ukuran virus bukan penentu kerja obat."
+    },
+    {
+      "id": "11c-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Fraenkel-Conrat memisahkan RNA dan protein kapsid dari dua galur virus mosaik tembakau (TMV). Ia menyusun virus hibrida dari protein kapsid galur P dan RNA galur Q, lalu menginfeksikannya ke daun tembakau. Virus keturunan yang diisolasi dari daun yang sakit akan memiliki ....",
+      "opsi": [
+        "RNA dan protein kapsid galur Q",
+        "RNA dan protein kapsid galur P",
+        "RNA galur Q dan protein kapsid galur P",
+        "RNA galur P dan protein kapsid galur Q"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada TMV, RNA adalah materi genetik yang membawa informasi untuk menyusun protein kapsid. Di dalam sel, RNA galur Q disalin dan dipakai untuk membuat protein kapsid galur Q, sehingga keturunannya sepenuhnya bertipe Q. Protein kapsid galur P hanya membungkus partikel awal dan tidak diwariskan. Pengecoh ketiga menggambarkan virus hibrida awal, bukan keturunannya."
+    },
+    {
+      "id": "11c-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Kultur bakteri lisogenik berisi 10⁸ sel/mL disinari ultraviolet. Sebanyak 1% sel mengalami induksi, dan setiap sel yang terinduksi melepaskan 100 fag saat lisis. Sel yang tidak terinduksi tidak melepaskan fag. Banyaknya fag bebas setelah semua sel yang terinduksi pecah adalah ....",
+      "opsi": [
+        "10⁶ fag/mL",
+        "10¹⁰ fag/mL",
+        "10⁸ fag/mL",
+        "10⁷ fag/mL"
+      ],
+      "kunci": 2,
+      "pembahasan": "Sel yang terinduksi = 1% × 10⁸ = 10⁶ sel/mL. Setiap sel melepaskan 100 fag, sehingga fag bebas = 10⁶ × 100 = 10⁸ fag/mL. Jawaban 10⁶ hanya menghitung jumlah sel yang terinduksi, sedangkan 10¹⁰ muncul jika semua sel dianggap terinduksi. Hasil ini menunjukkan bahwa induksi pada sebagian kecil sel lisogenik pun dapat melepaskan sangat banyak virus."
+    },
+    {
+      "id": "11c-46",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang HIV dan pengobatannya berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Penghambat transkriptase balik tidak dapat menghapus provirus yang sudah terintegrasi di kromosom.",
+        "Selubung HIV yang baru berasal dari membran sel inang yang terbawa saat pertunasan.",
+        "Penisilin tidak berguna melawan HIV karena HIV tidak memiliki dinding peptidoglikan.",
+        "Partikel HIV yang gp120-nya rusak tidak dapat menempel pada reseptor CD4 limfosit T penolong."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena transkriptase balik bekerja sebelum integrasi, sehingga provirus yang sudah tersisip tidak terpengaruh. Pernyataan (2) benar karena virus baru keluar dengan membawa sebagian membran sel sebagai selubung. Pernyataan (3) benar karena penisilin menghambat pembentukan peptidoglikan yang tidak dimiliki virus. Pernyataan (4) benar karena penempelan memerlukan gp120 yang cocok dengan CD4. Jadi keempat pernyataan benar."
+    },
+    {
+      "id": "11c-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Dua virus diuji dengan eter, yaitu pelarut yang melarutkan lipid.\nVirus K: setelah diberi eter, kehilangan daya tularnya.\nVirus L: setelah diberi eter, tetap menular.\nPada kedua virus, kapsid protein tetap utuh setelah perlakuan. Pasangan virus K dan L yang paling mungkin adalah ....",
+      "opsi": [
+        "virus K adenovirus, virus L virus influenza",
+        "virus K virus rabies, virus L poliovirus",
+        "virus K poliovirus, virus L HIV",
+        "virus K TMV, virus L virus influenza"
+      ],
+      "kunci": 1,
+      "pembahasan": "Eter melarutkan lipid, sehingga hanya virus berselubung lipid yang rusak. Virus K kehilangan daya tular karena selubung beserta protein penempelnya larut; ciri ini sesuai virus rabies yang berselubung. Virus L tetap menular karena tidak berselubung, sesuai poliovirus. Adenovirus, poliovirus, dan TMV adalah virus telanjang, sedangkan influenza dan HIV berselubung, sehingga pasangan lain terbalik."
+    },
+    {
+      "id": "11c-48",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Viroid kehilangan daya tularnya bila diberi enzim pengurai protein, tetapi tetap menular bila diberi enzim pengurai RNA.",
+      "alasan": "Viroid tersusun atas protein yang salah lipat tanpa asam nukleat.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena viroid adalah RNA melingkar pendek tanpa kapsid, sehingga justru rusak oleh enzim pengurai RNA dan tidak terpengaruh enzim pengurai protein. Alasan juga salah karena protein salah lipat tanpa asam nukleat adalah ciri prion, bukan viroid. Jadi pernyataan dan alasan keduanya salah."
+    },
+    {
+      "id": "11c-49",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Galur mutan Escherichia coli tidak lagi diserang fag T4: fag tetap utuh di cairan dan tidak ada DNA fag yang masuk ke sel. Ketika DNA fag T4 dimasukkan secara buatan ke dalam sel mutan itu, fag baru tetap terbentuk dan sel mengalami lisis. Kesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "mutan kehilangan ribosom sehingga tidak dapat membuat protein fag",
+        "mutan menghasilkan antibodi yang menetralkan partikel fag T4",
+        "DNA fag T4 tidak dapat disalin di dalam sitoplasma sel mutan",
+        "mutasi mengubah reseptor permukaan sel, bukan mesin sintesis sel"
+      ],
+      "kunci": 3,
+      "pembahasan": "Fag gagal menginfeksi karena tidak dapat melewati tahap adsorpsi, padahal ketika DNA-nya dimasukkan langsung, sel mutan masih mampu menyalin DNA, membuat protein, dan merakit fag baru. Artinya ribosom dan mesin sintesis sel tetap normal, dan yang berubah adalah reseptor tempat fag menempel. Bakteri juga tidak menghasilkan antibodi, karena antibodi dibuat oleh sistem kekebalan hewan."
+    },
+    {
+      "id": "11c-50",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Satu fag menginfeksi satu bakteri dalam kultur yang berisi bakteri sangat banyak. Setiap siklus litik berlangsung 20 menit dan menghasilkan 100 fag baru per sel, lalu setiap fag baru segera menginfeksi satu bakteri lain. Banyaknya fag setelah 60 menit adalah ....",
+      "opsi": [
+        "10⁶ fag",
+        "300 fag",
+        "10⁴ fag",
+        "10⁸ fag"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dalam 60 menit terjadi 60 ÷ 20 = 3 siklus. Jumlah fag berlipat 100 kali setiap siklus: 1 → 100 → 10⁴ → 10⁶. Jawaban 300 muncul jika hasil tiap siklus dijumlahkan, bukan dikalikan, sedangkan 10⁴ hanya menghitung dua siklus. Pertumbuhan berlipat inilah yang membuat plak tampak dalam waktu singkat."
+    }
+  ]
+}

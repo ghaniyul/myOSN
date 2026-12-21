@@ -1,0 +1,674 @@
+{
+  "id": "10a",
+  "judul": "Ruang Lingkup Biologi dan Ciri Makhluk Hidup",
+  "soal": [
+    {
+      "id": "10a-01",
+      "level": "OSK",
+      "teks": "Kristal garam dapur yang digantung dalam larutan garam jenuh bertambah besar dari hari ke hari. Kristal itu tetap tidak digolongkan sebagai makhluk hidup karena ....",
+      "opsi": [
+        "kristal tidak dapat berpindah tempat sendiri",
+        "kristal tidak berwarna hijau sehingga tidak dapat berfotosintesis",
+        "kristal tidak melakukan metabolisme; ukurannya bertambah hanya karena zat dari luar menempel di permukaannya",
+        "pertambahan ukuran kristal terlalu lambat dibandingkan makhluk hidup"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pertumbuhan pada makhluk hidup terjadi dari dalam melalui metabolisme, yaitu penyusunan zat baru dan pertambahan jumlah atau ukuran sel. Kristal hanya bertambah besar karena partikel garam dari larutan menempel di permukaannya, tanpa metabolisme, respirasi, atau reproduksi. Tidak bergerak dan tidak berwarna hijau bukan alasan yang tepat karena tumbuhan tidak berpindah tempat dan banyak makhluk hidup tidak berfotosintesis."
+    },
+    {
+      "id": "10a-02",
+      "level": "OSK",
+      "teks": "Sebuah kolam berisi ikan nila, ganggang, kecebong, dan bakteri pengurai, beserta air, lumpur, cahaya Matahari, dan suhu di sekitarnya. Seluruh komponen kolam tersebut termasuk tingkat organisasi kehidupan ....",
+      "opsi": [
+        "ekosistem",
+        "komunitas",
+        "populasi",
+        "bioma"
+      ],
+      "kunci": 0,
+      "pembahasan": "Ekosistem mencakup semua makhluk hidup di suatu tempat beserta komponen abiotik dan interaksi di antara keduanya. Komunitas hanya mencakup kumpulan berbagai populasi makhluk hidup tanpa komponen abiotik, sedangkan populasi hanya satu jenis makhluk hidup. Bioma adalah ekosistem darat berskala sangat luas yang ditandai iklim dan vegetasi tertentu."
+    },
+    {
+      "id": "10a-03",
+      "level": "OSK",
+      "teks": "Tiga peneliti melakukan kegiatan berikut.\n(1) Peneliti A mengamati struktur mitokondria dan inti di dalam sel hati tikus dengan mikroskop elektron.\n(2) Peneliti B mengidentifikasi jenis-jenis kumbang dan kupu-kupu yang tertangkap perangkap cahaya di hutan.\n(3) Peneliti C menelusuri pewarisan warna bulu kelinci dari induk ke keturunannya selama tiga generasi.\nCabang biologi yang sesuai dengan kegiatan peneliti A, B, dan C berturut-turut adalah ....",
+      "opsi": [
+        "histologi, entomologi, dan genetika",
+        "sitologi, entomologi, dan genetika",
+        "sitologi, ornitologi, dan evolusi",
+        "histologi, mikologi, dan embriologi"
+      ],
+      "kunci": 1,
+      "pembahasan": "Peneliti A mempelajari bagian-bagian di dalam sel, sehingga kegiatannya termasuk sitologi; histologi mempelajari jaringan, yaitu kumpulan sel, dan sering tertukar dengan sitologi. Kumbang dan kupu-kupu adalah serangga, objek kajian entomologi, bukan ornitologi (burung) atau mikologi (jamur). Pewarisan sifat dari induk ke keturunan dikaji genetika; evolusi membahas perubahan spesies dalam jangka waktu sangat panjang, bukan tiga generasi."
+    },
+    {
+      "id": "10a-04",
+      "level": "OSK",
+      "teks": "Seorang siswa mengamati sel daun dengan mikroskop yang memakai lensa okuler 10× dan lensa objektif 40×. Pada bayangan yang dilihatnya, sel itu tampak sepanjang 2 mm. Panjang sel yang sebenarnya adalah ....",
+      "opsi": [
+        "50 µm",
+        "200 µm",
+        "0,5 µm",
+        "5 µm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Perbesaran total mikroskop adalah perkalian perbesaran okuler dan objektif: 10 × 40 = 400 kali. Panjang sebenarnya 2 mm ÷ 400 = 0,005 mm = 5 µm. Nilai 50 µm muncul jika hanya perbesaran objektif yang dipakai, dan 200 µm jika hanya perbesaran okuler yang dipakai."
+    },
+    {
+      "id": "10a-05",
+      "level": "OSK",
+      "teks": "Sebuah preparat berisi huruf \"d\" diamati dengan mikroskop cahaya. Bentuk huruf yang terlihat dan arah gerak bayangan jika preparat digeser ke kanan adalah ....",
+      "opsi": [
+        "tampak seperti huruf \"q\"; bayangan bergerak ke kiri",
+        "tampak seperti huruf \"p\"; bayangan bergerak ke kanan",
+        "tampak seperti huruf \"b\"; bayangan bergerak ke kanan",
+        "tampak seperti huruf \"p\"; bayangan bergerak ke kiri"
+      ],
+      "kunci": 3,
+      "pembahasan": "Mikroskop cahaya membentuk bayangan maya, diperbesar, dan terbalik atas-bawah sekaligus kiri-kanan, sama dengan memutar benda 180°. Huruf \"d\" yang diputar 180° menjadi \"p\". Karena bayangan terbalik, preparat yang digeser ke kanan tampak bergerak ke kiri. Huruf \"q\" dan \"b\" hanya hasil pencerminan pada satu arah saja."
+    },
+    {
+      "id": "10a-06",
+      "level": "OSK",
+      "teks": "Seorang siswa menanam kecambah kacang hijau dalam lima pot dengan jenis tanah, volume air, dan suhu yang sama. Setiap pot diberi cahaya lampu dengan intensitas berbeda, lalu tinggi kecambah diukur setelah tujuh hari. Variabel terikat dalam percobaan ini adalah ....",
+      "opsi": [
+        "intensitas cahaya lampu",
+        "tinggi kecambah",
+        "jenis tanah dan volume air",
+        "lama percobaan tujuh hari"
+      ],
+      "kunci": 1,
+      "pembahasan": "Variabel terikat adalah variabel yang diukur sebagai hasil percobaan dan nilainya bergantung pada perlakuan, yaitu tinggi kecambah. Intensitas cahaya adalah variabel bebas karena sengaja diubah-ubah oleh peneliti. Jenis tanah, volume air, suhu, dan lama percobaan dibuat sama sehingga termasuk variabel kontrol."
+    },
+    {
+      "id": "10a-07",
+      "level": "OSP",
+      "teks": "Francesco Redi meletakkan daging dalam tiga toples: toples terbuka, toples tertutup rapat, dan toples yang ditutup kain kasa. Belatung muncul pada daging di toples terbuka; pada toples berkasa, telur lalat hanya ditemukan di atas kasa. Fungsi toples berkasa dalam percobaan ini adalah ....",
+      "opsi": [
+        "menunjukkan bahwa udara tetap dapat masuk, sehingga tidak munculnya belatung pada daging bukan karena kekurangan udara",
+        "menunjukkan bahwa belatung berasal dari daging yang terkena udara",
+        "mempercepat pembusukan daging agar belatung lebih cepat muncul",
+        "menggantikan toples terbuka sebagai satu-satunya kelompok kontrol"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pendukung generatio spontanea dapat membantah bahwa daging di toples tertutup rapat tidak menghasilkan belatung karena tidak mendapat udara. Toples berkasa membiarkan udara masuk tetapi menghalangi lalat menyentuh daging, dan ternyata daging tetap tidak berbelatung. Hasil ini memperkuat kesimpulan bahwa belatung berasal dari telur lalat, bukan dari daging."
+    },
+    {
+      "id": "10a-08",
+      "level": "OSP",
+      "teks": "Louis Pasteur merebus kaldu dalam labu berleher panjang melengkung seperti leher angsa. Labu dibiarkan terbuka ke udara, tetapi kaldunya tetap jernih selama berbulan-bulan. Setelah leher labu dipatahkan, kaldu menjadi keruh dalam beberapa hari. Penjelasan dan kesimpulan yang tepat adalah ....",
+      "opsi": [
+        "udara tidak dapat masuk melalui leher yang melengkung; mikroba memerlukan udara untuk muncul dari kaldu",
+        "perebusan menghilangkan zat hidup dari kaldu; mikroba muncul kembali setelah zat hidup masuk dari udara",
+        "debu dan mikroba dari udara tertahan di lekukan leher labu; mikroba berasal dari mikroba yang sudah ada sebelumnya",
+        "leher yang melengkung mendinginkan kaldu; mikroba hanya dapat tumbuh pada kaldu yang hangat"
+      ],
+      "kunci": 2,
+      "pembahasan": "Leher melengkung tetap membiarkan udara masuk, tetapi debu dan mikroba yang terbawa udara terperangkap di lekukannya sehingga tidak mencapai kaldu. Setelah leher dipatahkan, mikroba dari udara langsung jatuh ke kaldu dan berkembang biak. Percobaan ini menunjukkan bahwa mikroba berasal dari mikroba lain (biogenesis), sekaligus membantah alasan bahwa kaldu steril karena kekurangan udara."
+    },
+    {
+      "id": "10a-09",
+      "level": "OSP",
+      "teks": "Seorang siswa ingin menyelidiki pengaruh suhu terhadap aktivitas ragi roti dengan mengukur volume gas CO₂ yang dihasilkan dalam 10 menit. Rumusan hipotesis yang paling baik adalah ....",
+      "opsi": [
+        "Ragi adalah makhluk hidup yang memerlukan suhu tertentu untuk hidup",
+        "Jika suhu air dinaikkan dari 20 °C menjadi 40 °C, volume CO₂ yang dihasilkan ragi dalam 10 menit akan bertambah",
+        "Suhu memengaruhi ragi",
+        "Ragi akan lebih senang berada di air yang hangat"
+      ],
+      "kunci": 1,
+      "pembahasan": "Hipotesis yang baik berupa dugaan sementara yang dapat diuji, menyebutkan variabel bebas (suhu) dan variabel terikat yang terukur (volume CO₂), serta arah hubungannya. Pernyataan bahwa suhu memengaruhi ragi terlalu umum karena tidak menyebutkan apa yang diukur dan bagaimana pengaruhnya. Kata \"senang\" tidak dapat diukur secara objektif."
+    },
+    {
+      "id": "10a-10",
+      "level": "OSP",
+      "teks": "Grafik menunjukkan tinggi rata-rata kecambah kacang hijau yang ditanam di tempat gelap dan di tempat terang selama tujuh hari. Laju pertumbuhan rata-rata kecambah di tempat gelap dari hari ke-3 sampai hari ke-7 dan kesimpulan yang didukung data adalah ....",
+      "opsi": [
+        "2,5 cm per hari; cahaya mempercepat pemanjangan batang kecambah",
+        "3,6 cm per hari; cahaya menghambat pemanjangan batang kecambah",
+        "2,1 cm per hari; cahaya tidak berpengaruh pada pemanjangan batang kecambah",
+        "2,5 cm per hari; cahaya menghambat pemanjangan batang kecambah"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dari grafik, tinggi kecambah gelap pada hari ke-3 adalah 4,5 cm dan pada hari ke-7 adalah 14,5 cm, sehingga lajunya (14,5 − 4,5) ÷ 4 = 2,5 cm per hari. Kecambah di tempat terang tumbuh jauh lebih pendek, jadi data mendukung bahwa cahaya menghambat pemanjangan batang (gejala etiolasi di tempat gelap). Nilai 3,6 cm per hari muncul jika 14,5 dibagi 4 tanpa dikurangi tinggi hari ke-3, dan 2,1 cm per hari jika 14,5 dibagi 7.",
+      "gambar": {
+        "file": "10a-10.png",
+        "alt": "Grafik tinggi kecambah selama 7 hari: tempat gelap naik dari 1 cm ke 14,5 cm, tempat terang naik dari 1 cm ke 6,5 cm"
+      }
+    },
+    {
+      "id": "10a-11",
+      "level": "OSP",
+      "teks": "Seorang petani ingin menguji apakah pupuk cair X meningkatkan pertumbuhan tanaman cabai. Sepuluh tanaman cabai disiram larutan pupuk X setiap hari. Kelompok kontrol yang paling tepat untuk percobaan ini adalah ....",
+      "opsi": [
+        "sepuluh tanaman tomat yang disiram air biasa tanpa pupuk X",
+        "sepuluh tanaman cabai sejenis yang disiram pupuk X dengan dosis dua kali lipat",
+        "sepuluh tanaman cabai sejenis dan seumur dalam kondisi yang sama, disiram air biasa dengan volume yang sama tanpa pupuk X",
+        "sepuluh tanaman cabai sejenis tanpa pupuk X yang diletakkan di tempat gelap"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kelompok kontrol harus sama dengan kelompok perlakuan dalam semua hal kecuali variabel bebas yang diuji, yaitu pemberian pupuk X. Air biasa dengan volume sama memastikan perbedaan hasil bukan karena jumlah air. Memakai tanaman tomat atau meletakkan tanaman di tempat gelap menambah variabel lain, sedangkan dosis dua kali lipat adalah perlakuan tambahan, bukan kontrol."
+    },
+    {
+      "id": "10a-12",
+      "level": "OSP",
+      "teks": "Setelah praktikum biakan bakteri dan larutan asam klorida, beberapa siswa melakukan tindakan berikut.\n(1) Cawan petri berisi biakan bakteri langsung dibuang ke tempat sampah\n(2) Sisa larutan asam ditampung dalam wadah limbah berlabel\n(3) Asam pekat diencerkan dengan menuangkan air ke dalam asam\n(4) Kulit yang terkena asam dibilas dengan air mengalir selama sekitar 15 menit\nTindakan yang benar adalah ....",
+      "opsi": [
+        "(2) dan (4)",
+        "(1) dan (2)",
+        "(3) dan (4)",
+        "(1), (2), dan (4)"
+      ],
+      "kunci": 0,
+      "pembahasan": "Limbah kimia harus ditampung dalam wadah berlabel dan kulit yang terkena asam dibilas dengan air mengalir dalam waktu lama. Biakan bakteri harus disterilkan dulu, misalnya dengan autoklaf, sebelum dibuang. Asam pekat diencerkan dengan menuangkan asam sedikit demi sedikit ke dalam air, bukan sebaliknya, karena air yang dituang ke asam pekat dapat mendidih seketika dan memercikkan asam."
+    },
+    {
+      "id": "10a-13",
+      "level": "OSN",
+      "teks": "Alexander Fleming mengamati bahwa di sekitar koloni jamur Penicillium yang tumbuh di cawan biakan bakteri terdapat daerah bening tanpa bakteri. Ia menduga jamur itu menghasilkan zat yang dapat larut dan membunuh bakteri. Percobaan lanjutan yang paling tepat untuk menguji dugaan tersebut adalah ....",
+      "opsi": [
+        "menumbuhkan jamur dalam kaldu, menyaring kaldu hingga bebas jamur, lalu meneteskan cairan saringan dan kaldu steril (sebagai pembanding) pada dua biakan bakteri yang sama",
+        "menambah jumlah koloni jamur pada cawan yang sama lalu mengamati apakah daerah bening bertambah luas",
+        "memanaskan cawan berisi jamur dan bakteri, lalu mengamati apakah keduanya mati",
+        "menumbuhkan bakteri tanpa jamur dan tanpa perlakuan apa pun, lalu mengamati pertumbuhannya"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dugaan Fleming menyatakan bahwa yang membunuh bakteri adalah zat terlarut, bukan sentuhan atau persaingan langsung dengan jamur. Cairan saringan yang sudah bebas jamur memisahkan zat itu dari jamurnya, dan kaldu steril menjadi kontrol untuk memastikan kaldu sendiri tidak membunuh bakteri. Menambah koloni jamur tidak memisahkan zat dari jamur, dan memanaskan cawan tidak menguji dugaan itu sama sekali."
+    },
+    {
+      "id": "10a-14",
+      "level": "OSN",
+      "teks": "Untuk mencari tanda kehidupan, dua sampel tanah P dan Q diberi larutan nutrien yang mengandung karbon radioaktif, lalu gas CO₂ radioaktif yang dilepaskan diukur. Sampel P melepaskan CO₂ secara bertahap dan terus bertambah selama beberapa hari; jika sampel P dipanaskan 160 °C terlebih dahulu, tidak ada CO₂ yang dilepaskan. Sampel Q melepaskan CO₂ sangat cepat dalam satu jam pertama lalu berhenti, dan hasilnya sama walaupun Q dipanaskan terlebih dahulu. Kesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "Sampel Q kemungkinan mengandung makhluk hidup karena menghasilkan CO₂ paling cepat",
+        "Sampel P dan Q sama-sama mengandung makhluk hidup karena keduanya menghasilkan CO₂",
+        "Sampel P kemungkinan mengandung makhluk hidup, sedangkan CO₂ dari sampel Q kemungkinan berasal dari reaksi kimia biasa",
+        "Kedua sampel tidak mengandung makhluk hidup karena pemanasan tidak memengaruhi makhluk hidup"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pelepasan CO₂ yang bertahap dan berkelanjutan pada sampel P menunjukkan metabolisme, dan hilangnya aktivitas setelah pemanasan menunjukkan sesuatu yang rusak oleh panas, seperti sel dan enzim makhluk hidup. Pada sampel Q, CO₂ muncul cepat lalu berhenti dan tidak terpengaruh pemanasan, yang lebih sesuai dengan reaksi kimia antara nutrien dan mineral tanah. Menghasilkan CO₂ saja tidak cukup untuk membuktikan adanya kehidupan."
+    },
+    {
+      "id": "10a-15",
+      "level": "OSN",
+      "teks": "Seorang siswa mengukur volume CO₂ yang dihasilkan ragi dalam 10 menit pada lima suhu berbeda, dengan hasil seperti pada grafik. Setiap suhu hanya diuji satu kali. Kesimpulan dan langkah lanjutan yang paling tepat adalah ....",
+      "opsi": [
+        "Suhu optimum ragi pasti tepat 35 °C, sehingga percobaan tidak perlu diulang",
+        "Suhu optimum ragi berada di sekitar 35 °C; untuk menentukannya lebih teliti, percobaan diulang pada rentang 30 sampai 40 °C dengan selang suhu lebih kecil dan beberapa kali ulangan",
+        "Makin tinggi suhu makin banyak CO₂ yang dihasilkan, sehingga suhu terbaik adalah 60 °C",
+        "Ragi pada 10 °C sudah mati sehingga CO₂ yang terukur hanya berasal dari udara"
+      ],
+      "kunci": 1,
+      "pembahasan": "Volume CO₂ naik dari 10 °C sampai 35 °C lalu turun, sehingga suhu optimum berada di sekitar 35 °C, tetapi bisa saja terletak antara 25 °C dan 45 °C. Karena tiap suhu hanya diuji sekali dan selangnya lebar, kesimpulan perlu diperkuat dengan ulangan dan selang suhu yang lebih rapat di sekitar puncak. Pada 60 °C tidak ada CO₂ karena enzim ragi rusak oleh panas, sedangkan pada 10 °C ragi masih hidup tetapi aktivitasnya rendah.",
+      "gambar": {
+        "file": "10a-15.png",
+        "alt": "Diagram batang volume CO2 dalam 10 menit: 10 °C 2 mL, 25 °C 8 mL, 35 °C 15 mL, 45 °C 9 mL, 60 °C 0 mL"
+      }
+    },
+    {
+      "id": "10a-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Akar kata herpeton berarti binatang melata. Seorang ahli herpetologi paling mungkin meneliti ....",
+      "opsi": [
+        "burung kakatua dan elang jawa",
+        "ular sanca dan biawak komodo",
+        "ikan arwana dan ikan pari",
+        "kupu-kupu dan kumbang tanduk"
+      ],
+      "kunci": 1,
+      "pembahasan": "Herpetologi berasal dari herpeton (binatang melata) dan logos (ilmu), sehingga objeknya reptil seperti ular dan komodo, biasanya juga amfibi. Burung dikaji ornitologi (ornis), ikan dikaji iktiologi (ichthys), dan serangga dikaji entomologi (entomon)."
+    },
+    {
+      "id": "10a-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Paramecium adalah organisme bersel satu yang tidak memiliki jaringan maupun organ. Pada Paramecium, tugas mencerna makanan dijalankan oleh ....",
+      "opsi": [
+        "jaringan pencernaan yang sangat sederhana",
+        "organ kecil yang mirip lambung hewan",
+        "dinding sel yang langsung mencerna makanan",
+        "organel vakuola makanan di dalam selnya"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada organisme bersel satu, satu sel sudah merupakan satu individu, sehingga tugas yang pada hewan dikerjakan organ dilakukan oleh organel, misalnya vakuola makanan. Paramecium tidak memiliki jaringan atau organ karena keduanya tersusun atas banyak sel. Paramecium juga tidak berdinding sel; tubuhnya dibungkus selaput yang disebut pelikel."
+    },
+    {
+      "id": "10a-18",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Biji kacang hijau kering yang disimpan di dalam toples tergolong makhluk hidup.",
+      "alasan": "Sel-sel di dalam biji kering tetap melakukan respirasi walaupun sangat lambat.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: biji kering sedang dorman (istirahat) dan akan berkecambah jika mendapat air. Alasan juga benar, karena sel di dalam biji tetap bernapas dengan laju sangat rendah. Respirasi adalah bagian dari metabolisme yang hanya dilakukan makhluk hidup, sehingga alasan menjelaskan mengapa biji tergolong hidup."
+    },
+    {
+      "id": "10a-19",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Seorang siswa berpendapat bahwa api adalah makhluk hidup karena api dapat membesar, berpindah ke bahan bakar baru, dan memerlukan oksigen. Perhatikan pernyataan berikut untuk menanggapi pendapat itu. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Api tidak tersusun atas sel, padahal semua makhluk hidup tersusun atas sel.",
+        "Api tidak dapat bertambah besar, sehingga tidak memenuhi ciri tumbuh.",
+        "Membesarnya api hanyalah reaksi kimia yang merembet ke bahan bakar baru, bukan pertumbuhan dari dalam.",
+        "Api tidak memerlukan oksigen, sehingga api tidak bernapas."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena sel adalah satuan penyusun makhluk hidup dan api tidak memilikinya. Pernyataan (2) salah karena api memang dapat membesar; yang membedakannya adalah cara membesarnya. Pernyataan (3) benar karena api membesar akibat reaksi pembakaran yang merambat, bukan karena metabolisme dan pertambahan sel. Pernyataan (4) salah karena api justru memerlukan oksigen, tetapi memerlukan oksigen saja tidak menjadikan sesuatu hidup."
+    },
+    {
+      "id": "10a-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang siswa sudah mendapatkan bayangan sel bawang yang jelas dengan objektif 10×. Ia lalu memutar revolver ke objektif 40×. Perubahan yang akan ia amati adalah ....",
+      "opsi": [
+        "bidang pandang meluas dan bayangan menjadi lebih terang",
+        "bidang pandang menyempit dan bayangan menjadi lebih terang",
+        "bidang pandang menyempit dan bayangan menjadi lebih gelap",
+        "bidang pandang meluas dan bayangan menjadi lebih gelap"
+      ],
+      "kunci": 2,
+      "pembahasan": "Makin besar perbesaran, makin kecil bagian preparat yang terlihat sehingga bidang pandang menyempit. Cahaya yang masuk tersebar pada bayangan yang lebih besar, sehingga bayangan lebih gelap dan cahaya perlu ditambah. Pilihan yang menyebut bidang pandang meluas atau bayangan lebih terang menukar sifat perbesaran lemah dan kuat."
+    },
+    {
+      "id": "10a-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Saat membuat preparat basah selaput bawang, kaca penutup diletakkan dari arah miring sekitar 45°, tidak langsung dijatuhkan mendatar. Tujuan cara ini adalah ....",
+      "opsi": [
+        "mencegah gelembung udara terperangkap di bawah kaca penutup",
+        "membuat larutan iodin lebih cepat meresap ke dalam sel bawang",
+        "mencegah selaput bawang sobek ketika ditutup kaca penutup",
+        "menambah banyaknya cahaya yang dapat menembus preparat"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kaca penutup yang diturunkan miring mendorong udara keluar sedikit demi sedikit, sehingga tidak ada gelembung yang terperangkap. Gelembung udara di bawah kaca penutup tampak sebagai lingkaran hitam tebal yang menutupi sel dan sering dikira bagian sel. Cara menurunkan kaca tidak memengaruhi resapan iodin maupun jumlah cahaya."
+    },
+    {
+      "id": "10a-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Tangan seorang siswa menyentuh gelas kimia yang baru dipanaskan sehingga mengalami luka bakar ringan. Pertolongan pertama yang paling tepat adalah ....",
+      "opsi": [
+        "menempelkan es batu langsung ke kulit yang melepuh sampai rasa panasnya benar-benar hilang",
+        "mengoleskan pasta gigi tebal-tebal agar kulit terasa dingin, lalu segera membalutnya rapat",
+        "mengoleskan mentega agar kulit tidak menjadi kering, lalu membiarkan lukanya tetap terbuka",
+        "mengalirkan air bersih bersuhu biasa 10 sampai 20 menit, lalu menutup dengan kasa steril"
+      ],
+      "kunci": 3,
+      "pembahasan": "Air bersih bersuhu biasa yang dialirkan cukup lama menurunkan suhu jaringan dan mengurangi kerusakan kulit, lalu kasa steril melindungi luka dari kotoran. Es batu dapat merusak jaringan karena terlalu dingin, sedangkan pasta gigi dan mentega menahan panas dan dapat menyebabkan infeksi."
+    },
+    {
+      "id": "10a-23",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Saat mengencerkan asam sulfat pekat, air dituangkan sedikit demi sedikit ke dalam asam.",
+      "alasan": "Pencampuran asam pekat dengan air melepaskan panas dalam jumlah besar.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena urutan yang benar adalah asam dituangkan sedikit demi sedikit ke dalam air. Alasan benar: pencampuran asam pekat dengan air melepaskan banyak panas. Jika air dituang ke asam pekat, panas terkumpul pada sedikit air sehingga air dapat mendidih seketika dan memercikkan asam."
+    },
+    {
+      "id": "10a-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dalam laporan praktikum, rumusan masalah, tujuan, dan hipotesis ditulis pada bagian ....",
+      "opsi": [
+        "tinjauan pustaka",
+        "metode",
+        "kesimpulan dan saran",
+        "pendahuluan"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pendahuluan memuat latar belakang, rumusan masalah, tujuan, dan hipotesis, sehingga pembaca tahu apa yang diteliti sejak awal. Tinjauan pustaka berisi teori dari sumber tepercaya, metode berisi alat, bahan, dan cara kerja, sedangkan kesimpulan menjawab rumusan masalah setelah data dibahas."
+    },
+    {
+      "id": "10a-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada percobaan dengan lima ulangan, seorang siswa mendapati satu ulangan menghasilkan data yang sangat berbeda dari empat ulangan lainnya. Tindakan yang sesuai dengan sikap ilmiah adalah ....",
+      "opsi": [
+        "mencatat data itu apa adanya, mencari kemungkinan kesalahan, lalu mengulang percobaan",
+        "menghapus data itu dari laporan agar rata-ratanya sesuai dengan hipotesis yang diajukan",
+        "mengganti data itu dengan nilai rata-rata dari empat ulangan lain supaya tampak seragam",
+        "mengubah hipotesis supaya sesuai dengan satu data yang berbeda sendiri dari ulangan lain"
+      ],
+      "kunci": 0,
+      "pembahasan": "Sikap jujur menuntut data dilaporkan apa adanya, dan sikap teliti mendorong peneliti memeriksa penyebab penyimpangan, misalnya salah ukur atau perlakuan yang tidak sama, lalu mengulang percobaan. Menghapus atau mengganti data adalah bentuk ketidakjujuran. Mengubah hipotesis hanya karena satu data menyimpang juga tidak tepat, karena empat ulangan lain diabaikan."
+    },
+    {
+      "id": "10a-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan kebiasaan siswa berikut saat bekerja di laboratorium. Kebiasaan yang benar adalah ....",
+      "pernyataan": [
+        "Membaui zat dengan mendekatkan hidung langsung ke mulut botol.",
+        "Mengikat rambut panjang sebelum bekerja dengan pembakar spiritus.",
+        "Mengembalikan sisa bahan kimia ke botol asal agar tidak terbuang.",
+        "Mengarahkan mulut tabung reaksi yang sedang dipanaskan menjauhi orang lain."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena uap zat harus dikibaskan ke arah hidung, bukan dicium langsung dari mulut wadah. Pernyataan (2) benar karena rambut panjang yang terurai mudah tersambar api. Pernyataan (3) salah karena sisa bahan mungkin sudah tercemar dan akan mencemari seluruh isi botol. Pernyataan (4) benar karena isi tabung yang mendidih dapat menyembur keluar."
+    },
+    {
+      "id": "10a-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Di sebuah hutan di Kalimantan, peneliti mendata orang utan, pohon ara, burung rangkong, dan jamur yang hidup bersama di hutan itu, tanpa memperhitungkan tanah, air, dan iklimnya. Kumpulan makhluk hidup yang didata itu termasuk tingkat organisasi ....",
+      "opsi": [
+        "populasi",
+        "ekosistem",
+        "komunitas",
+        "bioma"
+      ],
+      "kunci": 2,
+      "pembahasan": "Komunitas adalah kumpulan berbagai populasi dari jenis yang berbeda yang hidup bersama di satu tempat. Populasi hanya berisi satu jenis, misalnya semua orang utan di hutan itu. Ekosistem dan bioma sudah mencakup komponen abiotik seperti tanah, air, dan iklim, yang tidak dihitung dalam pendataan ini."
+    },
+    {
+      "id": "10a-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang siswa bercita-cita bekerja di rumah sakit untuk memeriksa sampel darah, urine, dan biakan kuman, tetapi tidak merawat pasien secara langsung. Profesi yang paling sesuai adalah ....",
+      "opsi": [
+        "apoteker di instalasi farmasi",
+        "analis laboratorium klinik",
+        "penyuluh pertanian lapangan",
+        "ahli gizi rumah sakit"
+      ],
+      "kunci": 1,
+      "pembahasan": "Analis laboratorium klinik bertugas memeriksa darah, urine, dan kultur kuman untuk membantu dokter mendiagnosis penyakit. Apoteker meracik dan mengawasi penggunaan obat, ahli gizi menyusun menu sehat, sedangkan penyuluh pertanian mendampingi petani."
+    },
+    {
+      "id": "10a-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pemutihan karang terjadi ketika hubungan simbiosis antara hewan karang dan alga zooxanthellae rusak, misalnya karena suhu laut naik. Tingkat organisasi dan cabang biologi yang paling tepat untuk mengkaji masalah ini adalah ....",
+      "opsi": [
+        "ekosistem; ekologi laut",
+        "sel; sitologi dan virologi",
+        "organ; anatomi dan fisiologi",
+        "molekul; biokimia dan genetika"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pemutihan karang melibatkan hubungan antara dua jenis makhluk hidup dan faktor abiotik seperti suhu air, sehingga paling tepat dikaji pada tingkat ekosistem oleh ekologi laut. Tingkat sel, organ, atau molekul hanya melihat sebagian kecil masalah dan tidak menjelaskan peran suhu laut maupun hubungan antarorganisme."
+    },
+    {
+      "id": "10a-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada perbesaran total 100×, diameter bidang pandang sebuah mikroskop adalah 1,6 mm. Perbesaran lalu dinaikkan menjadi 400×. Pada perbesaran ini, tepat 4 sel epidermis bawang tersusun memanjang memenuhi diameter bidang pandang. Panjang rata-rata satu sel adalah ....",
+      "opsi": [
+        "400 µm",
+        "100 µm",
+        "1.600 µm",
+        "25 µm"
+      ],
+      "kunci": 1,
+      "pembahasan": "Diameter bidang pandang berbanding terbalik dengan perbesaran, sehingga pada 400× diameternya 1,6 mm × 100 ÷ 400 = 0,4 mm = 400 µm. Panjang satu sel 400 µm ÷ 4 = 100 µm. Nilai 400 µm muncul jika diameter 1,6 mm langsung dibagi 4 tanpa disesuaikan dengan perbesaran, dan 1.600 µm muncul jika diameter justru dikalikan 4."
+    },
+    {
+      "id": "10a-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dengan mikroskop cahaya, seorang siswa melihat sebuah Paramecium di bagian kiri atas bidang pandang. Agar bayangan Paramecium berpindah ke tengah bidang pandang, preparat harus digeser ke arah ....",
+      "opsi": [
+        "kanan bawah",
+        "kanan atas",
+        "kiri atas",
+        "kiri bawah"
+      ],
+      "kunci": 2,
+      "pembahasan": "Bayangan mikroskop terbalik, sehingga bayangan selalu bergerak berlawanan arah dengan gerak preparat. Untuk memindahkan bayangan dari kiri atas ke tengah, bayangan harus bergerak ke kanan bawah, jadi preparat digeser ke kiri atas, searah dengan letak bayangan. Jawaban kanan bawah adalah kesalahan umum karena lupa bahwa bayangan terbalik."
+    },
+    {
+      "id": "10a-32",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Penisilin dapat dipakai untuk mengobati infeksi bakteri Staphylococcus.",
+      "alasan": "Penisilin pertama kali diamati oleh Alexander Fleming pada cawan biakan yang tercemar kapang Penicillium.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena penisilin menghambat pembentukan dinding sel bakteri seperti Staphylococcus. Alasan juga benar secara sejarah: Fleming menemukan daerah bening di sekitar kapang Penicillium pada 1928. Namun, siapa dan bagaimana penisilin ditemukan tidak menjelaskan mengapa penisilin mampu mengobati infeksi, jadi keduanya tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "10a-33",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Satu sel otot jantung tidak dapat memompa darah, tetapi jantung yang tersusun atas jaringan otot, jaringan ikat, dan jaringan saraf dapat memompa darah.",
+      "alasan": "Sifat suatu tingkat organisasi selalu sama dengan jumlah sifat bagian-bagian penyusunnya.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: kemampuan memompa darah baru muncul ketika berbagai jaringan tersusun dan bekerja sama sebagai organ. Alasan salah karena setiap kenaikan tingkat organisasi memunculkan sifat baru yang tidak dimiliki bagian penyusunnya, yang disebut sifat emergen. Kemampuan jantung memompa darah adalah contoh sifat emergen itu."
+    },
+    {
+      "id": "10a-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Penisilin bekerja dengan menghambat pembentukan dinding sel bakteri. Penisilin dapat membunuh bakteri penyebab infeksi tanpa merusak sel-sel tubuh pasien karena ....",
+      "opsi": [
+        "dinding sel manusia jauh lebih tebal daripada bakteri",
+        "penisilin tidak dapat masuk ke dalam aliran darah",
+        "sel tubuh manusia tidak memiliki dinding sel",
+        "sel tubuh manusia tidak memiliki membran sel"
+      ],
+      "kunci": 2,
+      "pembahasan": "Sasaran penisilin adalah pembentukan dinding sel, struktur yang dimiliki bakteri tetapi tidak dimiliki sel hewan dan manusia. Karena itu penisilin hampir tidak mengganggu sel tubuh pasien. Sel manusia tidak berdinding sama sekali, sehingga alasan dinding yang lebih tebal keliru, dan semua sel, termasuk sel manusia, memiliki membran sel."
+    },
+    {
+      "id": "10a-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Label botol asam sulfat pekat memuat simbol bahaya bergambar cairan yang menetes dan mengikis tangan serta permukaan logam. Arti simbol itu dan alat pelindung yang paling penting saat menuang isinya adalah ....",
+      "opsi": [
+        "mudah terbakar; jas laboratorium dan alat pemadam",
+        "beracun bila terhirup; masker penutup hidung saja",
+        "korosif; sarung tangan dan kacamata pelindung",
+        "mudah meledak; pelindung telinga dan perisai muka"
+      ],
+      "kunci": 2,
+      "pembahasan": "Simbol cairan yang mengikis tangan dan logam menandakan bahan korosif yang dapat merusak kulit, mata, dan logam. Karena bahayanya berupa percikan, pelindung terpenting adalah sarung tangan dan kacamata pelindung. Simbol api menandakan mudah terbakar, tengkorak menandakan beracun, dan bom yang meledak menandakan bahan mudah meledak."
+    },
+    {
+      "id": "10a-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang siswa meneliti apakah intensitas cahaya memengaruhi tinggi kecambah kacang hijau. Judul laporan yang paling baik adalah ....",
+      "opsi": [
+        "Pengaruh Intensitas Cahaya terhadap Tinggi Kecambah Kacang Hijau",
+        "Pengamatan Kecambah Kacang Hijau di Laboratorium Biologi Sekolah",
+        "Kecambah Kacang Hijau Dapat Tumbuh dengan Cepat dan Sehat Sekali",
+        "Cara Menanam Kecambah Kacang Hijau dengan Memakai Kapas Basah"
+      ],
+      "kunci": 0,
+      "pembahasan": "Judul laporan ilmiah sebaiknya singkat dan menyebut variabel yang diteliti, yaitu variabel bebas (intensitas cahaya) dan variabel terikat (tinggi kecambah). Judul lain hanya menyebut objek, tempat, atau cara kerja tanpa menunjukkan hubungan yang diselidiki. Judul yang menyatakan kecambah tumbuh cepat dan sehat bahkan sudah berupa kesimpulan sebelum penelitian dilakukan."
+    },
+    {
+      "id": "10a-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Urutan tingkat organisasi pada pohon mangga dari yang terkecil sampai yang terbesar adalah ....",
+      "opsi": [
+        "sel parenkim, daun, jaringan dasar, sistem tunas, individu",
+        "jaringan dasar, sel parenkim, daun, individu, sistem tunas",
+        "sel parenkim, jaringan dasar, sistem tunas, daun, individu",
+        "sel parenkim, jaringan dasar, daun, sistem tunas, individu"
+      ],
+      "kunci": 3,
+      "pembahasan": "Sel parenkim membentuk jaringan dasar, berbagai jaringan menyusun organ seperti daun, lalu organ-organ bekerja sama sebagai sistem tunas yang bersama sistem akar membentuk satu individu pohon. Pilihan lain menukar jaringan dengan organ, atau sistem organ dengan organ. Sistem tunas mencakup batang, daun, bunga, dan buah, sehingga tingkatnya lebih tinggi daripada daun."
+    },
+    {
+      "id": "10a-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang siswa menguji pengaruh deterjen terhadap pertumbuhan kangkung. Sepuluh tanaman disiram air berdeterjen dan diletakkan di dalam kelas. Sepuluh tanaman lain disiram air biasa dan diletakkan di halaman yang terkena sinar matahari. Setelah dua minggu, tanaman yang disiram deterjen lebih pendek. Kesimpulan bahwa deterjen menghambat pertumbuhan masih lemah karena ....",
+      "opsi": [
+        "cahaya juga berbeda, sehingga penyebab perbedaan tinggi tidak dapat dipastikan",
+        "jumlah tanaman tiap kelompok terlalu banyak sehingga datanya menjadi sulit diolah",
+        "kangkung bukan tanaman yang dapat dipengaruhi oleh zat yang terlarut di dalam air",
+        "dua minggu terlalu lama sehingga semua tanaman pasti akan tumbuh sama tinggi"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dalam percobaan yang baik hanya variabel bebas yang dibedakan, sedangkan variabel lain dibuat sama. Di sini jenis air dan cahaya sama-sama berbeda, sehingga tanaman yang disiram deterjen mungkin pendek karena kurang cahaya di dalam kelas, bukan karena deterjen. Sepuluh tanaman per kelompok justru baik sebagai ulangan."
+    },
+    {
+      "id": "10a-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang siswa menumpahkan larutan natrium hidroksida, suatu basa kuat. Sebagian mengenai lengannya dan sedikit terpercik ke matanya. Tindakan pertama yang paling tepat adalah ....",
+      "opsi": [
+        "meneteskan cuka ke mata dan lengan supaya basanya ternetralkan, lalu menunggu sampai rasa perihnya hilang",
+        "membilas mata di pencuci mata minimal 15 menit dengan kelopak dibuka, juga membilas lengan dengan air",
+        "menggosok mata dengan tisu kering sampai bersih, lalu membalut lengan dengan kain kasa yang rapat",
+        "menunggu guru datang untuk memeriksa lukanya lebih dulu sebelum menyentuh air agar tidak salah tindakan"
+      ],
+      "kunci": 1,
+      "pembahasan": "Bahan kimia yang mengenai mata dan kulit harus segera dibilas dengan air mengalir dalam waktu lama, minimal 15 menit, dengan kelopak mata dibuka, lalu kejadian dilaporkan dan korban dibawa ke dokter. Menetralkan dengan asam seperti cuka justru menimbulkan panas dan iritasi baru. Menggosok mata memperparah luka, dan menunda pembilasan memberi waktu bagi basa untuk merusak jaringan."
+    },
+    {
+      "id": "10a-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah tim meneliti demam berdarah dengan empat kegiatan: (1) mempelajari perilaku nyamuk Aedes aegypti, (2) mempelajari virus dengue, (3) mengembangkan vaksin yang merangsang kekebalan tubuh, dan (4) mempelajari kaitan musim hujan dengan jumlah kasus. Cabang biologi untuk kegiatan (1) sampai (4) berturut-turut adalah ....",
+      "opsi": [
+        "entomologi, bakteriologi, imunologi, klimatologi",
+        "herpetologi, virologi, imunologi, ekologi",
+        "zoologi, mikologi, imunologi, ekologi",
+        "entomologi, virologi, imunologi, ekologi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Nyamuk adalah serangga (entomon), virus dikaji virologi, kekebalan tubuh dikaji imunologi, dan hubungan wabah dengan musim, yaitu interaksi makhluk hidup dengan lingkungannya, dikaji ekologi. Dengue disebabkan virus, bukan bakteri atau jamur, sehingga bakteriologi dan mikologi tidak tepat, sedangkan herpetologi mengkaji reptil dan amfibi. Contoh ini menunjukkan bahwa satu masalah biologi sering memerlukan beberapa cabang sekaligus."
+    },
+    {
+      "id": "10a-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Perhatikan empat masalah berikut.\n(1) Mutasi gen penyusun hemoglobin pada anemia sel sabit\n(2) Ledakan jumlah wereng cokelat di sawah\n(3) Eceng gondok mendesak tumbuhan air lain di sebuah danau\n(4) Gagal ginjal\nTingkat organisasi yang paling tepat untuk masalah (1) sampai (4) berturut-turut adalah ....",
+      "opsi": [
+        "sel, populasi, ekosistem, organ",
+        "molekul, komunitas, komunitas, sistem organ",
+        "molekul, populasi, ekosistem, jaringan",
+        "molekul, populasi, komunitas, organ"
+      ],
+      "kunci": 3,
+      "pembahasan": "Mutasi gen adalah perubahan pada molekul DNA, sehingga dikaji di tingkat molekul. Ledakan wereng menyangkut jumlah satu jenis serangga, yaitu populasi. Eceng gondok yang mendesak jenis tumbuhan lain menyangkut hubungan antarjenis, yaitu komunitas. Ginjal adalah organ, sehingga gagal ginjal adalah masalah tingkat organ, bukan jaringan atau sistem organ."
+    },
+    {
+      "id": "10a-42",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Seorang siswa menguji pengaruh pH tanah terhadap pertumbuhan bayam. Ia menyiapkan tanah dengan pH 5, 6, 7, dan 8, masing-masing tiga pot, lalu mengukur tinggi tanaman setelah 14 hari. Perhatikan pernyataan berikut tentang percobaan itu. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "pH tanah merupakan variabel bebas.",
+        "Tiga pot untuk setiap pH berfungsi sebagai ulangan agar hasilnya tidak kebetulan.",
+        "Jenis bibit, volume penyiraman, dan cahaya harus dibuat sama di semua pot.",
+        "Tinggi tanaman merupakan variabel kontrol karena diukur pada hari yang sama."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena pH sengaja diubah oleh peneliti. Pernyataan (2) benar karena beberapa pot per perlakuan mengurangi pengaruh variasi antartanaman. Pernyataan (3) benar karena faktor selain pH harus dikendalikan agar perbedaan tinggi hanya disebabkan pH. Pernyataan (4) salah karena tinggi tanaman adalah hasil yang diukur, yaitu variabel terikat; waktu pengukuran yang sama memang variabel kontrol, tetapi tinggi tanamannya bukan."
+    },
+    {
+      "id": "10a-43",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang mikroskop cahaya berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Makrometer dipakai untuk menajamkan fokus secara halus pada perbesaran kuat.",
+        "Kondensor dan revolver sama-sama termasuk bagian mekanik mikroskop.",
+        "Okuler 15× dan objektif 40× menghasilkan perbesaran total 55 kali.",
+        "Bayangan yang dibentuk mikroskop cahaya bersifat maya, terbalik, dan diperbesar."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena fokus halus diatur dengan mikrometer, sedangkan makrometer adalah sekrup kasar. Pernyataan (2) salah karena kondensor termasuk bagian optik yang memusatkan cahaya; revolver memang bagian mekanik. Pernyataan (3) salah karena perbesaran total adalah hasil kali, yaitu 15 × 40 = 600 kali, bukan hasil jumlah. Pernyataan (4) benar, sehingga hanya (4) yang benar."
+    },
+    {
+      "id": "10a-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Di dalam lensa okuler sebuah mikroskop dipasang penggaris kecil bergaris skala. Penggaris ini ikut terlihat tajam, tetapi ukurannya tidak berubah ketika objektif diganti. Pada objektif 40×, satu skala setara dengan 2,5 µm pada preparat, dan sebuah sel khamir tampak sepanjang 4 skala. Jika objektif diganti menjadi 10× dengan okuler yang sama, ukuran sebenarnya sel itu dan panjangnya pada penggaris adalah ....",
+      "opsi": [
+        "10 µm; tampak sepanjang 1 skala",
+        "10 µm; tampak sepanjang 16 skala",
+        "40 µm; tampak sepanjang 4 skala",
+        "2,5 µm; tampak sepanjang 1 skala"
+      ],
+      "kunci": 0,
+      "pembahasan": "Panjang sel sebenarnya 4 × 2,5 µm = 10 µm, dan ukuran ini tidak bergantung pada objektif. Dengan objektif 10×, bayangan preparat empat kali lebih kecil, sedangkan penggaris di okuler tetap, sehingga satu skala kini setara 4 × 2,5 = 10 µm dan sel tampak hanya 1 skala. Jawaban 16 skala muncul jika perubahan perbesaran dibalik, sedangkan 40 µm muncul jika ukuran sel dianggap ikut berubah."
+    },
+    {
+      "id": "10a-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Untuk mengetahui apakah cacing tanah menghindari cahaya atau panas, seorang siswa memasukkan 20 cacing ke tengah tabung panjang yang gelap, lalu memberi rangsang di salah satu ujung. Setelah 10 menit ia menghitung persentase cacing di ujung yang jauh dari rangsang. Setiap perlakuan diulang tiga kali.\nTanpa rangsang (lampu mati): 52%\nPemanas tanpa cahaya: 57%\nLampu dengan penyaring panas (cahaya saja): 88%\nLampu biasa (cahaya dan panas): 90%\nKesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "cacing terutama menghindari cahaya, sedangkan panas pada percobaan ini hampir tidak berpengaruh",
+        "cacing terutama menghindari panas, karena hasil tertinggi didapat dari lampu biasa yang panas",
+        "cacing tidak peka rangsang, karena tanpa rangsang pun separuh cacing sudah berpindah ke salah satu ujung",
+        "cahaya dan panas sama kuat pengaruhnya, karena keduanya sama-sama menaikkan persentase cacing"
+      ],
+      "kunci": 0,
+      "pembahasan": "Perlakuan tanpa rangsang adalah kontrol: sekitar separuh cacing berada di satu ujung hanya karena bergerak acak. Panas saja hanya menaikkan persentase sedikit (57% dibanding 52%), sedangkan cahaya saja menaikkannya jauh (88%), hampir sama dengan cahaya ditambah panas (90%). Jadi rangsang utama adalah cahaya; tingginya hasil lampu biasa terutama disumbang cahayanya, bukan panasnya."
+    },
+    {
+      "id": "10a-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Virus memiliki materi genetik yang dapat bermutasi dan dapat memperbanyak diri, tetapi hanya di dalam sel inang. Di luar sel inang, virus tidak melakukan metabolisme dan dapat dikristalkan seperti benda mati. Pernyataan yang paling tepat tentang kedudukan virus adalah ....",
+      "opsi": [
+        "virus tergolong makhluk hidup sempurna, karena punya materi genetik dan dapat memperbanyak diri",
+        "virus menunjukkan sebagian ciri hidup, tetapi tidak bersel dan tidak bermetabolisme sendiri",
+        "virus tergolong benda mati sepenuhnya, sehingga virus sama sekali tidak dipelajari dalam biologi",
+        "virus tergolong makhluk hidup bersel satu yang paling kecil, sehingga dimasukkan ke kelompok bakteri"
+      ],
+      "kunci": 1,
+      "pembahasan": "Sesuatu disebut hidup jika menunjukkan semua ciri kehidupan, bukan hanya satu atau dua. Virus memiliki materi genetik dan dapat bereplikasi, tetapi tidak tersusun atas sel dan memakai perangkat metabolisme sel inang, sehingga kedudukannya di perbatasan hidup dan tidak hidup. Virus tetap dipelajari biologi, yaitu dalam virologi, dan bukan bakteri karena bakteri adalah sel utuh."
+    },
+    {
+      "id": "10a-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Biakan bakteri di laboratorium tidak cukup direbus dalam air mendidih sebelum dibuang, tetapi disterilkan dengan autoklaf yang memakai uap bertekanan bersuhu sekitar 121 °C. Alasan yang paling tepat adalah ....",
+      "opsi": [
+        "tekanan tinggi menghancurkan sel bakteri secara mekanis, sehingga panasnya sebenarnya tidak diperlukan sama sekali",
+        "uap bertekanan lebih panas dari air mendidih biasa, cukup untuk membunuh spora bakteri yang tahan direbus 100 °C",
+        "air mendidih justru mempercepat perkembangbiakan bakteri karena suhunya sesuai bagi semua jenis bakteri",
+        "uap 121 °C diperlukan hanya untuk menghilangkan bau biakan, sedangkan bakterinya sudah mati saat direbus"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada tekanan di atas tekanan udara biasa, air baru mendidih pada suhu yang lebih tinggi, sehingga uap autoklaf mencapai sekitar 121 °C. Beberapa bakteri membentuk spora (endospora) yang tahan direbus pada 100 °C, tetapi mati pada 121 °C dalam sekitar 15 sampai 20 menit. Tekanan sendiri tidak membunuh bakteri; tekanan diperlukan untuk menaikkan suhu uap."
+    },
+    {
+      "id": "10a-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang peneliti menduga pemutihan karang disebabkan kenaikan suhu air laut. Rancangan percobaan yang paling tepat untuk menguji dugaan ini adalah ....",
+      "opsi": [
+        "mengamati dua terumbu karang di dua pulau yang suhu airnya berbeda, lalu membandingkan luas karang yang memutih di kedua terumbu itu dari foto udara",
+        "memasukkan empat jenis karang yang berbeda ke empat akuarium yang suhunya juga berbeda, masing-masing jenis karang hanya diletakkan pada satu akuarium",
+        "potongan satu koloni karang dibagi ke akuarium bersuhu 26, 28, 30, dan 32 °C dengan cahaya dan salinitas sama, tiap suhu diulang, lalu zooxanthellae dihitung",
+        "memanaskan satu akuarium berisi karang sampai 32 °C tanpa akuarium pembanding apa pun, lalu mencatat apakah karangnya memutih setelah dua minggu"
+      ],
+      "kunci": 2,
+      "pembahasan": "Rancangan yang baik hanya mengubah variabel bebas (suhu), mengendalikan variabel lain seperti cahaya, salinitas, dan asal karang, memakai ulangan, serta mengukur variabel terikat yang jelas seperti jumlah alga zooxanthellae. Membandingkan dua pulau tidak mengendalikan faktor lain seperti pencemaran. Memakai jenis karang berbeda di tiap suhu mencampurkan dua variabel, dan satu akuarium tanpa pembanding tidak memiliki kelompok kontrol."
+    },
+    {
+      "id": "10a-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Siswa menguji daya antibakteri ekstrak daun sirih. Kertas cakram yang ditetesi bahan uji diletakkan di atas biakan bakteri, lalu diameter daerah bening di sekitar cakram diukur setelah 24 jam. Setiap perlakuan diulang tiga kali.\nAkuades: 0 mm\nEkstrak sirih 10%: 8 mm\nEkstrak sirih 20%: 12 mm\nEkstrak sirih 40%: 15 mm\nAntibiotik standar: 20 mm\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Cakram berisi akuades berperan sebagai kontrol negatif.",
+        "Antibiotik standar berperan sebagai kontrol positif untuk memastikan bakteri dapat dihambat dengan metode ini.",
+        "Makin tinggi konsentrasi ekstrak, makin lebar daerah bening yang terbentuk.",
+        "Pada konsentrasi yang diuji, ekstrak sirih belum sekuat antibiotik standar dalam menghambat bakteri."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena akuades tidak mengandung zat antibakteri, sehingga menunjukkan hasil tanpa perlakuan. Pernyataan (2) benar karena antibiotik yang sudah pasti efektif membuktikan bahwa bakteri dan metodenya mampu menunjukkan hambatan; jika antibiotik pun tidak membentuk daerah bening, percobaannya bermasalah. Pernyataan (3) benar karena diameter naik dari 8 menjadi 12 lalu 15 mm. Pernyataan (4) benar karena daerah bening terbesar dari ekstrak (15 mm) masih lebih kecil daripada antibiotik (20 mm). Jadi semua pernyataan benar."
+    },
+    {
+      "id": "10a-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Percobaan Francesco Redi membuktikan bahwa semua makhluk hidup, termasuk mikroba, berasal dari makhluk hidup sebelumnya.",
+      "alasan": "Kain kasa pada percobaan Redi mencegah udara masuk sehingga daging di dalam stoples tidak membusuk.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena percobaan Redi hanya menunjukkan bahwa belatung berasal dari telur lalat. Perdebatan tentang asal mikroba baru terjawab hampir dua abad kemudian oleh percobaan labu leher angsa Pasteur. Alasan juga salah karena kain kasa justru tetap membiarkan udara masuk, dan daging di bawahnya tetap membusuk; kasa hanya menghalangi lalat bertelur pada daging."
+    }
+  ]
+}

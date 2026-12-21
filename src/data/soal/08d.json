@@ -1,0 +1,678 @@
+{
+  "id": "08d",
+  "judul": "Induksi Elektromagnetik",
+  "soal": [
+    {
+      "id": "08d-01",
+      "level": "OSK",
+      "teks": "Sebuah kumparan datar memiliki luas 200 cm² dan berada dalam medan magnet homogen 0,5 T. Garis-garis medan membentuk sudut 30° terhadap bidang kumparan. Fluks magnetik yang menembus kumparan adalah ....",
+      "opsi": [
+        "8,7 × 10⁻³ Wb",
+        "1 × 10⁻² Wb",
+        "50 Wb",
+        "5 × 10⁻³ Wb"
+      ],
+      "kunci": 3,
+      "pembahasan": "Fluks Φ = BA cos θ dengan θ sudut antara medan dan garis normal bidang. Medan membentuk 30° terhadap bidang, berarti 60° terhadap normal, sehingga Φ = 0,5 × 0,02 × cos 60° = 5 × 10⁻³ Wb. Nilai 8,7 × 10⁻³ Wb muncul jika sudut 30° langsung dipakai sebagai sudut terhadap normal, dan 50 Wb jika luas tidak diubah ke m²."
+    },
+    {
+      "id": "08d-02",
+      "level": "OSK",
+      "teks": "Fluks magnetik yang menembus kumparan 100 lilitan berkurang dari 0,05 Wb menjadi 0,01 Wb dalam waktu 0,2 s. Besar GGL induksi rata-rata pada kumparan adalah ....",
+      "opsi": [
+        "0,2 V",
+        "20 V",
+        "30 V",
+        "25 V"
+      ],
+      "kunci": 1,
+      "pembahasan": "Menurut hukum Faraday, ε = N × ΔΦ/Δt = 100 × (0,05 − 0,01)/0,2 = 100 × 0,2 = 20 V. Nilai 0,2 V muncul jika jumlah lilitan dilupakan, sedangkan 30 V muncul jika kedua nilai fluks dijumlahkan, bukan dikurangkan."
+    },
+    {
+      "id": "08d-03",
+      "level": "OSK",
+      "teks": "Kutub utara sebuah magnet batang digerakkan mendekati ujung P sebuah kumparan yang ujung-ujung kawatnya dihubungkan ke galvanometer. Pernyataan yang benar adalah ....",
+      "opsi": [
+        "Ujung P menjadi kutub selatan sehingga kumparan menarik magnet",
+        "Ujung P menjadi kutub utara sehingga kumparan menarik magnet",
+        "Ujung P menjadi kutub utara sehingga kumparan menolak magnet",
+        "Ujung P tidak menjadi kutub karena magnet tidak menyentuh kumparan"
+      ],
+      "kunci": 2,
+      "pembahasan": "Menurut hukum Lenz, arus induksi menimbulkan medan yang melawan perubahan fluks penyebabnya. Fluks bertambah karena kutub utara mendekat, sehingga ujung P menjadi kutub utara dan menolak magnet. Jika kumparan justru menarik magnet, energi akan muncul tanpa usaha, dan itu melanggar kekekalan energi."
+    },
+    {
+      "id": "08d-04",
+      "level": "OSK",
+      "teks": "Sebuah transformator ideal memiliki 1.000 lilitan primer dan 50 lilitan sekunder. Kumparan primer dihubungkan ke tegangan AC 220 V dan kumparan sekunder mengalirkan arus 2 A ke sebuah alat. Jenis transformator dan kuat arus primernya adalah ....",
+      "opsi": [
+        "step-down, 0,1 A",
+        "step-down, 40 A",
+        "step-up, 0,1 A",
+        "step-up, 40 A"
+      ],
+      "kunci": 0,
+      "pembahasan": "Lilitan sekunder lebih sedikit, sehingga tegangan sekunder lebih kecil: V_s = 220 × 50/1.000 = 11 V, jadi trafo ini step-down. Pada trafo ideal, daya masuk sama dengan daya keluar, sehingga I_p = I_s × N_s/N_p = 2 × 50/1.000 = 0,1 A. Nilai 40 A muncul jika perbandingan lilitan dibalik."
+    },
+    {
+      "id": "08d-05",
+      "level": "OSK",
+      "teks": "Perhatikan kegiatan berikut.\n(1) Magnet batang diletakkan diam di dalam kumparan\n(2) Magnet batang digerakkan keluar-masuk kumparan\n(3) Kumparan diputar di antara kutub-kutub magnet\n(4) Kumparan primer di sebelahnya dialiri arus searah yang tetap besarnya\nKegiatan yang menimbulkan arus induksi pada kumparan adalah ....",
+      "opsi": [
+        "(2) dan (3)",
+        "(1) dan (4)",
+        "(1), (2), dan (3)",
+        "(2), (3), dan (4)"
+      ],
+      "kunci": 0,
+      "pembahasan": "Arus induksi hanya timbul jika fluks magnetik yang menembus kumparan berubah. Menggerakkan magnet keluar-masuk dan memutar kumparan dalam medan magnet sama-sama mengubah fluks. Magnet yang diam dan arus searah yang tetap menghasilkan fluks yang tetap, sehingga tidak ada GGL induksi walaupun medannya kuat."
+    },
+    {
+      "id": "08d-06",
+      "level": "OSK",
+      "teks": "Sebuah generator AC memiliki kumparan 200 lilitan dengan luas 0,05 m² yang diputar dengan kecepatan sudut 50 rad/s dalam medan magnet 0,2 T. GGL maksimum generator dan akibat jika kecepatan putarnya dijadikan dua kali adalah ....",
+      "opsi": [
+        "100 V; GGL maksimum menjadi dua kali, frekuensinya tetap",
+        "100 V; GGL maksimum tetap, frekuensinya menjadi dua kali",
+        "100 V; GGL maksimum dan frekuensinya sama-sama menjadi dua kali",
+        "50 V; GGL maksimum dan frekuensinya sama-sama menjadi dua kali"
+      ],
+      "kunci": 2,
+      "pembahasan": "GGL maksimum ε_maks = NBAω = 200 × 0,2 × 0,05 × 50 = 100 V. Jika kumparan diputar dua kali lebih cepat, fluks berubah dua kali lebih cepat sehingga GGL maksimum menjadi dua kali, dan jumlah putaran tiap sekon juga dua kali sehingga frekuensinya dua kali. Anggapan frekuensi tetap keliru karena frekuensi GGL sama dengan frekuensi putaran kumparan."
+    },
+    {
+      "id": "08d-07",
+      "level": "OSP",
+      "teks": "Sebuah batang konduktor digerakkan ke kanan dengan kelajuan tetap 5 m/s di atas dua rel sejajar berjarak L = 40 cm seperti pada gambar. Medan magnet 0,5 T tegak lurus bidang rel, dan hambatan total rangkaian 2 Ω. Agar kelajuan batang tetap, batang harus ditarik dengan gaya sebesar ....",
+      "opsi": [
+        "0 N",
+        "0,1 N",
+        "1 N",
+        "0,5 N"
+      ],
+      "kunci": 1,
+      "pembahasan": "GGL induksi ε = BLv = 0,5 × 0,4 × 5 = 1 V, sehingga arus I = 1 ÷ 2 = 0,5 A. Arus ini menimbulkan gaya magnetik yang melawan gerak (hukum Lenz) sebesar F = BIL = 0,5 × 0,5 × 0,4 = 0,1 N, sehingga gaya tarik yang diperlukan juga 0,1 N. Anggapan gaya 0 N keliru karena kelajuan tetap berarti resultan gaya nol, bukan gaya tarik nol.",
+      "gambar": {
+        "file": "08d-07.png",
+        "alt": "Batang konduktor di atas dua rel sejajar berjarak L dengan hambatan R di ujung kiri, bergerak ke kanan dengan kelajuan v dalam medan magnet keluar bidang"
+      }
+    },
+    {
+      "id": "08d-08",
+      "level": "OSP",
+      "teks": "Grafik menunjukkan perubahan fluks magnetik terhadap waktu pada sebuah kumparan 50 lilitan. Besar GGL induksi terbesar dan selang waktu terjadinya adalah ....",
+      "opsi": [
+        "10 V pada selang 0 s sampai 2 s",
+        "20 V pada selang 2 s sampai 5 s",
+        "0,4 V pada selang 5 s sampai 6 s",
+        "20 V pada selang 5 s sampai 6 s"
+      ],
+      "kunci": 3,
+      "pembahasan": "GGL induksi sebanding dengan laju perubahan fluks (kemiringan grafik), bukan besar fluksnya. Pada 0 sampai 2 s: ε = 50 × 0,4/2 = 10 V; pada 2 sampai 5 s fluks tetap sehingga ε = 0; pada 5 sampai 6 s: ε = 50 × 0,4/1 = 20 V. Selang 2 sampai 5 s justru menghasilkan GGL nol walaupun fluksnya paling besar.",
+      "gambar": {
+        "file": "08d-08.png",
+        "alt": "Grafik fluks terhadap waktu: naik dari 0 ke 0,4 Wb pada 0 sampai 2 s, tetap 0,4 Wb sampai 5 s, turun ke 0 pada 6 s"
+      }
+    },
+    {
+      "id": "08d-09",
+      "level": "OSP",
+      "teks": "Daya listrik 100 kW dikirim melalui kabel transmisi berhambatan total 5 Ω. Daya yang hilang pada kabel jika daya dikirim dengan tegangan 10 kV dan jika dikirim dengan tegangan 100 kV berturut-turut adalah ....",
+      "opsi": [
+        "500 W dan 50 W",
+        "50 W dan 5 W",
+        "500 W dan 5 W",
+        "20 MW dan 2.000 MW"
+      ],
+      "kunci": 2,
+      "pembahasan": "Arus pada kabel I = P/V, yaitu 10 A pada 10 kV dan 1 A pada 100 kV. Daya hilang P = I²R = 10² × 5 = 500 W dan 1² × 5 = 5 W. Tegangan sepuluh kali lebih besar membuat kerugian menjadi seperseratus. Nilai 20 MW dan 2.000 MW muncul dari rumus V²/R yang salah dipakai, sebab V di situ adalah tegangan kirim, bukan tegangan pada kabel."
+    },
+    {
+      "id": "08d-10",
+      "level": "OSP",
+      "teks": "Sebuah transformator dengan efisiensi 80% menurunkan tegangan 220 V menjadi 22 V untuk menyalakan alat yang memerlukan daya 44 W. Kuat arus pada kumparan primer adalah ....",
+      "opsi": [
+        "0,25 A",
+        "0,20 A",
+        "0,16 A",
+        "2,5 A"
+      ],
+      "kunci": 0,
+      "pembahasan": "Daya keluaran 44 W adalah 80% dari daya masukan, sehingga P_p = 44 ÷ 0,8 = 55 W. Arus primer I_p = 55 ÷ 220 = 0,25 A. Nilai 0,20 A adalah hasil untuk trafo ideal, sedangkan 0,16 A muncul jika efisiensi dikalikan, bukan dibagi."
+    },
+    {
+      "id": "08d-11",
+      "level": "OSP",
+      "teks": "Sebuah magnet kuat dijatuhkan ke dalam pipa tembaga tegak dan ke dalam pipa PVC yang sama panjang. Perhatikan pernyataan berikut.\n(1) Magnet di dalam pipa tembaga memerlukan waktu lebih lama untuk sampai di ujung bawah\n(2) Arus pusar pada dinding pipa tembaga menimbulkan medan magnet yang melawan gerak magnet\n(3) Magnet melambat karena tertarik ke dinding pipa tembaga yang bersifat feromagnetik\n(4) Jika pipa tembaga dibelah memanjang sehingga ada celah, perlambatan magnet berkurang\nPernyataan yang benar adalah ....",
+      "opsi": [
+        "(1), (2), dan (3)",
+        "(1) dan (3)",
+        "(3) dan (4)",
+        "(1), (2), dan (4)"
+      ],
+      "kunci": 3,
+      "pembahasan": "Magnet yang jatuh mengubah fluks pada dinding tembaga sehingga timbul arus pusar (arus Eddy) yang medannya melawan gerak magnet, sehingga magnet melambat. Celah memanjang memutus jalur melingkar arus pusar, sehingga arusnya mengecil dan perlambatan berkurang. Tembaga bukan bahan feromagnetik dan tidak menarik magnet; perlambatan terjadi karena induksi, bukan tarikan."
+    },
+    {
+      "id": "08d-12",
+      "level": "OSP",
+      "teks": "Sebuah generator memakai cincin belah (komutator) dan kumparannya diputar 50 putaran per sekon. Gambar menunjukkan empat bentuk grafik GGL terhadap waktu. Grafik keluaran generator ini dan banyak puncak GGL setiap sekon adalah ....",
+      "opsi": [
+        "Grafik 2, dengan 50 puncak setiap sekon",
+        "Grafik 2, dengan 100 puncak setiap sekon",
+        "Grafik 1, dengan 50 puncak setiap sekon",
+        "Grafik 3, dengan tegangan tetap"
+      ],
+      "kunci": 1,
+      "pembahasan": "Komutator membalik hubungan kumparan ke rangkaian luar setiap setengah putaran, sehingga bagian negatif gelombang sinus dibalik menjadi positif dan menghasilkan bentuk seperti Grafik 2. Setiap putaran menghasilkan dua puncak, jadi 50 putaran per sekon menghasilkan 100 puncak per sekon. Grafik 1 adalah keluaran generator AC dengan cincin geser, sedangkan tegangan tetap seperti Grafik 3 dihasilkan baterai.",
+      "gambar": {
+        "file": "08d-12.png",
+        "alt": "Empat grafik GGL terhadap waktu: Grafik 1 sinus bolak-balik, Grafik 2 sinus yang bagian negatifnya dibalik menjadi positif, Grafik 3 garis datar positif, Grafik 4 hanya setengah gelombang positif dengan jeda nol"
+      }
+    },
+    {
+      "id": "08d-13",
+      "level": "OSN",
+      "teks": "Sebuah pembangkit menghasilkan daya 2 MW pada tegangan 20 kV. Daya itu dikirim melalui kabel berhambatan total 50 Ω. Jika daya dikirim setelah tegangannya dinaikkan dengan trafo ideal 1 : 10, dibandingkan jika dikirim langsung tanpa trafo, persentase daya yang hilang pada kabel berturut-turut adalah ....",
+      "opsi": [
+        "2,5% dan 25%",
+        "0,25% dan 25%",
+        "0,25% dan 2,5%",
+        "25% dan 0,25%"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dengan trafo, tegangan menjadi 200 kV sehingga arus 2 × 10⁶ ÷ 2 × 10⁵ = 10 A dan daya hilang 10² × 50 = 5 kW, yaitu 0,25% dari 2 MW. Tanpa trafo, arus 100 A sehingga daya hilang 100² × 50 = 500 kW, yaitu 25%. Menaikkan tegangan 10 kali menurunkan kerugian 100 kali karena kerugian sebanding dengan kuadrat arus."
+    },
+    {
+      "id": "08d-14",
+      "level": "OSN",
+      "teks": "Sebuah batang konduktor bermassa 20 g dan panjang 0,5 m dapat meluncur tanpa gesekan pada dua rel vertikal yang ujung atasnya dihubungkan oleh hambatan 0,5 Ω. Medan magnet horizontal 0,4 T tegak lurus bidang rel. Batang dilepas dari keadaan diam. Jika g = 10 m/s² dan hambatan rel serta batang diabaikan, kelajuan terbesar (kelajuan terminal) batang adalah ....",
+      "opsi": [
+        "0,5 m/s",
+        "0,625 m/s",
+        "1,25 m/s",
+        "2,5 m/s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Saat batang jatuh, timbul GGL ε = BLv dan arus I = BLv/R, sehingga ada gaya magnetik ke atas F = BIL = B²L²v/R yang makin besar seiring bertambahnya kelajuan. Kelajuan terminal tercapai saat gaya ini sama dengan berat: v = mgR/(B²L²) = (0,02 × 10 × 0,5)/(0,16 × 0,25) = 2,5 m/s. Nilai 0,5 m/s muncul jika B dan L tidak dikuadratkan, sedangkan 1,25 m/s muncul jika hanya L yang tidak dikuadratkan."
+    },
+    {
+      "id": "08d-15",
+      "level": "OSN",
+      "teks": "Seorang siswa menghubungkan kumparan primer sebuah transformator ke baterai 12 V melalui sakelar, sedangkan kumparan sekundernya dihubungkan ke lampu kecil. Saat sakelar ditutup, lampu menyala sesaat lalu padam walaupun sakelar tetap tertutup. Saat sakelar dibuka, lampu menyala sesaat lagi. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "GGL induksi hanya timbul saat arus primer berubah, dan arah arus induksi saat sakelar dibuka sama dengan saat sakelar ditutup",
+        "Lampu padam karena inti besi menjadi terlalu panas sehingga berhenti meneruskan energi",
+        "GGL induksi hanya timbul saat arus primer berubah, dan arah arus induksi saat sakelar dibuka berlawanan dengan saat sakelar ditutup",
+        "Arus searah mengalir langsung dari kumparan primer ke sekunder melalui inti besi, lalu terputus setelah inti termagnetisasi"
+      ],
+      "kunci": 2,
+      "pembahasan": "Arus searah yang tetap menghasilkan fluks tetap, sehingga GGL induksi hanya muncul saat arus primer naik (sakelar ditutup) atau turun (sakelar dibuka). Saat ditutup fluks bertambah dan saat dibuka fluks berkurang, sehingga menurut hukum Lenz arah arus induksinya berlawanan. Tidak ada arus yang mengalir langsung melalui inti besi karena kumparan primer dan sekunder terisolasi secara listrik; energi berpindah lewat perubahan medan magnet."
+    },
+    {
+      "id": "08d-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah kumparan persegi bersisi 10 cm berada dalam medan magnet homogen 0,8 T. Mula-mula bidang kumparan tegak lurus garis medan, lalu kumparan diputar hingga bidangnya sejajar garis medan. Besar perubahan fluks magnetiknya adalah ....",
+      "opsi": [
+        "8 × 10⁻³ Wb",
+        "0 Wb",
+        "1,6 × 10⁻² Wb",
+        "80 Wb"
+      ],
+      "kunci": 0,
+      "pembahasan": "Luas kumparan A = 0,1 × 0,1 = 0,01 m². Saat bidang tegak lurus medan, fluks Φ₁ = BA = 0,8 × 0,01 = 8 × 10⁻³ Wb, dan saat bidang sejajar medan tidak ada garis medan yang menembus, sehingga Φ₂ = 0. Jadi perubahan fluksnya 8 × 10⁻³ Wb. Nilai 1,6 × 10⁻² Wb berlaku untuk putaran 180°, sedangkan 80 Wb muncul jika luas 100 cm² tidak diubah ke m²."
+    },
+    {
+      "id": "08d-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Fluks magnetik yang menembus sebuah kumparan 200 lilitan berubah dengan laju tetap 0,05 Wb/s. Hambatan total kumparan dan rangkaiannya 40 Ω. Kuat arus induksi yang mengalir adalah ....",
+      "opsi": [
+        "4 A",
+        "0,25 A",
+        "10 A",
+        "2,5 A"
+      ],
+      "kunci": 1,
+      "pembahasan": "GGL induksi ε = N × ΔΦ/Δt = 200 × 0,05 = 10 V, sehingga arus I = ε/R = 10 ÷ 40 = 0,25 A. Nilai 10 A muncul jika GGL langsung dianggap sebagai arus, sedangkan 4 A muncul jika pembagiannya terbalik (R ÷ ε)."
+    },
+    {
+      "id": "08d-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Saat kutub utara magnet dimasukkan perlahan ke dalam kumparan, jarum galvanometer menyimpang 2 skala ke kanan. Jika kutub utara itu kemudian ditarik keluar dengan lebih cepat, jarum galvanometer akan ....",
+      "opsi": [
+        "menyimpang ke kanan lebih dari 2 skala",
+        "menyimpang ke kiri lebih dari 2 skala",
+        "menyimpang ke kiri tepat 2 skala",
+        "tetap di angka nol"
+      ],
+      "kunci": 1,
+      "pembahasan": "Menarik magnet keluar membuat fluks berkurang, kebalikan dari saat dimasukkan, sehingga arah arus induksi berbalik dan jarum menyimpang ke kiri. Gerakan yang lebih cepat membuat laju perubahan fluks lebih besar, sehingga simpangannya lebih dari 2 skala. Simpangan ke kanan keliru karena arah arus bergantung pada bertambah atau berkurangnya fluks."
+    },
+    {
+      "id": "08d-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah kereta melaju 20 m/s di atas rel lurus. Gandar rodanya yang terbuat dari logam panjangnya 1,5 m, dan komponen vertikal medan magnet Bumi di tempat itu 4 × 10⁻⁵ T. Beda potensial yang timbul di antara kedua ujung gandar adalah ....",
+      "opsi": [
+        "8 × 10⁻⁴ V",
+        "3 × 10⁻⁶ V",
+        "1,2 × 10⁻³ V",
+        "6 × 10⁻⁵ V"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gandar bergerak memotong komponen vertikal medan Bumi, sehingga ε = BLv = 4 × 10⁻⁵ × 1,5 × 20 = 1,2 × 10⁻³ V. Nilai 8 × 10⁻⁴ V muncul jika panjang gandar dilupakan (B × v), sedangkan 6 × 10⁻⁵ V muncul jika kelajuan dilupakan (B × L)."
+    },
+    {
+      "id": "08d-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah pengisi daya ponsel memakai transformator ideal untuk menurunkan tegangan 220 V menjadi 5 V. Jika kumparan primernya 880 lilitan, banyak lilitan kumparan sekundernya adalah ....",
+      "opsi": [
+        "38.720 lilitan",
+        "44 lilitan",
+        "20 lilitan",
+        "176 lilitan"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada trafo ideal Vp/Vs = Np/Ns, sehingga Ns = Np × Vs/Vp = 880 × 5/220 = 20 lilitan. Nilai 38.720 muncul jika perbandingannya dibalik (880 × 220/5), sedangkan 44 adalah perbandingan tegangan 220/5, bukan jumlah lilitan."
+    },
+    {
+      "id": "08d-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang siswa ingin memperbesar GGL maksimum sebuah generator AC sederhana. Cara yang TIDAK menaikkan GGL maksimum generator adalah ....",
+      "opsi": [
+        "menambah jumlah lilitan kumparan",
+        "memakai magnet dengan medan lebih kuat",
+        "memakai kawat kumparan yang lebih tebal",
+        "memutar kumparan dengan lebih cepat"
+      ],
+      "kunci": 2,
+      "pembahasan": "GGL maksimum generator ε_maks = NBAω, jadi hanya bergantung pada jumlah lilitan, kuat medan, luas kumparan, dan kecepatan sudut. Kawat yang lebih tebal hanya memperkecil hambatan kumparan, tidak mengubah GGL. Ketiga cara lainnya masing-masing menaikkan N, B, atau ω."
+    },
+    {
+      "id": "08d-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Alat berikut yang cara kerja utamanya TIDAK memanfaatkan induksi elektromagnetik adalah ....",
+      "opsi": [
+        "dinamo sepeda",
+        "kompor induksi",
+        "transformator",
+        "setrika listrik"
+      ],
+      "kunci": 3,
+      "pembahasan": "Setrika listrik memanaskan elemen karena arus mengalir melalui kawat berhambatan besar (efek Joule), tanpa memerlukan perubahan fluks magnetik. Dinamo sepeda menghasilkan GGL dari magnet yang berputar, kompor induksi memanaskan panci dengan arus pusar, dan transformator memindahkan energi melalui perubahan fluks di inti besi."
+    },
+    {
+      "id": "08d-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Arus pada sebuah induktor 0,2 H turun dari 3 A menjadi nol dalam waktu 0,05 s. Besar GGL induksi diri rata-rata pada induktor adalah ....",
+      "opsi": [
+        "0,6 V",
+        "12 V",
+        "300 V",
+        "0,03 V"
+      ],
+      "kunci": 1,
+      "pembahasan": "GGL induksi diri ε = L × ΔI/Δt = 0,2 × 3/0,05 = 12 V. Nilai 0,6 V muncul jika selang waktu tidak dipakai (L × ΔI), sedangkan 0,03 V muncul jika selang waktu dikalikan, bukan dibagi."
+    },
+    {
+      "id": "08d-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah kumparan dengan induktansi 2 H dialiri arus tetap 3 A. Energi yang tersimpan dalam medan magnet kumparan adalah ....",
+      "opsi": [
+        "6 J",
+        "9 J",
+        "18 J",
+        "3 J"
+      ],
+      "kunci": 1,
+      "pembahasan": "Energi pada induktor W = ½LI² = ½ × 2 × 3² = 9 J. Nilai 18 J muncul jika faktor ½ dilupakan, dan 6 J muncul jika arus tidak dikuadratkan (L × I)."
+    },
+    {
+      "id": "08d-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Inti besi transformator dibuat dari lempengan-lempengan tipis yang disekat satu sama lain, bukan dari besi pejal. Tujuannya adalah ....",
+      "opsi": [
+        "mengurangi arus pusar yang memanaskan inti",
+        "agar arus searah dapat melewati trafo",
+        "menambah jumlah lilitan kumparan sekunder",
+        "membuat fluks magnetik di inti tetap"
+      ],
+      "kunci": 0,
+      "pembahasan": "Fluks yang berubah di dalam besi pejal menimbulkan arus pusar (arus Eddy) yang berputar di dalam inti dan mengubah energi menjadi panas. Lempengan tipis yang disekat memutus jalur arus itu sehingga kerugian berkurang. Fluks di inti trafo justru harus berubah, dan trafo tetap tidak bekerja dengan arus searah."
+    },
+    {
+      "id": "08d-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang fluks magnetik berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Fluks terbesar terjadi saat bidang kumparan tegak lurus garis medan magnet.",
+        "Fluks bernilai nol saat garis normal bidang kumparan sejajar dengan garis medan.",
+        "Satuan fluks magnetik weber setara dengan tesla meter persegi.",
+        "Memperbesar luas kumparan tanpa mengubah medan dan sudutnya tidak mengubah fluks."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena saat bidang tegak lurus medan, garis normal sejajar medan (θ = 0°) sehingga Φ = BA bernilai terbesar. Pernyataan (2) salah karena normal yang sejajar medan justru memberi fluks terbesar; fluks nol terjadi jika bidang sejajar medan. Pernyataan (3) benar karena Φ = BA sehingga 1 Wb = 1 T·m². Pernyataan (4) salah karena fluks sebanding dengan luas, sehingga luas yang bertambah menambah fluks."
+    },
+    {
+      "id": "08d-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang generator listrik berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Generator mengubah energi listrik menjadi energi gerak.",
+        "GGL generator AC bernilai terbesar saat bidang kumparan tegak lurus medan magnet.",
+        "Generator DC memakai dua cincin geser utuh agar arusnya searah.",
+        "Frekuensi GGL generator AC sama dengan frekuensi putaran kumparannya."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena generator mengubah energi gerak menjadi energi listrik; kebalikannya adalah motor. Pernyataan (2) salah karena saat bidang tegak lurus medan fluksnya terbesar tetapi sesaat tidak berubah, sehingga GGL nol; GGL terbesar terjadi saat bidang sejajar medan. Pernyataan (3) salah karena generator DC memakai komutator (cincin belah), sedangkan cincin geser utuh dipakai generator AC. Pernyataan (4) benar karena setiap satu putaran kumparan menghasilkan satu gelombang GGL bolak-balik."
+    },
+    {
+      "id": "08d-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Lampu dinamo sepeda menyala lebih terang ketika sepeda dikayuh lebih cepat.",
+      "alasan": "GGL induksi sebanding dengan laju perubahan fluks magnetik yang menembus kumparan.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: roda yang berputar lebih cepat memutar magnet dinamo lebih cepat sehingga lampu lebih terang. Alasan benar sesuai hukum Faraday, ε = N ΔΦ/Δt. Alasan menjelaskan pernyataan, karena putaran yang lebih cepat membuat fluks berubah lebih cepat sehingga GGL dan arusnya lebih besar."
+    },
+    {
+      "id": "08d-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Transformator dapat dipakai untuk menaikkan tegangan aki mobil 12 V menjadi 220 V.",
+      "alasan": "Perbandingan tegangan primer dan sekunder trafo sama dengan perbandingan jumlah lilitannya.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena aki menghasilkan tegangan searah yang tetap, sehingga fluks di inti trafo tidak berubah dan tidak ada GGL di kumparan sekunder. Alasan benar, Vp/Vs = Np/Ns, tetapi rumus itu hanya berlaku untuk arus bolak-balik. Jadi pernyataan salah dan alasan benar."
+    },
+    {
+      "id": "08d-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah kumparan 50 lilitan seluas 0,04 m² berada dalam medan magnet 0,5 T dengan bidang tegak lurus medan. Dalam 0,1 s kumparan diputar 90° sehingga bidangnya sejajar medan. Jika hambatan kumparan 4 Ω, arus induksi rata-rata yang mengalir adalah ....",
+      "opsi": [
+        "5 A",
+        "2,5 A",
+        "0,05 A",
+        "1,25 A"
+      ],
+      "kunci": 1,
+      "pembahasan": "Fluks awal Φ₁ = BA = 0,5 × 0,04 = 0,02 Wb dan fluks akhir nol, sehingga ΔΦ = 0,02 Wb. GGL rata-rata ε = 50 × 0,02/0,1 = 10 V dan arus I = 10 ÷ 4 = 2,5 A. Nilai 5 A muncul jika putaran 90° dianggap seperti putaran 180° (ΔΦ = 2BA), sedangkan 0,05 A muncul jika jumlah lilitan dilupakan."
+    },
+    {
+      "id": "08d-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Fluks magnetik yang menembus kumparan 100 lilitan berkurang dari 0,03 Wb menjadi 0,01 Wb. Hambatan total rangkaian kumparan 20 Ω, sedangkan lamanya perubahan tidak diketahui. Muatan listrik total yang mengalir melalui kumparan adalah ....",
+      "opsi": [
+        "0,2 C",
+        "1 × 10⁻³ C",
+        "40 C",
+        "0,1 C"
+      ],
+      "kunci": 3,
+      "pembahasan": "Arus I = ε/R = N(ΔΦ/Δt)/R, sehingga muatan q = I × Δt = NΔΦ/R dan lamanya perubahan tercoret. Jadi q = 100 × 0,02/20 = 0,1 C. Nilai 0,2 C muncul jika kedua nilai fluks dijumlahkan, sedangkan 1 × 10⁻³ C muncul jika jumlah lilitan dilupakan."
+    },
+    {
+      "id": "08d-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah batang logam sepanjang 0,5 m digeser dengan kelajuan tetap 10 m/s di atas dua rel sejajar dalam medan magnet 0,4 T yang tegak lurus bidang rel. Ujung-ujung rel dihubungkan dengan hambatan 4 Ω. Daya yang harus diberikan untuk menjaga kelajuan batang tetap adalah ....",
+      "opsi": [
+        "1 W",
+        "4 W",
+        "0,25 W",
+        "0,1 W"
+      ],
+      "kunci": 0,
+      "pembahasan": "GGL ε = BLv = 0,4 × 0,5 × 10 = 2 V dan arus I = 2 ÷ 4 = 0,5 A. Gaya pengereman F = BIL = 0,4 × 0,5 × 0,5 = 0,1 N, sehingga daya dorong P = Fv = 0,1 × 10 = 1 W, sama dengan daya panas I²R = 0,25 × 4 = 1 W. Nilai 4 W muncul jika ε² tidak dibagi R, dan 0,1 W adalah besar gaya, bukan daya."
+    },
+    {
+      "id": "08d-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kumparan generator 400 lilitan seluas 0,05 m² diputar 300 putaran per menit di dalam medan magnet 0,2 T. Frekuensi dan GGL maksimum generator adalah ....",
+      "opsi": [
+        "300 Hz dan sekitar 7.540 V",
+        "5 Hz dan 20 V",
+        "31,4 Hz dan sekitar 126 V",
+        "5 Hz dan sekitar 126 V"
+      ],
+      "kunci": 3,
+      "pembahasan": "Frekuensi f = 300 putaran/60 s = 5 Hz, sehingga ω = 2πf = 10π rad/s. GGL maksimum ε_maks = NBAω = 400 × 0,2 × 0,05 × 10π = 40π ≈ 126 V. Nilai 300 Hz muncul jika putaran per menit dianggap per sekon, sedangkan 20 V muncul jika frekuensi f dipakai sebagai ω tanpa dikalikan 2π."
+    },
+    {
+      "id": "08d-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah transformator menerima daya 500 W dan efisiensinya 90%. Tegangan sekundernya 50 V. Kuat arus sekunder dan daya yang berubah menjadi panas di trafo adalah ....",
+      "opsi": [
+        "9 A dan 50 W",
+        "10 A dan 50 W",
+        "9 A dan 450 W",
+        "11,1 A dan 50 W"
+      ],
+      "kunci": 0,
+      "pembahasan": "Daya keluaran Ps = 90% × 500 = 450 W, sehingga Is = 450 ÷ 50 = 9 A. Daya yang hilang menjadi panas 500 − 450 = 50 W. Nilai 10 A adalah hasil untuk trafo ideal, sedangkan 11,1 A muncul jika daya masukan dibagi efisiensi, padahal yang diketahui adalah daya masukan."
+    },
+    {
+      "id": "08d-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Induktansi solenoid berinti udara memenuhi L = μ₀N²A/l. Jumlah lilitan sebuah solenoid dijadikan 2 kali dan panjangnya juga dijadikan 2 kali, sedangkan luas penampangnya tetap. Induktansinya menjadi ....",
+      "opsi": [
+        "4 kali semula",
+        "sama dengan semula",
+        "2 kali semula",
+        "8 kali semula"
+      ],
+      "kunci": 2,
+      "pembahasan": "Induktansi sebanding dengan N² dan berbanding terbalik dengan l. Lilitan 2 kali membuat N² menjadi 4 kali, dan panjang 2 kali membagi hasilnya dengan 2, sehingga L menjadi 4/2 = 2 kali. Jawaban sama dengan semula muncul jika N dianggap tidak dikuadratkan sehingga pengaruh N dan l saling meniadakan."
+    },
+    {
+      "id": "08d-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dua kumparan yang berdekatan memiliki induktansi bersama 0,15 H. Arus pada kumparan pertama naik dari 2 A menjadi 8 A dalam 0,02 s. Besar GGL induksi rata-rata pada kumparan kedua adalah ....",
+      "opsi": [
+        "45 V",
+        "60 V",
+        "15 V",
+        "1,8 × 10⁻² V"
+      ],
+      "kunci": 0,
+      "pembahasan": "GGL pada kumparan kedua ε₂ = M × ΔI₁/Δt = 0,15 × (8 − 2)/0,02 = 0,15 × 300 = 45 V. Nilai 60 V muncul jika arus akhir 8 A dipakai sebagai perubahan arus, dan 15 V jika arus awal 2 A yang dipakai. Nilai 1,8 × 10⁻² V muncul jika selang waktu dikalikan."
+    },
+    {
+      "id": "08d-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah pembangkit mengirim daya tetap melalui kabel transmisi yang sama. Pada tegangan V, daya yang hilang di kabel 4% dari daya kirim. Jika tegangan kirim dinaikkan menjadi 2V, persentase daya yang hilang menjadi ....",
+      "opsi": [
+        "2%",
+        "8%",
+        "1%",
+        "16%"
+      ],
+      "kunci": 2,
+      "pembahasan": "Untuk daya kirim tetap, arus I = P/V sehingga tegangan 2 kali membuat arus menjadi setengahnya. Rugi daya I²R menjadi (½)² = ¼ kali, yaitu 4% ÷ 4 = 1%. Nilai 2% muncul jika rugi daya dianggap sebanding dengan arus, sedangkan 16% muncul dari anggapan keliru bahwa rugi daya sebanding dengan kuadrat tegangan kirim."
+    },
+    {
+      "id": "08d-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah batang logam sepanjang 0,5 m diputar pada salah satu ujungnya dengan kecepatan sudut 20 rad/s dalam bidang yang tegak lurus medan magnet 0,4 T. GGL induksi antara kedua ujung batang memenuhi ε = ½BωL². Besar GGL tersebut adalah ....",
+      "opsi": [
+        "1 V",
+        "2 V",
+        "4 V",
+        "0,5 V"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dengan rumus yang diberikan, ε = ½ × 0,4 × 20 × 0,5² = ½ × 0,4 × 20 × 0,25 = 1 V. Faktor ½ muncul karena titik-titik pada batang bergerak dengan kelajuan berbeda, dari nol di poros sampai ωL di ujung, sehingga kelajuan rata-ratanya ½ωL. Nilai 2 V muncul jika faktor ½ dilupakan, yaitu jika kelajuan ujung ωL dipakai untuk seluruh batang, sedangkan 4 V muncul jika L tidak dikuadratkan."
+    },
+    {
+      "id": "08d-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kutub selatan sebuah magnet batang didekatkan ke ujung P sebuah kumparan. Arah arus induksi pada kumparan jika dilihat dari sisi magnet (menghadap ujung P) adalah ....",
+      "opsi": [
+        "berlawanan jarum jam, karena ujung P menjadi kutub utara",
+        "searah jarum jam, karena ujung P menjadi kutub selatan",
+        "berlawanan jarum jam, karena ujung P menjadi kutub selatan",
+        "searah jarum jam, karena ujung P menjadi kutub utara"
+      ],
+      "kunci": 1,
+      "pembahasan": "Fluks bertambah saat kutub selatan mendekat, sehingga menurut hukum Lenz ujung P harus menjadi kutub selatan untuk menolak magnet. Dengan kaidah tangan kanan, ujung kumparan yang tampak dialiri arus berlawanan jarum jam menjadi kutub utara, sehingga ujung kutub selatan tampak dialiri arus searah jarum jam. Pilihan kutub utara keliru karena kutub utara di ujung P akan menarik kutub selatan magnet."
+    },
+    {
+      "id": "08d-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Sebuah batang digerakkan dengan kelajuan tetap di atas dua rel sejajar dalam medan magnet homogen yang tegak lurus bidang rel. Hambatan yang menghubungkan ujung-ujung rel kemudian diganti dengan hambatan yang lebih kecil, sedangkan kelajuan batang dijaga tetap. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "GGL induksi pada batang bertambah.",
+        "Arus induksi yang mengalir bertambah.",
+        "Gaya yang diperlukan untuk menjaga kelajuan batang tetap berkurang.",
+        "Daya yang berubah menjadi panas di hambatan bertambah."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena ε = BLv tidak bergantung pada hambatan. Pernyataan (2) benar karena I = ε/R sehingga R yang lebih kecil memperbesar arus. Pernyataan (3) salah karena gaya pengereman F = BIL ikut membesar bersama arus, sehingga gaya dorong yang diperlukan justru bertambah. Pernyataan (4) benar karena daya panas P = ε²/R bertambah jika R mengecil dengan ε tetap."
+    },
+    {
+      "id": "08d-41",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang transformator nyata berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Inti besi dibuat berlapis-lapis tipis yang disekat untuk mengurangi arus pusar.",
+        "Efisiensi trafo nyata selalu kurang dari 100%.",
+        "Kawat tembaga yang cukup tebal dipakai untuk mengurangi kerugian panas I²R pada kumparan.",
+        "Kebocoran fluks membuat sebagian energi tidak sampai ke kumparan sekunder."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena lapisan tipis yang disekat memutus jalur arus pusar di inti. Pernyataan (2) benar karena selalu ada energi yang berubah menjadi panas akibat arus pusar, histeresis, dan hambatan kawat. Pernyataan (3) benar karena kawat tebal memiliki hambatan kecil sehingga kerugian I²R berkurang. Pernyataan (4) benar karena sebagian garis medan dari primer tidak menembus kumparan sekunder. Jadi keempat pernyataan benar."
+    },
+    {
+      "id": "08d-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Pada generator AC, GGL induksi bernilai nol pada saat bidang kumparan tegak lurus garis medan magnet.",
+      "alasan": "Generator DC memakai komutator sehingga arus yang keluar selalu searah.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: saat bidang tegak lurus medan, fluksnya terbesar tetapi sesaat tidak berubah, sehingga ε = NBAω sin ωt bernilai nol. Alasan juga benar karena komutator membalik sambungan kumparan tiap setengah putaran. Namun alasan tentang komutator generator DC tidak menjelaskan mengapa GGL nol pada posisi itu, sehingga keduanya tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "08d-43",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Rugi daya pada kabel transmisi berkurang jika daya yang sama dikirim dengan tegangan yang lebih tinggi.",
+      "alasan": "Rugi daya pada kabel transmisi sebanding dengan kuadrat tegangan kirimnya.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: untuk daya tetap, tegangan tinggi membuat arus I = P/V kecil sehingga rugi daya I²R kecil. Alasan salah karena rugi daya sebanding dengan kuadrat arus; untuk daya kirim tetap, rugi daya justru berbanding terbalik dengan kuadrat tegangan. Rumus V²/R tidak dapat dipakai karena V adalah tegangan kirim, bukan beda potensial pada kabel."
+    },
+    {
+      "id": "08d-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah magnet batang dijatuhkan tegak melalui kumparan yang dihubungkan ke sensor tegangan. Grafik tegangan terhadap waktu menunjukkan satu puncak positif saat magnet masuk, lalu satu puncak negatif yang lebih tinggi dan lebih sempit saat magnet keluar. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "Tanda berbalik karena kutub magnet berbalik di dalam kumparan, dan puncak kedua lebih tinggi karena magnet lebih dekat",
+        "Tanda berbalik karena fluks berkurang saat magnet keluar, dan puncak kedua lebih tinggi karena hambatan kumparan turun",
+        "Tanda berbalik karena arus pertama membalik kutub magnet, dan puncak kedua lebih tinggi karena gaya Lenz mempercepat magnet",
+        "Tanda berbalik karena fluks berkurang saat magnet keluar, dan puncak kedua lebih tinggi karena magnet bergerak lebih cepat"
+      ],
+      "kunci": 3,
+      "pembahasan": "Saat magnet masuk fluks bertambah dan saat keluar fluks berkurang, sehingga menurut hukum Lenz arah GGL berbalik. Magnet terus dipercepat gravitasi, sehingga saat keluar kelajuannya lebih besar; fluks berubah lebih cepat sehingga puncaknya lebih tinggi dan waktunya lebih singkat. Luas di bawah kedua puncak sama besar karena perubahan fluks totalnya sama. Gaya Lenz justru menghambat magnet, bukan mempercepatnya, dan kutub magnet tidak berbalik."
+    },
+    {
+      "id": "08d-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah kawat persegi bersisi 0,2 m dan berhambatan 0,5 Ω digerakkan dengan kelajuan tetap 2 m/s memasuki, melewati, lalu meninggalkan daerah medan magnet 0,5 T selebar 0,5 m. Medan tegak lurus bidang kawat. Arus induksi pada kawat selama melewati daerah medan adalah ....",
+      "opsi": [
+        "0,4 A selama 0,1 s, nol selama 0,15 s, lalu 0,4 A berlawanan arah selama 0,1 s",
+        "0,4 A selama 0,1 s, 0,4 A selama 0,15 s, lalu 0,4 A berlawanan arah selama 0,1 s",
+        "0,4 A selama 0,1 s, nol selama 0,25 s, lalu 0,4 A searah selama 0,1 s",
+        "0,4 A selama 0,1 s, nol selama 0,15 s, lalu 0,4 A searah selama 0,1 s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Saat kawat masuk, luas yang ditembus medan bertambah dengan GGL ε = BLv = 0,5 × 0,2 × 2 = 0,2 V dan arus 0,2 ÷ 0,5 = 0,4 A selama 0,2 ÷ 2 = 0,1 s. Setelah seluruh kawat berada di dalam medan, fluks tetap sehingga arus nol; sisi depan menempuh 0,5 − 0,2 = 0,3 m selama 0,15 s. Saat keluar fluks berkurang, sehingga arus 0,4 A mengalir berlawanan arah selama 0,1 s. Anggapan arus tetap mengalir di dalam medan keliru karena yang menimbulkan GGL adalah perubahan fluks."
+    },
+    {
+      "id": "08d-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah batang bermassa 0,1 kg diletakkan di atas dua rel licin mendatar dalam medan magnet tegak lurus bidang rel, dengan ujung-ujung rel dihubungkan oleh sebuah hambatan. Batang didorong sesaat hingga kelajuannya 4 m/s, lalu dilepas. Energi total yang berubah menjadi panas sampai batang berhenti dan cara batang melambat adalah ....",
+      "opsi": [
+        "0,8 J, dengan perlambatan yang tetap sampai batang berhenti",
+        "1,6 J, dengan perlambatan yang makin kecil seiring berkurangnya kelajuan",
+        "0 J, karena tidak ada gaya luar yang melakukan usaha pada batang",
+        "0,8 J, dengan perlambatan yang makin kecil seiring berkurangnya kelajuan"
+      ],
+      "kunci": 3,
+      "pembahasan": "Gaya pengereman magnetik F = B²L²v/R mengubah seluruh energi kinetik batang menjadi panas di hambatan, yaitu ½mv² = ½ × 0,1 × 4² = 0,8 J. Gaya ini sebanding dengan kelajuan, sehingga makin lambat batang makin kecil gaya dan perlambatannya. Nilai 1,6 J muncul jika faktor ½ dilupakan, sedangkan anggapan 0 J keliru karena gaya magnetik pada batang berarus melakukan usaha negatif."
+    },
+    {
+      "id": "08d-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah solenoid panjangnya 50 cm, terdiri atas 1.000 lilitan, dan luas penampangnya 4 cm². Kumparan kedua sebanyak 200 lilitan dililitkan rapat di bagian tengah solenoid. Arus pada solenoid naik dari 0 menjadi 5 A dalam 0,01 s. Dengan μ₀ = 4π × 10⁻⁷ Wb/A·m dan π = 3,14, GGL rata-rata pada kumparan kedua sekitar ....",
+      "opsi": [
+        "10 V",
+        "5 × 10⁻⁴ V",
+        "0,10 V",
+        "1 × 10⁻³ V"
+      ],
+      "kunci": 2,
+      "pembahasan": "Induktansi bersama M = μ₀N₁N₂A/l = 4 × 3,14 × 10⁻⁷ × 1.000 × 200 × 4 × 10⁻⁴ ÷ 0,5 ≈ 2,0 × 10⁻⁴ H. GGL pada kumparan kedua ε₂ = M × ΔI/Δt = 2,0 × 10⁻⁴ × 5/0,01 ≈ 0,10 V. Nilai 10 V muncul jika 4 cm² ditulis 4 × 10⁻² m², nilai 5 × 10⁻⁴ V muncul jika lilitan kumparan kedua tidak dimasukkan, dan 1 × 10⁻³ V muncul jika panjang 50 cm tidak diubah ke meter."
+    },
+    {
+      "id": "08d-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah cincin aluminium dipasang longgar pada inti besi sebuah kumparan yang dihubungkan ke baterai melalui sakelar. Gaya pada cincin pada tiga tahap berikut adalah: (i) tepat saat sakelar ditutup, (ii) saat sakelar sudah lama tertutup, dan (iii) tepat saat sakelar dibuka. Urutan yang benar adalah ....",
+      "opsi": [
+        "(i) ditolak kumparan, (ii) terus ditolak, (iii) ditarik kumparan",
+        "(i) ditarik kumparan, (ii) tidak ada gaya magnetik, (iii) ditolak kumparan",
+        "(i) ditolak kumparan, (ii) tidak ada gaya magnetik, (iii) ditolak kumparan",
+        "(i) ditolak kumparan, (ii) tidak ada gaya magnetik, (iii) ditarik kumparan"
+      ],
+      "kunci": 3,
+      "pembahasan": "Saat sakelar ditutup, fluks di cincin bertambah sehingga arus induksi cincin membuat medan yang berlawanan dan cincin ditolak. Saat arus sudah tetap, fluks tidak berubah sehingga tidak ada arus induksi dan tidak ada gaya magnetik pada aluminium. Saat sakelar dibuka, fluks berkurang sehingga arus induksi cincin berusaha mempertahankan fluks dan cincin ditarik. Anggapan cincin terus ditolak keliru karena aluminium tidak bersifat magnet tanpa arus induksi."
+    },
+    {
+      "id": "08d-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Sebuah batang konduktor bermassa m dan panjang L dilepas dari keadaan diam dan meluncur tanpa gesekan pada dua rel vertikal yang ujung atasnya dihubungkan oleh hambatan R. Medan magnet horizontal B tegak lurus bidang rel. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Percepatan batang makin kecil seiring bertambahnya kelajuan batang.",
+        "Jika hambatan R diperbesar, kelajuan terminal batang bertambah.",
+        "Saat kelajuan terminal tercapai, laju kerja gaya berat mgv sama dengan daya panas pada hambatan.",
+        "Jika medan magnet dijadikan dua kali, kelajuan terminalnya menjadi setengah kali."
+      ],
+      "kunci": 0,
+      "pembahasan": "Gaya pengereman magnetik pada batang F = B²L²v/R, dan kelajuan terminal diperoleh dari mg = B²L²v/R, yaitu v = mgR/(B²L²). Pernyataan (1) benar karena gaya pengereman bertambah seiring kelajuan, sehingga resultan gaya dan percepatannya makin kecil sampai nol. Pernyataan (2) benar karena v sebanding dengan R. Pernyataan (3) benar karena pada kelajuan tetap energi kinetik tidak berubah, sehingga seluruh energi potensial yang hilang tiap sekon berubah menjadi panas. Pernyataan (4) salah karena v sebanding dengan 1/B², sehingga B dua kali membuat kelajuan terminal menjadi seperempat kali."
+    },
+    {
+      "id": "08d-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Muatan listrik total yang mengalir melalui kumparan akibat suatu perubahan fluks tertentu makin besar jika perubahan fluks itu berlangsung makin cepat.",
+      "alasan": "Besar arus induksi pada kumparan tidak bergantung pada laju perubahan fluks magnetik.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena muatan total q = NΔΦ/R hanya bergantung pada besar perubahan fluks, jumlah lilitan, dan hambatan; perubahan yang cepat menghasilkan arus besar dalam waktu singkat sehingga muatannya sama. Alasan juga salah karena arus I = N(ΔΦ/Δt)/R justru sebanding dengan laju perubahan fluks. Jadi pernyataan dan alasan keduanya salah."
+    }
+  ]
+}

@@ -1,0 +1,678 @@
+{
+  "id": "04d",
+  "judul": "Hukum Newton",
+  "soal": [
+    {
+      "id": "04d-01",
+      "level": "OSK",
+      "teks": "Sebuah balok bermassa 2 kg terletak di lantai licin. Balok ditarik ke kanan dengan gaya 10 N dan ke kiri dengan gaya 4 N secara bersamaan. Percepatan balok adalah ....",
+      "opsi": [
+        "7 m/s² ke kanan",
+        "3 m/s² ke kanan",
+        "5 m/s² ke kanan",
+        "2 m/s² ke kiri"
+      ],
+      "kunci": 1,
+      "pembahasan": "Resultan gaya = 10 − 4 = 6 N ke kanan, karena kedua gaya berlawanan arah. Menurut hukum II Newton a = ΣF ÷ m = 6 ÷ 2 = 3 m/s² ke kanan. Nilai 7 m/s² muncul jika kedua gaya dijumlahkan seolah-olah searah."
+    },
+    {
+      "id": "04d-02",
+      "level": "OSK",
+      "teks": "Sebuah bus melaju lurus dengan kecepatan tetap, lalu tiba-tiba membelok ke kiri. Penumpang yang berdiri merasa terdorong ke kanan. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "Ada gaya dorong dari bus yang mengarah ke kanan pada penumpang",
+        "Tubuh penumpang cenderung tetap bergerak lurus, sedangkan bus berbelok ke kiri",
+        "Gaya berat penumpang berubah arah ke kanan saat bus berbelok",
+        "Lantai bus memberi gaya gesek ke kanan pada kaki penumpang"
+      ],
+      "kunci": 1,
+      "pembahasan": "Menurut hukum I Newton, tubuh penumpang mempertahankan gerak lurusnya (kelembaman). Bus berbelok ke kiri di bawah penumpang, sehingga relatif terhadap bus penumpang tampak terlempar ke kanan. Tidak ada gaya nyata ke kanan; gesekan lantai justru bekerja ke kiri untuk membelokkan kaki penumpang bersama bus."
+    },
+    {
+      "id": "04d-03",
+      "level": "OSK",
+      "teks": "Sebuah buku diam di atas meja. Gaya berat buku adalah gaya tarik Bumi pada buku. Menurut hukum III Newton, pasangan reaksi dari gaya berat buku adalah ....",
+      "opsi": [
+        "gaya tarik buku pada Bumi",
+        "gaya normal meja pada buku",
+        "gaya tekan buku pada meja",
+        "gaya tekan meja pada lantai"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pasangan aksi-reaksi bekerja pada dua benda yang berbeda dan berasal dari jenis interaksi yang sama. Bumi menarik buku secara gravitasi, maka buku menarik Bumi dengan gaya gravitasi yang sama besar dan berlawanan arah. Gaya normal meja pada buku memang sama besar dengan berat, tetapi keduanya bekerja pada benda yang sama (buku), jadi bukan pasangan aksi-reaksi."
+    },
+    {
+      "id": "04d-04",
+      "level": "OSK",
+      "teks": "Seorang astronaut bermassa 60 kg di Bumi pergi ke Bulan yang percepatan gravitasinya 1,6 m/s². Massa dan berat astronaut di Bulan berturut-turut adalah ....",
+      "opsi": [
+        "10 kg dan 96 N",
+        "60 kg dan 600 N",
+        "60 kg dan 96 N",
+        "9,6 kg dan 96 N"
+      ],
+      "kunci": 2,
+      "pembahasan": "Massa adalah banyaknya materi sehingga tetap 60 kg di mana pun. Berat adalah gaya gravitasi: w = m g = 60 × 1,6 = 96 N. Jawaban 10 kg atau 9,6 kg muncul karena menganggap massa ikut berubah seperti berat."
+    },
+    {
+      "id": "04d-05",
+      "level": "OSK",
+      "teks": "Seorang siswa bermassa 50 kg berdiri di atas timbangan badan di dalam lift. Lift bergerak ke atas dengan percepatan 2 m/s². Jika g = 10 m/s², gaya yang diberikan timbangan pada siswa adalah ....",
+      "opsi": [
+        "500 N",
+        "400 N",
+        "100 N",
+        "600 N"
+      ],
+      "kunci": 3,
+      "pembahasan": "Gaya pada siswa: gaya normal N ke atas dan berat 500 N ke bawah. Karena percepatannya ke atas, N − mg = ma, sehingga N = 50 × (10 + 2) = 600 N. Nilai 400 N berlaku jika lift dipercepat ke bawah, dan 500 N hanya berlaku saat lift diam atau bergerak dengan kecepatan tetap."
+    },
+    {
+      "id": "04d-06",
+      "level": "OSK",
+      "teks": "Sebuah peti 10 kg diam di lantai dengan koefisien gesek statis 0,4 dan koefisien gesek kinetis 0,2. Peti didorong mendatar dengan gaya 30 N. Jika g = 10 m/s², pernyataan yang benar adalah ....",
+      "opsi": [
+        "Peti tetap diam dan gaya geseknya 40 N",
+        "Peti bergerak dengan percepatan 1 m/s²",
+        "Peti tetap diam dan gaya geseknya 30 N",
+        "Peti bergerak dengan percepatan 3 m/s²"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gaya gesek statis maksimum = 0,4 × 100 = 40 N. Dorongan 30 N lebih kecil dari 40 N, sehingga peti tetap diam. Gaya gesek statis menyesuaikan diri sebesar gaya dorong, yaitu 30 N, bukan selalu bernilai maksimum 40 N."
+    },
+    {
+      "id": "04d-07",
+      "level": "OSP",
+      "teks": "Dua balok bermassa 3 kg dan 2 kg dihubungkan tali melalui katrol seperti pada gambar, lalu dilepas dari keadaan diam. Jika g = 10 m/s², percepatan sistem dan tegangan tali berturut-turut adalah ....",
+      "opsi": [
+        "2 m/s² dan 20 N",
+        "2 m/s² dan 24 N",
+        "2 m/s² dan 30 N",
+        "10 m/s² dan 50 N"
+      ],
+      "kunci": 1,
+      "pembahasan": "Percepatan sistem a = (30 − 20) ÷ (3 + 2) = 2 m/s². Tinjau balok 2 kg yang bergerak naik: T − 20 = 2 × 2, jadi T = 24 N. Cek dengan balok 3 kg: 30 − T = 3 × 2, juga T = 24 N. Tegangan tali tidak sama dengan berat salah satu balok karena keduanya dipercepat.",
+      "gambar": {
+        "file": "04d-07.png",
+        "alt": "Katrol tetap di langit-langit dengan tali yang menggantung balok 3 kg di kiri dan balok 2 kg di kanan"
+      }
+    },
+    {
+      "id": "04d-08",
+      "level": "OSP",
+      "teks": "Balok A bermassa 3 kg terletak di meja mendatar dan dihubungkan dengan tali melalui katrol licin di tepi meja ke balok B bermassa 2 kg yang tergantung. Sistem dilepas dan bergerak. Koefisien gesek kinetis antara balok A dan meja 0,2 dan g = 10 m/s². Percepatan sistem adalah ....",
+      "opsi": [
+        "2,8 m/s²",
+        "4,0 m/s²",
+        "1,2 m/s²",
+        "5,2 m/s²"
+      ],
+      "kunci": 0,
+      "pembahasan": "Gaya penggerak adalah berat B = 20 N, sedangkan gesekan pada A = 0,2 × 30 = 6 N. Percepatan = (20 − 6) ÷ (3 + 2) = 2,8 m/s². Nilai 4,0 m/s² muncul jika gesekan diabaikan, dan 5,2 m/s² muncul jika gesekan dijumlahkan dengan berat B."
+    },
+    {
+      "id": "04d-09",
+      "level": "OSP",
+      "teks": "Balok P (2 kg) dan balok Q (4 kg) diletakkan bersentuhan di lantai licin. Balok P didorong dengan gaya mendatar 12 N sehingga kedua balok bergerak bersama. Besar gaya yang diberikan balok P pada balok Q adalah ....",
+      "opsi": [
+        "4 N",
+        "12 N",
+        "6 N",
+        "8 N"
+      ],
+      "kunci": 3,
+      "pembahasan": "Percepatan bersama = 12 ÷ (2 + 4) = 2 m/s². Satu-satunya gaya mendatar pada Q adalah dorongan dari P, sehingga F = 4 × 2 = 8 N. Gaya 12 N tidak diteruskan utuh karena sebagian dipakai untuk mempercepat P, dan 4 N adalah gaya kontak jika yang didorong balok Q."
+    },
+    {
+      "id": "04d-10",
+      "level": "OSP",
+      "teks": "Sebuah balok dilepas dari keadaan diam di puncak bidang miring licin dengan sudut kemiringan 30° (sin 30° = 0,5). Panjang bidang miring 10 m dan g = 10 m/s². Waktu yang diperlukan balok untuk sampai di dasar bidang miring adalah ....",
+      "opsi": [
+        "2 s",
+        "√2 s",
+        "4 s",
+        "1 s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Komponen berat sejajar bidang adalah mg sin 30°, sehingga percepatan balok a = g sin 30° = 5 m/s². Dari s = ½ a t², 10 = ½ × 5 × t², jadi t = 2 s. Nilai √2 s muncul jika percepatan dianggap g penuh, seolah-olah balok jatuh bebas sejauh 10 m."
+    },
+    {
+      "id": "04d-11",
+      "level": "OSP",
+      "teks": "Grafik berikut menunjukkan kecepatan sebuah benda bermassa 2 kg yang bergerak lurus. Besar resultan gaya pada benda selama 0 sampai 2 s dan selama 5 sampai 8 s berturut-turut adalah ....",
+      "opsi": [
+        "6 N searah gerak dan 0 N",
+        "6 N searah gerak dan 4 N berlawanan arah gerak",
+        "3 N searah gerak dan 2 N berlawanan arah gerak",
+        "6 N searah gerak dan 4 N searah gerak"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kemiringan grafik v-t adalah percepatan: 0 sampai 2 s, a = 6 ÷ 2 = 3 m/s², sehingga F = 2 × 3 = 6 N searah gerak. Selama 5 sampai 8 s, a = −6 ÷ 3 = −2 m/s², sehingga F = 4 N berlawanan arah gerak karena benda melambat. Nilai 3 N dan 2 N adalah percepatannya, belum dikalikan massa.",
+      "gambar": {
+        "file": "04d-11.png",
+        "alt": "Grafik v-t: naik dari 0 ke 6 m/s pada 0 sampai 2 s, tetap 6 m/s sampai 5 s, lalu turun ke 0 pada 8 s"
+      }
+    },
+    {
+      "id": "04d-12",
+      "level": "OSP",
+      "teks": "Sebuah lampu seberat 30 N digantung di tengah dua tali yang sama panjang. Masing-masing tali membentuk sudut 30° terhadap garis mendatar (sin 30° = 0,5). Tegangan pada masing-masing tali adalah ....",
+      "opsi": [
+        "15 N",
+        "60 N",
+        "30 N",
+        "17,3 N"
+      ],
+      "kunci": 2,
+      "pembahasan": "Komponen tegangan arah mendatar saling meniadakan, sedangkan komponen vertikal kedua tali menahan berat: 2T sin 30° = 30 N, sehingga T = 30 N. Jawaban 15 N muncul jika berat dibagi dua begitu saja, seolah-olah tali tegak. Makin mendatar tali, makin besar tegangan yang diperlukan."
+    },
+    {
+      "id": "04d-13",
+      "level": "OSN",
+      "teks": "Seorang siswa bermassa 60 kg berdiri di atas timbangan badan di dalam lift yang mula-mula diam. Lift kemudian bergerak, dan angka yang ditunjukkan timbangan dicatat sebagai berikut:\n0 s sampai 2 s: 72 kg\n2 s sampai 8 s: 60 kg\n8 s sampai 10 s: 48 kg\nSetelah t = 10 s lift diam kembali. Jika g = 10 m/s², pernyataan yang benar tentang gerak lift adalah ....",
+      "opsi": [
+        "Lift turun sejauh 32 m",
+        "Lift naik sejauh 24 m",
+        "Lift naik sejauh 8 m",
+        "Lift naik sejauh 32 m"
+      ],
+      "kunci": 3,
+      "pembahasan": "Angka 72 kg berarti N = 720 N, sehingga a = (720 − 600) ÷ 60 = 2 m/s² ke atas; dari keadaan diam lift naik dan mencapai 4 m/s pada t = 2 s setelah menempuh 4 m. Selama 2 s sampai 8 s lift bergerak tetap 4 m/s dan menempuh 24 m. Angka 48 kg berarti percepatan 2 m/s² ke bawah, sehingga lift melambat sampai berhenti dalam 2 s dan menempuh 4 m. Total 4 + 24 + 4 = 32 m ke atas. Angka timbangan 60 kg tidak berarti lift diam, melainkan percepatannya nol."
+    },
+    {
+      "id": "04d-14",
+      "level": "OSN",
+      "teks": "Balok bermassa 5 kg diletakkan di bidang miring dengan sudut 37° (sin 37° = 0,6; cos 37° = 0,8), lalu dilepas. Koefisien gesek statis 0,5, koefisien gesek kinetis 0,4, dan g = 10 m/s². Keadaan balok adalah ....",
+      "opsi": [
+        "Tetap diam karena gaya gesek mengimbangi komponen berat",
+        "Meluncur turun dengan percepatan 6 m/s²",
+        "Meluncur turun dengan percepatan 2,8 m/s²",
+        "Meluncur turun dengan percepatan 2 m/s²"
+      ],
+      "kunci": 2,
+      "pembahasan": "Komponen berat sejajar bidang = 50 × 0,6 = 30 N dan gaya normal = 50 × 0,8 = 40 N. Gesekan statis maksimum = 0,5 × 40 = 20 N, lebih kecil dari 30 N, sehingga balok meluncur. Saat bergerak, yang bekerja gesek kinetis 0,4 × 40 = 16 N, jadi a = (30 − 16) ÷ 5 = 2,8 m/s². Nilai 2 m/s² keliru karena memakai koefisien gesek statis untuk benda yang sudah bergerak."
+    },
+    {
+      "id": "04d-15",
+      "level": "OSN",
+      "teks": "Seorang pekerja bermassa 60 kg berdiri di atas papan bermassa 20 kg. Tali dihubungkan dari papan, melewati katrol tetap di atas, lalu ujung lainnya ditarik sendiri oleh pekerja itu seperti pada gambar. Massa tali dan katrol diabaikan, dan g = 10 m/s². Agar pekerja dan papan naik dengan kecepatan tetap, besar gaya tarik pekerja pada tali dan gaya normal papan pada pekerja berturut-turut adalah ....",
+      "opsi": [
+        "400 N dan 200 N",
+        "800 N dan 0 N",
+        "400 N dan 600 N",
+        "600 N dan 200 N"
+      ],
+      "kunci": 0,
+      "pembahasan": "Tinjau pekerja dan papan sebagai satu sistem: dua bagian tali menariknya ke atas, sehingga 2T = (60 + 20) × 10 = 800 N dan T = 400 N. Tinjau pekerja saja: T + N = 600 N, jadi N = 200 N. Gaya 800 N muncul jika hanya satu bagian tali yang dihitung menahan sistem, padahal tangan pekerja juga ditarik ke atas oleh tali.",
+      "gambar": {
+        "file": "04d-15.png",
+        "alt": "Pekerja berdiri di atas papan; tali dari papan melewati katrol tetap di langit-langit dan ujung lainnya dipegang pekerja"
+      }
+    },
+    {
+      "id": "04d-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Troli bermassa 4 kg mula-mula diam di lantai licin, lalu ditarik dengan gaya mendatar tetap 20 N. Kecepatan troli setelah 3 s adalah ....",
+      "opsi": [
+        "5 m/s",
+        "20 m/s",
+        "15 m/s",
+        "60 m/s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Percepatan a = F ÷ m = 20 ÷ 4 = 5 m/s², sehingga v = a t = 5 × 3 = 15 m/s. Nilai 5 m/s adalah percepatannya, bukan kecepatan, sedangkan 60 m/s muncul jika gaya langsung dikali waktu tanpa dibagi massa."
+    },
+    {
+      "id": "04d-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah gaya F memberi percepatan 6 m/s² pada benda P. Gaya yang sama memberi percepatan 3 m/s² pada benda Q. Jika benda P dan Q diikat menjadi satu lalu diberi gaya F yang sama, percepatannya adalah ....",
+      "opsi": [
+        "2 m/s²",
+        "3 m/s²",
+        "4,5 m/s²",
+        "9 m/s²"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dari F = m a: mP = F/6 dan mQ = F/3 = 2mP. Massa gabungan 3mP, sehingga a = F ÷ 3mP = 6 ÷ 3 = 2 m/s². Nilai 4,5 m/s² adalah rata-rata percepatan dan 9 m/s² adalah jumlahnya; keduanya salah karena yang dijumlahkan adalah massa, bukan percepatan."
+    },
+    {
+      "id": "04d-18",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang hukum I Newton berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Penumpang terdorong ke depan saat bus mengerem mendadak karena kelembaman tubuhnya.",
+        "Sebuah benda dapat bergerak dengan kecepatan tetap walaupun resultan gaya padanya nol.",
+        "Makin besar massa benda, makin besar kelembamannya.",
+        "Benda yang diam pasti tidak dikenai gaya apa pun."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar: tubuh cenderung mempertahankan geraknya ketika bus melambat. Pernyataan (2) benar: resultan gaya nol berarti benda diam atau bergerak lurus beraturan. Pernyataan (3) benar: massa adalah ukuran kelembaman. Pernyataan (4) salah karena benda diam bisa dikenai beberapa gaya yang resultannya nol, misalnya buku di meja dikenai gaya berat dan gaya normal."
+    },
+    {
+      "id": "04d-19",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Gelas di atas taplak tetap berada di tempatnya ketika taplak ditarik dengan sangat cepat.",
+      "alasan": "Gelas memiliki kelembaman yang cenderung mempertahankan keadaan diamnya.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: jika taplak ditarik sangat cepat, gaya gesek hanya bekerja sebentar sehingga gelas hampir tidak bergerak. Alasan benar, dan kelembaman inilah yang menjelaskan mengapa gelas cenderung tetap diam. Jadi keduanya benar dan berhubungan sebab akibat."
+    },
+    {
+      "id": "04d-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang perenang mendorong air ke belakang dengan tangan dan kakinya sehingga ia bergerak maju. Gaya yang membuat perenang bergerak maju adalah ....",
+      "opsi": [
+        "gaya dorong perenang pada air",
+        "gaya berat perenang",
+        "gaya apung air pada perenang",
+        "gaya dorong air pada perenang"
+      ],
+      "kunci": 3,
+      "pembahasan": "Menurut hukum III Newton, ketika perenang mendorong air ke belakang (aksi), air mendorong perenang ke depan dengan gaya sama besar (reaksi). Gaya yang bekerja pada perenang adalah gaya dari air, sedangkan gaya dorong perenang pada air bekerja pada air sehingga tidak menggerakkan perenang. Gaya berat dan gaya apung arahnya vertikal."
+    },
+    {
+      "id": "04d-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Balok bermassa 4 kg ditarik mendatar dengan gaya 20 N di lantai kasar sehingga bergerak. Koefisien gesek kinetis 0,25 dan g = 10 m/s². Percepatan balok adalah ....",
+      "opsi": [
+        "5,0 m/s²",
+        "2,5 m/s²",
+        "7,5 m/s²",
+        "4,75 m/s²"
+      ],
+      "kunci": 1,
+      "pembahasan": "Gaya normal N = mg = 40 N, sehingga gaya gesek kinetis f = 0,25 × 40 = 10 N. Percepatan a = (20 − 10) ÷ 4 = 2,5 m/s². Nilai 5,0 m/s² mengabaikan gesekan, 7,5 m/s² menambahkan gesekan pada gaya tarik, dan 4,75 m/s² lupa mengalikan massa dengan g saat menghitung gaya normal."
+    },
+    {
+      "id": "04d-22",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Sebuah roket menyemburkan gas panas ke bawah dan meluncur ke atas. Perhatikan pernyataan berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Roket hanya dapat melaju jika ada udara yang didorong oleh gas semburannya.",
+        "Gaya gas pada roket lebih besar daripada gaya roket pada gas.",
+        "Gaya roket pada gas dan gaya gas pada roket saling meniadakan karena sama besar dan berlawanan arah.",
+        "Gaya dorong pada roket adalah reaksi dari gaya roket yang menyemburkan gas ke bawah."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena roket mendorong gas buangnya sendiri, sehingga tetap dapat melaju di ruang hampa. Pernyataan (2) salah karena pasangan aksi-reaksi selalu sama besar. Pernyataan (3) salah karena aksi dan reaksi bekerja pada dua benda berbeda (gas dan roket), sehingga tidak saling meniadakan. Pernyataan (4) benar."
+    },
+    {
+      "id": "04d-23",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Mendorong lemari terasa paling berat sesaat sebelum lemari mulai bergeser.",
+      "alasan": "Gaya gesek kinetis selalu lebih besar daripada gaya gesek statis maksimum.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: untuk mulai menggeser lemari, gaya dorong harus melampaui gaya gesek statis maksimum μs N. Alasan salah karena umumnya justru μk < μs, sehingga gaya gesek kinetis lebih kecil dari gesek statis maksimum. Itulah sebabnya lemari terasa lebih ringan didorong setelah bergerak."
+    },
+    {
+      "id": "04d-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Siswa bermassa 50 kg berdiri di atas timbangan badan di dalam lift yang sedang bergerak naik tetapi melambat dengan perlambatan 2 m/s². Jika g = 10 m/s², angka yang ditunjukkan timbangan adalah ....",
+      "opsi": [
+        "48 kg",
+        "40 kg",
+        "50 kg",
+        "60 kg"
+      ],
+      "kunci": 1,
+      "pembahasan": "Lift naik dan melambat berarti percepatannya ke bawah 2 m/s². Dengan arah positif ke bawah: mg − N = ma, sehingga N = 50 × (10 − 2) = 400 N dan timbangan menunjukkan 400 ÷ 10 = 40 kg. Nilai 60 kg muncul jika percepatan dianggap ke atas hanya karena lift bergerak naik."
+    },
+    {
+      "id": "04d-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Balok 2 kg dan balok 3 kg di lantai licin dihubungkan dengan tali. Balok 3 kg yang berada di depan ditarik dengan gaya mendatar 15 N. Tegangan tali penghubung kedua balok adalah ....",
+      "opsi": [
+        "9 N",
+        "15 N",
+        "7,5 N",
+        "6 N"
+      ],
+      "kunci": 3,
+      "pembahasan": "Percepatan sistem a = 15 ÷ (2 + 3) = 3 m/s². Tali penghubung hanya menarik balok 2 kg di belakang, sehingga T = 2 × 3 = 6 N. Nilai 9 N adalah resultan gaya pada balok 3 kg, sedangkan 7,5 N muncul jika gaya tarik dibagi dua sama rata."
+    },
+    {
+      "id": "04d-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah buku bermassa 2 kg diletakkan di atas meja mendatar, lalu ditekan tegak lurus ke bawah oleh tangan dengan gaya 15 N. Jika g = 10 m/s², besar gaya normal meja pada buku adalah ....",
+      "opsi": [
+        "35 N",
+        "20 N",
+        "15 N",
+        "5 N"
+      ],
+      "kunci": 0,
+      "pembahasan": "Buku diam sehingga resultan gaya vertikal nol: N = mg + F = 20 + 15 = 35 N. Nilai 20 N muncul dari anggapan bahwa gaya normal selalu sama dengan berat, padahal ada gaya tekan tambahan. Nilai 5 N muncul jika gaya tekan dikurangkan."
+    },
+    {
+      "id": "04d-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Benda bermassa 2 kg di lantai licin ditarik gaya 6 N ke timur dan gaya 8 N ke utara secara bersamaan. Besar percepatan benda adalah ....",
+      "opsi": [
+        "7 m/s²",
+        "1 m/s²",
+        "5 m/s²",
+        "10 m/s²"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kedua gaya saling tegak lurus, sehingga resultannya √(6² + 8²) = 10 N dan a = 10 ÷ 2 = 5 m/s². Nilai 7 m/s² muncul jika gaya dijumlahkan biasa (14 N), 1 m/s² jika dikurangkan, dan 10 m/s² adalah resultan gaya yang lupa dibagi massa."
+    },
+    {
+      "id": "04d-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Balok P bermassa 1 kg dan balok Q bermassa 4 kg masing-masing dilepas dari puncak bidang miring licin yang sama dengan sudut 30°. Jika g = 10 m/s², percepatan kedua balok adalah ....",
+      "opsi": [
+        "P 5 m/s² dan Q 20 m/s²",
+        "P 20 m/s² dan Q 5 m/s²",
+        "P dan Q sama-sama 10 m/s²",
+        "P dan Q sama-sama 5 m/s²"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada bidang miring licin, gaya penggerak mg sin θ sebanding dengan massa, sehingga a = mg sin θ ÷ m = g sin θ = 10 × 0,5 = 5 m/s² untuk kedua balok. Anggapan bahwa balok yang lebih berat meluncur lebih cepat keliru karena massanya tercoret. Nilai 10 m/s² adalah percepatan jatuh bebas."
+    },
+    {
+      "id": "04d-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Gaya sebesar 0,2 N jika dinyatakan dalam satuan dyne adalah ....",
+      "opsi": [
+        "2 × 10⁻⁶ dyne",
+        "2 × 10⁴ dyne",
+        "2 × 10² dyne",
+        "2 × 10⁵ dyne"
+      ],
+      "kunci": 1,
+      "pembahasan": "1 N = 1 kg·m/s² = 1.000 g × 100 cm/s² = 10⁵ dyne, sehingga 0,2 N = 0,2 × 10⁵ = 2 × 10⁴ dyne. Nilai 2 × 10⁻⁶ muncul jika faktor 10⁵ dipakai untuk membagi, dan 2 × 10⁵ lupa mengalikan dengan 0,2."
+    },
+    {
+      "id": "04d-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Balok A bermassa 5 kg terletak di meja mendatar dan dihubungkan dengan tali melalui katrol licin di tepi meja ke balok B bermassa 1,2 kg yang tergantung. Koefisien gesek statis antara A dan meja 0,3, koefisien gesek kinetis 0,2, dan g = 10 m/s². Sistem dilepas dari keadaan diam. Percepatan sistem dan gaya gesek pada balok A berturut-turut adalah ....",
+      "opsi": [
+        "0 dan 15 N",
+        "0,32 m/s² dan 10 N",
+        "0 dan 12 N",
+        "1,9 m/s² dan 0 N"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gaya penggerak adalah berat B = 12 N, sedangkan gesekan statis maksimum pada A = 0,3 × 50 = 15 N. Karena 12 N < 15 N, sistem tetap diam dan gaya gesek statis menyesuaikan sebesar 12 N. Nilai 15 N adalah batas maksimum, bukan gaya gesek yang bekerja, sedangkan 0,32 m/s² muncul jika langsung memakai gesekan kinetis tanpa mengecek apakah sistem bergerak."
+    },
+    {
+      "id": "04d-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Peti bermassa 20 kg di lantai mendatar ditarik dengan tali yang membentuk sudut 37° di atas horizontal dengan gaya 100 N. Koefisien gesek kinetis 0,25 dan g = 10 m/s² (sin 37° = 0,6; cos 37° = 0,8). Percepatan peti adalah ....",
+      "opsi": [
+        "2,25 m/s²",
+        "1,50 m/s²",
+        "4,00 m/s²",
+        "0,75 m/s²"
+      ],
+      "kunci": 0,
+      "pembahasan": "Komponen mendatar 100 × 0,8 = 80 N, komponen vertikal 100 × 0,6 = 60 N ke atas. Gaya normal N = 200 − 60 = 140 N, sehingga gesekan 0,25 × 140 = 35 N dan a = (80 − 35) ÷ 20 = 2,25 m/s². Nilai 1,50 m/s² muncul jika gaya normal dianggap tetap 200 N, dan 4,00 m/s² mengabaikan gesekan."
+    },
+    {
+      "id": "04d-32",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Balok bermassa 2 kg meluncur turun pada bidang miring kasar dengan sudut 53° (sin 53° = 0,8; cos 53° = 0,6). Koefisien gesek kinetis 0,5 dan g = 10 m/s². Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Gaya normal bidang pada balok 12 N.",
+        "Gaya gesek kinetis pada balok 8 N.",
+        "Percepatan balok 5 m/s².",
+        "Jika massa balok dijadikan 4 kg, percepatannya menjadi 2,5 m/s²."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar: N = mg cos 53° = 20 × 0,6 = 12 N. Pernyataan (2) salah: f = 0,5 × 12 = 6 N (8 N muncul jika memakai sin). Pernyataan (3) benar: a = (mg sin 53° − f) ÷ m = (16 − 6) ÷ 2 = 5 m/s². Pernyataan (4) salah karena a = g (sin θ − μk cos θ) tidak bergantung massa, sehingga tetap 5 m/s²."
+    },
+    {
+      "id": "04d-33",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Gaya normal pada balok yang diam di bidang miring sama besar dengan berat balok.",
+      "alasan": "Arah gaya normal selalu tegak lurus terhadap bidang sentuh.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah: pada bidang miring, gaya normal hanya mengimbangi komponen berat yang tegak lurus bidang, sehingga N = mg cos θ yang lebih kecil dari mg. Alasan benar, gaya normal memang selalu tegak lurus bidang sentuh, dan justru karena itulah gaya normal tidak sama dengan berat."
+    },
+    {
+      "id": "04d-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Balok 2 kg dan balok 3 kg dihubungkan tali di lantai kasar dengan koefisien gesek kinetis 0,2 untuk kedua balok. Balok 3 kg yang berada di depan ditarik dengan gaya mendatar 25 N sehingga sistem bergerak. Jika g = 10 m/s², tegangan tali penghubung adalah ....",
+      "opsi": [
+        "10 N",
+        "6 N",
+        "15 N",
+        "4 N"
+      ],
+      "kunci": 0,
+      "pembahasan": "Gesekan total 0,2 × 50 = 10 N, sehingga a = (25 − 10) ÷ 5 = 3 m/s². Tinjau balok 2 kg: T − 0,2 × 20 = 2 × 3, jadi T = 4 + 6 = 10 N. Nilai 6 N lupa memperhitungkan gesekan pada balok 2 kg, dan 4 N hanya gaya geseknya."
+    },
+    {
+      "id": "04d-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah lift bermassa 400 kg digantung kabel baja. Pada suatu saat tegangan kabel 4.800 N. Jika g = 10 m/s², percepatan lift saat itu adalah ....",
+      "opsi": [
+        "12 m/s² ke atas",
+        "2 m/s² ke bawah",
+        "2 m/s² ke atas",
+        "nol, lift bergerak tetap"
+      ],
+      "kunci": 2,
+      "pembahasan": "Resultan gaya = T − mg = 4.800 − 4.000 = 800 N ke atas, sehingga a = 800 ÷ 400 = 2 m/s² ke atas (lift naik makin cepat atau turun makin lambat). Nilai 12 m/s² muncul jika tegangan langsung dibagi massa tanpa mengurangi berat, sedangkan lift bergerak tetap hanya jika tegangan sama dengan 4.000 N."
+    },
+    {
+      "id": "04d-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Mobil bermassa 1.000 kg melaju 20 m/s lalu direm dengan gaya tetap sehingga berhenti setelah menempuh jarak 40 m. Besar gaya pengereman adalah ....",
+      "opsi": [
+        "10.000 N",
+        "5.000 N",
+        "500 N",
+        "20.000 N"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dari v² = v₀² − 2as: 0 = 400 − 2 × a × 40, sehingga a = 5 m/s² dan F = m a = 1.000 × 5 = 5.000 N. Nilai 10.000 N lupa faktor 2 pada rumus, 500 N memakai v ÷ s sebagai percepatan, dan 20.000 N adalah m × v."
+    },
+    {
+      "id": "04d-37",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Siswa menarik balok bermassa 2 kg di lantai mendatar dengan neraca pegas dan mencatat hasil berikut (g = 10 m/s²).\nTarikan 4 N: balok diam\nTarikan 6 N: balok diam\nTarikan 8 N: balok tepat mulai bergerak\nSetelah bergerak, tarikan 6 N membuat balok bergerak dengan kecepatan tetap.\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Koefisien gesek statis antara balok dan lantai 0,3.",
+        "Saat ditarik 4 N, gaya gesek pada balok 4 N.",
+        "Koefisien gesek kinetis antara balok dan lantai 0,4.",
+        "Jika balok yang sudah bergerak ditarik 10 N, percepatannya 2 m/s²."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah: μs = 8 ÷ 20 = 0,4. Pernyataan (2) benar: balok diam sehingga gesekan statis menyesuaikan sebesar gaya tarik, yaitu 4 N. Pernyataan (3) salah: kecepatan tetap berarti gesekan kinetis 6 N, sehingga μk = 6 ÷ 20 = 0,3. Pernyataan (4) benar: a = (10 − 6) ÷ 2 = 2 m/s²."
+    },
+    {
+      "id": "04d-38",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Pada mesin Atwood dengan dua beban bermassa berbeda, tegangan tali sama besar dengan berat beban yang lebih berat.",
+      "alasan": "Beban yang lebih berat bergerak ke bawah dengan kecepatan tetap.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: beban yang lebih berat dipercepat ke bawah, sehingga berat beban itu lebih besar dari tegangan tali; tegangan tali bernilai di antara berat kedua beban, T = 2m₁m₂g ÷ (m₁ + m₂). Alasan juga salah karena resultan gaya pada sistem tidak nol, sehingga beban bergerak dipercepat, bukan dengan kecepatan tetap."
+    },
+    {
+      "id": "04d-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Balok P bermassa 4 kg berada di bidang miring licin dengan sudut 30°. Balok P dihubungkan tali melalui katrol licin di puncak bidang miring ke balok Q bermassa 4 kg yang tergantung vertikal. Jika g = 10 m/s², percepatan sistem dan tegangan tali berturut-turut adalah ....",
+      "opsi": [
+        "5 m/s² dan 20 N",
+        "2,5 m/s² dan 40 N",
+        "2,5 m/s² dan 20 N",
+        "2,5 m/s² dan 30 N"
+      ],
+      "kunci": 3,
+      "pembahasan": "Gaya penggerak = berat Q − mP g sin 30° = 40 − 20 = 20 N, sehingga a = 20 ÷ 8 = 2,5 m/s². Tinjau Q: 40 − T = 4 × 2,5, jadi T = 30 N (cek pada P: 30 − 20 = 10 = 4 × 2,5). Nilai 40 N adalah berat Q, yang hanya sama dengan tegangan jika sistem diam."
+    },
+    {
+      "id": "04d-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Bola bermassa 0,2 kg diikat tali sepanjang 0,5 m dan diputar dalam lingkaran vertikal. Di titik tertinggi kelajuan bola 3 m/s. Jika g = 10 m/s², tegangan tali di titik tertinggi adalah ....",
+      "opsi": [
+        "3,6 N",
+        "5,6 N",
+        "1,6 N",
+        "2,0 N"
+      ],
+      "kunci": 2,
+      "pembahasan": "Di titik tertinggi, tegangan dan berat sama-sama mengarah ke pusat (ke bawah): T + mg = m v² ÷ R. T = 0,2 × 9 ÷ 0,5 − 2 = 3,6 − 2 = 1,6 N. Nilai 3,6 N adalah gaya sentripetal total, sedangkan 5,6 N menambahkan berat seperti di titik terendah."
+    },
+    {
+      "id": "04d-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah peti diletakkan di bak truk yang melaju lurus. Koefisien gesek statis antara peti dan lantai bak 0,4 dan g = 10 m/s². Perlambatan maksimum truk saat mengerem agar peti tidak bergeser terhadap bak adalah ....",
+      "opsi": [
+        "0,4 m/s²",
+        "25 m/s²",
+        "10 m/s²",
+        "4 m/s²"
+      ],
+      "kunci": 3,
+      "pembahasan": "Agar peti ikut melambat bersama truk, gaya gesek statis harus menyediakan m a, padahal maksimum μs m g. Jadi a maks = μs g = 0,4 × 10 = 4 m/s², tidak bergantung massa peti. Nilai 0,4 m/s² lupa mengalikan g, dan 25 m/s² muncul jika g dibagi μs."
+    },
+    {
+      "id": "04d-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Benda bermassa 2 kg mula-mula diam di lantai licin. Benda didorong gaya mendatar tetap 10 N selama 4 s, kemudian gaya dihilangkan. Jarak total yang ditempuh benda dalam 6 s pertama adalah ....",
+      "opsi": [
+        "80 m",
+        "90 m",
+        "40 m",
+        "120 m"
+      ],
+      "kunci": 0,
+      "pembahasan": "Selama 4 s, a = 5 m/s², sehingga v = 20 m/s dan jarak ½ × 5 × 16 = 40 m. Setelah gaya hilang, lantai licin membuat benda bergerak lurus beraturan 20 m/s selama 2 s dan menempuh 40 m. Total 80 m. Nilai 90 m muncul jika benda dianggap terus dipercepat selama 6 s, dan 40 m jika benda dianggap berhenti saat gaya dihilangkan."
+    },
+    {
+      "id": "04d-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Ani (50 kg) dan Budi (75 kg) berdiri diam di atas lantai es yang licin dan memegang ujung-ujung seutas tali. Ani menarik tali sehingga ia mendapat percepatan 1,5 m/s². Besar percepatan Budi saat itu adalah ....",
+      "opsi": [
+        "1,5 m/s²",
+        "1,0 m/s²",
+        "2,25 m/s²",
+        "0 m/s²"
+      ],
+      "kunci": 1,
+      "pembahasan": "Gaya pada Ani = 50 × 1,5 = 75 N. Menurut hukum III Newton, Budi mendapat gaya yang sama besar 75 N lewat tali, sehingga percepatannya 75 ÷ 75 = 1,0 m/s². Budi tetap bergerak walaupun tidak menarik, sehingga 0 m/s² salah; 2,25 m/s² muncul jika perbandingan massa dibalik."
+    },
+    {
+      "id": "04d-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Balok A bermassa 1 kg diletakkan di atas balok B bermassa 4 kg, dan balok B berada di lantai licin. Koefisien gesek statis antara kedua balok 0,4 dan g = 10 m/s². Balok A ditarik mendatar dengan gaya F. Gaya F maksimum agar kedua balok tetap bergerak bersama tanpa saling bergeser adalah ....",
+      "opsi": [
+        "4 N",
+        "5 N",
+        "20 N",
+        "16 N"
+      ],
+      "kunci": 1,
+      "pembahasan": "Satu-satunya gaya mendatar pada B adalah gesekan dari A, maksimum μs mA g = 0,4 × 10 = 4 N, sehingga percepatan bersama maksimum a = 4 ÷ 4 = 1 m/s². Untuk sistem kedua balok: F = (1 + 4) × 1 = 5 N. Nilai 4 N hanya gesekan maksimumnya, sedangkan 20 N berlaku jika gaya justru menarik balok B di bawah."
+    },
+    {
+      "id": "04d-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah beban bermassa 2 kg digantung pada neraca pegas yang dipasang di langit-langit lift. Pada suatu saat neraca menunjukkan 16 N. Jika g = 10 m/s², keadaan lift yang mungkin adalah ....",
+      "opsi": [
+        "naik dengan kecepatan makin kecil",
+        "naik dengan kecepatan makin besar",
+        "turun dengan kecepatan tetap",
+        "turun dengan kecepatan makin kecil"
+      ],
+      "kunci": 0,
+      "pembahasan": "Neraca menunjukkan tegangan T = 16 N, lebih kecil dari berat 20 N, sehingga resultan gaya 4 N ke bawah dan percepatan 2 m/s² ke bawah. Percepatan ke bawah terjadi jika lift naik sambil melambat atau turun sambil makin cepat; di antara pilihan, hanya naik dengan kecepatan makin kecil yang sesuai. Turun dengan kecepatan makin kecil justru berarti percepatan ke atas sehingga neraca menunjukkan lebih dari 20 N."
+    },
+    {
+      "id": "04d-46",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Balok A bermassa 6 kg di atas meja mendatar dihubungkan tali melalui katrol licin di tepi meja ke balok B bermassa 4 kg yang tergantung. Koefisien gesek kinetis antara A dan meja 0,25 dan g = 10 m/s². Sistem dilepas dari diam dan langsung bergerak. Tepat pada t = 2 s tali putus, dan saat itu balok A belum mencapai tepi meja. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Percepatan sistem sebelum tali putus 2,5 m/s².",
+        "Tegangan tali sebelum putus 30 N.",
+        "Sampai tali putus, balok B telah turun sejauh 5 m.",
+        "Setelah tali putus, balok A masih bergeser 5 m sebelum berhenti."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: gesekan 0,25 × 60 = 15 N, a = (40 − 15) ÷ 10 = 2,5 m/s². Pernyataan (2) benar: tinjau B, T = 4 × (10 − 2,5) = 30 N. Pernyataan (3) benar: s = ½ × 2,5 × 2² = 5 m. Pernyataan (4) benar: saat putus v = 2,5 × 2 = 5 m/s, lalu A diperlambat oleh gesekan saja dengan a = μk g = 2,5 m/s², sehingga jaraknya 5² ÷ (2 × 2,5) = 5 m."
+    },
+    {
+      "id": "04d-47",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Timbangan badan di dalam lift yang kabelnya putus dan jatuh bebas menunjukkan angka nol.",
+      "alasan": "Massa seseorang tidak berubah walaupun ia berada di dalam lift yang dipercepat.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: saat jatuh bebas orang dan timbangan sama-sama memiliki percepatan g, sehingga mg − N = mg dan N = 0; timbangan mengukur gaya normal. Alasan juga benar karena massa adalah sifat benda yang tidak bergantung pada gerak lift. Namun massa yang tetap tidak menjelaskan mengapa angka timbangan menjadi nol, jadi keduanya tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "04d-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Balok bermassa 10 kg didorong naik pada bidang miring kasar bersudut 37° dengan gaya sejajar bidang sehingga bergerak naik dengan kecepatan tetap 5 m/s. Koefisien gesek kinetis 0,5 dan g = 10 m/s² (sin 37° = 0,6; cos 37° = 0,8). Tiba-tiba gaya dorong dihilangkan. Jarak yang masih ditempuh balok ke atas sebelum berhenti adalah ....",
+      "opsi": [
+        "2,08 m",
+        "2,50 m",
+        "3,13 m",
+        "1,25 m"
+      ],
+      "kunci": 3,
+      "pembahasan": "Saat balok masih bergerak naik, komponen berat (mg sin 37° = 60 N) dan gesekan (0,5 × 80 = 40 N) sama-sama mengarah ke bawah bidang, sehingga perlambatan = 100 ÷ 10 = 10 m/s². Jaraknya v² ÷ 2a = 25 ÷ 20 = 1,25 m. Nilai 2,08 m mengabaikan gesekan, 3,13 m mengabaikan komponen berat, dan 2,50 m lupa faktor 2."
+    },
+    {
+      "id": "04d-49",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Siswa menarik balok di lantai mendatar dengan berbagai gaya dan mengukur percepatannya.\nGaya 6 N: percepatan 0,5 m/s²\nGaya 8 N: percepatan 1,0 m/s²\nGaya 10 N: percepatan 1,5 m/s²\nGaya 12 N: percepatan 2,0 m/s²\nJika g = 10 m/s², koefisien gesek kinetis antara balok dan lantai adalah ....",
+      "opsi": [
+        "0,15",
+        "0,40",
+        "0,10",
+        "0,30"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kemiringan data: setiap tambahan 2 N menambah percepatan 0,5 m/s², sehingga m = 2 ÷ 0,5 = 4 kg. Dari F − f = m a pada data pertama: f = 6 − 4 × 0,5 = 4 N, sehingga μk = 4 ÷ 40 = 0,10. Nilai 0,15 muncul jika gaya 6 N dianggap seluruhnya gesekan, dan 0,40 muncul jika gesekan dibagi 10 tanpa memakai massa."
+    },
+    {
+      "id": "04d-50",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah bandul kecil digantung dengan tali dari atap mobil. Saat mobil dipercepat di jalan lurus mendatar, tali bandul diam menyimpang 37° dari vertikal ke arah belakang (tan 37° = 0,75; sin 37° = 0,6; g = 10 m/s²). Percepatan mobil adalah ....",
+      "opsi": [
+        "7,5 m/s²",
+        "6,0 m/s²",
+        "8,0 m/s²",
+        "13,3 m/s²"
+      ],
+      "kunci": 0,
+      "pembahasan": "Bandul ikut dipercepat bersama mobil. Komponen vertikal tegangan mengimbangi berat (T cos θ = mg) dan komponen mendatar memberi percepatan (T sin θ = ma), sehingga a = g tan θ = 10 × 0,75 = 7,5 m/s². Nilai 6,0 m/s² memakai sin θ, 8,0 m/s² memakai cos θ, dan 13,3 m/s² membagi g dengan tan θ."
+    }
+  ]
+}

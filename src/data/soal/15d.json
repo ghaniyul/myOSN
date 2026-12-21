@@ -1,0 +1,674 @@
+{
+  "id": "15d",
+  "judul": "Sistem Ekskresi",
+  "soal": [
+    {
+      "id": "15d-01",
+      "level": "OSK",
+      "teks": "Manakah proses berikut yang termasuk ekskresi?",
+      "opsi": [
+        "Pengeluaran feses berisi sisa makanan yang tidak tercerna",
+        "Pengeluaran urea bersama urine",
+        "Pengeluaran air ludah ke rongga mulut",
+        "Pengeluaran getah pankreas ke duodenum"
+      ],
+      "kunci": 1,
+      "pembahasan": "Ekskresi adalah pengeluaran zat sisa hasil metabolisme sel, misalnya urea, CO₂, dan kelebihan garam. Sisa makanan dalam feses tidak pernah masuk ke sel tubuh, sehingga pengeluarannya disebut defekasi. Air ludah dan getah pankreas adalah sekresi, yaitu zat yang masih berguna bagi tubuh."
+    },
+    {
+      "id": "15d-02",
+      "level": "OSK",
+      "teks": "Sebuah batu kecil terbentuk di rongga (pelvis) ginjal, lalu terbawa aliran urine hingga keluar tubuh. Urutan saluran yang dilaluinya adalah ...",
+      "opsi": [
+        "uretra → kandung kemih → ureter",
+        "ureter → uretra → kandung kemih",
+        "kandung kemih → ureter → uretra",
+        "ureter → kandung kemih → uretra"
+      ],
+      "kunci": 3,
+      "pembahasan": "Urine dari rongga ginjal mengalir melalui ureter menuju kandung kemih untuk ditampung, lalu dikeluarkan melalui uretra. Nama ureter dan uretra sering tertukar: ureter menghubungkan ginjal dengan kandung kemih, sedangkan uretra menghubungkan kandung kemih dengan luar tubuh."
+    },
+    {
+      "id": "15d-03",
+      "level": "OSK",
+      "teks": "Zat manakah yang terdapat dalam urine primer (filtrat glomerulus) orang sehat, tetapi normalnya tidak terdapat dalam urine yang dikeluarkan?",
+      "opsi": [
+        "glukosa",
+        "urea",
+        "protein plasma",
+        "sel darah merah"
+      ],
+      "kunci": 0,
+      "pembahasan": "Filtrat glomerulus berisi zat bermolekul kecil dari plasma, termasuk glukosa, asam amino, garam, dan urea. Glukosa kemudian diserap kembali seluruhnya di tubulus proksimal sehingga tidak ada dalam urine orang sehat. Protein plasma dan sel darah terlalu besar untuk lolos dari glomerulus sehingga sejak awal tidak ada dalam filtrat, sedangkan urea tetap ada sampai urine dikeluarkan."
+    },
+    {
+      "id": "15d-04",
+      "level": "OSK",
+      "teks": "Setelah bermain sepak bola di siang hari dan banyak berkeringat, seorang siswa mendapati urinenya sedikit dan berwarna kuning pekat. Penjelasan yang tepat adalah ...",
+      "opsi": [
+        "sekresi ADH menurun sehingga lebih banyak air diserap kembali di tubulus proksimal",
+        "glomerulus berhenti menyaring darah untuk sementara karena tubuh kekurangan air",
+        "sekresi ADH meningkat sehingga lebih banyak air diserap kembali di saluran pengumpul",
+        "kandung kemih menyerap kembali air dari urine yang ditampung sebelum dikeluarkan"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kehilangan banyak keringat membuat darah lebih pekat. Hipotalamus mendeteksinya dan hipofisis melepaskan lebih banyak ADH (hormon antidiuretik), yang meningkatkan penyerapan kembali air terutama di saluran pengumpul (juga di ujung tubulus distal), sehingga urine sedikit dan pekat. ADH yang menurun justru membuat urine banyak dan encer, dan sebagian besar penyerapan air di tubulus proksimal tidak diatur ADH. Filtrasi tetap berlangsung, dan kandung kemih hanya menampung urine."
+    },
+    {
+      "id": "15d-05",
+      "level": "OSK",
+      "teks": "Hasil pemeriksaan darah seorang pasien gagal hati berat menunjukkan kadar amonia sangat tinggi, sedangkan kadar urea rendah. Penjelasan yang paling tepat adalah ...",
+      "opsi": [
+        "ginjal membuang terlalu banyak amonia",
+        "ginjal mengubah urea kembali menjadi amonia",
+        "hati tidak mampu lagi mengubah amonia menjadi urea",
+        "paru-paru gagal mengeluarkan amonia bersama napas"
+      ],
+      "kunci": 2,
+      "pembahasan": "Amonia sangat beracun dan dihasilkan dari perombakan asam amino. Hati mengubah amonia menjadi urea yang jauh kurang beracun melalui siklus ornitin, lalu urea dibuang ginjal. Jika hati rusak berat, amonia tidak diubah sehingga menumpuk di darah, sementara urea yang terbentuk sedikit."
+    },
+    {
+      "id": "15d-06",
+      "level": "OSK",
+      "teks": "Pada hari yang sangat panas, kulit seseorang tampak kemerahan dan basah oleh keringat. Pernyataan yang tepat mengenai keadaan ini adalah ...",
+      "opsi": [
+        "Pembuluh darah kulit melebar agar kalor mudah dilepas, dan penguapan keringat menyerap kalor tubuh",
+        "Pembuluh darah kulit menyempit agar darah tidak kehilangan kalor, dan keringat menjaga kulit tetap lembap",
+        "Penguapan keringat melepaskan kalor ke kulit sehingga suhu tubuh naik dan kulit memerah",
+        "Kulit kemerahan karena kelenjar keringat ikut mengeluarkan sedikit darah bersama keringat"
+      ],
+      "kunci": 0,
+      "pembahasan": "Saat suhu tubuh naik, pembuluh darah kulit melebar (vasodilatasi) sehingga lebih banyak darah hangat mengalir dekat permukaan dan kulit tampak kemerahan; kalor lebih mudah dilepas ke lingkungan. Keringat yang menguap memerlukan kalor yang diambil dari kulit, sehingga tubuh menjadi lebih dingin. Penyempitan pembuluh darah kulit justru terjadi saat dingin untuk menahan kalor."
+    },
+    {
+      "id": "15d-07",
+      "level": "OSP",
+      "teks": "Hasil pemeriksaan tiga pasien:\nPasien P: urine mengandung protein, glukosa negatif.\nPasien Q: urine mengandung glukosa, kadar glukosa darah puasa 250 mg/dL.\nPasien R: volume urine 10 L per hari, sangat encer, glukosa negatif.\nDugaan gangguan pada pasien P, Q, dan R berturut-turut adalah ...",
+      "opsi": [
+        "diabetes melitus, kerusakan glomerulus (nefritis), dan diabetes insipidus",
+        "diabetes insipidus, diabetes melitus, dan kerusakan glomerulus (nefritis)",
+        "kerusakan glomerulus (nefritis), diabetes insipidus, dan diabetes melitus",
+        "kerusakan glomerulus (nefritis), diabetes melitus, dan diabetes insipidus"
+      ],
+      "kunci": 3,
+      "pembahasan": "Protein dalam urine menandakan glomerulus bocor sehingga molekul besar ikut tersaring, seperti pada nefritis. Glukosa dalam urine disertai gula darah tinggi menandakan diabetes melitus, karena glukosa yang tersaring melebihi kemampuan tubulus menyerapnya kembali. Urine sangat banyak dan encer tanpa glukosa adalah ciri diabetes insipidus akibat kekurangan ADH."
+    },
+    {
+      "id": "15d-08",
+      "level": "OSP",
+      "teks": "Gambar berikut adalah skema sebuah nefron dan saluran pengumpulnya.\nBagian tempat sebagian besar glukosa dan asam amino diserap kembali, dan bagian utama tempat ADH meningkatkan penyerapan air, berturut-turut ditunjukkan oleh nomor ...",
+      "opsi": [
+        "1 dan 5",
+        "2 dan 5",
+        "3 dan 2",
+        "5 dan 1"
+      ],
+      "kunci": 1,
+      "pembahasan": "Nomor 1 adalah glomerulus dan kapsul Bowman (tempat filtrasi), 2 tubulus kontortus proksimal, 3 lengkung Henle, 4 tubulus kontortus distal, dan 5 saluran pengumpul. Glukosa dan asam amino diserap kembali hampir seluruhnya di tubulus proksimal (2). ADH bekerja terutama di saluran pengumpul (5) dengan menambah saluran air pada dindingnya, sehingga urine menjadi lebih pekat. Glomerulus (1) hanya menyaring dan tidak menyerap kembali.",
+      "gambar": {
+        "file": "15d-08.png",
+        "alt": "Skema nefron bernomor 1 sampai 5, dari glomerulus di korteks, tubulus berkelok, lengkung di medula, sampai saluran pengumpul"
+      }
+    },
+    {
+      "id": "15d-09",
+      "level": "OSP",
+      "teks": "Kadar inulin dalam plasma seorang pasien 0,8 mg/mL, kadar inulin dalam urinenya 50 mg/mL, dan volume urinenya 2 mL/menit. Inulin disaring bebas oleh glomerulus, tetapi tidak diserap kembali maupun disekresikan. Klirens = (U × V) ÷ P. Volume filtrat glomerulus yang dibentuk dalam satu hari adalah ...",
+      "opsi": [
+        "180 L",
+        "125 L",
+        "7,5 L",
+        "2,9 L"
+      ],
+      "kunci": 0,
+      "pembahasan": "Klirens inulin = (50 × 2) ÷ 0,8 = 125 mL/menit, dan karena inulin hanya disaring, nilai ini sama dengan laju filtrasi glomerulus. Dalam sehari: 125 mL × 1.440 menit = 180.000 mL = 180 L. Nilai 7,5 L adalah filtrat dalam satu jam, dan 2,9 L adalah volume urine sehari. Perbandingan 180 L filtrat dengan sekitar 2,9 L urine menunjukkan lebih dari 98% air filtrat diserap kembali."
+    },
+    {
+      "id": "15d-10",
+      "level": "OSP",
+      "teks": "Saat kadar glukosa darah seseorang 140 mg/dL, uji Benedict pada urinenya negatif. Saat kadar glukosa darahnya 300 mg/dL, uji Benedict urinenya positif. Penjelasan yang paling tepat adalah ...",
+      "opsi": [
+        "glomerulus hanya menyaring glukosa jika kadarnya melebihi 200 mg/dL, sehingga di bawah kadar itu urine bebas glukosa",
+        "tubulus distal mulai menyekresikan glukosa ke dalam urine ketika kadar glukosa darah melebihi kebutuhan sel",
+        "pengangkut glukosa di tubulus proksimal terbatas jumlahnya, sehingga sebagian glukosa tidak terserap kembali",
+        "ADH meningkat pada kadar glukosa tinggi sehingga glukosa ikut terdorong keluar bersama air ke urine"
+      ],
+      "kunci": 2,
+      "pembahasan": "Glukosa selalu ikut tersaring di glomerulus sebanding dengan kadarnya di plasma, berapa pun kadarnya. Penyerapan kembali di tubulus proksimal memakai protein pengangkut yang jumlahnya terbatas; jika glukosa yang tersaring melebihi kapasitas pengangkut, kelebihannya terbawa ke urine. Kadar plasma saat glukosa mulai muncul di urine disebut ambang ginjal, sekitar 180 mg/dL pada manusia. Glomerulus tidak memilih kadar tertentu untuk menyaring, dan tubulus tidak menyekresikan glukosa."
+    },
+    {
+      "id": "15d-11",
+      "level": "OSP",
+      "teks": "Embrio burung berkembang di dalam telur bercangkang yang tertutup selama berminggu-minggu. Sisa nitrogen embrio dibuang dalam bentuk asam urat, bukan amonia. Keuntungan utama hal ini adalah ...",
+      "opsi": [
+        "asam urat mudah larut dalam air sehingga dapat berdifusi keluar menembus pori-pori cangkang telur",
+        "asam urat hampir tidak larut dan tidak beracun, sehingga dapat ditimbun dalam telur dengan sedikit air",
+        "asam urat dapat diuraikan kembali sehingga menghasilkan energi tambahan bagi embrio yang tumbuh",
+        "sel hewan yang bertelur tidak dapat menghasilkan amonia karena tidak merombak asam amino"
+      ],
+      "kunci": 1,
+      "pembahasan": "Amonia sangat beracun dan harus segera diencerkan dengan banyak air, sehingga hanya cocok bagi hewan air seperti ikan. Di dalam telur tertutup, sisa nitrogen tidak dapat dibuang keluar dan air terbatas. Asam urat mengendap sebagai padatan yang tidak beracun, sehingga dapat ditimbun di dalam telur dengan sangat sedikit air. Semua sel hewan menghasilkan amonia dari perombakan asam amino; perbedaannya terletak pada bentuk pembuangannya."
+    },
+    {
+      "id": "15d-12",
+      "level": "OSP",
+      "teks": "Pada hemodialisis, darah pasien dialirkan melewati selaput tipis yang di sisi lainnya berisi cairan dialisat. Dialisat dibuat dengan kadar glukosa dan garam-garam yang sama dengan plasma normal, tetapi tanpa urea. Alasan susunan dialisat tersebut adalah ...",
+      "opsi": [
+        "glukosa dalam dialisat diperlukan untuk menarik urea keluar dari darah melalui osmosis melewati selaput",
+        "urea tidak dapat menembus selaput sehingga harus diikat oleh garam dalam dialisat agar ikut terbawa",
+        "dialisat tanpa urea akan menarik sel darah merah keluar, sehingga glukosa dan garam ditambahkan untuk menahannya",
+        "urea berdifusi ke dialisat karena selisih kadar, sedangkan glukosa dan garam tidak hilang karena kadarnya sama"
+      ],
+      "kunci": 3,
+      "pembahasan": "Zat berdifusi dari kadar tinggi ke kadar rendah. Karena dialisat tidak mengandung urea, urea dalam darah pasien terus berpindah ke dialisat. Glukosa dan garam dalam dialisat dibuat sama dengan plasma normal agar zat-zat penting itu tidak ikut terbuang dari darah. Sel darah terlalu besar untuk menembus selaput dialisis."
+    },
+    {
+      "id": "15d-13",
+      "level": "OSN",
+      "teks": "Grafik berikut menunjukkan hubungan kadar glukosa plasma dengan laju glukosa yang disaring glomerulus, diserap kembali tubulus, dan dikeluarkan bersama urine (garis I, II, dan III) pada seseorang dengan laju filtrasi glomerulus 125 mL/menit.\nPada kadar glukosa plasma 400 mg/dL, glukosa yang dikeluarkan bersama urine dan alasan garis II mendatar adalah ...",
+      "opsi": [
+        "500 mg/menit; glomerulus tidak mampu lagi menyaring glukosa",
+        "375 mg/menit; protein pengangkut glukosa di tubulus proksimal sudah jenuh",
+        "125 mg/menit; protein pengangkut glukosa di tubulus proksimal sudah bekerja maksimal (jenuh)",
+        "125 mg/menit; glomerulus rusak sehingga glukosa bocor ke urine"
+      ],
+      "kunci": 2,
+      "pembahasan": "Garis I adalah glukosa yang disaring: 125 mL/menit = 1,25 dL/menit, sehingga pada 400 mg/dL glukosa tersaring 1,25 × 400 = 500 mg/menit. Garis II (diserap kembali) mendatar di 375 mg/menit karena semua protein pengangkut sudah terisi, sehingga glukosa yang diserap tidak dapat bertambah lagi. Glukosa yang keluar bersama urine = 500 − 375 = 125 mg/menit (garis III). Penyaringan di glomerulus terus naik sebanding kadar plasma, jadi glomerulus tidak berhenti menyaring dan tidak perlu rusak.",
+      "gambar": {
+        "file": "15d-13.png",
+        "alt": "Grafik tiga garis I, II, dan III laju glukosa terhadap kadar glukosa plasma 0 sampai 600 mg/dL; garis II mendatar di 375 mg/menit mulai 300 mg/dL"
+      }
+    },
+    {
+      "id": "15d-14",
+      "level": "OSN",
+      "teks": "Pada seseorang dengan laju filtrasi glomerulus 125 mL/menit, diperoleh nilai klirens empat zat yang semuanya berukuran kecil dan tersaring bebas di glomerulus:\nzat P: 0 mL/menit; zat Q: 125 mL/menit; zat R: 65 mL/menit; zat S: 600 mL/menit.\nPernyataan yang paling tepat adalah ...",
+      "opsi": [
+        "Zat P diserap kembali seluruhnya, zat R diserap sebagian, dan zat S juga disekresikan oleh tubulus",
+        "Zat P tidak dapat disaring glomerulus, sedangkan zat S hanya disaring tanpa disekresikan oleh tubulus",
+        "Zat Q diserap kembali seluruhnya, sedangkan zat R disekresikan oleh tubulus ke dalam urine",
+        "Zat S lebih banyak diserap kembali daripada zat R karena klirensnya lebih besar daripada laju filtrasi"
+      ],
+      "kunci": 0,
+      "pembahasan": "Jika suatu zat hanya disaring, klirensnya sama dengan laju filtrasi (125 mL/menit), seperti zat Q. Klirens 0 berarti zat yang sudah tersaring diserap kembali seluruhnya (contohnya glukosa pada orang sehat), dan klirens 65 mL/menit berarti sekitar separuhnya diserap kembali (contohnya urea). Klirens 600 mL/menit lebih besar daripada laju filtrasi, sehingga harus ada tambahan zat yang disekresikan tubulus ke dalam urine."
+    },
+    {
+      "id": "15d-15",
+      "level": "OSN",
+      "teks": "Dua siswa sehat masing-masing meminum 1 L cairan dalam waktu singkat. Siswa X meminum air murni, sedangkan siswa Y meminum larutan NaCl 0,9% (sama pekat dengan plasma darah). Volume urine keduanya diukur selama 2 jam berikutnya. Prediksi dan alasan yang paling tepat adalah ...",
+      "opsi": [
+        "Urine Y jauh lebih banyak, karena garam merangsang sekresi ADH sehingga air dibuang",
+        "Urine X jauh lebih banyak dan encer, karena air murni menurunkan kepekatan darah sehingga sekresi ADH turun",
+        "Urine keduanya sama banyak, karena volume cairan yang diminum sama",
+        "Urine X lebih sedikit, karena air murni langsung diserap sel tubuh dan tidak sampai ke ginjal"
+      ],
+      "kunci": 1,
+      "pembahasan": "Air murni mengencerkan darah sehingga osmoreseptor di hipotalamus mendeteksi penurunan kepekatan dan sekresi ADH berkurang. Akibatnya penyerapan kembali air di saluran pengumpul turun sehingga urine banyak dan encer. Larutan NaCl 0,9% menambah volume tanpa mengubah kepekatan darah, sehingga ADH tidak banyak turun dan kelebihan cairan dibuang lebih lambat. ADH justru menahan air, bukan membuangnya."
+    },
+    {
+      "id": "15d-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Cairan empedu yang dibuat hati mengandung garam empedu dan pigmen bilirubin. Penggolongan kedua zat itu yang tepat adalah ....",
+      "opsi": [
+        "garam empedu tergolong ekskret, sedangkan bilirubin tergolong sekret",
+        "garam empedu tergolong sekret, sedangkan bilirubin tergolong ekskret",
+        "keduanya tergolong ekskret karena sama-sama dibuang ke usus",
+        "keduanya tergolong sekret karena sama-sama dibuat oleh hati"
+      ],
+      "kunci": 1,
+      "pembahasan": "Garam empedu masih berguna bagi tubuh, yaitu mengemulsikan lemak di usus, sehingga tergolong sekret. Bilirubin adalah sisa perombakan sel darah merah yang tidak berguna, sehingga tergolong ekskret. Walaupun keduanya keluar bersama empedu ke usus dan sama-sama dibuat di hati, penggolongannya ditentukan oleh berguna tidaknya zat itu bagi tubuh."
+    },
+    {
+      "id": "15d-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Glomerulus dan kapsul Bowman (badan Malpighi) terletak di bagian ginjal yang disebut ....",
+      "opsi": [
+        "medula (sumsum ginjal)",
+        "pelvis renalis (rongga ginjal)",
+        "piramid ginjal di medula",
+        "korteks (kulit ginjal)"
+      ],
+      "kunci": 3,
+      "pembahasan": "Badan Malpighi dan tubulus kontortus berada di korteks, yaitu bagian luar ginjal. Lengkung Henle dan tubulus kolektivus menjulur ke medula yang tersusun atas piramid-piramid ginjal. Pelvis renalis adalah rongga penampung urine sebelum dialirkan ke ureter, jadi bukan tempat penyaringan."
+    },
+    {
+      "id": "15d-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Tekanan darah di glomerulus cukup tinggi untuk mendorong cairan keluar ke kapsul Bowman. Hal ini terutama disebabkan oleh ....",
+      "opsi": [
+        "arteriol aferen yang masuk lebih lebar daripada arteriol eferen yang keluar",
+        "arteriol eferen yang keluar lebih lebar daripada arteriol aferen yang masuk",
+        "kapsul Bowman yang memompa cairan dari kapiler dengan memakai energi ATP",
+        "dinding glomerulus yang berotot tebal sehingga berkontraksi seperti jantung"
+      ],
+      "kunci": 0,
+      "pembahasan": "Arteriol aferen lebih lebar daripada arteriol eferen, sehingga darah masuk lebih cepat daripada keluarnya, seperti selang yang ujungnya dijepit. Tekanan yang tinggi ini mendorong air dan zat-zat kecil menembus dinding kapiler ke kapsul Bowman. Jika arteriol eferen yang lebih lebar, tekanan justru turun. Filtrasi digerakkan oleh tekanan darah, bukan pompa ATP atau kontraksi glomerulus."
+    },
+    {
+      "id": "15d-19",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang pembentukan urine berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Urine primer (filtrat glomerulus) orang sehat masih mengandung glukosa dan asam amino.",
+        "Sel darah merah dan protein plasma ikut tersaring masuk ke kapsul Bowman.",
+        "Glukosa dan asam amino diserap kembali terutama di tubulus kontortus proksimal.",
+        "Augmentasi (penambahan zat sisa ke dalam tubulus) terjadi di glomerulus."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar: glukosa dan asam amino berukuran kecil sehingga lolos saat filtrasi. Pernyataan (2) salah: sel darah dan protein plasma terlalu besar sehingga tertahan di glomerulus. Pernyataan (3) benar: reabsorpsi glukosa dan asam amino secara aktif terjadi terutama di tubulus kontortus proksimal. Pernyataan (4) salah karena augmentasi terjadi di tubulus kontortus distal dan tubulus kolektivus; glomerulus adalah tempat filtrasi. Jadi yang benar (1) dan (3)."
+    },
+    {
+      "id": "15d-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Setelah minum beberapa gelas kopi pekat, seorang siswa menjadi sering buang air kecil dengan urine yang encer. Penjelasan yang tepat adalah ....",
+      "opsi": [
+        "kafein memperkuat kerja ADH sehingga penyerapan air di tubulus berkurang",
+        "kafein langsung disaring menjadi urine tanpa terlebih dahulu masuk darah",
+        "kafein menekan kerja ADH sehingga penyerapan air di tubulus berkurang",
+        "kafein merusak glomerulus sehingga protein ikut keluar bersama air"
+      ],
+      "kunci": 2,
+      "pembahasan": "ADH membuat dinding tubulus distal dan tubulus kolektivus mudah dilewati air sehingga air diserap kembali dan urine sedikit. Kafein (dan alkohol) menekan kerja ADH, sehingga lebih sedikit air yang diserap kembali dan urine menjadi banyak serta encer. ADH yang lebih kuat justru menambah penyerapan air. Ginjal selalu menyaring darah, bukan minuman yang baru diminum."
+    },
+    {
+      "id": "15d-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Penderita hepatitis sering mengalami kulit dan bagian putih mata yang menguning, serta urine berwarna gelap. Penyebabnya adalah ....",
+      "opsi": [
+        "urea menumpuk di darah karena hati terlalu banyak membuat urea",
+        "glukosa darah naik sangat tinggi sehingga terbawa ke kulit dan mata",
+        "bilirubin hasil perombakan sel darah merah menumpuk karena hati terganggu",
+        "keringat tidak dapat keluar sehingga pigmen kulit menumpuk di bawahnya"
+      ],
+      "kunci": 2,
+      "pembahasan": "Hati merombak hemoglobin dari sel darah merah tua dan membuang pigmen bilirubin lewat empedu. Pada hepatitis, hati yang meradang tidak mampu membuang bilirubin, sehingga bilirubin menumpuk di darah dan memberi warna kuning pada kulit dan mata (ikterus), serta membuat urine gelap. Urea tidak berwarna kuning, dan hati yang rusak justru membuat lebih sedikit urea."
+    },
+    {
+      "id": "15d-22",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Uretra laki-laki lebih panjang daripada uretra perempuan.",
+      "alasan": "Sfingter luar uretra dapat dikendalikan secara sadar.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: uretra laki-laki sekitar 20 cm, sedangkan uretra perempuan sekitar 4 cm. Alasan juga benar: dari dua otot lingkar yang menjaga uretra, sfingter luar dapat dikendalikan secara sadar sehingga kita dapat menahan buang air kecil. Namun kemampuan mengendalikan sfingter tidak menjelaskan perbedaan panjang uretra, jadi keduanya benar tetapi tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "15d-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sampel urine seorang pasien ditetesi pereaksi Biuret dan warnanya berubah menjadi ungu. Kesimpulan yang tepat adalah ....",
+      "opsi": [
+        "urine mengandung protein, tanda glomerulus kemungkinan rusak",
+        "urine mengandung glukosa, tanda kadar gula darah sangat tinggi",
+        "urine mengandung urea, tanda ginjal bekerja dengan sangat baik",
+        "urine mengandung lemak, tanda hati kemungkinan sedang rusak"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pereaksi Biuret berubah ungu jika bertemu ikatan peptida pada protein. Protein seperti albumin normalnya tertahan di glomerulus, jadi adanya protein dalam urine (albuminuria) menandakan kerusakan glomerulus, misalnya nefritis. Glukosa dideteksi dengan uji Benedict (merah bata), bukan Biuret, dan urea memang selalu ada pada urine normal."
+    },
+    {
+      "id": "15d-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang siswa menghembuskan napas ke permukaan cermin yang dingin, lalu muncul embun. Percobaan ini menunjukkan bahwa ....",
+      "opsi": [
+        "paru-paru mengeluarkan urea yang lalu mengembun di cermin",
+        "paru-paru mengeluarkan CO₂ yang berubah wujud menjadi air",
+        "udara hembusan lebih dingin daripada udara di sekitarnya",
+        "paru-paru mengeluarkan uap air sebagai sisa respirasi sel"
+      ],
+      "kunci": 3,
+      "pembahasan": "Embun terbentuk karena uap air dalam udara hembusan mengembun di permukaan cermin yang dingin. Uap air dan CO₂ adalah sisa respirasi sel, sehingga paru-paru termasuk alat ekskresi. CO₂ tidak berubah menjadi air; keberadaan CO₂ dibuktikan dengan air kapur yang menjadi keruh. Udara hembusan justru lebih hangat daripada cermin, itulah sebabnya uap airnya mengembun."
+    },
+    {
+      "id": "15d-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ikan yang hidup di laut terus kehilangan air dari tubuhnya ke air laut yang lebih asin. Cara ikan laut mengatasi masalah ini adalah ....",
+      "opsi": [
+        "jarang minum dan mengeluarkan urine yang sangat banyak dan encer",
+        "banyak minum air laut dan membuang kelebihan garam lewat insang",
+        "berhenti membuang sisa nitrogen agar air tidak ikut terbuang",
+        "menyerap air laut lewat kulit lalu menyimpannya di kandung kemih"
+      ],
+      "kunci": 1,
+      "pembahasan": "Karena air laut lebih asin daripada cairan tubuhnya, ikan laut terus kehilangan air secara osmosis. Untuk menggantinya, ikan laut rajin minum air laut, lalu kelebihan garamnya dibuang lewat insang, dan urinenya sedikit. Jarang minum dengan urine banyak dan encer adalah cara ikan air tawar, yang justru kemasukan air. Sisa nitrogen tidak dapat berhenti dibuang karena beracun."
+    },
+    {
+      "id": "15d-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang kelainan sistem ekskresi berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Batu ginjal dapat terbentuk dari endapan kalsium oksalat, misalnya karena kurang minum.",
+        "Diabetes insipidus ditandai urine yang sangat banyak dan encer tanpa glukosa.",
+        "Nefritis sering muncul beberapa minggu setelah infeksi bakteri Streptococcus.",
+        "Hematuria adalah keadaan ketika urine mengandung glukosa."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar: batu ginjal berasal dari endapan garam seperti kalsium oksalat dan dipicu kurang minum. Pernyataan (2) benar: diabetes insipidus akibat kekurangan ADH menghasilkan urine sangat banyak dan encer tanpa glukosa. Pernyataan (3) benar: glomerulonefritis sering muncul 1 sampai 3 minggu setelah infeksi Streptococcus. Pernyataan (4) salah: hematuria adalah urine yang mengandung sel darah merah; urine bergula disebut glukosuria. Jadi yang benar (1), (2), dan (3)."
+    },
+    {
+      "id": "15d-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Belalang dan serangga lainnya membuang sisa metabolisme melalui ....",
+      "opsi": [
+        "nefridium yang terdapat di setiap ruas tubuhnya",
+        "sel api bersilia yang tersebar di seluruh tubuhnya",
+        "badan Malpighi yang terdapat di dalam ginjalnya",
+        "tubulus Malpighi yang bermuara ke saluran pencernaan"
+      ],
+      "kunci": 3,
+      "pembahasan": "Alat ekskresi serangga adalah tubulus Malpighi, yaitu saluran-saluran halus yang menyerap sisa metabolisme dari cairan tubuh dan bermuara ke saluran pencernaan. Nefridium adalah alat ekskresi cacing tanah, sedangkan sel api dimiliki planaria. Badan Malpighi (glomerulus dan kapsul Bowman) terdapat di ginjal vertebrata; namanya mirip karena keduanya dideskripsikan oleh Marcello Malpighi."
+    },
+    {
+      "id": "15d-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Feses termasuk zat sisa hasil ekskresi utama tubuh.",
+      "alasan": "Sebagian besar feses berupa sisa makanan yang tidak pernah masuk ke sel tubuh.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah: ekskresi adalah pengeluaran sisa metabolisme yang dibuat sel, sedangkan pengeluaran feses disebut defekasi atau egesti. Alasan benar: sebagian besar feses adalah sisa makanan yang tidak tercerna dan tidak pernah diserap ke sel tubuh; yang tergolong ekskret di dalamnya hanya pigmen empedu dan sedikit zat lain. Jadi pernyataan salah dan alasan benar."
+    },
+    {
+      "id": "15d-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada hari yang dingin, seseorang lebih sering buang air kecil dibandingkan pada hari yang panas, padahal jumlah air yang diminumnya sama. Penjelasan yang tepat adalah ....",
+      "opsi": [
+        "ginjal menyaring darah lebih lambat ketika suhu udara sedang dingin",
+        "keringat yang keluar sedikit sehingga kelebihan air dibuang lewat urine",
+        "udara dingin merangsang pelepasan ADH dalam jumlah yang lebih banyak",
+        "kandung kemih mengerut karena dingin sehingga daya tampungnya hilang"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada hari panas banyak air keluar sebagai keringat untuk mendinginkan tubuh, sehingga urine berkurang. Pada hari dingin keringat sedikit, darah menjadi lebih encer, pelepasan ADH berkurang, dan kelebihan air dibuang lewat urine. Jika ginjal menyaring lebih lambat atau ADH bertambah, urine justru akan berkurang, bukan bertambah."
+    },
+    {
+      "id": "15d-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Ginjal seseorang menghasilkan sekitar 180 L filtrat glomerulus per hari, sedangkan urine yang dikeluarkannya 1,8 L per hari. Anggap hampir seluruh filtrat dan urine berupa air. Persentase air filtrat yang diserap kembali ke darah adalah ....",
+      "opsi": [
+        "1%",
+        "90%",
+        "99%",
+        "98,2%"
+      ],
+      "kunci": 2,
+      "pembahasan": "Air yang diserap kembali = 180 − 1,8 = 178,2 L, sehingga persentasenya = 178,2 ÷ 180 × 100% = 99%. Angka 1% adalah bagian filtrat yang keluar sebagai urine, bukan yang diserap. Angka 98,2% muncul karena 1,8 langsung dikurangkan dari 100%, padahal 1,8 adalah volume dalam liter, bukan persentase."
+    },
+    {
+      "id": "15d-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kadar glukosa plasma seseorang 100 mg/dL (1 g/L) dan laju filtrasi glomerulusnya 180 L/hari. Massa glukosa yang tersaring ke kapsul Bowman setiap hari dan yang terdapat dalam urinenya jika ia sehat berturut-turut adalah ....",
+      "opsi": [
+        "180 g dan hampir 0 g",
+        "180 g dan 1,8 g",
+        "1,8 g dan hampir 0 g",
+        "0 g dan 0 g karena glukosa tidak tersaring"
+      ],
+      "kunci": 0,
+      "pembahasan": "Glukosa tersaring bebas di glomerulus, sehingga massa yang tersaring = 180 L × 1 g/L = 180 g per hari. Pada orang sehat seluruh glukosa itu diserap kembali secara aktif di tubulus kontortus proksimal, sehingga urine hampir tidak mengandung glukosa. Angka 1,8 g muncul jika glukosa dikira ikut terbuang sebanding dengan volume urine. Glukosa memang tersaring, hanya saja kemudian diserap kembali."
+    },
+    {
+      "id": "15d-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seseorang mengikuti diet sangat rendah garam selama beberapa minggu sehingga kadar Na⁺ dan tekanan darahnya turun. Ginjal melepas enzim renin yang akhirnya memicu pelepasan aldosteron. Pengaruh aldosteron yang tepat adalah ....",
+      "opsi": [
+        "penyerapan Na⁺ bertambah, K⁺ dibuang, dan volume darah naik",
+        "penyerapan Na⁺ berkurang, K⁺ diserap, dan volume darah turun",
+        "penyerapan glukosa bertambah sehingga urine mengandung gula",
+        "laju filtrasi bertambah sehingga urine menjadi jauh lebih banyak"
+      ],
+      "kunci": 0,
+      "pembahasan": "Aldosteron dari korteks adrenal meningkatkan penyerapan Na⁺ di tubulus distal dan tubulus kolektivus sekaligus membuang K⁺ ke urine. Air ikut tertarik bersama Na⁺, sehingga volume dan tekanan darah naik kembali. Kebalikannya (Na⁺ dibuang) justru akan memperparah keadaan. Aldosteron tidak mengatur penyerapan glukosa, dan pengaruhnya mengurangi, bukan menambah, volume urine."
+    },
+    {
+      "id": "15d-33",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang sistem ekskresi hewan berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Amonia dapat ditimbun lama di dalam tubuh karena hampir tidak beracun.",
+        "Burung membuang asam urat berupa pasta putih bersama feses melalui kloaka.",
+        "Sel api pada planaria membakar sisa metabolisme sehingga sisa itu hilang.",
+        "Cacing tanah membuang sisa metabolisme melalui nefridium di setiap ruas tubuhnya."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah: amonia sangat beracun, sehingga harus segera dibuang bersama banyak air. Pernyataan (2) benar: bagian putih kotoran burung adalah asam urat dari ginjal, keluar bersama feses lewat kloaka. Pernyataan (3) salah: tidak ada pembakaran; nama sel api berasal dari gerak silia yang berkedip seperti nyala lilin. Pernyataan (4) benar: cacing tanah memiliki sepasang nefridium di hampir setiap ruas tubuhnya. Jadi yang benar (2) dan (4)."
+    },
+    {
+      "id": "15d-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Berudu yang hidup di air membuang sisa nitrogen terutama sebagai amonia, sedangkan setelah menjadi katak dewasa yang banyak hidup di darat, sisa nitrogennya dibuang sebagai urea. Alasan perubahan ini yang paling tepat adalah ....",
+      "opsi": [
+        "urea lebih mudah dibuat karena pembentukannya sama sekali tidak perlu energi",
+        "amonia tidak larut dalam air sehingga hanya dapat dibuang di lingkungan darat",
+        "amonia beracun dan butuh banyak air pengencer, padahal di darat air terbatas",
+        "urea lebih beracun daripada amonia sehingga lebih cepat dikeluarkan dari tubuh"
+      ],
+      "kunci": 2,
+      "pembahasan": "Amonia sangat beracun dan mudah larut, sehingga harus segera dibuang bersama air yang sangat banyak; ini mudah bagi berudu yang hidup di air. Di darat air terbatas, sehingga katak dewasa mengubah amonia menjadi urea yang kurang beracun dan memerlukan lebih sedikit air untuk dibuang. Pembuatan urea justru memerlukan energi (siklus ornitin), dan urea kurang beracun dibandingkan amonia."
+    },
+    {
+      "id": "15d-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tikus kanguru di gurun dapat hidup tanpa pernah minum air. Adaptasi ginjal yang paling berperan dalam hal ini adalah ....",
+      "opsi": [
+        "glomerulus tidak menyaring darah sehingga urine tidak terbentuk",
+        "lengkung Henle sangat panjang sehingga urinenya sangat pekat",
+        "ginjalnya membuang sisa nitrogen sebagai amonia yang encer",
+        "kandung kemihnya menyerap kembali seluruh air dari urine"
+      ],
+      "kunci": 1,
+      "pembahasan": "Lengkung Henle yang sangat panjang memungkinkan ginjal tikus kanguru menyerap kembali air sebanyak mungkin, sehingga urinenya beberapa kali lebih pekat daripada urine manusia. Air yang dipakainya terutama berasal dari air hasil respirasi sel. Ginjal tetap harus menyaring darah untuk membuang urea, dan amonia justru memerlukan banyak air. Kandung kemih hanya menampung urine, bukan membentuk atau mengubahnya."
+    },
+    {
+      "id": "15d-36",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Hati termasuk salah satu alat ekskresi manusia.",
+      "alasan": "Hati membuang urea yang dibuatnya ke dalam empedu.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: hati merombak sel darah merah tua dan membuang bilirubin lewat empedu, membuat urea, serta menetralkan racun, sehingga termasuk alat ekskresi. Alasan salah: urea yang dibuat hati dilepas ke darah lalu dibuang oleh ginjal (sebagian kecil lewat keringat); yang dibuang hati melalui empedu adalah bilirubin. Jadi pernyataan benar, alasan salah."
+    },
+    {
+      "id": "15d-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang binaragawan mengonsumsi makanan yang sangat tinggi protein setiap hari. Kadar urea dalam urinenya meningkat karena ....",
+      "opsi": [
+        "protein yang tidak tercerna langsung disaring oleh ginjal menjadi urea",
+        "otot yang membesar menghasilkan urea dari pemecahan cadangan glikogen",
+        "ginjal mengubah kelebihan glukosa di dalam darah menjadi urea",
+        "asam amino berlebih dideaminasi di hati, lalu amonianya diubah menjadi urea"
+      ],
+      "kunci": 3,
+      "pembahasan": "Asam amino berlebih tidak dapat disimpan. Hati melepas gugus aminonya (deaminasi) sehingga terbentuk amonia yang beracun, lalu amonia dirakit bersama CO₂ menjadi urea lewat siklus ornitin. Urea kemudian dibuang ginjal, sehingga makin banyak protein yang dimakan, makin banyak urea dalam urine. Glikogen dan glukosa tidak mengandung nitrogen, sehingga tidak dapat menghasilkan urea."
+    },
+    {
+      "id": "15d-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada hari yang panas dan lembap, tubuh terasa gerah meskipun keringat bercucuran, sedangkan pada hari yang sama panasnya tetapi udaranya kering, tubuh terasa lebih sejuk. Penjelasan yang tepat adalah ....",
+      "opsi": [
+        "pada udara lembap kelenjar keringat berhenti bekerja sehingga tubuh panas",
+        "pada udara lembap keringat sulit menguap sehingga sedikit kalor tubuh terbawa",
+        "pada udara kering pembuluh darah kulit menyempit sehingga kalor tertahan",
+        "keringat baru mendinginkan tubuh setelah menetes jatuh dari permukaan kulit"
+      ],
+      "kunci": 1,
+      "pembahasan": "Keringat mendinginkan tubuh ketika menguap, karena penguapan menyerap kalor dari kulit. Udara yang lembap sudah banyak mengandung uap air sehingga keringat sulit menguap; keringat hanya menetes tanpa banyak membawa kalor, dan tubuh terasa gerah. Keringat yang menetes jatuh justru tidak mendinginkan. Pembuluh darah yang menyempit akan menahan kalor, sehingga tidak menjelaskan rasa sejuk."
+    },
+    {
+      "id": "15d-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Di dalam mesin hemodialisis, darah dan cairan dialisat dialirkan berlawanan arah di kedua sisi membran. Keuntungan aliran berlawanan arah ini adalah ....",
+      "opsi": [
+        "selisih kadar urea antara darah dan dialisat tetap ada di sepanjang membran",
+        "sel darah merah dapat ikut berpindah ke dialisat dengan jauh lebih mudah",
+        "glukosa dan garam dalam darah dapat terbuang lebih cepat ke dalam dialisat",
+        "tekanan darah pasien naik sehingga darah lebih cepat kembali ke tubuhnya"
+      ],
+      "kunci": 0,
+      "pembahasan": "Urea berpindah dari darah ke dialisat secara difusi, yang hanya berlangsung selama ada selisih kadar. Dengan aliran berlawanan arah, darah yang kadar ureanya sudah rendah tetap bertemu dialisat segar yang tidak mengandung urea, sehingga difusi berlangsung di sepanjang membran. Sel darah terlalu besar untuk menembus membran, dan glukosa serta garam justru tidak diharapkan terbuang."
+    },
+    {
+      "id": "15d-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang hormon pengatur kerja ginjal berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "ADH dibuat di hipotalamus dan dilepaskan dari hipofisis bagian belakang.",
+        "Aldosteron dari korteks adrenal meningkatkan penyerapan Na⁺ di tubulus distal.",
+        "Aldosteron sekaligus meningkatkan pembuangan K⁺ ke dalam urine.",
+        "Alkohol menekan kerja ADH sehingga volume urine bertambah."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: ADH dibuat di hipotalamus dan dilepas dari hipofisis belakang. Pernyataan (2) benar: aldosteron dari korteks adrenal meningkatkan penyerapan Na⁺ di tubulus distal dan tubulus kolektivus. Pernyataan (3) benar: bersamaan dengan itu aldosteron membuang K⁺ ke urine. Pernyataan (4) benar: alkohol menekan kerja ADH sehingga air kurang diserap kembali dan urine bertambah. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "15d-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tabel berikut menunjukkan kadar beberapa zat (g/100 mL) dalam plasma darah, filtrat glomerulus, dan urine seseorang.\nProtein: plasma 8; filtrat 0; urine 0.\nGlukosa: plasma 0,1; filtrat 0,1; urine 0.\nUrea: plasma 0,03; filtrat 0,03; urine 1,8.\nKesimpulan yang tepat berdasarkan data tersebut adalah ....",
+      "opsi": [
+        "protein diserap kembali seluruhnya, glukosa tidak tersaring, urea dipekatkan 60 kali",
+        "protein tidak tersaring, glukosa diserap kembali seluruhnya, urea dipekatkan 6 kali",
+        "protein tidak tersaring, glukosa tidak tersaring, urea dibuat di dalam tubulus ginjal",
+        "protein tidak tersaring, glukosa diserap kembali seluruhnya, urea dipekatkan 60 kali"
+      ],
+      "kunci": 3,
+      "pembahasan": "Protein ada di plasma tetapi tidak ada di filtrat, berarti tertahan di glomerulus. Glukosa ada di filtrat dengan kadar sama seperti plasma (tersaring bebas) tetapi tidak ada di urine, berarti diserap kembali seluruhnya. Kadar urea naik dari 0,03 menjadi 1,8, yaitu 1,8 ÷ 0,03 = 60 kali, karena sebagian besar air diserap kembali sedangkan urea tidak banyak diserap. Urea dibuat di hati, bukan di tubulus."
+    },
+    {
+      "id": "15d-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Kadar protein dalam darah di arteriol eferen lebih tinggi daripada di arteriol aferen.",
+      "alasan": "Protein plasma tidak dapat menembus dinding kapiler glomerulus, sedangkan sebagian air plasma tersaring ke kapsul Bowman.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: darah yang keluar dari glomerulus melalui arteriol eferen sudah kehilangan sebagian airnya, sehingga protein yang tertinggal menjadi lebih pekat. Alasan benar: protein plasma terlalu besar untuk tersaring, sedangkan air dan zat kecil tersaring ke kapsul Bowman (sekitar 20% plasma setiap kali lewat). Alasan inilah yang menyebabkan kadar protein di arteriol eferen lebih tinggi, jadi keduanya berhubungan sebab akibat."
+    },
+    {
+      "id": "15d-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Darah seseorang cenderung menjadi terlalu asam setelah beberapa hari mengalami gangguan metabolisme. Respons ginjal yang membantu memulihkan pH darahnya adalah ....",
+      "opsi": [
+        "menyerap kembali lebih banyak H⁺ dari tubulus sehingga urine lebih basa",
+        "menyaring lebih banyak protein plasma agar zat asam ikut terbuang",
+        "menambahkan lebih banyak H⁺ dan NH₄⁺ ke tubulus sehingga urine lebih asam",
+        "menghentikan augmentasi sehingga urine tetap bersifat netral"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada tahap augmentasi, sel tubulus distal dan tubulus kolektivus menambahkan H⁺ dan NH₄⁺ ke dalam urine. Saat darah terlalu asam, ginjal membuang lebih banyak H⁺ sehingga pH darah naik kembali dan urine menjadi lebih asam. Menyerap kembali H⁺ justru membuat darah makin asam. Protein plasma tidak tersaring di glomerulus yang sehat."
+    },
+    {
+      "id": "15d-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seseorang memiliki laju filtrasi glomerulus 125 mL/menit dan kadar Na⁺ plasma 3,2 mg/mL. Urinenya keluar 1 mL/menit dengan kadar Na⁺ 6 mg/mL. Na⁺ tersaring bebas di glomerulus. Persentase Na⁺ tersaring yang diserap kembali oleh tubulus adalah ....",
+      "opsi": [
+        "1,5%",
+        "53%",
+        "98,5%",
+        "99,2%"
+      ],
+      "kunci": 2,
+      "pembahasan": "Na⁺ yang tersaring = 125 mL/menit × 3,2 mg/mL = 400 mg/menit. Na⁺ yang dibuang = 1 mL/menit × 6 mg/mL = 6 mg/menit. Jadi yang diserap kembali = 400 − 6 = 394 mg/menit, atau 394 ÷ 400 × 100% = 98,5%. Angka 1,5% adalah bagian yang dibuang, sedangkan 99,2% adalah persentase air filtrat yang diserap (1 − 1/125), bukan Na⁺."
+    },
+    {
+      "id": "15d-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Dua pasien mengeluarkan urine sangat banyak dan encer tanpa glukosa. Keduanya disuntik ADH sintetis, lalu kepekatan urinenya diukur.\nPasien P: urine menjadi jauh lebih sedikit dan pekat.\nPasien Q: urine tetap banyak dan encer.\nKesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "ginjal P tidak menanggapi ADH, sedangkan Q kekurangan ADH dari hipofisis",
+        "P dan Q sama-sama menderita diabetes melitus karena urinenya sangat banyak",
+        "Q kekurangan aldosteron sehingga ADH tidak dapat bekerja pada ginjalnya",
+        "P kekurangan ADH dari hipofisis, sedangkan ginjal Q tidak menanggapi ADH"
+      ],
+      "kunci": 3,
+      "pembahasan": "Keduanya menderita diabetes insipidus, yang dapat disebabkan kekurangan ADH atau ginjal yang tidak menanggapi ADH. Pada P, ADH suntikan berhasil membuat ginjal menyerap air sehingga urine pekat, berarti ginjalnya normal dan masalahnya kekurangan ADH. Pada Q, ADH sudah diberikan tetapi urine tetap encer, berarti ginjalnya tidak menanggapi ADH. Diabetes melitus disertai glukosa dalam urine, padahal urine keduanya tanpa glukosa."
+    },
+    {
+      "id": "15d-46",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Sel darah merah tua dirombak di limpa dan hati. Perhatikan pernyataan tentang perombakan ini dan pembuangan hasilnya berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Jika saluran empedu tersumbat batu, feses penderita menjadi lebih gelap karena pigmen empedu menumpuk di usus.",
+        "Zat besi dari hemoglobin sel darah merah tua dibuang seluruhnya bersama urine.",
+        "Urea dibentuk di ginjal dari amonia yang dibawa darah dari hati.",
+        "Warna kuning urine berasal dari pigmen hasil perombakan hemoglobin."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah: jika saluran empedu tersumbat, pigmen empedu tidak dapat mencapai usus sehingga feses justru pucat, sedangkan pigmen menumpuk di darah dan kulit menguning. Pernyataan (2) salah: zat besi dipakai ulang untuk membuat sel darah merah baru. Pernyataan (3) salah: urea dibentuk di hati lewat siklus ornitin, lalu dibuang ginjal. Pernyataan (4) benar: urobilin (urokrom) dari perombakan hemoglobin memberi warna kuning pada urine. Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "15d-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Tabel berikut menunjukkan ciri ekskresi empat hewan.\nHewan W: sisa nitrogen amonia; urine sangat banyak dan encer; hampir tidak pernah minum.\nHewan X: sisa nitrogen urea; lengkung Henle sangat panjang; urine beberapa kali lebih pekat daripada urine manusia.\nHewan Y: sisa nitrogen asam urat berupa pasta putih; keluar bersama feses melalui kloaka.\nHewan Z: sisa nitrogen amonia; banyak minum air dan membuang garam lewat insang.\nPasangan hewan yang paling tepat adalah ....",
+      "opsi": [
+        "W ikan air tawar, X tikus kanguru, Y burung, Z ikan laut",
+        "W ikan laut, X tikus kanguru, Y burung, Z ikan air tawar",
+        "W ikan air tawar, X burung, Y tikus kanguru, Z ikan laut",
+        "W katak dewasa, X tikus kanguru, Y burung, Z ikan air tawar"
+      ],
+      "kunci": 0,
+      "pembahasan": "Ikan air tawar (W) kemasukan air secara osmosis karena cairan tubuhnya lebih pekat daripada air tawar, sehingga hampir tidak minum dan urinenya banyak serta encer; sisa nitrogennya amonia yang langsung diencerkan air. Tikus kanguru (X) menghemat air dengan lengkung Henle sangat panjang. Burung (Y) membuang asam urat berupa pasta lewat kloaka. Ikan laut (Z) kehilangan air ke laut sehingga banyak minum dan membuang garam lewat insang. Katak dewasa membuang urea, bukan amonia."
+    },
+    {
+      "id": "15d-48",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Orang yang baru kehilangan banyak darah akibat kecelakaan akan mengeluarkan urine lebih banyak daripada biasanya.",
+      "alasan": "Kehilangan banyak darah menurunkan sekresi ADH dan aldosteron.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: perdarahan menurunkan volume dan tekanan darah, sehingga tekanan di glomerulus turun dan filtrasi berkurang; tubuh juga berusaha menahan air, sehingga urine justru sedikit. Alasan salah: volume dan tekanan darah yang turun justru memicu pelepasan aldosteron lewat renin, dan ADH juga dilepas lebih banyak untuk menahan air. Jadi pernyataan dan alasan keduanya salah."
+    },
+    {
+      "id": "15d-49",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Setelah makan ikan asin dalam jumlah banyak, kadar Na⁺ dan kepekatan darah seseorang naik, sedangkan tekanan darahnya masih normal. Perubahan sekresi hormon yang paling mungkin dan akibatnya pada urine adalah ....",
+      "opsi": [
+        "ADH turun dan aldosteron naik, sehingga air dibuang sedangkan Na⁺ lebih banyak ditahan",
+        "ADH naik dan aldosteron turun, sehingga air ditahan sedangkan Na⁺ lebih banyak dibuang",
+        "ADH naik dan aldosteron naik, sehingga air dan Na⁺ sama-sama lebih banyak ditahan",
+        "ADH turun dan aldosteron turun, sehingga air dan Na⁺ sama-sama lebih banyak dibuang"
+      ],
+      "kunci": 1,
+      "pembahasan": "Darah yang pekat merangsang pelepasan ADH (disertai rasa haus), sehingga air lebih banyak diserap kembali dan darah kembali encer. Aldosteron dilepas saat kadar Na⁺ atau tekanan darah turun; karena Na⁺ sedang tinggi, aldosteron berkurang sehingga lebih sedikit Na⁺ diserap kembali dan kelebihannya dibuang bersama urine. Jika aldosteron naik, Na⁺ akan makin menumpuk. Hasilnya urine pekat dan kaya garam."
+    },
+    {
+      "id": "15d-50",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah kantong dari selaput selektif permeabel (kantong dialisis) diisi campuran larutan glukosa, urea, pati, dan albumin (protein), lalu direndam dalam gelas berisi air suling. Setelah 1 jam, air di gelas diuji: uji Benedict positif, uji iodin negatif, uji Biuret negatif, dan urea terdeteksi. Kesimpulan dan prediksi yang paling tepat adalah ....",
+      "opsi": [
+        "molekul kecil menembus selaput seperti di glomerulus; jika air gelas terus diganti, urea dalam kantong hampir habis",
+        "molekul besar menembus selaput seperti di glomerulus; jika air gelas terus diganti, pati dalam kantong hampir habis",
+        "molekul kecil menembus selaput seperti di glomerulus; jika air gelas terus diganti, albumin dalam kantong hampir habis",
+        "molekul kecil menembus selaput seperti di glomerulus; jika air gelas tidak diganti, kadar urea di kedua sisi tetap berbeda"
+      ],
+      "kunci": 0,
+      "pembahasan": "Benedict positif dan urea terdeteksi berarti glukosa dan urea yang berukuran kecil menembus selaput, sedangkan iodin dan Biuret negatif berarti pati dan albumin yang besar tertahan, mirip penyaringan di glomerulus dan membran dialiser. Jika air di gelas terus diganti, selisih kadar urea selalu ada sehingga urea terus berdifusi keluar sampai hampir habis, seperti pada hemodialisis. Albumin dan pati tidak dapat keluar karena terlalu besar. Jika air tidak diganti, difusi berlangsung sampai kadar urea di kedua sisi sama."
+    }
+  ]
+}

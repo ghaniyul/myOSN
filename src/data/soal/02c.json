@@ -1,0 +1,670 @@
+{
+  "id": "02c",
+  "judul": "Suhu, Kalor, dan Pemuaian",
+  "soal": [
+    {
+      "id": "02c-01",
+      "level": "OSK",
+      "teks": "Suhu air hangat untuk mandi bayi dianjurkan sekitar 50 °C. Suhu ini setara dengan ....",
+      "opsi": [
+        "122 °F dan 323 K",
+        "90 °F dan 323 K",
+        "122 °F dan 223 K",
+        "58 °F dan 323 K"
+      ],
+      "kunci": 0,
+      "pembahasan": "Konversi ke Fahrenheit: (9/5 × 50) + 32 = 90 + 32 = 122 °F. Konversi ke Kelvin: 50 + 273 = 323 K. Jawaban 90 °F muncul karena lupa menambahkan 32, sedangkan 223 K muncul karena 273 dikurangkan, bukan ditambahkan."
+    },
+    {
+      "id": "02c-02",
+      "level": "OSK",
+      "teks": "Sebuah termometer X menunjukkan angka 20 °X pada titik lebur es dan 220 °X pada titik didih air (tekanan 1 atm). Ketika termometer Celsius menunjukkan 40 °C, termometer X menunjukkan ....",
+      "opsi": [
+        "80 °X",
+        "60 °X",
+        "100 °X",
+        "120 °X"
+      ],
+      "kunci": 2,
+      "pembahasan": "Rentang skala X adalah 220 − 20 = 200 bagian untuk 100 °C, jadi 1 °C setara 2 °X. Suhu 40 °C setara 40 × 2 = 80 bagian di atas titik lebur es, sehingga X = 20 + 80 = 100 °X. Jawaban 80 °X lupa menambahkan titik tetap bawah 20 °X."
+    },
+    {
+      "id": "02c-03",
+      "level": "OSK",
+      "teks": "Rel kereta dari baja sepanjang 10 m dipasang pada suhu 25 °C. Koefisien muai panjang baja 1,2 × 10⁻⁵ /°C. Pada siang hari suhu rel mencapai 55 °C. Pertambahan panjang rel adalah ....",
+      "opsi": [
+        "0,36 mm",
+        "36 mm",
+        "3,6 mm",
+        "1,2 mm"
+      ],
+      "kunci": 2,
+      "pembahasan": "ΔL = L₀ × α × ΔT = 10 m × 1,2 × 10⁻⁵ /°C × 30 °C = 3,6 × 10⁻³ m = 3,6 mm. Karena itu antarrel diberi celah beberapa milimeter. Jawaban 36 mm muncul dari kesalahan konversi meter ke milimeter."
+    },
+    {
+      "id": "02c-04",
+      "level": "OSK",
+      "teks": "Sebanyak 500 g air dipanaskan dari 20 °C sampai 80 °C. Kalor jenis air 4.200 J/kg°C. Kalor yang diperlukan adalah ....",
+      "opsi": [
+        "126 kJ",
+        "168 kJ",
+        "42 kJ",
+        "126.000 kJ"
+      ],
+      "kunci": 0,
+      "pembahasan": "Q = m × c × ΔT = 0,5 kg × 4.200 J/kg°C × 60 °C = 126.000 J = 126 kJ. Jawaban 168 kJ memakai suhu akhir 80 °C sebagai ΔT, dan 126.000 kJ muncul karena massa tidak diubah ke kilogram."
+    },
+    {
+      "id": "02c-05",
+      "level": "OSK",
+      "teks": "Termos menjaga minuman tetap panas karena setiap bagiannya menghambat perpindahan kalor tertentu. Pasangan bagian termos dan perpindahan kalor yang dihambatnya yang benar adalah ....",
+      "opsi": [
+        "ruang hampa di antara dinding menghambat radiasi",
+        "tutup termos menghambat radiasi",
+        "dinding kaca tipis menghambat konveksi",
+        "dinding berlapis perak mengkilap menghambat radiasi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Permukaan perak yang mengkilap memantulkan radiasi kalor kembali ke dalam. Ruang hampa menghambat konduksi dan konveksi karena tidak ada partikel perantara, tetapi radiasi justru dapat merambat di ruang hampa. Tutup termos terutama mencegah konveksi udara dan penguapan, sedangkan kaca adalah konduktor kalor yang buruk sehingga menghambat konduksi."
+    },
+    {
+      "id": "02c-06",
+      "level": "OSK",
+      "teks": "Keping bimetal dibuat dari kuningan (α = 1,9 × 10⁻⁵ /°C) dan besi (α = 1,2 × 10⁻⁵ /°C) yang dikeling menjadi satu. Saat dipanaskan, keping bimetal akan ....",
+      "opsi": [
+        "melengkung ke arah kuningan karena kuningan memuai lebih panjang",
+        "melengkung ke arah besi karena kuningan memuai lebih panjang",
+        "melengkung ke arah besi karena besi memuai lebih panjang",
+        "tetap lurus karena kedua logam sama-sama memuai"
+      ],
+      "kunci": 1,
+      "pembahasan": "Koefisien muai kuningan lebih besar, sehingga saat dipanaskan kuningan bertambah panjang lebih banyak daripada besi. Logam yang lebih panjang harus berada di sisi luar lengkungan, sehingga keping melengkung ke arah besi. Keping tidak tetap lurus karena pertambahan panjang kedua logam berbeda."
+    },
+    {
+      "id": "02c-07",
+      "level": "OSP",
+      "teks": "Sebanyak 200 g air bersuhu 80 °C dicampur dengan 300 g air bersuhu 20 °C dalam wadah yang tidak menyerap kalor. Suhu akhir campuran adalah ....",
+      "opsi": [
+        "44 °C",
+        "50 °C",
+        "56 °C",
+        "36 °C"
+      ],
+      "kunci": 0,
+      "pembahasan": "Menurut Asas Black, kalor dilepas air panas sama dengan kalor diterima air dingin: 200(80 − T) = 300(T − 20). Diperoleh 16.000 + 6.000 = 500T, sehingga T = 44 °C. Jawaban 50 °C adalah rata-rata biasa yang mengabaikan perbedaan massa. Karena air dingin lebih banyak, suhu akhir lebih dekat ke 20 °C."
+    },
+    {
+      "id": "02c-08",
+      "level": "OSP",
+      "teks": "Sebanyak 200 g zat padat dipanaskan dan grafik suhu terhadap kalor yang diserap ditunjukkan pada gambar. Kalor lebur zat tersebut adalah ....",
+      "opsi": [
+        "67.200 J/kg",
+        "378.000 J/kg",
+        "336.000 J/kg",
+        "42.000 J/kg"
+      ],
+      "kunci": 2,
+      "pembahasan": "Peleburan terjadi pada bagian mendatar di 0 °C, dari Q = 8,4 kJ sampai Q = 75,6 kJ. Kalor untuk melebur = 75,6 − 8,4 = 67,2 kJ = 67.200 J. Kalor lebur = Q/m = 67.200 J ÷ 0,2 kg = 336.000 J/kg. Jawaban 67.200 J/kg lupa membagi dengan massa, sedangkan 378.000 J/kg memakai 75,6 kJ tanpa mengurangi kalor pemanasan zat padat.",
+      "gambar": {
+        "file": "02c-08.png",
+        "alt": "Grafik suhu terhadap kalor: naik dari −20 °C ke 0 °C sampai Q = 8,4 kJ, mendatar di 0 °C sampai Q = 75,6 kJ, lalu naik sampai 100 °C pada Q = 159,6 kJ"
+      }
+    },
+    {
+      "id": "02c-09",
+      "level": "OSP",
+      "teks": "Sebanyak 200 g es bersuhu −10 °C dipanaskan sampai seluruhnya menjadi air bersuhu 30 °C. Kalor jenis es 2.100 J/kg°C, kalor lebur es 336.000 J/kg, dan kalor jenis air 4.200 J/kg°C. Kalor total yang diperlukan adalah ....",
+      "opsi": [
+        "29,4 kJ",
+        "96,6 kJ",
+        "92,4 kJ",
+        "71,4 kJ"
+      ],
+      "kunci": 1,
+      "pembahasan": "Ada tiga tahap: menaikkan suhu es 0,2 × 2.100 × 10 = 4.200 J, melebur 0,2 × 336.000 = 67.200 J, dan menaikkan suhu air 0,2 × 4.200 × 30 = 25.200 J. Totalnya 96.600 J = 96,6 kJ. Jawaban 29,4 kJ melupakan kalor lebur yang justru merupakan bagian terbesar."
+    },
+    {
+      "id": "02c-10",
+      "level": "OSP",
+      "teks": "Sebuah bejana kaca bervolume 1.000 cm³ diisi penuh air raksa pada suhu 20 °C. Koefisien muai volume air raksa 1,8 × 10⁻⁴ /°C dan koefisien muai panjang kaca 9 × 10⁻⁶ /°C. Jika bejana dan isinya dipanaskan sampai 70 °C, volume air raksa yang tumpah adalah ....",
+      "opsi": [
+        "9,00 cm³",
+        "8,55 cm³",
+        "1,35 cm³",
+        "7,65 cm³"
+      ],
+      "kunci": 3,
+      "pembahasan": "Koefisien muai volume kaca = 3α = 2,7 × 10⁻⁵ /°C. Yang tumpah adalah selisih pemuaian: ΔV = V₀ × ΔT × (γ_raksa − γ_kaca) = 1.000 × 50 × (1,8 × 10⁻⁴ − 0,27 × 10⁻⁴) = 7,65 cm³. Jawaban 9,00 cm³ mengabaikan pemuaian bejana, sedangkan 8,55 cm³ memakai α kaca tanpa dikalikan 3."
+    },
+    {
+      "id": "02c-11",
+      "level": "OSP",
+      "teks": "Sebanyak 50 g es bersuhu 0 °C dimasukkan ke dalam 200 g air bersuhu 40 °C dalam wadah yang tidak menyerap kalor. Kalor jenis air 4,2 J/g°C dan kalor lebur es 336 J/g. Suhu akhir campuran adalah ....",
+      "opsi": [
+        "32 °C",
+        "0 °C",
+        "24 °C",
+        "16 °C"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kalor untuk melebur semua es = 50 × 336 = 16.800 J, lebih kecil daripada kalor yang dapat dilepas air sampai 0 °C (200 × 4,2 × 40 = 33.600 J), jadi semua es mencair. Persamaan: 200 × 4,2 × (40 − T) = 16.800 + 50 × 4,2 × T, sehingga 16.800 = 1.050T dan T = 16 °C. Jawaban 32 °C mengabaikan kalor lebur es."
+    },
+    {
+      "id": "02c-12",
+      "level": "OSP",
+      "teks": "Dua batang logam P dan Q berukuran sama disambung ujung ke ujung. Konduktivitas termal P dua kali konduktivitas termal Q. Ujung bebas P dijaga 100 °C dan ujung bebas Q dijaga 10 °C. Setelah tunak, suhu sambungan adalah ....",
+      "opsi": [
+        "70 °C",
+        "40 °C",
+        "55 °C",
+        "85 °C"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dalam keadaan tunak, laju kalor yang mengalir di P sama dengan di Q: 2k(100 − T) = k(T − 10). Diperoleh 200 − 2T = T − 10, sehingga T = 70 °C. Batang P menghantar lebih baik, jadi beda suhu di P harus lebih kecil dan sambungan lebih dekat ke 100 °C. Jawaban 40 °C muncul jika perbandingan konduktivitas terbalik."
+    },
+    {
+      "id": "02c-13",
+      "level": "OSN",
+      "teks": "Sepotong logam bermassa 100 g bersuhu 100 °C dimasukkan ke kalorimeter aluminium bermassa 50 g (kalor jenis 900 J/kg°C) yang berisi 200 g air bersuhu 20 °C. Kalor jenis air 4.200 J/kg°C. Suhu akhir sistem 24 °C. Kalor jenis logam tersebut sekitar ....",
+      "opsi": [
+        "442 J/kg°C",
+        "354 J/kg°C",
+        "466 J/kg°C",
+        "4.660 J/kg°C"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kalor diterima air = 0,2 × 4.200 × 4 = 3.360 J dan diterima kalorimeter = 0,05 × 900 × 4 = 180 J, totalnya 3.540 J. Kalor ini dilepas logam yang turun suhunya 100 − 24 = 76 °C: c = 3.540 ÷ (0,1 × 76) ≈ 466 J/kg°C. Jawaban 442 J/kg°C mengabaikan kalor yang diserap kalorimeter, sedangkan 354 J/kg°C memakai 100 °C sebagai penurunan suhu logam."
+    },
+    {
+      "id": "02c-14",
+      "level": "OSN",
+      "teks": "Sebanyak 100 g es bersuhu −20 °C dimasukkan ke dalam 100 g air bersuhu 30 °C dalam wadah yang tidak menyerap kalor. Kalor jenis es 2,1 J/g°C, kalor jenis air 4,2 J/g°C, dan kalor lebur es 336 J/g. Keadaan akhir sistem adalah ....",
+      "opsi": [
+        "suhu 0 °C dengan sisa es 62,5 g",
+        "suhu 0 °C dengan sisa es 75 g",
+        "suhu 0 °C dengan sisa es 25 g",
+        "suhu 5 °C dan semua es mencair"
+      ],
+      "kunci": 1,
+      "pembahasan": "Air dapat melepas paling banyak 100 × 4,2 × 30 = 12.600 J sampai 0 °C. Sebanyak 100 × 2,1 × 20 = 4.200 J dipakai menaikkan suhu es sampai 0 °C, sisanya 8.400 J hanya cukup melebur 8.400 ÷ 336 = 25 g es. Jadi suhu akhir 0 °C dan es yang tersisa 100 − 25 = 75 g. Jawaban 62,5 g lupa memanaskan es dari −20 °C, sedangkan 25 g adalah es yang mencair, bukan yang tersisa."
+    },
+    {
+      "id": "02c-15",
+      "level": "OSN",
+      "teks": "Sebuah cincin baja berdiameter dalam 4,99 cm akan dipasang pada batang kuningan berdiameter 5,00 cm. Keduanya mula-mula bersuhu 20 °C. Koefisien muai panjang baja 1,2 × 10⁻⁵ /°C dan kuningan 1,9 × 10⁻⁵ /°C. Cara yang benar beserta suhu minimumnya adalah ....",
+      "opsi": [
+        "memanaskan cincin saja sampai sekitar 167 °C",
+        "memanaskan cincin dan batang bersama-sama sampai sekitar 187 °C",
+        "mendinginkan cincin saja sampai sekitar −147 °C",
+        "memanaskan cincin saja sampai sekitar 187 °C"
+      ],
+      "kunci": 3,
+      "pembahasan": "Diameter cincin harus bertambah 0,01 cm: ΔT = 0,01 ÷ (4,99 × 1,2 × 10⁻⁵) ≈ 167 °C, sehingga cincin harus mencapai 20 + 167 ≈ 187 °C. Angka 167 °C adalah kenaikan suhu, bukan suhu akhir. Memanaskan keduanya tidak berhasil karena kuningan memuai lebih besar daripada baja, sehingga celahnya makin sempit. Mendinginkan cincin justru memperkecil lubangnya."
+    },
+    {
+      "id": "02c-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Suhu 60 °C jika dinyatakan dalam skala Reamur adalah ....",
+      "opsi": [
+        "75 °R",
+        "60 °R",
+        "48 °R",
+        "108 °R"
+      ],
+      "kunci": 2,
+      "pembahasan": "Hubungan Celsius dan Reamur adalah C/5 = R/4, sehingga R = 4/5 × 60 = 48 °R. Jawaban 75 °R memakai perbandingan terbalik (5/4), sedangkan 108 adalah hasil perkalian 9/5 yang dipakai untuk Fahrenheit tanpa ditambah 32."
+    },
+    {
+      "id": "02c-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Termometer Fahrenheit menunjukkan suhu tubuh seorang anak 98,6 °F. Dalam skala Celsius, suhu tersebut adalah ....",
+      "opsi": [
+        "37 °C",
+        "54,8 °C",
+        "66,6 °C",
+        "72,6 °C"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dari C/5 = (F − 32)/9 diperoleh C = 5/9 × (98,6 − 32) = 5/9 × 66,6 = 37 °C. Jawaban 54,8 °C lupa mengurangi 32, sedangkan 66,6 °C lupa mengalikan 5/9."
+    },
+    {
+      "id": "02c-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Termometer Celsius dan termometer Fahrenheit menunjukkan angka yang sama pada suhu ....",
+      "opsi": [
+        "40",
+        "−32",
+        "0",
+        "−40"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jika C = F = x, maka x/5 = (x − 32)/9, sehingga 9x = 5x − 160 dan x = −40. Pada 0 °C termometer Fahrenheit menunjukkan 32 °F, dan pada 40 °C menunjukkan 104 °F, jadi keduanya tidak sama."
+    },
+    {
+      "id": "02c-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Suhu air di dalam panci naik dari 20 °C menjadi 50 °C. Kenaikan suhu air jika dinyatakan dalam kelvin adalah ....",
+      "opsi": [
+        "303 K",
+        "30 K",
+        "323 K",
+        "54 K"
+      ],
+      "kunci": 1,
+      "pembahasan": "Skala kelvin dan Celsius memiliki 100 bagian antara titik beku dan titik didih air, jadi selang suhu 1 °C sama dengan 1 K. Kenaikan 30 °C sama dengan 30 K. Angka 303 K dan 323 K adalah suhu (bukan selisih suhu), sedangkan 54 adalah selisih dalam Fahrenheit."
+    },
+    {
+      "id": "02c-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pelat besi seluas 100 cm² dengan koefisien muai panjang 12 × 10⁻⁶ /°C dipanaskan sehingga suhunya naik 100 °C. Pertambahan luas pelat adalah ....",
+      "opsi": [
+        "0,12 cm²",
+        "0,24 cm²",
+        "0,36 cm²",
+        "2,4 cm²"
+      ],
+      "kunci": 1,
+      "pembahasan": "Koefisien muai luas β = 2α = 24 × 10⁻⁶ /°C, sehingga ΔA = A₀ β ΔT = 100 × 24 × 10⁻⁶ × 100 = 0,24 cm². Jawaban 0,12 cm² memakai α sebagai pengganti β, sedangkan 0,36 cm² memakai 3α yang berlaku untuk muai volume."
+    },
+    {
+      "id": "02c-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kubus aluminium bervolume 1.000 cm³ (α = 24 × 10⁻⁶ /°C) dipanaskan sehingga suhunya naik 50 °C. Pertambahan volume kubus adalah ....",
+      "opsi": [
+        "1,2 cm³",
+        "2,4 cm³",
+        "36 cm³",
+        "3,6 cm³"
+      ],
+      "kunci": 3,
+      "pembahasan": "Koefisien muai volume γ = 3α = 72 × 10⁻⁶ /°C. ΔV = V₀ γ ΔT = 1.000 × 72 × 10⁻⁶ × 50 = 3,6 cm³. Jawaban 1,2 cm³ memakai α saja, dan 2,4 cm³ memakai 2α yang merupakan koefisien muai luas."
+    },
+    {
+      "id": "02c-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah panci memiliki kapasitas kalor 500 J/°C. Kalor yang diperlukan untuk menaikkan suhu panci dari 25 °C menjadi 75 °C adalah ....",
+      "opsi": [
+        "25 kJ",
+        "37,5 kJ",
+        "12,5 kJ",
+        "10 J"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kapasitas kalor adalah kalor untuk menaikkan suhu seluruh benda sebesar 1 °C, jadi Q = C ΔT = 500 × 50 = 25.000 J = 25 kJ. Jawaban 37,5 kJ memakai suhu akhir 75 °C sebagai ΔT, dan 12,5 kJ memakai suhu awal 25 °C."
+    },
+    {
+      "id": "02c-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kalor yang diperlukan untuk meleburkan seluruh 250 g es bersuhu 0 °C menjadi air bersuhu 0 °C adalah .... (kalor lebur es 336.000 J/kg)",
+      "opsi": [
+        "84.000 kJ",
+        "336 kJ",
+        "84 kJ",
+        "8,4 kJ"
+      ],
+      "kunci": 2,
+      "pembahasan": "Massa es 250 g = 0,25 kg, sehingga Q = m L = 0,25 × 336.000 = 84.000 J = 84 kJ. Jawaban 84.000 kJ muncul jika massa 250 g dipakai tanpa diubah ke kilogram, sedangkan 336 kJ adalah kalor untuk 1 kg es."
+    },
+    {
+      "id": "02c-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Angin laut bertiup dari laut ke darat pada siang hari. Peristiwa ini merupakan contoh perpindahan kalor secara ....",
+      "opsi": [
+        "konveksi, karena udara di atas laut lebih cepat panas, lalu naik dan digantikan udara darat",
+        "konduksi, karena udara laut bersentuhan langsung dengan permukaan daratan yang panas",
+        "radiasi, karena cahaya matahari dipantulkan permukaan laut ke arah daratan yang lebih dingin",
+        "konveksi, karena udara di atas darat lebih cepat panas, lalu naik dan digantikan udara laut"
+      ],
+      "kunci": 3,
+      "pembahasan": "Daratan memiliki kalor jenis lebih kecil daripada air laut sehingga lebih cepat panas pada siang hari. Udara di atas darat memuai, massa jenisnya turun, lalu naik, dan tempatnya diisi udara dari laut. Aliran udara ini adalah konveksi. Pada siang hari yang lebih cepat panas adalah darat, bukan laut, jadi arah angin dari laut ke darat."
+    },
+    {
+      "id": "02c-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada musim dingin, permukaan danau membeku, tetapi ikan di dasar danau tetap hidup. Hal ini terjadi karena ....",
+      "opsi": [
+        "es memiliki massa jenis lebih besar daripada air sehingga turun ke dasar danau",
+        "air di dasar danau selalu bersuhu 0 °C tetapi tidak dapat membeku sama sekali",
+        "air bersuhu 4 °C memiliki massa jenis terbesar sehingga berada di dasar danau",
+        "ikan menghasilkan kalor yang cukup besar untuk mencairkan es di sekitar tubuhnya"
+      ],
+      "kunci": 2,
+      "pembahasan": "Akibat anomali air, volume air paling kecil dan massa jenisnya paling besar pada 4 °C. Air 4 °C tenggelam ke dasar, sedangkan air yang lebih dingin dan es berada di permukaan. Es justru lebih ringan daripada air sehingga mengapung dan menjadi lapisan yang menahan kalor di bawahnya."
+    },
+    {
+      "id": "02c-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang pemuaian dalam kehidupan sehari-hari berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kabel listrik dipasang tegang pada siang hari agar tidak kendur pada malam hari.",
+        "Celah pada sambungan rel kereta memberi ruang bagi rel untuk memuai.",
+        "Lubang pada pelat logam menjadi lebih kecil ketika pelat dipanaskan.",
+        "Tutup botol logam yang macet lebih mudah dibuka setelah disiram air panas."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah, kabel dipasang kendur agar tidak putus ketika menyusut pada malam hari yang dingin. Pernyataan (2) benar, celah memberi ruang ketika baja rel memuai di siang hari. Pernyataan (3) salah, lubang ikut membesar karena seluruh ukuran pelat diperbesar dengan faktor yang sama. Pernyataan (4) benar karena tutup logam memuai lebih besar daripada mulut botol kaca. Jadi (2) dan (4) benar."
+    },
+    {
+      "id": "02c-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang suhu dan kalor berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Suhu dan kalor adalah besaran yang sama, hanya satuannya berbeda.",
+        "Benda yang massanya lebih besar selalu bersuhu lebih tinggi.",
+        "Selama es melebur, suhunya naik perlahan karena terus menerima kalor.",
+        "Suhu sebanding dengan energi kinetik rata-rata partikel penyusun benda."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah, suhu adalah derajat panas sedangkan kalor adalah energi yang berpindah karena perbedaan suhu. Pernyataan (2) salah, suhu tidak bergantung pada massa benda. Pernyataan (3) salah, selama melebur suhu es tetap 0 °C karena kalor dipakai untuk mengubah wujud. Pernyataan (4) benar sesuai pengertian suhu secara mikroskopis. Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "02c-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Keringat yang menguap dari permukaan kulit membuat tubuh terasa sejuk.",
+      "alasan": "Penguapan memerlukan kalor yang diambil dari permukaan kulit.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar, tubuh terasa sejuk ketika keringat menguap. Alasan benar, menguap adalah perubahan wujud yang menyerap kalor. Kalor itu diambil dari kulit sehingga suhu kulit turun, jadi alasan menjelaskan pernyataan."
+    },
+    {
+      "id": "02c-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Gagang panci sebaiknya dibuat dari logam agar tidak terasa panas ketika dipegang.",
+      "alasan": "Plastik dan kayu termasuk penghantar kalor yang buruk (isolator).",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena logam adalah konduktor kalor yang baik, sehingga gagang logam cepat panas. Alasan benar, plastik dan kayu adalah isolator. Karena itulah gagang panci yang baik justru dibuat dari plastik atau kayu."
+    },
+    {
+      "id": "02c-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Termometer P menunjukkan 20 °P pada es yang mencair dan 180 °P pada air yang mendidih. Termometer Q menunjukkan −10 °Q pada es yang mencair dan 110 °Q pada air yang mendidih. Ketika termometer P menunjukkan 60 °P, termometer Q menunjukkan ....",
+      "opsi": [
+        "30 °Q",
+        "20 °Q",
+        "35 °Q",
+        "50 °Q"
+      ],
+      "kunci": 1,
+      "pembahasan": "Posisi relatif pada termometer P adalah (60 − 20)/(180 − 20) = 40/160 = 1/4, yang setara dengan 25 °C. Pada termometer Q, (Q + 10)/120 = 1/4 sehingga Q + 10 = 30 dan Q = 20 °Q. Jawaban 30 °Q lupa memperhitungkan titik beku Q yang bernilai −10."
+    },
+    {
+      "id": "02c-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tiga wadah air dicampur dalam bejana yang tidak menyerap kalor: 100 g air bersuhu 90 °C, 200 g air bersuhu 30 °C, dan 100 g air bersuhu 10 °C. Suhu akhir campuran adalah ....",
+      "opsi": [
+        "40 °C",
+        "43,3 °C",
+        "50 °C",
+        "35 °C"
+      ],
+      "kunci": 0,
+      "pembahasan": "Karena kalor jenisnya sama, suhu akhir adalah rata-rata berbobot massa: T = (100 × 90 + 200 × 30 + 100 × 10)/(100 + 200 + 100) = 16.000/400 = 40 °C. Jawaban 43,3 °C hanya merata-ratakan ketiga suhu tanpa memperhitungkan massa."
+    },
+    {
+      "id": "02c-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah balok aluminium bermassa 400 g bersuhu 100 °C dimasukkan ke dalam 200 g air bersuhu 20 °C dalam wadah yang tidak menyerap kalor. Kalor jenis aluminium 900 J/kg°C dan kalor jenis air 4.200 J/kg°C. Suhu akhir campuran adalah ....",
+      "opsi": [
+        "44 °C",
+        "60 °C",
+        "73 °C",
+        "36 °C"
+      ],
+      "kunci": 0,
+      "pembahasan": "Asas Black: 0,4 × 900 × (100 − T) = 0,2 × 4.200 × (T − 20), atau 360(100 − T) = 840(T − 20). Diperoleh 36.000 + 16.800 = 1.200T, sehingga T = 44 °C. Jawaban 73 °C mengabaikan kalor jenis dan hanya memakai massa, sedangkan 60 °C adalah rata-rata kedua suhu."
+    },
+    {
+      "id": "02c-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebanyak 10 g uap air bersuhu 100 °C dialirkan ke dalam 300 g air bersuhu 20 °C sampai seluruh uap mengembun. Kalor uap air 540 kal/g dan kalor jenis air 1 kal/g°C. Jika tidak ada kalor yang hilang, suhu akhir air adalah ....",
+      "opsi": [
+        "38 °C",
+        "40 °C",
+        "22,6 °C",
+        "60 °C"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kalor dilepas uap = 10 × 540 + 10 × 1 × (100 − T), dan kalor diterima air = 300 × 1 × (T − 20). Dari 5.400 + 1.000 − 10T = 300T − 6.000 diperoleh 310T = 12.400 dan T = 40 °C. Jawaban 38 °C lupa bahwa air hasil embunan juga turun suhunya dari 100 °C, sedangkan 22,6 °C mengabaikan kalor uap."
+    },
+    {
+      "id": "02c-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pemanas listrik 420 W dipakai untuk memanaskan 2 kg air dari 25 °C sampai 100 °C. Jika seluruh energi listrik diterima air, waktu yang diperlukan adalah .... (kalor jenis air 4.200 J/kg°C)",
+      "opsi": [
+        "15 menit",
+        "2,5 menit",
+        "25 menit",
+        "1.500 menit"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kalor yang diperlukan Q = 2 × 4.200 × 75 = 630.000 J. Waktu t = Q/P = 630.000/420 = 1.500 s = 25 menit. Jawaban 1.500 menit lupa mengubah detik ke menit, sedangkan 15 menit muncul jika ΔT dianggap 45 °C."
+    },
+    {
+      "id": "02c-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebanyak 500 g es bersuhu −10 °C dipanaskan dengan pemanas berdaya tetap 700 W. Kalor jenis es 2.100 J/kg°C dan kalor lebur es 336.000 J/kg. Jika semua kalor diterima es, termometer di dalam es menunjukkan tepat 0 °C selama ....",
+      "opsi": [
+        "15 detik",
+        "4 menit 15 detik",
+        "8 menit",
+        "4 menit"
+      ],
+      "kunci": 3,
+      "pembahasan": "Mula-mula es dipanaskan dari −10 °C ke 0 °C dalam 0,5 × 2.100 × 10 / 700 = 15 s. Setelah itu suhu tertahan pada 0 °C selama es melebur: 0,5 × 336.000 / 700 = 240 s = 4 menit. Jawaban 4 menit 15 detik ikut menjumlahkan tahap pemanasan es, padahal pada tahap itu suhunya masih di bawah 0 °C."
+    },
+    {
+      "id": "02c-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kaca jendela memiliki luas 2 m², tebal 4 mm, dan konduktivitas termal 0,8 W/m°C. Suhu permukaan kaca di dalam ruangan 25 °C dan di luar 30 °C. Laju kalor yang mengalir melalui kaca adalah ....",
+      "opsi": [
+        "2 W",
+        "8 W",
+        "2.000 W",
+        "500 W"
+      ],
+      "kunci": 2,
+      "pembahasan": "Laju konduksi H = k A ΔT / L = 0,8 × 2 × 5 / 0,004 = 2.000 W. Tebal kaca harus diubah ke meter (4 mm = 0,004 m). Jawaban 2 W muncul jika tebal dimasukkan sebagai 4 m tanpa dikonversi."
+    },
+    {
+      "id": "02c-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Suhu sebuah benda hitam dinaikkan dari 27 °C menjadi 327 °C. Daya radiasi yang dipancarkan benda menjadi ....",
+      "opsi": [
+        "2 kali semula",
+        "4 kali semula",
+        "sekitar 21.500 kali semula",
+        "16 kali semula"
+      ],
+      "kunci": 3,
+      "pembahasan": "Daya radiasi sebanding dengan T⁴ dengan T dalam kelvin. Suhu naik dari 300 K menjadi 600 K atau 2 kali, sehingga daya menjadi 2⁴ = 16 kali. Jawaban sekitar 21.500 kali muncul jika suhu Celsius langsung dipangkatkan empat, yaitu (327/27)⁴."
+    },
+    {
+      "id": "02c-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada suhu 0 °C, batang aluminium panjangnya 100,00 cm dan batang baja panjangnya 100,12 cm. Koefisien muai panjang aluminium 24 × 10⁻⁶ /°C dan baja 12 × 10⁻⁶ /°C. Kedua batang dipanaskan bersama. Panjang kedua batang menjadi sama pada suhu ....",
+      "opsi": [
+        "sekitar 100 °C",
+        "sekitar 50 °C",
+        "sekitar 200 °C",
+        "tidak pernah, aluminium selalu lebih pendek"
+      ],
+      "kunci": 0,
+      "pembahasan": "Aluminium memuai lebih cepat. Panjangnya sama jika 100(1 + 24 × 10⁻⁶ T) = 100,12(1 + 12 × 10⁻⁶ T). Selisih pertambahannya kira-kira 100 × 12 × 10⁻⁶ × T = 0,12 cm, sehingga T ≈ 100 °C. Aluminium yang awalnya lebih pendek dapat menyusul karena koefisien muainya dua kali baja."
+    },
+    {
+      "id": "02c-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah kalorimeter berisi 100 g air bersuhu 20 °C. Ke dalamnya dituangkan 100 g air bersuhu 80 °C, dan suhu akhirnya 45 °C. Kalor jenis air 4,2 J/g°C. Kapasitas kalor kalorimeter adalah ....",
+      "opsi": [
+        "420 J/°C",
+        "168 J/°C",
+        "84 J/°C",
+        "4.200 J/°C"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kalor dilepas air panas = 100 × 4,2 × 35 = 14.700 J. Kalor diterima air dingin = 100 × 4,2 × 25 = 10.500 J, sehingga sisanya 4.200 J diterima kalorimeter. Kapasitas kalor C = 4.200 / 25 = 168 J/°C. Jawaban 4.200 J/°C lupa membagi dengan kenaikan suhu kalorimeter."
+    },
+    {
+      "id": "02c-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Sebanyak 200 g es bersuhu −20 °C dipanaskan sampai seluruhnya menjadi uap. Kalor jenis es 2.100 J/kg°C, kalor lebur 336.000 J/kg, kalor jenis air 4.200 J/kg°C, dan kalor uap 2.260.000 J/kg. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kalor untuk menaikkan suhu es dari −20 °C sampai 0 °C adalah 8.400 J.",
+        "Kalor untuk melebur seluruh es lebih besar daripada kalor untuk memanaskan air dari 0 °C sampai 100 °C.",
+        "Tahap penguapan pada 100 °C memerlukan kalor paling besar.",
+        "Selama es melebur, suhunya naik dari 0 °C menjadi 4 °C."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar: 0,2 × 2.100 × 20 = 8.400 J. Pernyataan (2) salah: kalor lebur 0,2 × 336.000 = 67.200 J, lebih kecil daripada 0,2 × 4.200 × 100 = 84.000 J. Pernyataan (3) benar: 0,2 × 2.260.000 = 452.000 J, tahap terbesar. Pernyataan (4) salah karena suhu tetap 0 °C selama melebur. Jadi (1) dan (3) benar."
+    },
+    {
+      "id": "02c-41",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang cara perpindahan kalor berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Radiasi dapat merambat melalui ruang hampa.",
+        "Permukaan hitam kusam adalah penyerap dan pemancar radiasi yang baik.",
+        "Pada konveksi, zat yang dipanaskan memuai, massa jenisnya turun, lalu bergerak naik.",
+        "Pada konduksi, partikel zat perantara ikut berpindah bersama kalor."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar, radiasi berupa gelombang elektromagnetik sehingga kalor matahari sampai ke bumi melalui ruang hampa. Pernyataan (2) benar sesuai sifat emisivitas permukaan. Pernyataan (3) benar, itulah mekanisme konveksi pada air mendidih dan angin laut. Pernyataan (4) salah karena konduksi tidak disertai perpindahan partikel. Jadi (1), (2), dan (3) benar."
+    },
+    {
+      "id": "02c-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Air banyak dipakai sebagai cairan pendingin pada radiator mesin kendaraan.",
+      "alasan": "Air memiliki massa jenis terbesar pada suhu 4 °C.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar. Alasan juga benar karena anomali air. Namun air dipilih sebagai pendingin karena kalor jenisnya besar (4.200 J/kg°C) sehingga dapat menyerap banyak kalor dengan kenaikan suhu kecil. Massa jenis terbesar pada 4 °C tidak menjelaskan fungsi pendingin, jadi keduanya tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "02c-43",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Gelas kaca yang tebal lebih mudah retak daripada gelas kaca tipis ketika tiba-tiba diisi air mendidih.",
+      "alasan": "Koefisien muai kaca tebal lebih besar daripada koefisien muai kaca tipis.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar. Pada gelas tebal, bagian dalam yang terkena air panas memuai lebih dulu, sedangkan bagian luar masih dingin karena kaca penghantar kalor yang buruk, sehingga timbul tegangan yang meretakkan kaca. Alasan salah karena koefisien muai ditentukan oleh jenis bahan, bukan ketebalannya."
+    },
+    {
+      "id": "02c-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Batang tembaga sepanjang 1,0 m (k = 400 W/m°C) disambung dengan batang besi sepanjang 0,6 m (k = 80 W/m°C) yang luas penampangnya sama. Ujung bebas tembaga dijaga 100 °C dan ujung bebas besi dijaga 0 °C. Sisi batang diselimuti isolator. Setelah tunak, suhu sambungan adalah ....",
+      "opsi": [
+        "83,3 °C",
+        "75 °C",
+        "50 °C",
+        "25 °C"
+      ],
+      "kunci": 1,
+      "pembahasan": "Laju kalor pada kedua batang sama: 400 A (100 − T)/1,0 = 80 A (T − 0)/0,6. Diperoleh 400(100 − T) = 133,3 T, atau 3(100 − T) = T, sehingga T = 75 °C. Jawaban 83,3 °C hanya memakai perbandingan konduktivitas dan mengabaikan perbedaan panjang batang."
+    },
+    {
+      "id": "02c-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah kalorimeter dengan kapasitas kalor 20 kal/°C berisi 300 g air. Kalorimeter dan air bersuhu 40 °C. Kalor jenis air 1 kal/g°C dan kalor lebur es 80 kal/g. Massa minimum es bersuhu 0 °C yang harus dimasukkan agar suhu akhir campuran 0 °C adalah ....",
+      "opsi": [
+        "160 g",
+        "150 g",
+        "10 g",
+        "200 g"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kalor yang dapat dilepas jika air dan kalorimeter turun ke 0 °C: 300 × 1 × 40 + 20 × 40 = 12.000 + 800 = 12.800 kal. Es minimum adalah es yang tepat habis melebur oleh kalor ini: 12.800 / 80 = 160 g. Jawaban 150 g mengabaikan kalor dari kalorimeter."
+    },
+    {
+      "id": "02c-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang siswa memanaskan 200 g logam sampai 100 °C dalam air mendidih, lalu cepat-cepat memindahkannya ke dalam 300 g air bersuhu 25 °C di gelas styrofoam. Suhu akhir 30 °C. Tabel kalor jenis (J/kg°C): aluminium 900, besi 450, tembaga 390. Kesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "logamnya kemungkinan besi; kalor yang hilang saat logam dipindahkan membuat c terhitung lebih besar",
+        "logamnya kemungkinan aluminium; kalor yang hilang saat logam dipindahkan membuat c terhitung lebih kecil",
+        "logamnya kemungkinan tembaga; kalor yang hilang saat logam dipindahkan membuat c terhitung lebih besar",
+        "logamnya kemungkinan besi; kalor yang hilang saat logam dipindahkan membuat c terhitung lebih kecil"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dari 0,2 × c × 70 = 0,3 × 4.200 × 5 diperoleh c = 6.300/14 = 450 J/kg°C, sesuai besi. Jika logam sempat mendingin saat dipindahkan, suhu awalnya sebenarnya kurang dari 100 °C, padahal perhitungan memakai penurunan 70 °C. Penyebutnya menjadi terlalu besar sehingga c terhitung lebih kecil daripada nilai sebenarnya, bukan lebih besar."
+    },
+    {
+      "id": "02c-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Dua bola berpermukaan hitam memiliki jari-jari R dan 2R. Bola kecil bersuhu mutlak 2T, sedangkan bola besar bersuhu mutlak T. Perbandingan daya radiasi bola kecil terhadap bola besar adalah ....",
+      "opsi": [
+        "1 : 4",
+        "2 : 1",
+        "4 : 1",
+        "16 : 1"
+      ],
+      "kunci": 2,
+      "pembahasan": "Daya radiasi P = e σ A T⁴ dengan luas permukaan bola A = 4πr², jadi P ∝ r² T⁴. Bola kecil: R² × (2T)⁴ = 16 R²T⁴. Bola besar: (2R)² × T⁴ = 4 R²T⁴. Perbandingannya 16 : 4 = 4 : 1. Jawaban 16 : 1 lupa bahwa luas bola besar empat kali luas bola kecil."
+    },
+    {
+      "id": "02c-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Ketel listrik 1.000 W berisi 1 kg air bersuhu 20 °C. Air mulai mendidih setelah 7 menit. Kalor jenis air 4.200 J/kg°C dan kalor uap 2.260.000 J/kg. Jika efisiensinya tetap, efisiensi ketel dan waktu tambahan untuk menguapkan 100 g air adalah ....",
+      "opsi": [
+        "80% dan sekitar 4,7 menit",
+        "80% dan sekitar 3,8 menit",
+        "20% dan sekitar 4,7 menit",
+        "80% dan sekitar 0,7 menit"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kalor diterima air = 1 × 4.200 × 80 = 336.000 J, sedangkan energi listrik = 1.000 × 420 = 420.000 J, jadi efisiensi 80% dan daya berguna 800 W. Menguapkan 0,1 kg air memerlukan 226.000 J, sehingga waktunya 226.000/800 ≈ 282 s ≈ 4,7 menit. Jawaban 3,8 menit memakai daya 1.000 W tanpa efisiensi, sedangkan 0,7 menit keliru memakai kalor lebur."
+    },
+    {
+      "id": "02c-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Sebanyak 40 g es bersuhu −10 °C dimasukkan ke dalam 160 g air bersuhu 50 °C dalam wadah yang tidak menyerap kalor. Kalor jenis es 0,5 kal/g°C, kalor jenis air 1 kal/g°C, dan kalor lebur es 80 kal/g. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kalor untuk menaikkan suhu es dari −10 °C ke 0 °C adalah 200 kal.",
+        "Seluruh es mencair.",
+        "Suhu akhir campuran adalah 23 °C.",
+        "Kalor yang dilepas air hangat adalah 4.320 kal."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: 40 × 0,5 × 10 = 200 kal. Untuk mencairkan semua es diperlukan 200 + 40 × 80 = 3.400 kal, sedangkan air dapat melepas 160 × 50 = 8.000 kal sampai 0 °C, jadi (2) benar. Sisa kalor 8.000 − 3.400 = 4.600 kal memanaskan 200 g air dari 0 °C sejauh 4.600/200 = 23 °C, jadi (3) benar. Air hangat turun dari 50 °C ke 23 °C sehingga melepas 160 × 27 = 4.320 kal, jadi (4) benar. Semua pernyataan benar."
+    },
+    {
+      "id": "02c-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Jika suhu filamen lampu pijar naik dari 1.000 °C menjadi 2.000 °C, daya radiasinya menjadi 16 kali semula.",
+      "alasan": "Daya radiasi sebanding dengan pangkat empat suhu yang dinyatakan dalam derajat Celsius.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: dalam kelvin suhu naik dari 1.273 K menjadi 2.273 K, kira-kira 1,79 kali, sehingga daya menjadi sekitar 1,79⁴ ≈ 10 kali, bukan 16 kali. Alasan juga salah karena hukum radiasi memakai suhu mutlak (kelvin). Angka 16 hanya benar jika suhu mutlaknya naik dua kali."
+    }
+  ]
+}

@@ -1,0 +1,669 @@
+{
+  "id": "11f",
+  "judul": "Jamur",
+  "soal": [
+    {
+      "id": "11f-01",
+      "level": "OSK",
+      "teks": "Dulu jamur dimasukkan ke dalam dunia tumbuhan karena tidak berpindah tempat. Kini jamur berdiri sebagai kingdom Fungi.\nGabungan ciri yang membedakan jamur dari tumbuhan adalah ...",
+      "opsi": [
+        "memiliki klorofil, dinding selnya dari selulosa, dan cadangan makanannya amilum",
+        "tidak memiliki membran inti, dinding selnya dari peptidoglikan, dan bersel satu",
+        "tidak berklorofil, dinding selnya dari kitin, dan cadangan makanannya glikogen",
+        "bergerak aktif, tidak berdinding sel, dan menelan makanannya"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jamur heterotrof karena tidak berklorofil, dinding selnya dari kitin, dan cadangan makanannya glikogen, sedangkan tumbuhan berklorofil, berdinding selulosa, dan menyimpan amilum. Jamur adalah eukariot tanpa peptidoglikan, dan jamur tidak bergerak aktif maupun menelan makanan seperti hewan."
+    },
+    {
+      "id": "11f-02",
+      "level": "OSK",
+      "teks": "Roti yang disimpan lembap selama beberapa hari ditumbuhi benang-benang putih seperti kapas dengan bintik-bintik hitam di ujungnya. Jamurnya adalah Rhizopus stolonifer.\nBintik-bintik hitam tersebut adalah ...",
+      "opsi": [
+        "konidia yang berderet di ujung konidiofor",
+        "sporangium yang berisi sporangiospora",
+        "askus yang berisi delapan askospora",
+        "basidium yang membawa empat basidiospora"
+      ],
+      "kunci": 1,
+      "pembahasan": "Rhizopus termasuk Zygomycota yang berkembang biak aseksual dengan sporangiospora di dalam kotak spora (sporangium). Warna hitam berasal dari sporangium yang matang. Konidia khas Penicillium dan Aspergillus, sedangkan askus dan basidium adalah alat reproduksi seksual Ascomycota dan Basidiomycota."
+    },
+    {
+      "id": "11f-03",
+      "level": "OSK",
+      "teks": "Pasangan produk makanan dan jamur yang berperan dalam pembuatannya yang benar adalah ...",
+      "opsi": [
+        "oncom merah dan Neurospora sitophila",
+        "kecap dan Rhizopus oligosporus",
+        "tapai dan Penicillium notatum",
+        "tempe dan Aspergillus flavus"
+      ],
+      "kunci": 0,
+      "pembahasan": "Oncom merah dibuat dengan bantuan Neurospora sitophila. Kecap dibuat dengan Aspergillus oryzae, tapai dengan Saccharomyces dan kapang dalam ragi tapai, sedangkan tempe dengan Rhizopus oligosporus. Aspergillus flavus justru menghasilkan aflatoksin pada kacang yang lembap, dan Penicillium notatum adalah penghasil penisilin."
+    },
+    {
+      "id": "11f-04",
+      "level": "OSK",
+      "teks": "Siswa mengamati lichen pada batang pohon di dua lokasi. Di pusat kota yang padat kendaraan hanya ditemukan lichen krustosa. Di pinggiran kota ditemukan lichen krustosa, foliosa, dan fruticosa.\nKesimpulan yang paling tepat adalah ...",
+      "opsi": [
+        "Udara di pinggiran kota lebih bersih karena lichen fruticosa yang paling peka terhadap pencemaran masih dapat tumbuh",
+        "Udara di pusat kota lebih bersih karena hanya satu tipe lichen yang mampu tumbuh dan tidak ada persaingan antartipe lichen",
+        "Lichen krustosa paling peka terhadap pencemaran sehingga tumbuh di pusat kota",
+        "Jumlah tipe lichen hanya dipengaruhi jenis pohon, bukan kualitas udara"
+      ],
+      "kunci": 0,
+      "pembahasan": "Lichen menyerap air dan zat langsung dari udara sehingga peka terhadap polutan seperti SO₂. Fruticosa paling peka dan lenyap lebih dulu di udara tercemar, sedangkan krustosa paling tahan. Ditemukannya fruticosa di pinggiran kota menandakan udaranya relatif bersih."
+    },
+    {
+      "id": "11f-05",
+      "level": "OSK",
+      "teks": "Saat mengamati irisan bilah jamur merang dengan mikroskop, seorang siswa melihat sel berbentuk gada yang membawa empat spora pada tangkai-tangkai kecil di bagian luar ujungnya.\nJamur merang termasuk divisi ...",
+      "opsi": [
+        "Ascomycota",
+        "Zygomycota",
+        "Deuteromycota",
+        "Basidiomycota"
+      ],
+      "kunci": 3,
+      "pembahasan": "Sel berbentuk gada adalah basidium, dan empat basidiospora menempel di luarnya pada tangkai kecil (sterigma). Ciri ini khas Basidiomycota. Ascomycota menyimpan askospora (umumnya 8) di dalam kantong, Zygomycota membentuk zigospora, dan Deuteromycota belum diketahui reproduksi seksualnya."
+    },
+    {
+      "id": "11f-06",
+      "level": "OSK",
+      "teks": "Sebuah labu berisi air gula dan ragi roti (Saccharomyces cerevisiae) ditutup dengan balon. Setelah 30 menit di tempat hangat, balon mengembang.\nZat yang mengembangkan balon dan hasil lain dari proses tersebut adalah ...",
+      "opsi": [
+        "karbon dioksida; etanol",
+        "oksigen; etanol",
+        "karbon dioksida; asam laktat",
+        "uap air; glukosa"
+      ],
+      "kunci": 0,
+      "pembahasan": "Khamir memfermentasi gula menjadi etanol dan karbon dioksida: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ + energi. Gas CO₂ inilah yang mengembangkan balon. Fermentasi tidak menghasilkan oksigen, dan asam laktat adalah hasil fermentasi bakteri asam laktat, bukan khamir."
+    },
+    {
+      "id": "11f-07",
+      "level": "OSP",
+      "teks": "Tiga labu berisi 200 mL air, 7 g ragi roti, dan 10 g gula diletakkan pada suhu berbeda. Mulut labu ditutup balon, lalu volume gas di balon diukur. Hasilnya tampak pada grafik.\nPenjelasan yang paling tepat adalah ...",
+      "opsi": [
+        "Pada 60 °C gas tidak terbentuk karena gula larut sempurna sehingga tidak dapat dipakai khamir untuk fermentasi",
+        "Pada 10 °C gas sedikit karena khamir mati akibat suhu rendah, sedangkan pada 35 °C gula paling mudah larut sehingga gas paling banyak",
+        "Pada 35 °C enzim khamir bekerja mendekati optimum, pada 10 °C enzim bekerja lambat, dan pada 60 °C khamir mati karena protein dan enzimnya rusak",
+        "Volume gas hanya ditentukan banyaknya gula sehingga perbedaan suhu tidak berpengaruh"
+      ],
+      "kunci": 2,
+      "pembahasan": "Fermentasi dikatalisis enzim, sehingga lajunya dipengaruhi suhu. Suhu hangat sekitar 35 °C mendekati optimum. Pada 10 °C khamir masih hidup tetapi enzimnya lambat, sehingga gas tetap terbentuk sedikit. Suhu di atas sekitar 50 °C merusak protein sel dan enzim, sehingga pada 60 °C hampir tidak ada gas. Gula yang dipakai sama di ketiga labu, jadi perbedaannya berasal dari suhu.",
+      "gambar": {
+        "file": "11f-07.png",
+        "alt": "Grafik volume gas di balon terhadap waktu selama 60 menit. Pada 35 °C volume naik cepat sampai sekitar 95 mL, pada 10 °C naik perlahan sampai sekitar 17 mL, pada 60 °C hampir tetap nol."
+      }
+    },
+    {
+      "id": "11f-08",
+      "level": "OSP",
+      "teks": "Pada siklus hidup jamur secara umum, spora berkecambah menjadi miselium, lalu dua hifa berbeda tipe kawin mengalami plasmogami, disusul kariogami, kemudian meiosis menghasilkan spora seksual.\nUrutan keadaan inti pada miselium dari spora, sel setelah plasmogami, sel setelah kariogami, dan spora seksual adalah ...",
+      "opsi": [
+        "n → 2n → 2n → n",
+        "2n → n + n → n → 2n",
+        "n → n + n → 2n → 2n",
+        "n → n + n → 2n → n"
+      ],
+      "kunci": 3,
+      "pembahasan": "Spora dan miselium primer haploid (n). Plasmogami hanya meleburkan sitoplasma sehingga terbentuk sel dikariotik berinti dua haploid (n + n). Kariogami meleburkan kedua inti menjadi zigot diploid (2n), lalu meiosis mengembalikannya menjadi spora haploid. Spora seksual tidak mungkin 2n karena dihasilkan melalui meiosis."
+    },
+    {
+      "id": "11f-09",
+      "level": "OSP",
+      "teks": "Seorang siswa menemukan jamur pada jeruk busuk dengan ciri berikut.\n1. Hifa bersekat dan multiseluler.\n2. Konidia berwarna hijau kebiruan tersusun berderet di ujung konidiofor.\n3. Dalam penelitian lanjutan diketahui jamur ini dapat membentuk askus di dalam tubuh buah bulat tertutup (kleistotesium).\nJamur tersebut termasuk divisi ...",
+      "opsi": [
+        "Deuteromycota",
+        "Zygomycota",
+        "Basidiomycota",
+        "Ascomycota"
+      ],
+      "kunci": 3,
+      "pembahasan": "Hifa bersekat dan konidia di ujung konidiofor sesuai dengan Penicillium. Karena fase seksualnya sudah diketahui berupa askus di dalam kleistotesium, jamur ini masuk Ascomycota. Deuteromycota hanya untuk jamur yang reproduksi seksualnya belum diketahui. Zygomycota berhifa tidak bersekat, dan Basidiomycota membentuk basidium."
+    },
+    {
+      "id": "11f-10",
+      "level": "OSP",
+      "teks": "Di dalam askus muda, dua inti haploid melebur, lalu inti diploid itu bermeiosis, dan setiap inti hasil meiosis membelah satu kali secara mitosis sebelum menjadi askospora.\nBanyaknya askospora dalam satu askus dan ploidinya adalah ...",
+      "opsi": [
+        "4 askospora haploid",
+        "8 askospora haploid",
+        "8 askospora diploid",
+        "4 askospora diploid"
+      ],
+      "kunci": 1,
+      "pembahasan": "Meiosis satu inti diploid menghasilkan 4 inti haploid. Satu kali mitosis menggandakannya menjadi 8 inti tanpa mengubah ploidi, sehingga terbentuk 8 askospora haploid. Jawaban 4 askospora melupakan pembelahan mitosis, sedangkan askospora tidak mungkin diploid karena dibentuk setelah meiosis."
+    },
+    {
+      "id": "11f-11",
+      "level": "OSP",
+      "teks": "Bibit tanaman ditanam di tanah miskin fosfat. Kelompok 1 tanpa jamur mikoriza menghasilkan berat kering rata-rata 2,0 g, sedangkan kelompok 2 dengan jamur mikoriza menghasilkan 5,0 g. Kondisi lain sama.\nPernyataan yang paling tepat adalah ...",
+      "opsi": [
+        "Berat kering naik 250% karena hifa mikoriza memperluas daerah penyerapan fosfat, sementara jamur mendapat gula dari tanaman",
+        "Berat kering naik 150% karena hifa mikoriza memperluas daerah penyerapan fosfat, sementara jamur mendapat gula dari tanaman",
+        "Berat kering naik 150% karena jamur mikoriza berfotosintesis dan memberikan gula kepada tanaman",
+        "Berat kering naik 60% karena jamur mikoriza hidup sebagai parasit pada akar tanaman"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kenaikan berat kering = (5,0 − 2,0) ÷ 2,0 × 100% = 150%. Hifa mikoriza menjulur jauh ke dalam tanah sehingga tanaman lebih mudah memperoleh fosfat dan air, sedangkan jamur memperoleh gula hasil fotosintesis tanaman, jadi hubungannya mutualisme. Angka 250% muncul jika 5,0 dibagi 2,0 lalu dianggap sebagai persen kenaikan, dan jamur tidak berfotosintesis."
+    },
+    {
+      "id": "11f-12",
+      "level": "OSP",
+      "teks": "Banyak buku lama menggolongkan Candida albicans ke dalam Deuteromycota, tetapi klasifikasi modern memasukkannya ke Ascomycota.\nAlasan perubahan tersebut adalah ...",
+      "opsi": [
+        "Candida ternyata menghasilkan basidiospora di luar basidium",
+        "Candida ternyata berhifa tidak bersekat dan membentuk zigospora",
+        "Data DNA menunjukkan Candida berkerabat dekat dengan khamir Ascomycota, dan Deuteromycota bukan kelompok kekerabatan yang sebenarnya",
+        "Candida dipindahkan karena menyebabkan penyakit pada manusia, sehingga harus digolongkan bersama jamur patogen lain"
+      ],
+      "kunci": 2,
+      "pembahasan": "Deuteromycota adalah kelompok titipan untuk jamur yang reproduksi seksualnya belum diketahui. Jika fase seksual ditemukan atau DNA-nya diperiksa, jamur itu dipindahkan ke divisi kerabatnya. DNA Candida dekat dengan khamir Ascomycota. Basidiospora dan zigospora adalah ciri divisi lain, dan sifat patogen bukan dasar klasifikasi."
+    },
+    {
+      "id": "11f-13",
+      "level": "OSN",
+      "teks": "Perhatikan pernyataan tentang sel-sel pada siklus hidup jamur merang berikut.\n(1) Setiap sel pada tangkai tubuh buah berinti dua, masing-masing haploid.\n(2) Basidium muda setelah kariogami memiliki satu inti diploid.\n(3) Basidiospora memiliki satu inti diploid karena berasal dari basidium.\n(4) Miselium yang tumbuh dari satu basidiospora awalnya tersusun atas sel berinti haploid.\nPernyataan yang benar adalah ...",
+      "opsi": [
+        "(1) dan (3)",
+        "(2) dan (3)",
+        "(1), (2), dan (4)",
+        "(2), (3), dan (4)"
+      ],
+      "kunci": 2,
+      "pembahasan": "Tubuh buah tersusun dari miselium dikariotik, jadi setiap selnya berinti dua yang masing-masing haploid (n + n). Di basidium terjadi kariogami sehingga terbentuk satu inti diploid, lalu meiosis menghasilkan empat inti haploid untuk empat basidiospora. Karena itu basidiospora haploid dan miselium yang tumbuh darinya juga haploid, sehingga pernyataan (3) salah."
+    },
+    {
+      "id": "11f-14",
+      "level": "OSN",
+      "teks": "Siswa menguji pengaruh banyaknya gula terhadap fermentasi. Setiap labu berisi 200 mL air dan 7 g ragi pada 35 °C, dengan massa gula berbeda. Volume CO₂ setelah 60 menit tampak pada grafik.\nPenjelasan yang paling tepat untuk penurunan volume CO₂ pada 50 g gula adalah ...",
+      "opsi": [
+        "Gula yang berlebihan membuat khamir mengubah gula menjadi oksigen, bukan CO₂",
+        "Pada 50 g gula, gula sudah habis dipakai sebelum menit ke-60 sehingga produksi CO₂ berhenti lebih awal daripada labu lain",
+        "Gula yang banyak menaikkan suhu larutan sampai di atas 60 °C",
+        "Larutan yang terlalu pekat menarik air keluar dari sel khamir secara osmosis sehingga metabolismenya terhambat"
+      ],
+      "kunci": 3,
+      "pembahasan": "Sampai 20 g, makin banyak gula makin banyak substrat sehingga CO₂ bertambah, lalu mulai mendatar. Pada 50 g, larutan menjadi sangat pekat (hipertonik) sehingga air keluar dari sel khamir secara osmosis dan kerja selnya terhambat. Gula 50 g tidak mungkin habis lebih dulu daripada gula 20 g, suhu dijaga 35 °C, dan fermentasi tidak menghasilkan oksigen.",
+      "gambar": {
+        "file": "11f-14.png",
+        "alt": "Diagram batang volume CO₂ setelah 60 menit terhadap massa gula dalam 200 mL air. 0 g: 2 mL, 5 g: 30 mL, 10 g: 45 mL, 20 g: 48 mL, 50 g: 20 mL."
+      }
+    },
+    {
+      "id": "11f-15",
+      "level": "OSN",
+      "teks": "Tutupan lichen (persen permukaan batang pohon) diukur pada jarak berbeda dari kawasan industri yang membuang SO₂.\nJarak 0 km: krustosa 30%, foliosa 0%, fruticosa 0%\nJarak 2 km: krustosa 35%, foliosa 10%, fruticosa 0%\nJarak 5 km: krustosa 30%, foliosa 25%, fruticosa 5%\nJarak 10 km: krustosa 25%, foliosa 30%, fruticosa 20%\nKesimpulan yang paling tepat adalah ...",
+      "opsi": [
+        "Krustosa paling peka terhadap SO₂ karena tutupannya paling kecil pada jarak 10 km, yang paling jauh dari sumber pencemar",
+        "Kadar SO₂ kemungkinan menurun makin jauh dari industri; fruticosa paling peka dan krustosa paling tahan",
+        "Kadar SO₂ paling tinggi pada jarak 10 km karena lichen fruticosa banyak menyerap SO₂ di sana",
+        "Ketiga tipe lichen sama pekanya terhadap SO₂, sehingga perbedaan tutupan hanya disebabkan cahaya"
+      ],
+      "kunci": 1,
+      "pembahasan": "Fruticosa baru muncul pada 5 km dan foliosa pada 2 km, sedangkan krustosa ada di semua jarak, termasuk di dekat sumber SO₂. Urutan kepekaan ini cocok dengan pola kadar SO₂ yang menurun menjauhi industri. Krustosa yang sedikit berkurang di 10 km bukan tanda kepekaan, karena ia tetap tumbuh di 0 km; penurunannya lebih masuk akal karena ruang di batang pohon mulai ditempati foliosa dan fruticosa."
+    },
+    {
+      "id": "11f-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Roti yang ditumbuhi kapang menjadi lembek di sekitar koloninya. Hal ini terjadi karena jamur memperoleh makanan dengan cara ....",
+      "opsi": [
+        "menelan potongan roti, lalu mencernanya di dalam rongga tubuhnya",
+        "mengeluarkan enzim ke roti, lalu menyerap zat makanan yang sudah terurai",
+        "berfotosintesis memakai cahaya yang menembus permukaan roti",
+        "mengubah zat roti menjadi amilum, lalu menyimpannya di dalam hifa"
+      ],
+      "kunci": 1,
+      "pembahasan": "Jamur adalah heterotrof absorptif: enzim pencernaan dikeluarkan ke luar tubuh, lalu zat makanan yang sudah terurai diserap melalui dinding hifa, sehingga roti di sekitar koloni menjadi lembek. Jamur tidak menelan makanan seperti hewan, tidak berklorofil sehingga tidak berfotosintesis, dan cadangan makanannya glikogen, bukan amilum."
+    },
+    {
+      "id": "11f-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Di bawah mikroskop, hifa suatu kapang tampak sebagai satu tabung panjang berisi banyak inti tanpa sekat pemisah. Hifa seperti ini disebut hifa senositik.\nDivisi jamur yang memiliki ciri tersebut adalah ....",
+      "opsi": [
+        "Ascomycota",
+        "Basidiomycota",
+        "Zygomycota",
+        "Deuteromycota"
+      ],
+      "kunci": 2,
+      "pembahasan": "Hifa senositik (tidak bersekat) adalah ciri khas Zygomycota, misalnya Rhizopus dan Mucor. Ascomycota, Basidiomycota, dan Deuteromycota memiliki hifa bersekat."
+    },
+    {
+      "id": "11f-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sel khamir Saccharomyces cerevisiae yang diamati di bawah mikroskop memiliki tonjolan kecil di sisinya. Tonjolan itu lama-kelamaan membesar, lalu lepas menjadi sel baru.\nCara reproduksi tersebut adalah ....",
+      "opsi": [
+        "pembentukan tunas (budding)",
+        "fragmentasi potongan hifa",
+        "pembentukan konidiospora",
+        "konjugasi membentuk zigospora"
+      ],
+      "kunci": 0,
+      "pembahasan": "Khamir berkembang biak secara aseksual dengan tunas: tonjolan kecil membesar lalu lepas menjadi sel baru. Fragmentasi terjadi pada jamur berhifa, konidia dibentuk berderet di ujung konidiofor, dan zigospora adalah spora seksual Zygomycota."
+    },
+    {
+      "id": "11f-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang siswa memakai sepatu tertutup seharian dan jarang mengganti kaus kaki. Kulit di sela jari kakinya menjadi gatal, bersisik, dan lecet.\nJamur yang paling mungkin menjadi penyebabnya adalah ....",
+      "opsi": [
+        "Aspergillus oryzae",
+        "Puccinia graminis",
+        "Penicillium chrysogenum",
+        "Epidermophyton floccosum"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kutu air (tinea pedis) di sela jari kaki disebabkan jamur dermatofita seperti Epidermophyton floccosum yang menyukai kulit lembap dan hangat. Aspergillus oryzae dipakai membuat kecap, Puccinia graminis menyerang gandum, dan Penicillium chrysogenum menghasilkan penisilin."
+    },
+    {
+      "id": "11f-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ibu membuat tempe, tetapi setelah dua hari kedelainya tidak tertutup miselium putih dan tetap terpisah-pisah. Ternyata ragi ditaburkan ketika kedelai masih panas setelah direbus.\nPenyebab kegagalan yang paling tepat adalah ....",
+      "opsi": [
+        "uap panas membuat kedelai terlalu kering sehingga spora tidak menempel",
+        "kedelai yang panas mengubah Rhizopus menjadi khamir yang tidak berhifa",
+        "spora dan hifa Rhizopus rusak oleh panas sehingga tidak dapat tumbuh",
+        "panas membuat kedelai bertunas sehingga bersaing dengan hifa jamur"
+      ],
+      "kunci": 2,
+      "pembahasan": "Ragi tempe berisi spora Rhizopus yang merupakan sel hidup. Suhu yang terlalu tinggi merusak protein dan enzimnya sehingga spora tidak berkecambah, karena itu kedelai harus didinginkan dan ditiriskan dahulu. Panas tidak mengubah kapang menjadi khamir, dan kedelai rebus tidak dapat bertunas."
+    },
+    {
+      "id": "11f-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Lichen dapat berkembang biak secara vegetatif dengan butiran kecil yang berisi beberapa sel ganggang dan dibungkus hifa jamur.\nButiran tersebut disebut ....",
+      "opsi": [
+        "konidia",
+        "gemma",
+        "zigospora",
+        "soredia"
+      ],
+      "kunci": 3,
+      "pembahasan": "Soredia adalah alat perkembangbiakan vegetatif lichen yang membawa kedua pasangan simbiosis sekaligus, yaitu sel ganggang dan hifa jamur. Konidia adalah spora aseksual jamur, gemma adalah kuncup vegetatif lumut hati, dan zigospora adalah spora seksual Zygomycota."
+    },
+    {
+      "id": "11f-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang anak terkena influenza yang disebabkan virus. Dokter tidak memberinya penisilin.\nAlasan yang paling tepat adalah ....",
+      "opsi": [
+        "penisilin menghambat pembentukan dinding sel bakteri, dan virus tidak berdinding sel",
+        "penisilin hanya dapat membunuh jamur, padahal influenza disebabkan oleh virus",
+        "penisilin hanya bekerja bila dioleskan ke kulit, tidak bekerja bila diminum",
+        "penisilin merusak klorofil, padahal virus tidak memiliki klorofil sama sekali"
+      ],
+      "kunci": 0,
+      "pembahasan": "Penisilin bekerja dengan menghambat pembentukan dinding sel bakteri. Virus tidak memiliki dinding sel, sehingga penisilin tidak mempan terhadap influenza. Penisilin dihasilkan jamur Penicillium, tetapi sasarannya bakteri, bukan jamur."
+    },
+    {
+      "id": "11f-23",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Kacang tanah yang berjamur aman dimakan asalkan bagian yang tampak berjamur dibuang lalu kacangnya digoreng.",
+      "alasan": "Aflatoksin dari Aspergillus flavus hanya terdapat pada serbuk spora di permukaan kacang dan rusak pada suhu penggorengan.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena racun aflatoksin sudah menyebar ke dalam biji, sehingga membuang bagian berjamur tidak membuat kacang aman. Alasan juga salah karena aflatoksin tidak hanya di permukaan dan tahan terhadap panas penggorengan biasa. Kacang yang berjamur, berubah warna, atau berbau apak sebaiknya dibuang."
+    },
+    {
+      "id": "11f-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Petani gandum menemukan bercak-bercak berwarna seperti karat besi pada batang tanamannya. Bercak itu berisi spora jamur.\nJamur penyebab penyakit tersebut adalah ....",
+      "opsi": [
+        "Ustilago maydis",
+        "Puccinia graminis",
+        "Fusarium oxysporum",
+        "Claviceps purpurea"
+      ],
+      "kunci": 1,
+      "pembahasan": "Puccinia graminis (Basidiomycota) menyebabkan penyakit karat batang pada gandum dengan pustul berisi spora berwarna seperti karat. Ustilago maydis menyebabkan gosong jagung, Fusarium oxysporum menyebabkan layu, dan Claviceps purpurea menyerang bulir gandum hitam."
+    },
+    {
+      "id": "11f-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kapang sering tumbuh pada pakaian yang disimpan dalam keadaan lembap di dalam lemari yang gelap.\nPenjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "jamur menyimpan cahaya di dalam sporanya sehingga tetap dapat berfotosintesis",
+        "jamur hanya dapat tumbuh di tempat gelap karena cahaya selalu membunuhnya",
+        "kain di dalam lemari mengandung klorofil yang dipakai jamur membuat makanan",
+        "jamur tidak berfotosintesis sehingga dapat tumbuh tanpa cahaya asalkan lembap"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jamur tidak berklorofil dan memperoleh makanan dengan menyerap zat organik, sehingga tidak memerlukan cahaya. Yang dibutuhkan adalah tempat lembap dan bahan organik seperti kain. Cahaya tidak selalu membunuh jamur, buktinya kapang juga tumbuh pada roti di tempat terang."
+    },
+    {
+      "id": "11f-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang Zygomycota berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Hifanya tidak bersekat dan berisi banyak inti.",
+        "Spora seksualnya dibentuk di dalam askus.",
+        "Reproduksi aseksualnya dengan sporangiospora di dalam sporangium.",
+        "Tubuh buahnya berupa basidiokarp berbentuk payung."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena hifa Zygomycota senositik. Pernyataan (2) salah karena askus adalah ciri Ascomycota; spora seksual Zygomycota adalah zigospora. Pernyataan (3) benar, contohnya sporangium hitam pada Rhizopus. Pernyataan (4) salah karena Zygomycota tidak membentuk tubuh buah; basidiokarp milik Basidiomycota."
+    },
+    {
+      "id": "11f-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang lichen berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Lichen termasuk tumbuhan lumut karena tubuhnya hijau dan menempel di batu.",
+        "Fotobion lichen dapat berupa ganggang hijau atau sianobakteri.",
+        "Lichen krustosa adalah tipe yang paling peka terhadap pencemaran SO₂.",
+        "Hifa jamur pada lichen menyerap air dan mineral serta melindungi fotobion dari kekeringan."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena lichen tidak memiliki rizoid, batang, atau daun seperti lumut; tubuhnya anyaman hifa yang memelihara sel fotobion. Pernyataan (2) benar. Pernyataan (3) salah karena krustosa justru paling tahan, sedangkan fruticosa paling peka. Pernyataan (4) benar, dan sebagai gantinya fotobion membagi gula hasil fotosintesis."
+    },
+    {
+      "id": "11f-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Spora jamur dapat tersebar hingga mencapai tempat yang sangat jauh dari induknya.",
+      "alasan": "Spora jamur berukuran sangat kecil dan ringan sehingga mudah terbawa angin, air, atau hewan.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: spora jamur dapat ditemukan hampir di mana saja, misalnya di udara dalam ruangan. Alasan benar karena spora sangat kecil dan ringan. Alasan menjelaskan pernyataan, sebab ukuran yang kecil dan ringan itulah yang membuat spora mudah terbawa jauh."
+    },
+    {
+      "id": "11f-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Kurap disebabkan oleh cacing, sesuai dengan nama Inggrisnya, ringworm.",
+      "alasan": "Jamur dermatofita penyebab penyakit kulit menyukai kulit yang lembap dan hangat.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena kurap disebabkan jamur seperti Trichophyton dan Microsporum; nama ringworm hanya menggambarkan bentuk ruam yang melingkar. Alasan benar, itulah sebabnya kurap dan kutu air mudah muncul di lipatan kulit dan sela jari yang lembap."
+    },
+    {
+      "id": "11f-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada sepotong kecil bilah jamur merang terdapat 5.000 basidium yang semuanya membentuk basidiospora secara normal.\nJumlah basidiospora yang dihasilkan dan ploidinya adalah ....",
+      "opsi": [
+        "40.000 basidiospora haploid",
+        "10.000 basidiospora haploid",
+        "20.000 basidiospora haploid",
+        "20.000 basidiospora diploid"
+      ],
+      "kunci": 2,
+      "pembahasan": "Setiap basidium mengalami kariogami lalu meiosis sehingga menghasilkan 4 basidiospora haploid, jadi 5.000 × 4 = 20.000 basidiospora haploid. Angka 40.000 muncul jika basidium dikira seperti askus yang berisi 8 spora, dan spora hasil meiosis tidak mungkin diploid."
+    },
+    {
+      "id": "11f-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Perhatikan ciri empat jamur berikut.\nP: hifa tidak bersekat, spora aseksual di dalam sporangium, tidak membentuk tubuh buah\nQ: hifa bersekat, spora seksual menempel di luar sel berbentuk gada\nR: hifa bersekat, hanya diketahui membentuk konidia\nS: bersel satu, bertunas, spora seksual terbentuk di dalam kantong\nJamur yang berturut-turut termasuk Zygomycota dan Basidiomycota adalah ....",
+      "opsi": [
+        "P dan Q",
+        "S dan Q",
+        "P dan R",
+        "R dan Q"
+      ],
+      "kunci": 0,
+      "pembahasan": "P berhifa senositik dan membentuk sporangium, jadi Zygomycota. Q membentuk spora di luar basidium (sel berbentuk gada), jadi Basidiomycota. R yang hanya diketahui membentuk konidia termasuk Deuteromycota, sedangkan S adalah khamir Ascomycota karena sporanya di dalam askus."
+    },
+    {
+      "id": "11f-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kedelai yang sudah diberi ragi tempe dibagi dua. Bungkus I memakai plastik yang dilubangi, bungkus II memakai plastik rapat tanpa lubang. Setelah 40 jam pada 30 °C, bungkus I menjadi tempe padat, sedangkan kedelai di bungkus II tetap terpisah dan berbau tidak sedap.\nPenjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "plastik rapat menghalangi cahaya, sehingga Rhizopus tidak dapat berfotosintesis membentuk hifa",
+        "Rhizopus memerlukan oksigen, sehingga hifanya tidak berkembang dan mikroba lain mengambil alih",
+        "lubang plastik menurunkan suhu di bawah 10 °C, yaitu suhu yang paling disukai Rhizopus",
+        "lubang plastik memasukkan spora tambahan dari udara yang diperlukan untuk memulai fermentasi"
+      ],
+      "kunci": 1,
+      "pembahasan": "Rhizopus tumbuh baik bila ada oksigen, karena itu bungkus tempe dilubangi. Tanpa udara, hifa tidak merekatkan kedelai dan mikroba lain yang tahan kekurangan oksigen dapat tumbuh sehingga baunya tidak sedap. Jamur tidak berfotosintesis, dan suhu yang baik untuk tempe sekitar 25 sampai 37 °C, bukan di bawah 10 °C."
+    },
+    {
+      "id": "11f-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada fermentasi oleh khamir, 180 g glukosa yang habis terurai menghasilkan 92 g etanol dan 88 g karbon dioksida.\nJika 45 g glukosa difermentasi sampai habis, massa karbon dioksida yang terbentuk adalah ....",
+      "opsi": [
+        "23 g",
+        "44 g",
+        "11 g",
+        "22 g"
+      ],
+      "kunci": 3,
+      "pembahasan": "Massa hasil sebanding dengan massa glukosa. 45 g adalah 45 ÷ 180 = 1/4 bagian, sehingga CO₂ = 88 g × 1/4 = 22 g. Angka 23 g adalah massa etanol (92 g × 1/4), sedangkan 44 g dan 11 g muncul dari kesalahan membagi dua atau delapan."
+    },
+    {
+      "id": "11f-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sel-sel hifa penyusun tubuh buah jamur kuping masing-masing memiliki dua inti haploid yang terpisah.\nKeadaan ini terjadi karena ....",
+      "opsi": [
+        "sudah terjadi plasmogami, tetapi kariogami belum terjadi",
+        "sudah terjadi kariogami, lalu inti diploid membelah mitosis",
+        "sudah terjadi meiosis, tetapi sitoplasmanya belum membelah",
+        "sel tersebut adalah zigot yang belum mengalami pembelahan"
+      ],
+      "kunci": 0,
+      "pembahasan": "Plasmogami meleburkan sitoplasma dua hifa berbeda tipe kawin tanpa meleburkan intinya, sehingga terbentuk sel dikariotik (n + n). Pada Basidiomycota fase ini berlangsung lama dan membentuk tubuh buah. Jika kariogami sudah terjadi, sel akan berinti satu yang diploid, dan zigot hanya dibentuk di basidium."
+    },
+    {
+      "id": "11f-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang peneliti menemukan tiga jamur Ascomycota dengan tubuh buah berbeda.\nJamur X: tubuh buah terbuka seperti mangkuk\nJamur Y: tubuh buah seperti botol dengan lubang kecil di ujung\nJamur Z: tubuh buah bulat dan tertutup rapat\nTipe askokarp X, Y, dan Z berturut-turut adalah ....",
+      "opsi": [
+        "kleistotesium, peritesium, dan apotesium",
+        "peritesium, apotesium, dan kleistotesium",
+        "apotesium, peritesium, dan kleistotesium",
+        "apotesium, kleistotesium, dan peritesium"
+      ],
+      "kunci": 2,
+      "pembahasan": "Apotesium terbuka seperti mangkuk (Peziza, Morchella), peritesium seperti botol berlubang kecil (Neurospora, Claviceps), dan kleistotesium bulat tertutup rapat (Penicillium, Aspergillus). Pengecoh lain hanya menukar urutan ketiga nama tersebut."
+    },
+    {
+      "id": "11f-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Di lereng gunung yang baru tertutup lava beku, organisme pertama yang tumbuh di permukaan batu adalah lichen.\nKemampuan lichen menjadi perintis paling tepat dijelaskan oleh ....",
+      "opsi": [
+        "jamurnya dapat berfotosintesis sendiri sehingga tidak memerlukan pasangan",
+        "fotobion menyediakan gula, hifa menahan air, dan asam lichen melapukkan batu",
+        "lichen memiliki akar sejati yang dapat menembus batu untuk mencari air",
+        "ganggangnya menguraikan sisa organisme mati yang ada di permukaan batu"
+      ],
+      "kunci": 1,
+      "pembahasan": "Lichen mandiri secara makanan karena fotobion berfotosintesis, sedangkan hifa jamur menyerap dan menahan air. Asam yang dikeluarkan lichen melapukkan batu sedikit demi sedikit menjadi tanah. Jamur tidak berfotosintesis, lichen tidak berakar, dan di batu gundul hampir tidak ada sisa organisme untuk diurai."
+    },
+    {
+      "id": "11f-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada sayatan akar suatu tanaman terlihat hifa jamur masuk ke dalam sel-sel korteks dan bercabang halus seperti pohon kecil. Tidak ada mantel hifa tebal di luar akar.\nHubungan jamur dan akar tersebut adalah ....",
+      "opsi": [
+        "ektomikoriza, karena hifa hanya menyelip di antara sel-sel akar",
+        "lichen, karena jamur bersimbiosis dengan sel fotosintetik di akar",
+        "parasitisme, karena hifa yang masuk ke dalam sel selalu merugikan",
+        "endomikoriza, karena hifa masuk ke dalam sel dan membentuk arbuskula"
+      ],
+      "kunci": 3,
+      "pembahasan": "Hifa yang masuk ke dalam sel korteks dan membentuk arbuskula adalah ciri endomikoriza. Ektomikoriza membentuk mantel hifa tebal di luar akar dan hifanya hanya di antara sel. Sel akar tidak berfotosintesis sehingga bukan lichen, dan mikoriza adalah mutualisme karena tanaman memperoleh air dan fosfat."
+    },
+    {
+      "id": "11f-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Siswa ingin menguji pengaruh suhu air terhadap banyaknya CO₂ yang dihasilkan ragi roti. Ia menyiapkan tiga labu bersuhu 10 °C, 35 °C, dan 60 °C, masing-masing ditutup balon.\nAgar percobaannya adil, faktor yang harus dibuat sama pada ketiga labu adalah ....",
+      "opsi": [
+        "suhu air, massa ragi, dan massa gula",
+        "massa ragi, massa gula, dan volume air",
+        "volume CO₂, massa gula, dan volume air",
+        "massa ragi, suhu air, dan ukuran balon"
+      ],
+      "kunci": 1,
+      "pembahasan": "Suhu adalah variabel bebas yang sengaja dibuat berbeda, sedangkan volume CO₂ adalah variabel terikat yang diukur. Faktor lain yang dapat memengaruhi hasil, seperti massa ragi, massa gula, dan volume air, harus dibuat sama sebagai variabel kontrol. Pengecoh lain memasukkan suhu atau volume CO₂ sebagai faktor yang disamakan."
+    },
+    {
+      "id": "11f-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tahun 1928, Fleming melihat cawan biakan bakteri Staphylococcus yang tercemar kapang. Di sekeliling koloni kapang terdapat daerah bening tanpa bakteri, sedangkan di bagian cawan yang jauh dari kapang bakteri tumbuh normal.\nKesimpulan awal yang paling tepat adalah ....",
+      "opsi": [
+        "kapang menghasilkan zat yang menyebar ke medium dan menghambat bakteri",
+        "kapang menelan bakteri di sekitarnya lalu mencernanya di dalam hifa",
+        "kapang menghabiskan cahaya di sekitarnya sehingga bakteri tidak tumbuh",
+        "kapang menaikkan suhu di sekitarnya sehingga bakteri mati kepanasan"
+      ],
+      "kunci": 0,
+      "pembahasan": "Daerah bening yang hanya ada di sekeliling kapang menunjukkan adanya zat yang dilepaskan kapang dan menyebar ke medium, yang kemudian dinamai penisilin. Jamur tidak menelan makanan, bakteri tidak membutuhkan cahaya untuk tumbuh di cawan, dan kapang tidak menghasilkan panas sebesar itu."
+    },
+    {
+      "id": "11f-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang Ascomycota berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Askospora dibentuk di dalam sel berbentuk kantong yang disebut askus.",
+        "Khamir Saccharomyces bereproduksi aseksual dengan membentuk tunas.",
+        "Penicillium membentuk konidia yang berderet di ujung konidiofor.",
+        "Morchella membentuk tubuh buah berupa basidiokarp."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar, nama Ascomycota berasal dari askus. Pernyataan (2) benar, khamir bertunas. Pernyataan (3) benar, konidia Penicillium tersusun berderet di ujung konidiofor. Pernyataan (4) salah karena Morchella termasuk Ascomycota dengan askokarp tipe apotesium, bukan basidiokarp."
+    },
+    {
+      "id": "11f-41",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang jamur penyebab penyakit berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kutu air di sela jari kaki dapat disebabkan oleh Epidermophyton floccosum.",
+        "Fusarium oxysporum menyebabkan layu pada tanaman pisang, tomat, dan cabai.",
+        "Candida albicans dapat menyebabkan sariawan putih di mulut bayi.",
+        "Jamur yang digolongkan ke Deuteromycota baru diketahui reproduksi aseksualnya."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar, Epidermophyton menyebabkan tinea pedis. Pernyataan (2) benar, Fusarium menyumbat pembuluh tanaman sehingga layu. Pernyataan (3) benar, itu salah satu bentuk kandidiasis. Pernyataan (4) benar karena Deuteromycota adalah kelompok jamur yang fase seksualnya belum diketahui. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "11f-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Pada siklus hidup jamur, sel yang diploid biasanya hanya zigot.",
+      "alasan": "Plasmogami meleburkan dua inti haploid menjadi satu inti diploid.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena setelah kariogami, inti diploid segera bermeiosis menghasilkan spora haploid, sehingga sebagian besar hidup jamur dijalani dalam keadaan haploid atau dikariotik. Alasan salah karena plasmogami hanya meleburkan sitoplasma; peleburan inti terjadi pada kariogami."
+    },
+    {
+      "id": "11f-43",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Protein kedelai di dalam tempe lebih mudah dicerna daripada protein kedelai rebus.",
+      "alasan": "Rhizopus oligosporus termasuk Zygomycota yang hifanya tidak bersekat.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena hifa Rhizopus mengeluarkan enzim protease, lipase, dan amilase yang menguraikan zat dalam kedelai. Alasan juga benar, Rhizopus memang berhifa senositik. Namun tidak adanya sekat pada hifa tidak menjelaskan mengapa tempe lebih mudah dicerna, jadi keduanya tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "11f-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Suatu jamur Basidiomycota memiliki 9 kromosom pada setiap inti haploidnya (n = 9).\nJumlah kromosom dalam satu sel tubuh buah yang dikariotik, dalam inti basidium setelah kariogami, dan dalam satu basidiospora berturut-turut adalah ....",
+      "opsi": [
+        "9, 18, dan 9",
+        "18, 36, dan 9",
+        "18, 18, dan 9",
+        "9, 9, dan 9"
+      ],
+      "kunci": 2,
+      "pembahasan": "Sel tubuh buah dikariotik berisi dua inti haploid, jadi satu selnya memuat 2 × 9 = 18 kromosom. Kariogami meleburkan kedua inti menjadi satu inti diploid berisi 18 kromosom, lalu meiosis menghasilkan basidiospora haploid berisi 9 kromosom. Jawaban 9, 18, dan 9 keliru karena menghitung per inti, bukan per sel, dan 36 muncul jika kariogami dikira menggandakan kromosom lagi."
+    },
+    {
+      "id": "11f-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Empat potong roti yang sama diberi spora Rhizopus lalu disimpan selama 5 hari.\nI: roti lembap, 30 °C, terang: miselium lebat\nII: roti lembap, 30 °C, gelap: miselium lebat\nIII: roti kering, 30 °C, gelap: tidak tumbuh\nIV: roti lembap, 5 °C, gelap: miselium sedikit\nKesimpulan yang didukung data adalah ....",
+      "opsi": [
+        "cahaya diperlukan, karena roti I tumbuh lebat sedangkan roti III tidak tumbuh sama sekali",
+        "suhu rendah membunuh Rhizopus, karena hasil roti IV berbeda dengan hasil roti II",
+        "kelembapan tidak berpengaruh, karena roti II dan roti IV sama-sama lembap tetapi berbeda",
+        "kelembapan dan suhu memengaruhi pertumbuhan, sedangkan cahaya tidak berpengaruh nyata"
+      ],
+      "kunci": 3,
+      "pembahasan": "Perbandingan yang adil hanya mengubah satu faktor. I dan II berbeda cahaya tetapi hasilnya sama, jadi cahaya tidak berpengaruh nyata; II dan III berbeda kelembapan, II dan IV berbeda suhu, dan keduanya memberi hasil berbeda. I dan III berbeda dua faktor sehingga tidak dapat dipakai, dan roti IV masih ditumbuhi miselium sedikit sehingga suhu rendah hanya memperlambat, bukan membunuh."
+    },
+    {
+      "id": "11f-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Dua labu berisi larutan glukosa dan khamir dalam jumlah sama. Labu X terus dialiri udara sehingga khamir dianggap hanya melakukan respirasi aerob, sedangkan labu Y ditutup rapat tanpa oksigen. Respirasi aerob mengubah 1 molekul glukosa menjadi 6 molekul CO₂, sedangkan fermentasi menghasilkan 2 molekul CO₂ dan 2 molekul etanol.\nJika kedua labu menghabiskan glukosa dalam jumlah sama, perbandingan CO₂ di labu X dan Y serta labu yang mengandung etanol adalah ....",
+      "opsi": [
+        "3 : 1; etanol hanya terdapat di labu Y",
+        "1 : 3; etanol hanya terdapat di labu X",
+        "1 : 1; etanol terdapat di kedua labu",
+        "3 : 1; etanol terdapat di kedua labu"
+      ],
+      "kunci": 0,
+      "pembahasan": "Untuk glukosa yang sama, labu X menghasilkan 6 molekul CO₂ per glukosa dan labu Y 2 molekul, sehingga perbandingannya 6 : 2 = 3 : 1. Etanol hanya dihasilkan oleh fermentasi yang terjadi tanpa oksigen, yaitu di labu Y. Pengecoh 1 : 3 membalik perbandingan, dan respirasi aerob tidak menghasilkan etanol."
+    },
+    {
+      "id": "11f-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Peneliti memindahkan potongan kulit kayu berlichen fruticosa dari hutan yang udaranya bersih ke taman di pusat kota industri. Setelah dua bulan lichen itu memucat dan mati. Sebagai pembanding, potongan kulit kayu berlichen yang sama diambil dengan cara yang sama, lalu dipasang di bagian lain hutan asalnya.\nFungsi kelompok pembanding tersebut adalah ....",
+      "opsi": [
+        "menambah jumlah lichen di hutan agar kadar SO₂ di hutan menurun",
+        "membuktikan bahwa lichen krustosa lebih tahan daripada fruticosa",
+        "memastikan kematian lichen bukan akibat proses pemindahannya sendiri",
+        "mengukur kadar SO₂ di hutan secara langsung tanpa memakai alat ukur"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pemindahan itu sendiri dapat merusak lichen, misalnya karena kulit kayu terpotong atau terguncang. Jika lichen pembanding yang dipindahkan dengan cara sama tetap hidup, kematian di kota dapat dikaitkan dengan kondisi udara kota. Percobaan ini tidak memakai lichen krustosa, dan lichen tidak dipakai untuk menurunkan atau mengukur langsung kadar SO₂."
+    },
+    {
+      "id": "11f-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Tanaman jagung ditanam dengan empat perlakuan, lalu berat keringnya diukur.\nFosfat rendah, tanpa mikoriza: 2,0 g\nFosfat rendah, dengan mikoriza: 6,0 g\nFosfat tinggi, tanpa mikoriza: 8,0 g\nFosfat tinggi, dengan mikoriza: 8,4 g\nKesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "kenaikan 300% pada fosfat rendah dan 5% pada fosfat tinggi; mikoriza paling bermanfaat saat fosfat langka",
+        "kenaikan 200% pada fosfat rendah dan 5% pada fosfat tinggi; mikoriza paling bermanfaat saat fosfat langka",
+        "kenaikan sama besar pada kedua kadar fosfat; manfaat mikoriza tidak bergantung pada kadar fosfat tanah",
+        "mikoriza saja memberi hasil lebih besar daripada pupuk fosfat, sehingga pemupukan fosfat tidak perlu"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada fosfat rendah kenaikannya (6,0 − 2,0) ÷ 2,0 × 100% = 200%, sedangkan pada fosfat tinggi (8,4 − 8,0) ÷ 8,0 × 100% = 5%. Mikoriza memperluas penyerapan fosfat, sehingga manfaatnya besar saat fosfat tanah sedikit. Angka 300% muncul dari 6,0 ÷ 2,0 yang dikira persen kenaikan, dan hasil mikoriza tanpa pupuk (6,0 g) masih lebih kecil daripada fosfat tinggi (8,0 g)."
+    },
+    {
+      "id": "11f-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Rhizopus stolonifer dapat bereproduksi secara aseksual maupun seksual. Perhatikan pernyataan berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Zigospora bersifat haploid karena berasal dari peleburan dua hifa haploid.",
+        "Sporangiospora dibentuk melalui meiosis sehingga beragam secara genetik.",
+        "Reproduksi seksual dapat terjadi antara dua hifa dari tipe kawin yang sama.",
+        "Saat lingkungan memburuk, zigospora yang tahan kering membantu Rhizopus bertahan sambil menghasilkan keturunan yang beragam."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena peleburan inti dua hifa haploid menghasilkan zigospora diploid. Pernyataan (2) salah karena sporangiospora dibentuk melalui mitosis sehingga sama dengan induknya. Pernyataan (3) salah karena konjugasi memerlukan hifa (+) dan (−). Pernyataan (4) benar: zigospora berdinding tebal tahan kering dan dingin, dan meiosis saat berkecambah menghasilkan keturunan yang beragam."
+    },
+    {
+      "id": "11f-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Pilobolus yang tumbuh pada kotoran ternak menembakkan sporangiumnya ke arah cahaya hingga lebih dari 2 meter, sehingga sporanya dapat mendarat jauh dari kotoran tempat ia tumbuh.",
+      "alasan": "Pilobolus adalah parasit obligat yang hanya dapat hidup di dalam usus ternak.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: tembakan sporangium yang jauh membawa spora keluar dari tumpukan kotoran ke rumput di sekitarnya. Alasan salah karena Pilobolus hidup saprofit pada kotoran ternak, bukan parasit obligat di dalam usus. Parasit obligat hanya dapat hidup pada inang, sedangkan Pilobolus tumbuh pada sisa yang sudah dikeluarkan hewan."
+    }
+  ]
+}

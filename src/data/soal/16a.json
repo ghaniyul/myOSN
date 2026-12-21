@@ -1,0 +1,670 @@
+{
+  "id": "16a",
+  "judul": "Materi Genetik",
+  "soal": [
+    {
+      "id": "16a-01",
+      "level": "OSK",
+      "teks": "Analisis DNA beruntai ganda dari suatu sel menunjukkan bahwa 30% basanya adalah adenin (A). Persentase guanin (G) pada DNA tersebut adalah ...",
+      "opsi": [
+        "20%",
+        "30%",
+        "40%",
+        "70%"
+      ],
+      "kunci": 0,
+      "pembahasan": "Menurut aturan Chargaff, A = T dan G = C. Jika A = 30%, maka T = 30%, sehingga A + T = 60%. Sisanya 40% dibagi rata untuk G dan C, jadi G = 20%. Angka 40% adalah jumlah G + C, bukan G saja."
+    },
+    {
+      "id": "16a-02",
+      "level": "OSK",
+      "teks": "Salah satu untai DNA memiliki urutan 5'-ATGCCA-3'. Urutan untai pasangannya adalah ...",
+      "opsi": [
+        "3'-ATGCCA-5'",
+        "3'-UACGGU-5'",
+        "3'-TACGGT-5'",
+        "3'-GCATTG-5'"
+      ],
+      "kunci": 2,
+      "pembahasan": "A berpasangan dengan T dan G berpasangan dengan C, sedangkan arah kedua untai berlawanan (antiparalel). Jadi pasangan 5'-ATGCCA-3' adalah 3'-TACGGT-5'. Basa U (urasil) hanya terdapat pada RNA, bukan DNA."
+    },
+    {
+      "id": "16a-03",
+      "level": "OSK",
+      "teks": "Sel tubuh laki-laki memiliki rumus kromosom 44A + XY. Jumlah autosom dalam satu sel sperma normal dan kromosom seks yang mungkin dibawanya adalah ...",
+      "opsi": [
+        "22 autosom, selalu membawa Y",
+        "22 autosom, membawa X atau Y",
+        "23 autosom, membawa X atau Y",
+        "44 autosom, membawa X dan Y"
+      ],
+      "kunci": 1,
+      "pembahasan": "Sperma dibentuk melalui meiosis sehingga jumlah kromosomnya separuh sel tubuh: 22A + X atau 22A + Y. Jumlah total 23 sudah termasuk satu kromosom seks, jadi autosomnya 22. Separuh sperma membawa X dan separuh lagi membawa Y."
+    },
+    {
+      "id": "16a-04",
+      "level": "OSK",
+      "teks": "Dalam percobaan Hershey dan Chase, protein bakteriofag ditandai dengan ³⁵S, sedangkan DNA-nya ditandai dengan ³²P. Alasan pemilihan kedua isotop itu adalah ...",
+      "opsi": [
+        "Kedua unsur itu sama-sama terdapat pada DNA maupun protein, sehingga radioaktivitas di dalam dan di luar bakteri dapat dibandingkan langsung",
+        "Belerang hanya terdapat pada DNA, sedangkan fosfor hanya terdapat pada protein",
+        "Kedua isotop itu tidak radioaktif sehingga aman bagi bakteri",
+        "Belerang terdapat pada protein tetapi tidak pada DNA, sedangkan fosfor terdapat pada DNA tetapi hampir tidak ada pada protein fag"
+      ],
+      "kunci": 3,
+      "pembahasan": "Asam amino tertentu (metionin dan sistein) mengandung belerang, sedangkan DNA tidak. Sebaliknya, gugus fosfat pada tulang punggung DNA mengandung fosfor, sementara protein fag hampir tidak mengandung fosfor. Dengan penanda yang khas ini, peneliti dapat melacak bagian fag mana yang masuk ke bakteri."
+    },
+    {
+      "id": "16a-05",
+      "level": "OSK",
+      "teks": "Perhatikan empat struktur berikut: gen, kromosom, nukleotida, dan basa nitrogen. Urutannya dari yang paling kecil sampai yang paling besar adalah ...",
+      "opsi": [
+        "nukleotida → basa nitrogen → gen → kromosom",
+        "basa nitrogen → gen → nukleotida → kromosom",
+        "gen → basa nitrogen → nukleotida → kromosom",
+        "basa nitrogen → nukleotida → gen → kromosom"
+      ],
+      "kunci": 3,
+      "pembahasan": "Basa nitrogen adalah salah satu bagian nukleotida, bersama gula deoksiribosa dan gugus fosfat. Ratusan sampai ribuan nukleotida membentuk satu gen, yaitu potongan DNA yang membawa informasi satu produk. Kromosom tersusun atas DNA yang berisi banyak gen dan digulung bersama protein."
+    },
+    {
+      "id": "16a-06",
+      "level": "OSK",
+      "teks": "Sebuah gen terdiri atas 1.500 pasang basa. Jika jarak antarpasangan basa 0,34 nm dan satu putaran heliks berisi 10 pasang basa, panjang gen dan jumlah putaran heliksnya adalah ...",
+      "opsi": [
+        "1.020 nm dan 300 putaran",
+        "510 nm dan 150 putaran",
+        "510 nm dan 15 putaran",
+        "5.100 nm dan 150 putaran"
+      ],
+      "kunci": 1,
+      "pembahasan": "Panjang = 1.500 × 0,34 nm = 510 nm. Jumlah putaran = 1.500 ÷ 10 = 150 putaran; setiap putaran panjangnya 3,4 nm, dan 150 × 3,4 nm = 510 nm. Kedua untai berpilin bersama, jadi pasangan basa tidak dihitung dua kali; menghitung 3.000 basa memberi hasil 1.020 nm yang keliru."
+    },
+    {
+      "id": "16a-07",
+      "level": "OSP",
+      "teks": "Dua potongan DNA beruntai ganda, P dan Q, masing-masing panjangnya 100 pasang basa. Sebanyak 20% basa pada P adalah adenin, sedangkan pada Q 35% basanya adenin. Potongan yang untainya lebih sulit dipisahkan dengan pemanasan dan jumlah ikatan hidrogennya adalah ...",
+      "opsi": [
+        "Q, 230 ikatan hidrogen",
+        "P, 230 ikatan hidrogen",
+        "P, 260 ikatan hidrogen",
+        "Q, 260 ikatan hidrogen"
+      ],
+      "kunci": 2,
+      "pembahasan": "100 pasang basa berarti 200 basa. Pada P, A = 20% × 200 = 40, sehingga ada 40 pasangan A-T dan 60 pasangan G-C; ikatan hidrogennya 40 × 2 + 60 × 3 = 260. Pada Q, A = 70, sehingga ada 70 pasangan A-T dan 30 pasangan G-C, ikatan hidrogennya 140 + 90 = 230. Pasangan G-C memiliki 3 ikatan hidrogen, sehingga P yang kaya G-C lebih tahan panas."
+    },
+    {
+      "id": "16a-08",
+      "level": "OSP",
+      "teks": "Untai cetakan (template) suatu gen memiliki urutan 3'-TAC GGA TTC ACT-5'. Gunakan potongan tabel kodon mRNA berikut:\nAUG = Met, CCU = Pro, AAG = Lys, UGA = stop, UAC = Tyr, GGA = Gly\nUrutan asam amino yang dihasilkan adalah ...",
+      "opsi": [
+        "Met-Pro-Lys",
+        "Met-Pro-Lys-Gly",
+        "Tyr-Gly-Lys",
+        "Pro-Lys"
+      ],
+      "kunci": 0,
+      "pembahasan": "mRNA dibuat berpasangan dengan untai cetakan, dengan U menggantikan T, sehingga mRNA-nya 5'-AUG CCU AAG UGA-3'. Kodon AUG = Met, CCU = Pro, AAG = Lys, dan UGA adalah kodon stop yang tidak mengode asam amino. Jadi polipeptidanya Met-Pro-Lys. Membaca langsung urutan untai cetakan (UAC, GGA, ...) keliru karena ribosom membaca mRNA, bukan DNA."
+    },
+    {
+      "id": "16a-09",
+      "level": "OSP",
+      "teks": "Bakteri E. coli dibiakkan lama di medium ¹⁵N, lalu dipindahkan ke medium ¹⁴N. DNA dari tiap generasi dipisahkan dengan sentrifugasi, hasilnya seperti gambar. Jika pembiakan di medium ¹⁴N dilanjutkan, perbandingan DNA sedang dan DNA ringan pada generasi ke-3 adalah ...",
+      "opsi": [
+        "1 : 1",
+        "1 : 3",
+        "1 : 7",
+        "1 : 2"
+      ],
+      "kunci": 1,
+      "pembahasan": "Replikasi DNA bersifat semikonservatif: setiap DNA baru terdiri atas satu untai lama dan satu untai baru. Dua untai ¹⁵N awal akan selalu berada di 2 molekul DNA sedang. Pada generasi ke-3 terdapat 2³ = 8 molekul DNA, yaitu 2 molekul sedang dan 6 molekul ringan, sehingga perbandingannya 2 : 6 = 1 : 3.",
+      "gambar": {
+        "file": "16a-09.png",
+        "alt": "Tiga tabung sentrifugasi: generasi 0 dengan pita DNA berat, generasi 1 dengan pita DNA sedang, dan generasi 2 dengan pita DNA sedang dan pita DNA ringan sama tebal"
+      }
+    },
+    {
+      "id": "16a-10",
+      "level": "OSP",
+      "teks": "Ekstrak bakteri Streptococcus pneumoniae strain S (bersimpai, mematikan) yang sudah dimatikan dengan pemanasan dibagi empat. Masing-masing diberi perlakuan berbeda, lalu dicampur bakteri strain R hidup (tidak bersimpai, tidak berbahaya) dan disuntikkan ke tikus. Tikus yang tetap hidup adalah tikus yang menerima campuran dengan ekstrak yang diberi ...",
+      "opsi": [
+        "protease (enzim perusak protein)",
+        "RNase (enzim perusak RNA)",
+        "air suling tanpa enzim apa pun",
+        "DNase (enzim perusak DNA)"
+      ],
+      "kunci": 3,
+      "pembahasan": "Zat dari bakteri S yang mati dapat mengubah bakteri R menjadi S yang mematikan (transformasi). Avery dan rekan menemukan bahwa kemampuan ini tetap ada setelah protein atau RNA dirusak, tetapi hilang setelah DNA dirusak DNase. Tanpa DNA, bakteri R tidak berubah sehingga tikus tetap hidup. Hasil ini membuktikan bahwa zat pengubah tersebut adalah DNA."
+    },
+    {
+      "id": "16a-11",
+      "level": "OSP",
+      "teks": "Suatu protein terdiri atas satu rantai polipeptida dengan 300 asam amino. Jumlah minimal nukleotida pada bagian mRNA yang dibaca ribosom, termasuk kodon stop, adalah ...",
+      "opsi": [
+        "903",
+        "900",
+        "300",
+        "1.806"
+      ],
+      "kunci": 0,
+      "pembahasan": "Setiap asam amino dikode satu kodon yang terdiri atas 3 nukleotida, sehingga 300 asam amino memerlukan 300 × 3 = 900 nukleotida. Kodon stop (3 nukleotida) tidak mengode asam amino tetapi tetap dibaca, sehingga totalnya 903. Angka 1.806 adalah jumlah nukleotida pada DNA beruntai ganda, bukan pada mRNA yang beruntai tunggal."
+    },
+    {
+      "id": "16a-12",
+      "level": "OSP",
+      "teks": "Hasil analisis materi genetik suatu virus: adenin 25%, timin 33%, guanin 24%, dan sitosin 18%. Kesimpulan yang paling tepat adalah ...",
+      "opsi": [
+        "Materi genetiknya DNA beruntai ganda",
+        "Materi genetiknya RNA beruntai tunggal",
+        "Materi genetiknya DNA beruntai tunggal",
+        "Materi genetiknya RNA beruntai ganda"
+      ],
+      "kunci": 2,
+      "pembahasan": "Adanya timin menunjukkan materi genetiknya DNA, karena RNA memakai urasil. Pada DNA beruntai ganda berlaku A = T dan G = C. Di sini A (25%) tidak sama dengan T (33%) dan G (24%) tidak sama dengan C (18%), sehingga basanya tidak berpasangan dan DNA tersebut beruntai tunggal."
+    },
+    {
+      "id": "16a-13",
+      "level": "OSN",
+      "teks": "Sekelompok siswa mengulang percobaan Hershey-Chase memakai fag bertanda ³⁵S, tetapi lupa melakukan pengadukan kuat (blender) setelah fag menginfeksi bakteri. Setelah sentrifugasi, sebagian besar radioaktivitas ³⁵S ditemukan di endapan bersama bakteri. Kesimpulan yang paling tepat adalah ...",
+      "opsi": [
+        "Protein fag ikut masuk ke dalam sel bakteri bersama DNA-nya, sehingga protein juga merupakan materi genetik yang diwariskan ke fag keturunan",
+        "Belerang radioaktif berpindah dari protein ke DNA fag saat infeksi",
+        "³⁵S ikut mengendap karena selubung protein fag masih menempel di luar bakteri, sehingga data ini tidak membuktikan protein masuk ke sel",
+        "Bakteri menyerap ³⁵S dari selubung fag lalu memakainya untuk membuat DNA baru"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pengadukan kuat berfungsi melepaskan selubung protein fag yang menempel di luar dinding bakteri. Tanpa pengadukan, selubung itu ikut terbawa bersama bakteri ke endapan, sehingga ³⁵S terdeteksi di endapan walaupun protein tidak masuk ke sel. DNA tidak mengandung belerang, sehingga ³⁵S tidak mungkin dipakai untuk membuat DNA."
+    },
+    {
+      "id": "16a-14",
+      "level": "OSN",
+      "teks": "Sebuah kromosom eukariot mengandung DNA sepanjang 1,2 × 10⁸ pasang basa. Replikasi berjalan dua arah dari setiap titik awal replikasi, dan setiap garpu replikasi menyalin 50 pasang basa per detik. Jika seluruh kromosom harus selesai direplikasi dalam 1 jam, jumlah minimal titik awal replikasi yang diperlukan adalah ...",
+      "opsi": [
+        "334",
+        "667",
+        "167",
+        "34"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dalam 1 jam (3.600 detik), satu garpu menyalin 50 × 3.600 = 180.000 pasang basa. Karena replikasi berjalan dua arah, satu titik awal menyalin 2 × 180.000 = 360.000 pasang basa. Jumlah titik awal = 1,2 × 10⁸ ÷ 360.000 ≈ 333,3, sehingga minimal 334 titik awal. Jika arah ganda tidak diperhitungkan, hasilnya keliru menjadi 667."
+    },
+    {
+      "id": "16a-15",
+      "level": "OSN",
+      "teks": "Satu untai DNA (untai 1) memiliki komposisi A = 20%, T = 30%, G = 35%, dan C = 15%. Untai 1 dipakai sebagai cetakan untuk membuat mRNA. Persentase urasil (U) pada mRNA dan persentase guanin pada DNA beruntai ganda tersebut berturut-turut adalah ...",
+      "opsi": [
+        "30% dan 35%",
+        "20% dan 15%",
+        "30% dan 25%",
+        "20% dan 25%"
+      ],
+      "kunci": 3,
+      "pembahasan": "Urasil pada mRNA berpasangan dengan adenin pada untai cetakan, sehingga U = A untai 1 = 20%. Untai 2 merupakan pasangan untai 1, sehingga G untai 2 = C untai 1 = 15%. Pada DNA beruntai ganda, G = (35% + 15%) ÷ 2 = 25%. Jawaban 35% keliru karena hanya melihat untai 1, padahal DNA beruntai ganda berisi kedua untai."
+    },
+    {
+      "id": "16a-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kromosom yang sentromernya terletak tepat di tengah sehingga kedua lengannya sama panjang disebut kromosom ....",
+      "opsi": [
+        "submetasentrik",
+        "metasentrik",
+        "akrosentrik",
+        "telosentrik"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada kromosom metasentrik, sentromer berada di tengah sehingga lengan p dan lengan q sama panjang. Pada submetasentrik sentromer sedikit bergeser dari tengah, pada akrosentrik sentromer dekat salah satu ujung, dan pada telosentrik sentromer tepat di ujung."
+    },
+    {
+      "id": "16a-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Basa nitrogen pada DNA yang tergolong purin, yaitu basa dengan cincin ganda, adalah ....",
+      "opsi": [
+        "sitosin dan timin",
+        "adenin dan timin",
+        "guanin dan sitosin",
+        "adenin dan guanin"
+      ],
+      "kunci": 3,
+      "pembahasan": "Purin memiliki cincin ganda, yaitu adenin (A) dan guanin (G), sedangkan pirimidin bercincin tunggal, yaitu sitosin (C) dan timin (T). Pasangan adenin dan timin atau guanin dan sitosin adalah pasangan basa, yang selalu terdiri atas satu purin dan satu pirimidin."
+    },
+    {
+      "id": "16a-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sel tubuh kucing memiliki 38 kromosom (2n = 38). Jumlah autosom dalam satu sel kulit kucing jantan adalah ....",
+      "opsi": [
+        "36",
+        "38",
+        "19",
+        "18"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dari 38 kromosom, sepasang adalah kromosom seks (XY pada jantan), sehingga autosomnya 38 − 2 = 36. Angka 19 adalah jumlah kromosom sel kelamin (n), sedangkan 18 adalah jumlah autosom pada sel kelamin."
+    },
+    {
+      "id": "16a-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Molekul yang membawa asam amino tertentu ke ribosom dan mengenali kodon pada mRNA melalui antikodonnya adalah ....",
+      "opsi": [
+        "mRNA",
+        "rRNA",
+        "tRNA",
+        "DNA polimerase"
+      ],
+      "kunci": 2,
+      "pembahasan": "tRNA (RNA transfer) mengikat satu jenis asam amino dan memiliki antikodon, yaitu tiga basa yang berpasangan dengan kodon pada mRNA. mRNA justru membawa kodon, sedangkan rRNA menyusun ribosom dan tidak membawa asam amino."
+    },
+    {
+      "id": "16a-20",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang struktur DNA berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Adenin berpasangan dengan timin melalui dua ikatan hidrogen.",
+        "Sitosin dan timin adalah basa purin yang memiliki cincin ganda.",
+        "Kedua untai DNA berpilin dengan arah berlawanan (antiparalel).",
+        "Jarak antara dua pasangan basa yang berurutan adalah 3,4 nm."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar: A dan T dihubungkan dua ikatan hidrogen, sedangkan G dan C tiga. Pernyataan (2) salah karena sitosin dan timin adalah pirimidin bercincin tunggal. Pernyataan (3) benar: satu untai berarah 5'→3' dan pasangannya 3'→5'. Pernyataan (4) salah karena jarak antarpasangan basa 0,34 nm; 3,4 nm adalah panjang satu putaran heliks yang berisi 10 pasang basa."
+    },
+    {
+      "id": "16a-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seandainya setiap kodon hanya terdiri atas dua basa, banyaknya kodon berbeda yang dapat dibentuk dari empat jenis basa adalah ....",
+      "opsi": [
+        "8",
+        "20",
+        "16",
+        "64"
+      ],
+      "kunci": 2,
+      "pembahasan": "Setiap posisi dapat diisi 4 jenis basa, sehingga kodon dua basa memberi 4² = 16 kemungkinan. Jumlah ini kurang dari 20 jenis asam amino, sehingga kodon harus terdiri atas tiga basa (4³ = 64). Angka 8 berasal dari kekeliruan menghitung 4 × 2."
+    },
+    {
+      "id": "16a-22",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Pasangan basa guanin dan sitosin lebih sulit diputus dengan pemanasan daripada pasangan adenin dan timin.",
+      "alasan": "Guanin dan sitosin sama-sama tergolong basa purin.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena pasangan G-C dihubungkan tiga ikatan hidrogen, sedangkan A-T hanya dua, sehingga perlu energi lebih besar untuk memutusnya. Alasan salah karena guanin adalah purin, sedangkan sitosin adalah pirimidin. Setiap pasangan basa selalu terdiri atas satu purin dan satu pirimidin."
+    },
+    {
+      "id": "16a-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Enzim yang membuat potongan RNA pendek sebagai titik awal sintesis DNA pada replikasi adalah ....",
+      "opsi": [
+        "primase",
+        "helikase",
+        "ligase",
+        "topoisomerase"
+      ],
+      "kunci": 0,
+      "pembahasan": "DNA polimerase tidak dapat memulai untai baru dari nol, sehingga primase membuat primer RNA pendek tempat DNA polimerase menambahkan nukleotida. Helikase membuka pilinan DNA, ligase menyambung fragmen Okazaki, dan topoisomerase mengurangi tegangan pilinan di depan garpu replikasi."
+    },
+    {
+      "id": "16a-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Replikasi DNA bersifat semikonservatif. Artinya, setiap molekul DNA hasil replikasi ....",
+      "opsi": [
+        "seluruhnya baru, sedangkan DNA lama tetap utuh",
+        "tersusun dari potongan lama dan baru di tiap untai",
+        "terdiri atas dua untai lama yang dipisah lalu disambung",
+        "terdiri atas satu untai lama dan satu untai baru"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada replikasi semikonservatif, kedua untai lama dipisahkan dan masing-masing menjadi cetakan, sehingga setiap DNA baru berisi satu untai lama dan satu untai baru. DNA lama yang tetap utuh adalah ramalan model konservatif, sedangkan untai berisi potongan campuran adalah ramalan model dispersif."
+    },
+    {
+      "id": "16a-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Suatu mRNA memiliki urutan 5'-GCU AUG GGA UUC UGA CCA-3'. Translasi dimulai dari kodon awal. Jumlah asam amino pada polipeptida yang terbentuk adalah ....",
+      "opsi": [
+        "4",
+        "3",
+        "5",
+        "6"
+      ],
+      "kunci": 1,
+      "pembahasan": "Translasi dimulai pada kodon AUG, lalu dibaca AUG, GGA, UUC, dan berhenti di UGA (kodon stop). Jadi asam aminonya 3, yaitu metionin dan dua asam amino berikutnya. Kodon GCU sebelum AUG tidak dibaca, dan kodon stop tidak menyandikan asam amino; angka 6 didapat jika semua kodon dihitung."
+    },
+    {
+      "id": "16a-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang RNA berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "RNA hanya ditemukan di dalam inti sel.",
+        "RNA tersusun atas gula ribosa dan memiliki basa urasil.",
+        "Kadar RNA di setiap sel selalu tetap seperti DNA.",
+        "mRNA membawa salinan kode genetik dari inti ke ribosom."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena RNA juga terdapat di sitoplasma dan ribosom. Pernyataan (2) benar: gula RNA adalah ribosa dan basanya A, U, G, C. Pernyataan (3) salah karena kadar RNA berubah-ubah sesuai aktivitas sintesis protein, sedangkan kadar DNA tetap. Pernyataan (4) benar: mRNA membawa kodon dari inti ke ribosom."
+    },
+    {
+      "id": "16a-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Griffith menyuntikkan campuran bakteri strain S yang sudah dimatikan dengan pemanasan dan bakteri strain R hidup ke tubuh tikus. Hasil dan kesimpulan yang tepat adalah ....",
+      "opsi": [
+        "tikus hidup; bakteri S sudah mati sehingga tidak berbahaya",
+        "tikus mati; bakteri S yang dipanaskan dapat hidup kembali",
+        "tikus hidup; bakteri R tidak bersimpai sehingga tidak berbahaya",
+        "tikus mati; zat dari bakteri S mengubah bakteri R menjadi S"
+      ],
+      "kunci": 3,
+      "pembahasan": "Tikus mati dan dari darahnya ditemukan bakteri S hidup. Bakteri S yang dipanaskan tidak hidup kembali, karena jika disuntikkan sendirian tikus tetap hidup. Jadi ada zat dari bakteri S mati yang mengubah bakteri R menjadi S (transformasi); kelak Avery membuktikan zat itu adalah DNA."
+    },
+    {
+      "id": "16a-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Kromosom selalu berbentuk huruf X sepanjang siklus hidup sel.",
+      "alasan": "Setelah DNA bereplikasi, dua kromatid saudara masih bersatu di sentromer.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena bentuk X hanya tampak setelah replikasi DNA; sebelum replikasi kromosom berupa satu batang, dan saat sel tidak membelah kromosom terurai menjadi kromatin. Alasan benar: setelah replikasi, dua kromatid saudara menyatu di sentromer sehingga tampak seperti X."
+    },
+    {
+      "id": "16a-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Perhatikan data jumlah kromosom (2n) berikut: kentang 48, simpanse 48, manusia 46, dan anjing 78. Kesimpulan yang tepat dari data tersebut adalah ....",
+      "opsi": [
+        "makin banyak kromosom, makin kompleks susunan tubuh makhluk itu",
+        "jumlah kromosom tidak menunjukkan tingkat kerumitan makhluk hidup",
+        "kentang dan simpanse berkerabat dekat karena kromosomnya sama",
+        "anjing lebih maju daripada manusia karena kromosomnya lebih banyak"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kentang dan simpanse sama-sama memiliki 48 kromosom walaupun sangat berbeda, dan anjing memiliki lebih banyak kromosom daripada manusia. Jadi jumlah kromosom tidak menunjukkan kerumitan atau kekerabatan. Kesamaan jumlah kromosom kentang dan simpanse hanya kebetulan."
+    },
+    {
+      "id": "16a-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Suatu kodon pada mRNA berurutan 5'-GCA-3'. Antikodon tRNA yang berpasangan dengannya dan triplet pada untai cetakan DNA berturut-turut adalah ....",
+      "opsi": [
+        "3'-CGT-5' dan 3'-CGU-5'",
+        "5'-GCA-3' dan 3'-CGT-5'",
+        "3'-CGU-5' dan 3'-CGT-5'",
+        "3'-CGU-5' dan 5'-GCA-3'"
+      ],
+      "kunci": 2,
+      "pembahasan": "Antikodon berpasangan antiparalel dengan kodon dan memakai U, sehingga antikodon untuk 5'-GCA-3' adalah 3'-CGU-5'. Untai cetakan DNA juga merupakan pasangan mRNA, tetapi memakai T, sehingga tripletnya 3'-CGT-5'. Urutan 5'-GCA-3' (dengan T menggantikan U) dimiliki untai sense, bukan untai cetakan."
+    },
+    {
+      "id": "16a-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada salah satu untai DNA, perbandingan (A + G) ÷ (T + C) adalah 0,4. Perbandingan yang sama pada untai pasangannya dan pada DNA beruntai ganda berturut-turut adalah ....",
+      "opsi": [
+        "2,5 dan 1",
+        "0,4 dan 1",
+        "0,4 dan 0,4",
+        "2,5 dan 2,5"
+      ],
+      "kunci": 0,
+      "pembahasan": "Setiap A di untai 1 berpasangan dengan T di untai 2, dan setiap G dengan C. Jadi (A + G) untai 2 = (T + C) untai 1, sehingga perbandingannya terbalik: 1 ÷ 0,4 = 2,5. Pada DNA beruntai ganda berlaku A = T dan G = C, sehingga (A + G) ÷ (T + C) = 1."
+    },
+    {
+      "id": "16a-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada percobaan Meselson-Stahl, bakteri dari medium ¹⁵N dipindahkan ke medium ¹⁴N. Seandainya replikasi DNA bersifat konservatif, hasil sentrifugasi DNA generasi pertama adalah ....",
+      "opsi": [
+        "satu pita berat dan satu pita ringan sama tebal",
+        "satu pita sedang saja di tengah tabung",
+        "satu pita sedang dan satu pita ringan sama tebal",
+        "satu pita berat saja di dasar tabung"
+      ],
+      "kunci": 0,
+      "pembahasan": "Menurut model konservatif, DNA lama tetap utuh (berat, ¹⁵N/¹⁵N) dan DNA baru seluruhnya ringan (¹⁴N/¹⁴N), sehingga muncul dua pita sama tebal. Hasil nyata generasi pertama adalah satu pita sedang, sehingga model konservatif ditolak. Pita sedang dan ringan sama tebal baru muncul pada generasi kedua model semikonservatif."
+    },
+    {
+      "id": "16a-33",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang enzim dan protein replikasi DNA berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Helikase memutus ikatan hidrogen antara kedua untai DNA.",
+        "Protein SSB menjaga untai tunggal agar tidak menyatu kembali.",
+        "DNA polimerase menambahkan nukleotida hanya ke ujung 3'.",
+        "Untai pengawal disintesis putus-putus sebagai fragmen Okazaki."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar: helikase membuka pilinan dengan memutus ikatan hidrogen antarbasa. Pernyataan (2) benar: SSB menempel pada untai tunggal. Pernyataan (3) benar: DNA polimerase memperpanjang untai hanya di ujung 3', sehingga sintesis berjalan 5'→3'. Pernyataan (4) salah karena untai pengawal disintesis terus-menerus; yang putus-putus adalah untai lambat."
+    },
+    {
+      "id": "16a-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada garpu replikasi, untai lambat (lagging) disintesis putus-putus dalam bentuk fragmen Okazaki. Penyebab utamanya adalah ....",
+      "opsi": [
+        "helikase hanya membuka satu untai, sehingga untai lainnya terbuka sedikit demi sedikit",
+        "primase hanya dapat menempel pada untai lambat, sehingga untai pengawal tidak perlu primer",
+        "DNA polimerase hanya bekerja 5'→3', sedangkan kedua untai cetakan antiparalel",
+        "ligase memotong untai lambat menjadi potongan pendek agar tidak kusut saat disalin"
+      ],
+      "kunci": 2,
+      "pembahasan": "DNA polimerase hanya dapat menambahkan nukleotida ke ujung 3'. Karena kedua untai cetakan antiparalel, untai baru pada salah satu sisi harus disintesis menjauhi garpu, sehingga dibuat sedikit demi sedikit setiap kali garpu terbuka. Ligase justru menyambung fragmen, bukan memotongnya, dan helikase membuka kedua untai sekaligus."
+    },
+    {
+      "id": "16a-35",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Molekul mRNA eukariot yang sampai di ribosom lebih pendek daripada transkrip awalnya.",
+      "alasan": "Ujung 5' mRNA eukariot diberi tudung dan ujung 3'-nya diberi ekor poli-A.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena intron pada transkrip awal dibuang dan hanya ekson yang disambung (splicing), sehingga mRNA matang lebih pendek. Alasan juga benar, tetapi penambahan tudung dan ekor poli-A justru menambah panjang mRNA, jadi tidak menjelaskan pernyataan. Kedua kalimat benar tanpa hubungan sebab akibat."
+    },
+    {
+      "id": "16a-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Untai sense (untai kode) suatu gen berurutan 5'-ATG TTT GGC TGG TAA-3'. Gunakan potongan tabel kodon mRNA berikut:\nAUG = Met, UUU = Phe, GGC = Gly, UGG = Trp, UAA = stop, UAC = Tyr, AAA = Lys, CCG = Pro, ACC = Thr\nUrutan asam amino yang dihasilkan adalah ....",
+      "opsi": [
+        "Tyr-Lys-Pro-Thr",
+        "Met-Phe-Gly-Trp",
+        "Met-Phe-Gly",
+        "Phe-Gly-Trp"
+      ],
+      "kunci": 1,
+      "pembahasan": "Untai sense memiliki urutan yang sama dengan mRNA, hanya T diganti U, sehingga mRNA-nya 5'-AUG UUU GGC UGG UAA-3'. Hasilnya Met-Phe-Gly-Trp, lalu berhenti di UAA. Jawaban Tyr-Lys-Pro-Thr muncul jika untai sense keliru diperlakukan sebagai untai cetakan."
+    },
+    {
+      "id": "16a-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Transkrip awal suatu gen eukariot panjangnya 1.500 nukleotida dan terdiri atas 3 ekson serta 2 intron. Panjang kedua intron 240 dan 360 nukleotida. Jika seluruh ekson dibaca ribosom dari kodon awal sampai kodon stop, jumlah asam amino polipeptidanya adalah ....",
+      "opsi": [
+        "300",
+        "499",
+        "200",
+        "299"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kedua intron dibuang, sehingga mRNA matang = 1.500 − 240 − 360 = 900 nukleotida = 300 kodon. Satu kodon adalah kodon stop yang tidak menyandikan asam amino, sehingga polipeptidanya 299 asam amino. Angka 499 didapat jika intron tidak dibuang (1.500 ÷ 3 − 1)."
+    },
+    {
+      "id": "16a-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Perhatikan potongan mRNA 5'-AUG GCU UCA GGA UAG-3' dengan AUG = Met, GCU = Ala, UCA = Ser, dan GGA = Gly. Saat kodon UCA berada di situs A ribosom dan ikatan peptida baru saja terbentuk, antikodon tRNA di situs P dan rantai polipeptida yang terbentuk adalah ....",
+      "opsi": [
+        "3'-UAC-5'; Met-Ala",
+        "3'-CGA-5'; Met-Ala-Ser",
+        "3'-AGU-5'; Met-Ala-Ser",
+        "3'-CGA-5'; Met-Ala-Ser-Gly"
+      ],
+      "kunci": 1,
+      "pembahasan": "Jika UCA di situs A, maka kodon sebelumnya, GCU, berada di situs P dengan tRNA berantikodon 3'-CGA-5'. Setelah ikatan peptida terbentuk, rantai Met-Ala dipindahkan ke Ser pada tRNA di situs A, sehingga rantainya Met-Ala-Ser. Antikodon 3'-AGU-5' milik tRNA di situs A, sedangkan Gly belum masuk."
+    },
+    {
+      "id": "16a-39",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang transkripsi berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kedua untai DNA suatu gen ditranskripsi bersamaan.",
+        "RNA polimerase merakit mRNA dengan arah 3' ke 5'.",
+        "Kodon terdapat pada tRNA, sedangkan antikodon pada mRNA.",
+        "RNA polimerase menempel pada promotor sebelum membuka heliks."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena untuk satu gen hanya untai cetakan yang dibaca. Pernyataan (2) salah karena RNA polimerase membaca cetakan dari 3' ke 5' dan merakit mRNA dari 5' ke 3'. Pernyataan (3) salah karena kodon ada pada mRNA dan antikodon pada tRNA. Pernyataan (4) benar: inisiasi transkripsi dimulai ketika RNA polimerase menempel pada promotor."
+    },
+    {
+      "id": "16a-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Hemoglobin orang dewasa tersusun atas 2 rantai alfa (141 asam amino) dan 2 rantai beta (146 asam amino). Jumlah minimal jenis gen yang diperlukan dan jumlah nukleotida bagian mRNA yang dibaca ribosom (termasuk kodon stop) untuk satu rantai alfa ditambah satu rantai beta adalah ....",
+      "opsi": [
+        "2 gen dan 867 nukleotida",
+        "4 gen dan 1.734 nukleotida",
+        "2 gen dan 861 nukleotida",
+        "1 gen dan 867 nukleotida"
+      ],
+      "kunci": 0,
+      "pembahasan": "Satu gen menghasilkan satu polipeptida, dan rantai alfa serta beta berbeda, sehingga minimal diperlukan 2 jenis gen; dua rantai yang sama dapat dibuat dari gen yang sama. Nukleotida = (141 + 1) × 3 + (146 + 1) × 3 = 426 + 441 = 867. Angka 861 didapat jika kodon stop dilupakan."
+    },
+    {
+      "id": "16a-41",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Pada sel eukariot, translasi berlangsung di dalam inti bersamaan dengan transkripsi.",
+      "alasan": "Ribosom eukariot hanya terdapat di dalam nukleolus.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena pada eukariot transkripsi terjadi di inti, lalu mRNA diolah dan dikeluarkan ke sitoplasma untuk ditranslasi di ribosom. Alasan juga salah: nukleolus memang tempat subunit ribosom dirakit, tetapi ribosom yang bekerja terdapat di sitoplasma, menempel pada retikulum endoplasma, serta di mitokondria dan kloroplas."
+    },
+    {
+      "id": "16a-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kromosom dari sel kulit perempuan normal difoto pada tahap metafase untuk membuat kariotipe. Jumlah kromatid dan jumlah kromosom X yang terlihat adalah ....",
+      "opsi": [
+        "46 kromatid dan 2 kromosom X",
+        "92 kromatid dan 4 kromosom X",
+        "46 kromatid dan 1 kromosom X",
+        "92 kromatid dan 2 kromosom X"
+      ],
+      "kunci": 3,
+      "pembahasan": "Sel perempuan memiliki 46 kromosom (44A + XX). Pada metafase DNA sudah bereplikasi, sehingga setiap kromosom terdiri atas dua kromatid: 46 × 2 = 92 kromatid. Jumlah kromosom X tetap 2 karena kromosom dihitung dari sentromernya, bukan dari kromatidnya."
+    },
+    {
+      "id": "16a-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Inti sel tubuh manusia mengandung sekitar 6 × 10⁹ pasang basa DNA. Jika jarak antarpasangan basa 0,34 nm, panjang seluruh DNA itu bila direntangkan adalah sekitar ....",
+      "opsi": [
+        "20 cm",
+        "4 m",
+        "2 m",
+        "2 mm"
+      ],
+      "kunci": 2,
+      "pembahasan": "Panjang = 6 × 10⁹ × 0,34 nm = 2,04 × 10⁹ nm = 2,04 m, atau sekitar 2 m. Panjang ini muat dalam inti berdiameter sekitar 6 µm karena DNA digulung bertingkat bersama protein. Angka 4 m didapat jika jumlah basa (bukan pasangan basa) yang dikalikan 0,34 nm."
+    },
+    {
+      "id": "16a-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Bakteri yang lama dibiakkan di medium ¹⁴N dipindahkan ke medium ¹⁵N dan dibiarkan bereplikasi dua kali, lalu dipindahkan kembali ke medium ¹⁴N untuk satu kali replikasi. Perbandingan DNA berat : sedang : ringan yang diperoleh adalah ....",
+      "opsi": [
+        "1 : 2 : 1",
+        "0 : 1 : 1",
+        "0 : 3 : 1",
+        "1 : 6 : 1"
+      ],
+      "kunci": 2,
+      "pembahasan": "Satu DNA ringan (LL) di ¹⁵N menjadi 2 LH, lalu 2 LH menjadi 2 LH + 2 HH. Di ¹⁴N, setiap LH menjadi LL + HL, dan setiap HH menjadi 2 HL. Hasilnya 2 LL dan 6 HL, tanpa HH, sehingga berat : sedang : ringan = 0 : 6 : 2 = 0 : 3 : 1. DNA berat tidak mungkin ada karena setiap DNA baru pasti mengandung satu untai ¹⁴N."
+    },
+    {
+      "id": "16a-45",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Dalam percobaan Meselson-Stahl, DNA generasi pertama di medium ¹⁴N membentuk satu pita sedang. Perhatikan pernyataan tentang analisis percobaan ini. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Hasil generasi pertama sudah cukup untuk menolak model konservatif.",
+        "Hasil generasi pertama belum dapat membedakan model semikonservatif dan dispersif.",
+        "Pada generasi kedua, model dispersif meramalkan satu pita di antara posisi sedang dan ringan.",
+        "Pada generasi kedua, model semikonservatif meramalkan pita sedang dan pita ringan sama tebal."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena model konservatif meramalkan pita berat dan pita ringan, bukan pita sedang. Pernyataan (2) benar karena model semikonservatif dan dispersif sama-sama meramalkan satu pita sedang pada generasi pertama. Pernyataan (3) benar: menurut model dispersif setiap DNA generasi kedua berisi seperempat bahan berat, sehingga hanya ada satu pita di antara sedang dan ringan. Pernyataan (4) benar: 2 DNA sedang dan 2 DNA ringan. Hasil nyata generasi kedua sesuai pernyataan (4)."
+    },
+    {
+      "id": "16a-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah gen pendek menyandikan polipeptida Met-Trp-Lys. Urutan kedua untainya ditulis sebagai berikut:\nUntai I: 5'-TTATTTCCACAT-3'\nUntai II: 3'-AATAAAGGTGTA-5'\nGunakan potongan tabel kodon: AUG = Met, UGG = Trp, AAA = Lys, UAA = stop. Untai cetakan dan arah RNA polimerase membacanya adalah ....",
+      "opsi": [
+        "untai II, dibaca dari ujung kiri (3') ke ujung kanan (5')",
+        "untai I, dibaca dari ujung kiri (5') ke ujung kanan (3')",
+        "untai II, dibaca dari ujung kanan (5') ke ujung kiri (3')",
+        "untai I, dibaca dari ujung kanan (3') ke ujung kiri (5')"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jika untai II dibaca dari kanan ke kiri (5'→3'), urutannya ATG TGG AAA TAA, sama dengan mRNA AUG UGG AAA UAA (Met-Trp-Lys-stop). Jadi untai II adalah untai sense, dan cetakannya untai I. RNA polimerase membaca cetakan dari 3' ke 5', yaitu dari ujung kanan untai I ke kiri. Membaca untai II dari kiri ke kanan menghasilkan mRNA UUA UUU CCA CAU yang tidak dimulai dengan AUG."
+    },
+    {
+      "id": "16a-47",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Pada percobaan Hershey-Chase, sebagian fag keturunan yang terbentuk di dalam bakteri yang diinfeksi fag bertanda ³²P mengandung ³²P.",
+      "alasan": "DNA fag induk yang masuk ke bakteri menjadi cetakan bagi pembentukan DNA fag baru.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: ³²P ditemukan pada sebagian fag keturunan. Alasan benar dan menjelaskan pernyataan, karena DNA fag induk yang masuk direplikasi secara semikonservatif sehingga untai lamanya yang bertanda ³²P ikut menjadi bagian DNA beberapa fag baru. Sebaliknya, ³⁵S tidak ditemukan pada fag keturunan karena protein induk tidak masuk ke sel."
+    },
+    {
+      "id": "16a-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Kromosom sirkuler E. coli panjangnya 4,6 × 10⁶ pasang basa dan direplikasi dari satu titik awal oleh dua garpu yang bergerak berlawanan arah, masing-masing 1.000 pasang basa per detik. Jika fragmen Okazaki rata-rata 1.150 nukleotida, lama replikasi dan jumlah seluruh fragmen Okazaki adalah ....",
+      "opsi": [
+        "38 menit 20 detik dan 4.000 fragmen",
+        "76 menit 40 detik dan 4.000 fragmen",
+        "38 menit 20 detik dan 2.000 fragmen",
+        "76 menit 40 detik dan 8.000 fragmen"
+      ],
+      "kunci": 0,
+      "pembahasan": "Setiap garpu menyalin separuh kromosom, yaitu 2,3 × 10⁶ pasang basa, sehingga waktunya 2,3 × 10⁶ ÷ 1.000 = 2.300 detik = 38 menit 20 detik. Di setiap garpu satu untai disintesis sebagai untai lambat sepanjang 2,3 × 10⁶ nukleotida, yaitu 2.300.000 ÷ 1.150 = 2.000 fragmen; dua garpu menghasilkan 4.000 fragmen. Angka 76 menit 40 detik didapat jika hanya satu garpu yang bekerja."
+    },
+    {
+      "id": "16a-49",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sel diberi ³H-uridin (penanda radioaktif) selama 5 menit, lalu dipindahkan ke medium tanpa penanda. Letak radioaktivitas diamati:\n5 menit: inti 90%, sitoplasma 10%\n30 menit: inti 50%, sitoplasma 50%\n90 menit: inti 15%, sitoplasma 85%\nKesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "DNA disintesis di inti lalu berpindah ke sitoplasma",
+        "RNA disintesis di inti lalu berpindah ke sitoplasma",
+        "RNA disintesis di sitoplasma lalu masuk ke dalam inti",
+        "protein disintesis di inti lalu dikirim ke sitoplasma"
+      ],
+      "kunci": 1,
+      "pembahasan": "Uridin mengandung urasil, basa yang hanya terdapat pada RNA, sehingga penanda ini dipakai untuk membuat RNA. Mula-mula radioaktivitas terkumpul di inti, lalu berangsur pindah ke sitoplasma, sehingga RNA dibuat di inti (transkripsi) dan kemudian keluar ke sitoplasma. DNA tidak memakai urasil, dan arah perpindahan dari inti ke sitoplasma menolak pilihan sebaliknya."
+    },
+    {
+      "id": "16a-50",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "RNA buatan berurutan berulang 5'-AAGAAGAAG...-3' dimasukkan ke dalam ekstrak sel yang dapat memulai translasi dari titik mana pun tanpa kodon awal. Diketahui AAG = Lys, AGA = Arg, dan GAA = Glu. Hasil yang paling mungkin adalah ....",
+      "opsi": [
+        "satu jenis polipeptida dengan urutan Lys-Arg-Glu yang berulang",
+        "satu jenis polipeptida yang hanya tersusun atas lisin",
+        "dua jenis polipeptida dengan asam amino yang berselang-seling",
+        "tiga jenis polipeptida, masing-masing satu jenis asam amino"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kode genetik dibaca per tiga basa tanpa tumpang tindih. Bila pembacaan dimulai dari basa pertama, kodonnya selalu AAG (polilisin); dari basa kedua selalu AGA (poliarginin); dari basa ketiga selalu GAA (poliglutamat). Jadi terbentuk tiga jenis polipeptida berbeda. Urutan Lys-Arg-Glu berulang hanya mungkin jika kodon dibaca tumpang tindih dengan bergeser satu basa, padahal kode genetik tidak tumpang tindih."
+    }
+  ]
+}

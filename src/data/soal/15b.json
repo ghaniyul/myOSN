@@ -1,0 +1,674 @@
+{
+  "id": "15b",
+  "judul": "Sistem Peredaran Darah",
+  "soal": [
+    {
+      "id": "15b-01",
+      "level": "OSK",
+      "teks": "Setetes darah seseorang diuji dengan tiga serum. Hasilnya: dengan serum anti-A terjadi penggumpalan, dengan serum anti-B tidak menggumpal, dan dengan serum anti-Rh (anti-D) terjadi penggumpalan. Golongan darah orang tersebut adalah ...",
+      "opsi": [
+        "B, Rh positif",
+        "A, Rh negatif",
+        "AB, Rh negatif",
+        "A, Rh positif"
+      ],
+      "kunci": 3,
+      "pembahasan": "Penggumpalan dengan serum anti-A berarti eritrosit memiliki antigen A, dan tidak menggumpal dengan anti-B berarti tidak ada antigen B, sehingga golongannya A. Penggumpalan dengan anti-Rh berarti ada antigen Rh (D) sehingga Rh positif. Kesalahan umum adalah mengira penggumpalan menunjukkan golongan yang berlawanan dengan nama serumnya."
+    },
+    {
+      "id": "15b-02",
+      "level": "OSK",
+      "teks": "Seorang siswa berpendapat bahwa semua arteri membawa darah kaya oksigen dan semua vena membawa darah miskin oksigen. Pembuluh manakah yang merupakan vena tetapi membawa darah kaya oksigen?",
+      "opsi": [
+        "arteri pulmonalis",
+        "vena pulmonalis",
+        "vena kava superior",
+        "vena kava inferior"
+      ],
+      "kunci": 1,
+      "pembahasan": "Vena pulmonalis membawa darah kaya oksigen dari paru-paru ke atrium kiri. Arteri dan vena dibedakan berdasarkan arah aliran (arteri meninggalkan jantung, vena menuju jantung), bukan kadar oksigennya. Arteri pulmonalis justru membawa darah miskin oksigen ke paru-paru, sedangkan vena kava membawa darah miskin oksigen dari tubuh ke atrium kanan."
+    },
+    {
+      "id": "15b-03",
+      "level": "OSK",
+      "teks": "Saat istirahat, jantung seorang remaja berdenyut 75 kali per menit dengan volume sekuncup 70 mL. Curah jantungnya adalah ...",
+      "opsi": [
+        "52,5 L/menit",
+        "0,525 L/menit",
+        "5,25 L/menit",
+        "1,07 L/menit"
+      ],
+      "kunci": 2,
+      "pembahasan": "Curah jantung = frekuensi denyut × volume sekuncup = 75 × 70 mL = 5.250 mL per menit = 5,25 L/menit. Jawaban 52,5 L/menit dan 0,525 L/menit muncul karena salah mengubah mL ke L (1 L = 1.000 mL). Curah jantung diperoleh dengan perkalian, bukan dengan membagi frekuensi oleh volume sekuncup."
+    },
+    {
+      "id": "15b-04",
+      "level": "OSK",
+      "teks": "Hasil hitung jenis leukosit seorang anak yang sering gatal di sekitar anus menunjukkan persentase eosinofil jauh di atas normal, sedangkan jenis leukosit lain normal. Keadaan yang paling mungkin dialami anak tersebut adalah ...",
+      "opsi": [
+        "infeksi cacing",
+        "infeksi bakteri akut yang bernanah",
+        "anemia karena kekurangan zat besi",
+        "hemofilia"
+      ],
+      "kunci": 0,
+      "pembahasan": "Eosinofil meningkat pada infeksi parasit seperti cacing dan pada reaksi alergi. Gatal di sekitar anus juga merupakan gejala khas cacing kremi. Infeksi bakteri akut terutama menaikkan neutrofil, anemia berkaitan dengan eritrosit atau hemoglobin, dan hemofilia adalah gangguan pembekuan darah."
+    },
+    {
+      "id": "15b-05",
+      "level": "OSK",
+      "teks": "Kantong darah donor diberi natrium sitrat agar darah tidak membeku selama disimpan. Natrium sitrat bekerja dengan cara ...",
+      "opsi": [
+        "mengikat ion kalsium yang diperlukan dalam pembentukan trombin",
+        "menghancurkan semua trombosit dalam darah",
+        "mengubah fibrin kembali menjadi fibrinogen",
+        "menambah vitamin K sehingga protrombin tidak terbentuk"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pembekuan darah membutuhkan ion Ca²⁺ untuk mengubah protrombin menjadi trombin, yang kemudian mengubah fibrinogen menjadi benang fibrin. Sitrat mengikat Ca²⁺ sehingga rangkaian ini terhenti. Vitamin K justru diperlukan untuk membentuk protrombin, jadi menambah vitamin K tidak mencegah pembekuan."
+    },
+    {
+      "id": "15b-06",
+      "level": "OSK",
+      "teks": "Saat mengambil sampel darah, petugas laboratorium mengikat lengan atas pasien, lalu menusukkan jarum ke pembuluh di lipatan siku. Pembuluh yang ditusuk dan alasan yang tepat adalah ...",
+      "opsi": [
+        "arteri, karena tekanannya tinggi sehingga darah cepat keluar dan ikatan membuat denyutnya mudah dirasakan",
+        "kapiler, karena dindingnya paling tipis sehingga mudah ditusuk dan ikatan membuatnya melebar",
+        "vena, karena dangkal dan bertekanan rendah, serta menggembung saat alirannya ke jantung terhambat ikatan",
+        "arteri, karena letaknya paling dekat dengan permukaan kulit dan ikatan menahan darahnya agar tidak memancar"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pengambilan darah rutin dilakukan pada vena di lipatan siku karena vena terletak dangkal dan tekanannya rendah sehingga perdarahan mudah dihentikan. Ikatan di lengan atas menghambat aliran vena kembali ke jantung, sehingga vena di bawah ikatan menggembung dan mudah ditemukan. Arteri umumnya terletak lebih dalam dan bertekanan tinggi, sedangkan kapiler terlalu kecil untuk ditusuk jarum."
+    },
+    {
+      "id": "15b-07",
+      "level": "OSP",
+      "teks": "Seorang pasien bergolongan darah B membutuhkan transfusi. Tersedia darah dari empat donor:\n(1) golongan O\n(2) golongan A\n(3) golongan AB\n(4) golongan B\nDengan hanya memperhatikan sistem ABO dan menganggap transfusi dalam jumlah kecil, donor yang dapat diterima pasien adalah ...",
+      "opsi": [
+        "(3) dan (4)",
+        "(1) dan (4)",
+        "(1), (2), dan (4)",
+        "(4) saja"
+      ],
+      "kunci": 1,
+      "pembahasan": "Plasma pasien golongan B mengandung aglutinin anti-A, sehingga darah donor tidak boleh membawa antigen A. Golongan A dan AB ditolak karena eritrositnya akan digumpalkan. Golongan O tidak memiliki antigen A maupun B sehingga aman dalam jumlah kecil, dan golongan B jelas cocok. AB adalah resipien universal, bukan donor universal."
+    },
+    {
+      "id": "15b-08",
+      "level": "OSP",
+      "teks": "Gambar berikut adalah rekaman EKG seorang siswa saat istirahat.\nJika volume sekuncup siswa tersebut 80 mL, curah jantungnya adalah ...",
+      "opsi": [
+        "4,8 L/menit",
+        "9,6 L/menit",
+        "0,064 L/menit",
+        "6,0 L/menit"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jarak antarpuncak R adalah 1,1 − 0,3 = 0,8 detik, sehingga frekuensi denyut = 60 ÷ 0,8 = 75 kali per menit. Curah jantung = 75 × 80 mL = 6.000 mL/menit = 6,0 L/menit. Jawaban 4,8 L/menit muncul jika frekuensi dianggap 60 kali per menit, dan 0,064 L/menit jika volume sekuncup hanya dikalikan interval R-R.",
+      "gambar": {
+        "file": "15b-08.png",
+        "alt": "Rekaman EKG pada kertas berpetak dengan sumbu waktu 0 sampai 3 detik, tampak empat puncak R"
+      }
+    },
+    {
+      "id": "15b-09",
+      "level": "OSP",
+      "teks": "Obat disuntikkan ke vena di lengan kiri dan akhirnya sampai di ginjal. Urutan ruang jantung yang dilewati obat tersebut adalah ...",
+      "opsi": [
+        "atrium kiri → ventrikel kiri → atrium kanan → ventrikel kanan",
+        "atrium kanan → ventrikel kanan → ventrikel kiri → atrium kiri",
+        "atrium kanan → ventrikel kanan → atrium kiri → ventrikel kiri",
+        "atrium kanan → atrium kiri → ventrikel kiri"
+      ],
+      "kunci": 2,
+      "pembahasan": "Darah dari vena lengan masuk vena kava superior menuju atrium kanan, lalu ventrikel kanan memompanya melalui arteri pulmonalis ke paru-paru (peredaran kecil). Dari paru-paru darah kembali melalui vena pulmonalis ke atrium kiri, lalu ventrikel kiri memompanya ke aorta dan arteri renalis menuju ginjal. Jadi obat melewati jantung dua kali, dan pada orang sehat tidak ada aliran langsung antara sisi kanan dan kiri jantung."
+    },
+    {
+      "id": "15b-10",
+      "level": "OSP",
+      "teks": "Pada kehamilan manakah risiko eritroblastosis fetalis paling besar?",
+      "opsi": [
+        "Ibu Rh negatif mengandung anak kedua yang Rh positif, setelah anak pertama yang Rh positif lahir tanpa penanganan",
+        "Ibu Rh positif mengandung anak kedua yang Rh negatif, setelah anak pertama yang Rh negatif lahir tanpa penanganan",
+        "Ibu Rh negatif mengandung anak kedua yang Rh negatif, setelah anak pertama yang Rh positif lahir tanpa penanganan",
+        "Ibu Rh positif mengandung anak kedua yang Rh positif, setelah anak pertama yang Rh negatif lahir tanpa penanganan"
+      ],
+      "kunci": 0,
+      "pembahasan": "Saat persalinan anak pertama yang Rh positif, sebagian eritrosit bayi dapat masuk ke darah ibu Rh negatif sehingga ibu membentuk antibodi anti-Rh. Pada kehamilan berikutnya, antibodi ini dapat menembus plasenta dan merusak eritrosit janin yang Rh positif. Ibu Rh positif tidak membentuk anti-Rh, dan janin Rh negatif tidak memiliki antigen Rh sehingga tidak diserang walaupun ibunya sudah membentuk anti-Rh."
+    },
+    {
+      "id": "15b-11",
+      "level": "OSP",
+      "teks": "Debit darah (volume per detik) di setiap tingkat pembuluh sama besar. Luas penampang aorta 3 cm² dengan kecepatan aliran darah 30 cm/s, sedangkan luas penampang total seluruh kapiler 3.000 cm². Kecepatan aliran darah di kapiler dan manfaatnya adalah ...",
+      "opsi": [
+        "30 cm/s; kecepatan darah sama di semua pembuluh",
+        "0,03 cm/s; aliran yang lambat mencegah darah membeku di dalam kapiler yang sangat sempit",
+        "30.000 cm/s; aliran yang cepat mempercepat pengiriman oksigen ke seluruh jaringan",
+        "0,03 cm/s; aliran yang lambat memberi waktu untuk pertukaran zat antara darah dan jaringan"
+      ],
+      "kunci": 3,
+      "pembahasan": "Debit di aorta = 3 cm² × 30 cm/s = 90 cm³/s. Karena debit sama, kecepatan di kapiler = 90 ÷ 3.000 = 0,03 cm/s. Walaupun satu kapiler sangat sempit, luas penampang totalnya sangat besar sehingga aliran melambat, dan perlambatan ini memberi waktu bagi O₂, CO₂, dan zat makanan untuk berdifusi. Aliran lambat tidak berkaitan dengan pencegahan pembekuan."
+    },
+    {
+      "id": "15b-12",
+      "level": "OSP",
+      "teks": "Tekanan darah seseorang 120/80 mmHg. Tekanan nadi adalah selisih tekanan sistol dan diastol, sedangkan tekanan arteri rata-rata ≈ diastol + ⅓(sistol − diastol). Tekanan nadi dan tekanan arteri rata-rata orang tersebut berturut-turut adalah ...",
+      "opsi": [
+        "40 mmHg dan 100 mmHg",
+        "40 mmHg dan sekitar 93 mmHg",
+        "200 mmHg dan sekitar 93 mmHg",
+        "80 mmHg dan sekitar 107 mmHg"
+      ],
+      "kunci": 1,
+      "pembahasan": "Tekanan nadi = 120 − 80 = 40 mmHg. Tekanan arteri rata-rata ≈ 80 + ⅓ × 40 = 80 + 13,3 ≈ 93 mmHg. Nilai 100 mmHg adalah rata-rata biasa (120 + 80) ÷ 2, yang tidak tepat karena dalam satu siklus jantung waktu diastol lebih lama daripada sistol."
+    },
+    {
+      "id": "15b-13",
+      "level": "OSN",
+      "teks": "Grafik berikut menunjukkan tekanan di atrium kiri, ventrikel kiri, dan aorta selama satu siklus jantung. Titik P, Q, R, dan S adalah saat dua kurva tekanan berpotongan. Katup jantung hanya terbuka jika tekanan di sisi asal darah lebih besar daripada tekanan di sisi tujuannya.\nPernyataan yang paling tepat adalah ...",
+      "opsi": [
+        "Katup aorta terbuka di Q dan menutup di R, sedangkan antara P dan Q semua katup jantung kiri tertutup sehingga volume ventrikel tidak berubah",
+        "Katup aorta terbuka di P dan menutup di S, sedangkan antara Q dan R ventrikel sedang terisi darah dari atrium",
+        "Katup bikuspid terbuka di Q dan menutup di R, sedangkan antara P dan Q darah mengalir ke aorta",
+        "Katup aorta terbuka di Q dan menutup di R, sedangkan antara R dan S darah mengalir dari atrium ke ventrikel"
+      ],
+      "kunci": 0,
+      "pembahasan": "Katup membuka ketika tekanan di belakangnya melebihi tekanan di depannya. Di P tekanan ventrikel melampaui atrium sehingga katup bikuspid menutup; di Q tekanan ventrikel melampaui aorta sehingga katup aorta membuka. Di R tekanan ventrikel turun di bawah aorta sehingga katup aorta menutup, dan di S turun di bawah atrium sehingga katup bikuspid membuka. Antara P dan Q (juga antara R dan S) kedua katup tertutup, sehingga tekanan berubah cepat tanpa perubahan volume darah di ventrikel.",
+      "gambar": {
+        "file": "15b-13.png",
+        "alt": "Grafik tekanan atrium kiri, ventrikel kiri, dan aorta selama 0,8 detik dengan titik potong P, Q, R, dan S"
+      }
+    },
+    {
+      "id": "15b-14",
+      "level": "OSN",
+      "teks": "Darah seorang siswa mengandung 15 g hemoglobin per 100 mL darah. Satu gram hemoglobin yang jenuh mengikat 1,34 mL O₂. Saturasi hemoglobin darah arteri 98% dan darah vena 75%, sedangkan curah jantungnya 5 L/menit. Jika O₂ yang terlarut dalam plasma diabaikan, volume O₂ yang diambil jaringan tubuh setiap menit sekitar ...",
+      "opsi": [
+        "985 mL",
+        "754 mL",
+        "231 mL",
+        "23 mL"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kapasitas O₂ = 15 × 1,34 = 20,1 mL per 100 mL darah. Darah arteri membawa 20,1 × 0,98 ≈ 19,70 mL dan darah vena 20,1 × 0,75 ≈ 15,08 mL per 100 mL, sehingga jaringan mengambil sekitar 4,62 mL O₂ dari setiap 100 mL darah. Curah jantung 5 L = 50 × 100 mL, jadi O₂ yang diambil ≈ 4,62 × 50 ≈ 231 mL per menit. Nilai 985 mL adalah seluruh O₂ yang dibawa darah arteri, bukan yang diambil jaringan, dan 23 mL muncul jika 5 L tidak diubah menjadi 50 × 100 mL."
+    },
+    {
+      "id": "15b-15",
+      "level": "OSN",
+      "teks": "Pada ikan, darah dari jantung dipompa ke kapiler insang, lalu langsung mengalir ke kapiler organ tubuh sebelum kembali ke jantung. Pada mamalia, darah dari paru-paru kembali dulu ke jantung sebelum dipompa ke tubuh. Pernyataan yang paling tepat tentang perbedaan ini adalah ...",
+      "opsi": [
+        "Jantung ikan memompa darah kaya oksigen ke seluruh tubuh, sedangkan jantung mamalia hanya memompa darah miskin oksigen",
+        "Ventrikel ikan berisi campuran darah kaya dan miskin oksigen seperti ventrikel katak, sehingga O₂ yang sampai ke organ lebih sedikit",
+        "Ikan memiliki peredaran darah ganda sehingga darahnya dua kali melewati jantung dalam satu putaran",
+        "Tekanan darah ikan banyak berkurang di kapiler insang, sehingga aliran ke organ tubuh lebih lemah daripada mamalia yang darahnya dipompa ulang"
+      ],
+      "kunci": 3,
+      "pembahasan": "Ikan memiliki peredaran darah tunggal: dalam satu putaran darah hanya sekali melewati jantung, dan jantungnya hanya berisi darah miskin oksigen dari tubuh. Gesekan di kapiler insang yang sempit menurunkan tekanan darah, sehingga darah menuju organ tubuh mengalir dengan tekanan rendah. Mamalia memiliki peredaran ganda: darah kembali ke jantung setelah dari paru-paru lalu dipompa ulang oleh ventrikel kiri dengan tekanan tinggi. Ventrikel ikan tidak berisi darah campuran karena seluruh darah yang masuk berasal dari tubuh."
+    },
+    {
+      "id": "15b-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Jari seorang anak tertusuk duri yang kotor dan terinfeksi bakteri. Jenis leukosit yang paling banyak dan paling dulu tiba di tempat infeksi untuk memakan bakteri adalah ....",
+      "opsi": [
+        "eosinofil",
+        "neutrofil",
+        "basofil",
+        "limfosit"
+      ],
+      "kunci": 1,
+      "pembahasan": "Neutrofil menyusun 50 sampai 70% leukosit dan merupakan fagosit pertama yang tiba di tempat infeksi bakteri. Eosinofil terutama melawan cacing parasit dan meningkat saat alergi, basofil melepas histamin dan heparin, sedangkan limfosit membuat antibodi atau menyerang sel terinfeksi."
+    },
+    {
+      "id": "15b-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Otot jantung dapat berdenyut sendiri tanpa perintah dari otak. Rangsang listrik setiap denyut jantung berasal dari ....",
+      "opsi": [
+        "nodus sinoatrial di dinding atrium kanan",
+        "nodus atrioventrikular di dinding ventrikel kiri",
+        "berkas His di dinding atrium kiri",
+        "serabut Purkinje di dinding atrium kanan"
+      ],
+      "kunci": 0,
+      "pembahasan": "Nodus sinoatrial (SA) di dinding atrium kanan adalah alat pacu alami jantung. Impulsnya menyebar ke kedua atrium, ditahan sebentar di nodus atrioventrikular (AV), lalu turun lewat berkas His di sekat jantung dan serabut Purkinje di dinding ventrikel. Nodus AV dan berkas His hanya meneruskan impuls, bukan sumber awalnya."
+    },
+    {
+      "id": "15b-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Darah yang dibiarkan membeku dalam tabung akan memisahkan cairan bening kekuningan di atas bekuan. Cairan itu disebut serum. Perbedaan serum dengan plasma darah adalah ....",
+      "opsi": [
+        "serum tidak lagi mengandung air",
+        "serum masih berisi sel darah merah",
+        "serum tidak lagi mengandung fibrinogen",
+        "serum mengandung lebih banyak trombosit"
+      ],
+      "kunci": 2,
+      "pembahasan": "Serum adalah plasma yang fibrinogennya sudah terpakai menjadi benang fibrin saat darah membeku. Jadi serum sama dengan plasma tanpa protein pembekuan. Air tetap menjadi penyusun utama serum, sedangkan sel darah merah dan trombosit tertahan di dalam bekuan."
+    },
+    {
+      "id": "15b-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Penderita hemofilia hampir semuanya laki-laki. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "gen penyebabnya terpaut pada kromosom X",
+        "gen penyebabnya terpaut pada kromosom Y",
+        "laki-laki tidak memiliki faktor pembekuan",
+        "laki-laki tidak memiliki keping darah"
+      ],
+      "kunci": 0,
+      "pembahasan": "Hemofilia disebabkan kekurangan faktor pembekuan VIII atau IX, dan gennya terpaut kromosom X. Laki-laki hanya memiliki satu kromosom X, sehingga satu gen hemofilia sudah cukup untuk menimbulkan penyakit, sedangkan perempuan biasanya hanya menjadi pembawa. Laki-laki sehat tetap memiliki faktor pembekuan dan trombosit."
+    },
+    {
+      "id": "15b-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Saat mendengarkan jantung dengan stetoskop, terdengar bunyi \"lub\" lalu \"dup\". Bunyi \"lub\" berasal dari ....",
+      "opsi": [
+        "menutupnya katup semilunar aorta dan pulmonalis",
+        "kontraksi otot atrium yang mendorong darah",
+        "menutupnya katup trikuspidal dan bikuspidal",
+        "aliran darah yang menabrak dinding aorta"
+      ],
+      "kunci": 2,
+      "pembahasan": "Bunyi jantung berasal dari katup yang menutup. Bunyi \"lub\" terjadi saat katup trikuspidal dan bikuspidal menutup di awal sistol ventrikel, sedangkan bunyi \"dup\" terjadi saat katup semilunar menutup di awal diastol. Kontraksi otot sendiri bukan sumber utama bunyi tersebut."
+    },
+    {
+      "id": "15b-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Limfa yang terkumpul dari tubuh bagian bawah dan sisi kiri tubuh dialirkan oleh duktus toraksikus. Limfa ini akhirnya masuk ke ....",
+      "opsi": [
+        "arteri subklavia kiri di bawah tulang selangka",
+        "atrium kiri melalui vena pulmonalis",
+        "vena subklavia kiri di bawah tulang selangka",
+        "kapiler paru-paru melalui arteri pulmonalis"
+      ],
+      "kunci": 2,
+      "pembahasan": "Sistem limfa adalah sistem terbuka yang berawal dari ujung buntu di jaringan dan bermuara ke vena. Duktus toraksikus bermuara ke vena subklavia kiri, sedangkan duktus limfatikus kanan ke vena subklavia kanan. Limfa tidak masuk ke arteri karena tekanan arteri jauh lebih tinggi."
+    },
+    {
+      "id": "15b-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Hasil pengukuran tekanan darah empat orang dewasa:\nP: 115/75 mmHg\nQ: 130/85 mmHg\nR: 145/92 mmHg\nS: 85/55 mmHg\nOrang yang tergolong hipertensi adalah ....",
+      "opsi": [
+        "Q",
+        "S",
+        "R",
+        "P"
+      ],
+      "kunci": 2,
+      "pembahasan": "Hipertensi pada orang dewasa adalah sistol 140 mmHg atau lebih atau diastol 90 mmHg atau lebih, sehingga R (145/92 mmHg) tergolong hipertensi. Q termasuk normal tinggi, P normal, sedangkan S tergolong hipotensi karena sistolnya di bawah 90 mmHg."
+    },
+    {
+      "id": "15b-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Plak yang mengandung kolesterol menempel pada dinding arteri sehingga saluran arteri menyempit. Kelainan ini disebut ....",
+      "opsi": [
+        "aterosklerosis",
+        "varises",
+        "hemofilia",
+        "hipotensi"
+      ],
+      "kunci": 0,
+      "pembahasan": "Aterosklerosis adalah penyempitan arteri karena plak lemak (kolesterol) menempel di dindingnya. Varises adalah pelebaran vena karena katupnya rusak, hemofilia adalah gangguan pembekuan darah, dan hipotensi adalah tekanan darah yang terlalu rendah."
+    },
+    {
+      "id": "15b-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada hewan tertentu, darah keluar dari pembuluh dan menggenangi rongga tubuh, lalu masuk lagi ke jantung lewat lubang ostium. Hewan yang memiliki peredaran darah seperti ini adalah ....",
+      "opsi": [
+        "belalang",
+        "cacing tanah",
+        "cumi-cumi",
+        "katak"
+      ],
+      "kunci": 0,
+      "pembahasan": "Peredaran darah terbuka dimiliki serangga seperti belalang, udang, laba-laba, dan kebanyakan moluska. Cacing tanah, cumi-cumi, dan semua vertebrata termasuk katak memiliki peredaran darah tertutup karena darahnya selalu berada di dalam pembuluh."
+    },
+    {
+      "id": "15b-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sel darah merah yang sudah berumur sekitar 120 hari akan dirombak. Organ tempat perombakan sel darah merah dan hasil sisa perombakannya adalah ....",
+      "opsi": [
+        "ginjal dan paru-paru; sisa heme menjadi urea",
+        "sumsum tulang; sisa heme menjadi fibrin",
+        "jantung dan limpa; sisa heme menjadi glukosa",
+        "hati dan limpa; sisa heme menjadi bilirubin"
+      ],
+      "kunci": 3,
+      "pembahasan": "Sel darah merah tua dirombak di hati dan limpa. Zat besinya didaur ulang untuk membuat hemoglobin baru, sedangkan sisa heme diubah menjadi bilirubin yang dibuang lewat empedu. Sumsum tulang merah adalah tempat pembuatan sel darah, bukan perombakannya."
+    },
+    {
+      "id": "15b-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang pembuluh darah berikut.\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Dinding arteri tebal, kuat, dan elastis.",
+        "Vena memiliki banyak katup, terutama di tungkai.",
+        "Dinding kapiler hanya terdiri atas satu lapis sel endotel.",
+        "Darah dari arteri yang terluka memancar karena tekanannya tinggi."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena arteri harus menahan tekanan tinggi dari pompaan ventrikel. Pernyataan (2) benar karena katup vena mencegah aliran balik, terutama di tungkai. Pernyataan (3) benar karena dinding kapiler yang tipis memudahkan pertukaran zat. Pernyataan (4) benar karena tekanan arteri tinggi dan berdenyut. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "15b-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang komponen darah berikut.\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Trombosit adalah sel utuh yang memiliki inti.",
+        "Plasma menyusun sekitar 55% volume darah.",
+        "Leukosit adalah sel darah yang jumlahnya paling banyak.",
+        "Eritrosit mamalia dewasa tidak memiliki inti."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena trombosit hanyalah kepingan sitoplasma dari megakariosit dan tidak berinti. Pernyataan (2) benar karena plasma sekitar 55% dan sel darah sekitar 45% volume darah. Pernyataan (3) salah karena leukosit hanya 5.000 sampai 10.000 per mm³, jauh lebih sedikit daripada eritrosit yang berjumlah jutaan per mm³. Pernyataan (4) benar karena eritrosit mamalia membuang intinya saat matang."
+    },
+    {
+      "id": "15b-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Darah di dalam vena tungkai dapat mengalir naik menuju jantung.",
+      "alasan": "Vena tungkai memiliki katup yang mencegah darah mengalir balik ke bawah.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: darah dari tungkai kembali ke jantung melalui vena walaupun harus melawan gaya berat. Alasan benar: katup vena hanya membuka ke arah jantung. Alasan menjelaskan pernyataan, karena katup yang menahan aliran balik bersama pompa otot rangka membuat darah bergerak naik."
+    },
+    {
+      "id": "15b-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Orang yang bergolongan darah Rh negatif sudah memiliki antibodi anti-Rh sejak lahir.",
+      "alasan": "Orang yang bergolongan darah Rh positif memiliki antigen D pada eritrositnya.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah: berbeda dengan sistem ABO, orang Rh negatif baru membentuk anti-Rh setelah terpapar darah Rh positif, misalnya lewat transfusi atau kehamilan. Alasan benar: orang Rh positif memiliki antigen D pada membran eritrositnya."
+    },
+    {
+      "id": "15b-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang atlet dan seorang siswa yang jarang berolahraga sama-sama memiliki curah jantung 5,0 L/menit saat istirahat. Denyut nadi atlet 50 kali/menit, sedangkan siswa itu 80 kali/menit. Selisih volume sekuncup keduanya adalah ....",
+      "opsi": [
+        "30,0 mL",
+        "37,5 mL",
+        "62,5 mL",
+        "100 mL"
+      ],
+      "kunci": 1,
+      "pembahasan": "Volume sekuncup = curah jantung ÷ denyut jantung. Atlet: 5.000 mL ÷ 50 = 100 mL; siswa: 5.000 mL ÷ 80 = 62,5 mL. Selisihnya 100 − 62,5 = 37,5 mL. Jawaban 30,0 diperoleh jika denyut nadinya yang dikurangkan, sedangkan 62,5 dan 100 mL hanyalah volume sekuncup masing-masing."
+    },
+    {
+      "id": "15b-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang siswa bermassa 40 kg. Volume darahnya dianggap 7,5% dari massa tubuh (1 kg darah dianggap 1 L), dan nilai hematokritnya 45%. Volume sel darah dalam tubuh siswa tersebut sekitar ....",
+      "opsi": [
+        "1,65 L",
+        "3,00 L",
+        "0,45 L",
+        "1,35 L"
+      ],
+      "kunci": 3,
+      "pembahasan": "Volume darah = 7,5% × 40 kg = 3 kg ≈ 3 L. Hematokrit 45% berarti sel darah menyusun 45% volume darah, sehingga volume sel darah = 0,45 × 3 L = 1,35 L. Jawaban 1,65 L adalah volume plasma (55%), sedangkan 3,00 L adalah volume darah seluruhnya."
+    },
+    {
+      "id": "15b-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Darah dua orang diberi zat antibeku lalu diputar dalam sentrifus. Pada orang sehat, lapisan putih tipis di antara plasma dan endapan merah hanya sekitar 1% volume. Pada pasien X, lapisan putih itu jauh lebih tebal, sedangkan endapan merahnya lebih sedikit dari normal. Dugaan yang paling tepat untuk pasien X adalah ....",
+      "opsi": [
+        "polisitemia, karena eritrosit diproduksi berlebihan sehingga darah menjadi sangat kental",
+        "leukemia, karena leukosit muda diproduksi berlebihan dan mendesak pembentukan eritrosit",
+        "hemofilia, karena faktor pembekuan yang kurang membuat lapisan putih menebal",
+        "trombositopenia, karena trombosit yang terlalu sedikit membuat lapisan putih menebal"
+      ],
+      "kunci": 1,
+      "pembahasan": "Lapisan putih tipis pada hasil sentrifus berisi leukosit dan trombosit. Lapisan yang sangat tebal disertai endapan eritrosit yang berkurang sesuai dengan leukemia, yaitu produksi leukosit muda berlebihan yang mendesak pembentukan eritrosit dan trombosit. Polisitemia justru menambah endapan merah, dan trombositopenia akan menipiskan lapisan putih."
+    },
+    {
+      "id": "15b-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Darah empat orang diuji dengan serum anti-A, anti-B, dan anti-D. Tanda (+) berarti menggumpal.\nP: anti-A (+), anti-B (−), anti-D (+)\nQ: anti-A (−), anti-B (−), anti-D (−)\nR: anti-A (+), anti-B (+), anti-D (+)\nS: anti-A (−), anti-B (+), anti-D (−)\nDengan memperhatikan sistem ABO dan Rhesus, orang yang sel darah merahnya dapat didonorkan kepada ketiga orang lain, dan orang yang dapat menerima sel darah merah dari ketiga orang lain, adalah ....",
+      "opsi": [
+        "Donor Q, penerima P",
+        "Donor R, penerima Q",
+        "Donor Q, penerima R",
+        "Donor S, penerima R"
+      ],
+      "kunci": 2,
+      "pembahasan": "Golongan darahnya adalah P = A Rh+, Q = O Rh−, R = AB Rh+, dan S = B Rh−. Eritrosit Q tidak membawa antigen A, B, maupun D, sehingga dapat diberikan kepada ketiga orang lain. R memiliki antigen A, B, dan D sehingga tidak membentuk anti-A, anti-B, maupun anti-Rh, sehingga dapat menerima dari P, Q, dan S. S tidak dapat menjadi resipien semua karena tubuhnya membentuk anti-A. Pilihan donor R dan penerima Q terbalik: R justru penerima semua, sedangkan Q hanya dapat menerima dari sesama O Rh−."
+    },
+    {
+      "id": "15b-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Jantung hasil transplantasi tidak lagi terhubung dengan saraf dari otak, tetapi tetap dapat berdenyut teratur. Hal ini dapat terjadi karena ....",
+      "opsi": [
+        "otot jantung bersifat miogenik dengan nodus SA sebagai pacu alaminya",
+        "jantung baru menerima perintah dari otak melalui pembuluh darahnya",
+        "otot jantung bergerak karena didorong oleh tekanan darah dari paru-paru",
+        "jantung baru hanya berdenyut selama obat penggerak masih tersedia"
+      ],
+      "kunci": 0,
+      "pembahasan": "Otot jantung bersifat miogenik: rangsang denyutnya berasal dari nodus sinoatrial di dalam jantung sendiri, bukan dari otak. Saraf otonom hanya mempercepat atau memperlambat irama itu. Karena itu jantung tetap berdenyut walaupun sarafnya terputus, dan tidak memerlukan perintah lewat pembuluh darah."
+    },
+    {
+      "id": "15b-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Rongga jantung selalu penuh darah, tetapi seseorang tetap dapat mengalami serangan jantung jika arteri koronernya tersumbat. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "darah di dalam rongga jantung sama sekali tidak mengandung oksigen terlarut",
+        "arteri koroner berfungsi memompa darah keluar dari rongga-rongga jantung",
+        "otot jantung mendapat oksigen dari arteri koroner, bukan dari darah di rongganya",
+        "arteri koroner membawa darah miskin oksigen dari jantung menuju paru-paru"
+      ],
+      "kunci": 2,
+      "pembahasan": "Otot jantung (miokardium) tebal dan tidak dapat menyerap oksigen dari darah yang mengalir di rongganya, sehingga memerlukan pembuluh sendiri, yaitu arteri koroner. Jika arteri koroner tersumbat, sebagian otot jantung kekurangan oksigen dan mati (infark miokardium). Darah di atrium dan ventrikel kiri justru kaya oksigen."
+    },
+    {
+      "id": "15b-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pasien penyakit hati berat sering mengalami perdarahan yang sukar berhenti, misalnya gusi berdarah. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "hati yang rusak membuat terlalu banyak trombosit sehingga darah encer",
+        "hati yang rusak kurang membuat protrombin dan fibrinogen untuk pembekuan",
+        "hati yang rusak menghasilkan terlalu banyak vitamin K bagi tubuh",
+        "hati yang rusak menghancurkan semua sel darah merah di dalam tubuh"
+      ],
+      "kunci": 1,
+      "pembahasan": "Protrombin dibuat di hati dengan bantuan vitamin K, dan fibrinogen juga dibuat di hati. Keduanya diperlukan agar terbentuk trombin dan benang fibrin. Jika hati rusak berat, pembentukan zat itu menurun sehingga darah sukar membeku. Trombosit dibuat di sumsum tulang, bukan di hati."
+    },
+    {
+      "id": "15b-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Hasil pemeriksaan darah seorang laki-laki yang demam selama empat hari:\nEritrosit: 5,0 juta/mm³\nHemoglobin: 15 g/dL\nLeukosit: 7.500/mm³\nTrombosit: 60.000/mm³\nInterpretasi yang paling tepat adalah ....",
+      "opsi": [
+        "eritrosit di bawah normal sehingga ia mengalami anemia berat",
+        "leukosit di atas normal sehingga ia pasti mengalami leukemia",
+        "hemoglobin di atas normal sehingga ia mengalami polisitemia",
+        "trombosit di bawah normal sehingga ia berisiko mengalami perdarahan"
+      ],
+      "kunci": 3,
+      "pembahasan": "Nilai normal trombosit 150.000 sampai 400.000/mm³, sehingga 60.000/mm³ tergolong trombositopenia dan meningkatkan risiko perdarahan; keadaan ini sering ditemukan pada demam berdarah dengue. Eritrosit 5,0 juta/mm³ dan hemoglobin 15 g/dL normal untuk laki-laki, dan leukosit 7.500/mm³ juga masih dalam rentang 5.000 sampai 10.000/mm³."
+    },
+    {
+      "id": "15b-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada penyakit kaki gajah (filariasis), cacing filaria hidup dan menyumbat pembuluh limfa di tungkai sehingga tungkai membengkak sangat besar. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "cacing menyumbat arteri tungkai sehingga darah tidak dapat sampai ke kaki",
+        "cacing menghisap darah dari vena sehingga tekanan di tungkai menurun",
+        "pembuluh limfa yang tersumbat memompa plasma terlalu kuat ke jaringan",
+        "cairan jaringan tidak dapat kembali lewat pembuluh limfa sehingga menumpuk"
+      ],
+      "kunci": 3,
+      "pembahasan": "Di kapiler, sebagian plasma merembes menjadi cairan jaringan, dan sisanya yang tidak kembali ke kapiler dialirkan pembuluh limfa. Jika pembuluh limfa tersumbat, cairan jaringan menumpuk sehingga tungkai membengkak. Pembuluh limfa tidak memompa cairan ke jaringan, dan penyumbatan arteri justru akan membuat jaringan kekurangan darah, bukan bengkak berisi cairan."
+    },
+    {
+      "id": "15b-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Jantung katak memiliki dua atrium dan satu ventrikel, sehingga darah kaya dan miskin oksigen dapat bercampur di ventrikel. Keadaan ini tidak terlalu merugikan katak karena ....",
+      "opsi": [
+        "katak sama sekali tidak memerlukan oksigen selama berada di dalam air",
+        "kulit katak ikut bernapas sehingga darah dari kulit sudah kaya oksigen",
+        "darah katak tidak mengandung hemoglobin sehingga tidak perlu oksigen",
+        "ventrikel katak hanya memompa darah ke paru-paru, tidak ke seluruh tubuh"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kulit katak yang lembap ikut bertukar gas, sehingga darah yang kembali dari kulit melalui vena sudah kaya oksigen. Karena itu pencampuran di ventrikel tidak merugikan seperti dugaan banyak orang. Katak tetap memerlukan oksigen dan eritrositnya tetap berisi hemoglobin."
+    },
+    {
+      "id": "15b-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang peredaran darah kecil dan besar berikut.\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Peredaran darah kecil dimulai dari ventrikel kanan.",
+        "Tekanan darah pada peredaran kecil lebih tinggi daripada peredaran besar.",
+        "Vena kava superior dan inferior bermuara di atrium kanan.",
+        "Arteri pulmonalis membawa darah kaya oksigen menuju paru-paru."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena jalur pulmonal adalah ventrikel kanan, arteri pulmonalis, paru-paru, vena pulmonalis, lalu atrium kiri. Pernyataan (2) salah karena tekanan peredaran kecil sekitar 25/10 mmHg, jauh lebih rendah daripada peredaran besar yang sekitar 120/80 mmHg. Pernyataan (3) benar karena darah dari tubuh kembali ke atrium kanan lewat vena kava. Pernyataan (4) salah karena arteri pulmonalis membawa darah miskin oksigen."
+    },
+    {
+      "id": "15b-41",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang faktor Rhesus dan kehamilan berikut.\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kehamilan pertama ibu Rh negatif dengan janin Rh positif biasanya paling berbahaya bagi janin.",
+        "Ibu Rh positif yang mengandung janin Rh negatif berisiko tinggi mengalami eritroblastosis fetalis.",
+        "Suntikan anti-D diberikan kepada bayi setelah lahir agar bayi kebal terhadap anti-Rh.",
+        "Anti-Rh dari ibu dapat menembus plasenta dan merusak eritrosit janin Rh positif."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena pada kehamilan pertama ibu belum membentuk anti-Rh; antibodi baru terbentuk setelah darah janin masuk saat persalinan. Pernyataan (2) salah karena ibu Rh positif tidak membentuk anti-Rh terhadap janin. Pernyataan (3) salah karena anti-D disuntikkan kepada ibu segera setelah persalinan agar sel Rh positif janin dihancurkan sebelum ibu membentuk antibodinya sendiri. Pernyataan (4) benar, dan inilah penyebab eritroblastosis fetalis."
+    },
+    {
+      "id": "15b-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Trombosit berperan memulai proses pembekuan darah saat pembuluh darah terluka.",
+      "alasan": "Trombosit dibentuk di sumsum tulang merah dari sel raksasa megakariosit.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: trombosit yang pecah di tempat luka melepaskan trombokinase yang memulai rangkaian pembekuan. Alasan juga benar: trombosit adalah kepingan sitoplasma megakariosit di sumsum tulang merah. Namun keduanya tidak berhubungan sebab akibat, karena tempat pembentukan trombosit tidak menjelaskan perannya dalam pembekuan."
+    },
+    {
+      "id": "15b-43",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Dinding ventrikel kiri jauh lebih tebal daripada dinding atrium kiri.",
+      "alasan": "Ventrikel kiri menerima darah kaya oksigen langsung dari vena pulmonalis.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: ventrikel kiri harus memompa darah ke seluruh tubuh melalui aorta, sedangkan atrium kiri hanya mendorong darah ke ventrikel di bawahnya. Alasan salah: vena pulmonalis bermuara di atrium kiri, bukan di ventrikel kiri."
+    },
+    {
+      "id": "15b-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Volume ventrikel kiri seorang siswa pada akhir diastol 120 mL dan pada akhir sistol 50 mL, dengan denyut jantung 72 kali/menit. Fraksi ejeksi adalah persentase volume akhir diastol yang dipompa keluar dalam satu denyut. Curah jantung dan fraksi ejeksi siswa tersebut adalah ....",
+      "opsi": [
+        "5,04 L/menit dan sekitar 58%",
+        "8,64 L/menit dan sekitar 42%",
+        "3,60 L/menit dan sekitar 42%",
+        "5,04 L/menit dan sekitar 42%"
+      ],
+      "kunci": 0,
+      "pembahasan": "Volume sekuncup = 120 − 50 = 70 mL, sehingga curah jantung = 70 mL × 72 = 5.040 mL/menit = 5,04 L/menit. Fraksi ejeksi = 70 ÷ 120 × 100% ≈ 58%. Angka 42% muncul jika memakai sisa darah di akhir sistol (50 ÷ 120), dan 8,64 L/menit muncul jika volume akhir diastol dikalikan denyut."
+    },
+    {
+      "id": "15b-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Dua pasien sama-sama memiliki kadar hemoglobin rendah dengan eritrosit yang kecil dan pucat.\nPasien X: kadar besi darah rendah, sering makan tidak teratur, membaik setelah minum tablet besi selama dua bulan.\nPasien Y: kadar besi darah normal, beberapa anggota keluarganya mengalami hal serupa, eritrositnya mudah pecah, dan ia memerlukan transfusi rutin.\nDugaan yang paling tepat adalah ....",
+      "opsi": [
+        "X mengalami thalasemia, sedangkan Y mengalami anemia defisiensi besi",
+        "X mengalami leukemia, sedangkan Y mengalami anemia defisiensi besi",
+        "X dan Y sama-sama mengalami anemia defisiensi besi yang parah",
+        "X mengalami anemia defisiensi besi, sedangkan Y mengalami thalasemia"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pasien X kekurangan zat besi sebagai bahan hemoglobin dan membaik dengan tablet besi, jadi mengalami anemia defisiensi besi. Pasien Y memiliki kadar besi normal, riwayat keluarga, eritrosit mudah pecah, dan perlu transfusi rutin; ciri ini sesuai thalasemia, kelainan genetik ketika rantai globin tidak dibuat secukupnya. Tablet besi tidak menolong Y karena masalahnya bukan kekurangan besi."
+    },
+    {
+      "id": "15b-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sekelompok pendaki tinggal tiga minggu di daerah pegunungan yang kadar oksigen udaranya rendah. Setelah itu jumlah eritrosit mereka meningkat. Urutan mekanisme yang paling tepat adalah ....",
+      "opsi": [
+        "kadar O₂ darah turun, hati melepas eritropoietin, limpa membuat lebih banyak eritrosit",
+        "kadar CO₂ darah naik, jantung melepas eritropoietin, sumsum tulang membuat lebih sedikit eritrosit",
+        "kadar O₂ darah naik, ginjal melepas eritropoietin, sumsum tulang membuat lebih banyak eritrosit",
+        "kadar O₂ darah turun, ginjal melepas eritropoietin, sumsum tulang membuat lebih banyak eritrosit"
+      ],
+      "kunci": 3,
+      "pembahasan": "Udara pegunungan yang tipis membuat kadar O₂ darah turun. Ginjal menanggapi dengan melepas hormon eritropoietin yang merangsang sumsum tulang merah membuat lebih banyak eritrosit, sehingga kemampuan darah mengangkut O₂ meningkat. Hati dan limpa merombak eritrosit tua, bukan membuatnya pada orang dewasa."
+    },
+    {
+      "id": "15b-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang bayi lahir dengan lubang pada sekat antara ventrikel kiri dan ventrikel kanan. Tekanan ventrikel kiri saat sistol jauh lebih tinggi daripada ventrikel kanan. Temuan yang paling mungkin adalah ....",
+      "opsi": [
+        "kadar O₂ darah di ventrikel kanan lebih tinggi daripada di atrium kanan",
+        "kadar O₂ darah di aorta jauh lebih tinggi daripada pada bayi normal",
+        "darah mengalir dari ventrikel kanan ke ventrikel kiri melalui lubang",
+        "aliran darah ke paru-paru lebih sedikit daripada pada bayi normal"
+      ],
+      "kunci": 0,
+      "pembahasan": "Karena tekanan ventrikel kiri lebih tinggi, darah kaya O₂ mengalir dari ventrikel kiri ke ventrikel kanan melalui lubang. Akibatnya darah di ventrikel kanan bercampur darah kaya O₂ sehingga kadar O₂-nya lebih tinggi daripada di atrium kanan, dan aliran ke paru-paru bertambah, bukan berkurang. Kadar O₂ di aorta tidak meningkat karena darah aorta tetap berasal dari ventrikel kiri."
+    },
+    {
+      "id": "15b-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Satu jam setelah anjing percobaan diberi makanan berlemak, cairan dalam duktus toraksikusnya tampak putih keruh seperti susu, padahal sebelum makan cairannya bening. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "glukosa dari usus masuk ke limfa dan mengkristal menjadi butiran putih",
+        "lemak diserap pembuluh kil dalam bentuk kilomikron lalu terbawa aliran limfa",
+        "leukosit dalam limfa bertambah sangat banyak karena lemak dianggap kuman",
+        "protein susu diserap utuh ke dalam limfa lalu menggumpal di duktus"
+      ],
+      "kunci": 1,
+      "pembahasan": "Asam lemak dan gliserol yang diserap sel vili dirakit ulang menjadi butiran kilomikron, lalu masuk pembuluh kil dan mengalir bersama limfa ke duktus toraksikus sebelum masuk vena subklavia kiri. Butiran lemak inilah yang membuat limfa tampak seperti susu. Glukosa dan asam amino masuk kapiler darah, bukan limfa."
+    },
+    {
+      "id": "15b-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Darah segar dimasukkan ke empat tabung dengan perlakuan berikut.\nI: dibiarkan, lalu darah membeku.\nII: ditambah natrium sitrat, lalu darah tidak membeku.\nIII: sebagian isi tabung II ditambah larutan CaCl₂, lalu darah membeku.\nIV: darah segar diaduk terus dengan batang lidi; benang-benang menempel pada lidi, lalu darah di tabung tidak membeku.\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Hasil tabung III menunjukkan bahwa ion Ca²⁺ diperlukan dalam pembekuan darah.",
+        "Benang yang menempel pada lidi di tabung IV adalah fibrin.",
+        "Cairan tabung IV setelah sel darahnya diendapkan bersifat seperti serum.",
+        "Darah tabung IV tidak membeku karena trombositnya tidak dapat pecah."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena sitrat mengikat ion kalsium, lalu penambahan Ca²⁺ membuat pembekuan berjalan kembali. Pernyataan (2) benar karena pengadukan menarik benang fibrin yang terbentuk dari fibrinogen. Pernyataan (3) benar karena fibrinogen telah habis menjadi fibrin, sehingga cairannya sama dengan plasma tanpa protein pembekuan. Pernyataan (4) salah karena darah tabung IV tidak membeku sebab fibrinogennya sudah terambil sebagai fibrin, bukan karena trombosit tidak pecah."
+    },
+    {
+      "id": "15b-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Darah golongan O dapat ditransfusikan dalam jumlah besar kepada orang bergolongan apa pun tanpa risiko.",
+      "alasan": "Plasma darah golongan O tidak mengandung antibodi anti-A maupun anti-B.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: eritrosit O memang tidak membawa antigen A maupun antigen B, tetapi transfusi dalam jumlah besar tetap berisiko karena plasma donor ikut masuk, dan ada faktor Rhesus serta sistem golongan darah lain, sehingga uji silang tetap diperlukan. Alasan juga salah: plasma golongan O justru mengandung anti-A dan anti-B."
+    }
+  ]
+}

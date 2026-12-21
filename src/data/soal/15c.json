@@ -1,0 +1,674 @@
+{
+  "id": "15c",
+  "judul": "Sistem Pernapasan",
+  "soal": [
+    {
+      "id": "15c-01",
+      "level": "OSK",
+      "teks": "Partikel debu yang terhirup lolos dari saringan rambut hidung. Urutan saluran yang dilaluinya hingga mencapai tempat pertukaran gas adalah ...",
+      "opsi": [
+        "rongga hidung → faring → laring → trakea → bronkus → bronkiolus → alveolus",
+        "rongga hidung → laring → faring → trakea → bronkiolus → bronkus → alveolus",
+        "rongga hidung → faring → trakea → laring → bronkus → bronkiolus → alveolus",
+        "rongga hidung → faring → laring → bronkus → trakea → alveolus → bronkiolus"
+      ],
+      "kunci": 0,
+      "pembahasan": "Udara masuk rongga hidung, lalu ke faring (persimpangan dengan kerongkongan), laring (tempat pita suara), trakea, bronkus, bronkiolus, dan akhirnya alveolus tempat pertukaran gas. Faring selalu berada sebelum laring, dan trakea bercabang menjadi bronkus yang kemudian bercabang lagi menjadi bronkiolus yang lebih kecil."
+    },
+    {
+      "id": "15c-02",
+      "level": "OSK",
+      "teks": "Saat diafragma berkontraksi sehingga bentuknya mendatar, yang terjadi adalah ...",
+      "opsi": [
+        "volume rongga dada berkurang, tekanan udara di paru-paru naik di atas tekanan udara luar, dan udara keluar",
+        "volume rongga dada bertambah, tekanan udara di paru-paru naik di atas tekanan udara luar, dan udara masuk",
+        "volume rongga dada bertambah, tekanan udara di paru-paru turun di bawah tekanan udara luar, dan udara masuk",
+        "volume rongga dada berkurang, tekanan udara di paru-paru turun di bawah tekanan udara luar, dan udara masuk"
+      ],
+      "kunci": 2,
+      "pembahasan": "Diafragma yang berkontraksi bergerak turun dan mendatar sehingga rongga dada membesar. Volume gas yang bertambah menurunkan tekanan di dalam paru-paru, sehingga udara mengalir masuk dari luar yang bertekanan lebih tinggi. Udara bergerak dari tekanan tinggi ke tekanan rendah, jadi udara tidak mungkin masuk jika tekanan di paru-paru naik."
+    },
+    {
+      "id": "15c-03",
+      "level": "OSK",
+      "teks": "Seorang siswa saat istirahat bernapas 15 kali per menit dengan volume tidal 500 mL. Volume udara yang keluar-masuk paru-parunya setiap menit adalah ...",
+      "opsi": [
+        "515 mL",
+        "33,3 mL",
+        "75 L",
+        "7,5 L"
+      ],
+      "kunci": 3,
+      "pembahasan": "Ventilasi semenit = frekuensi napas × volume tidal = 15 × 500 mL = 7.500 mL = 7,5 L per menit. Angka 515 mL muncul karena kedua besaran dijumlahkan, dan 33,3 mL karena dibagi, padahal setiap tarikan napas membawa sekitar 500 mL udara sehingga harus dikalikan. Angka 75 L muncul karena salah mengubah mL ke L."
+    },
+    {
+      "id": "15c-04",
+      "level": "OSK",
+      "teks": "Seorang siswa meniupkan udara napasnya melalui sedotan ke dalam air kapur jernih. Setelah beberapa saat, air kapur menjadi keruh. Kesimpulan yang tepat adalah ...",
+      "opsi": [
+        "udara hembusan mengandung oksigen dalam jumlah besar",
+        "udara hembusan mengandung karbon dioksida",
+        "udara hembusan mengandung uap air yang mengeruhkan air kapur",
+        "udara hembusan mengandung nitrogen yang bereaksi dengan kapur"
+      ],
+      "kunci": 1,
+      "pembahasan": "Air kapur (larutan kalsium hidroksida) bereaksi dengan CO₂ membentuk endapan kalsium karbonat yang membuat larutan keruh. Udara hembusan mengandung CO₂ hasil respirasi sel dengan kadar jauh lebih tinggi daripada udara yang dihirup. Oksigen, uap air, dan nitrogen tidak membentuk endapan dengan air kapur."
+    },
+    {
+      "id": "15c-05",
+      "level": "OSK",
+      "teks": "Pada penderita emfisema akibat merokok bertahun-tahun, banyak dinding alveolus rusak sehingga alveolus-alveolus kecil menyatu menjadi kantong yang lebih besar. Penderita mudah sesak napas karena ...",
+      "opsi": [
+        "jumlah sel darah merah menurun drastis",
+        "luas permukaan untuk pertukaran gas berkurang",
+        "trakea tersumbat sepenuhnya oleh lendir",
+        "diafragma tidak dapat berkontraksi lagi karena tertekan paru-paru"
+      ],
+      "kunci": 1,
+      "pembahasan": "Banyak alveolus kecil memiliki luas permukaan total yang jauh lebih besar daripada sedikit kantong besar dengan volume sama. Kerusakan dinding alveolus mengurangi luas permukaan difusi, sehingga O₂ yang masuk ke darah setiap menit berkurang dan penderita sesak. Emfisema tidak secara langsung menurunkan jumlah eritrosit atau melumpuhkan diafragma."
+    },
+    {
+      "id": "15c-06",
+      "level": "OSK",
+      "teks": "Darah (hemolimfa) serangga umumnya tidak berwarna merah dan hampir tidak berperan dalam mengangkut oksigen. Serangga tetap dapat memenuhi kebutuhan oksigennya karena ...",
+      "opsi": [
+        "serangga menyerap oksigen melalui seluruh permukaan kulitnya yang tipis dan lembap",
+        "serangga memiliki paru-paru buku seperti laba-laba",
+        "oksigen diangkut oleh sel darah merah berukuran sangat kecil",
+        "udara dialirkan melalui spirakel dan pembuluh trakea langsung ke dekat sel-sel tubuh"
+      ],
+      "kunci": 3,
+      "pembahasan": "Serangga bernapas dengan sistem trakea: udara masuk melalui spirakel di sisi tubuh, lalu mengalir dalam pembuluh trakea yang bercabang menjadi trakeol hingga mencapai sel. Karena oksigen langsung sampai ke jaringan, hemolimfa tidak perlu mengangkutnya. Pernapasan kulit terjadi pada cacing tanah dan katak, sedangkan paru-paru buku dimiliki laba-laba."
+    },
+    {
+      "id": "15c-07",
+      "level": "OSP",
+      "teks": "Dua orang memiliki ventilasi semenit yang sama, yaitu 6 L/menit. Orang A bernapas 12 kali/menit dengan volume tidal 500 mL, sedangkan orang B bernapas 30 kali/menit dengan volume tidal 200 mL. Volume ruang rugi (udara yang tidak mencapai alveolus) keduanya 150 mL. Pernyataan yang tepat adalah ...",
+      "opsi": [
+        "Ventilasi alveolus keduanya 6 L/menit karena ventilasi semenitnya sama",
+        "Ventilasi alveolus A 4,2 L/menit dan B 4,5 L/menit, sehingga napas cepat lebih efektif",
+        "Ventilasi alveolus A 4,2 L/menit dan B 1,5 L/menit, sehingga napas cepat dan dangkal kurang efektif",
+        "Ventilasi alveolus A 1,8 L/menit dan B 4,5 L/menit, sehingga napas cepat lebih efektif"
+      ],
+      "kunci": 2,
+      "pembahasan": "Ventilasi alveolus = frekuensi × (volume tidal − ruang rugi). Orang A: 12 × (500 − 150) = 4.200 mL/menit; orang B: 30 × (200 − 150) = 1.500 mL/menit. Pada napas dangkal, sebagian besar udara setiap tarikan hanya mengisi ruang rugi (hidung, trakea, dan bronkus), sehingga udara segar yang mencapai alveolus jauh lebih sedikit. Nilai 4,5 L/menit dan 1,8 L/menit muncul jika ruang rugi dikalikan frekuensi, bukan dikurangkan dari volume tidal."
+    },
+    {
+      "id": "15c-08",
+      "level": "OSP",
+      "teks": "Spirogram berikut menunjukkan volume udara dalam paru-paru seseorang saat bernapas biasa, lalu menarik napas sedalam-dalamnya dan menghembuskannya sekuat-kuatnya. Volume udara yang selalu tertinggal di paru-paru (volume residu) adalah 1.200 mL.\nKapasitas vital dan kapasitas residu fungsional (udara yang tersisa di paru-paru setelah ekspirasi biasa) orang tersebut berturut-turut adalah ...",
+      "opsi": [
+        "4.600 mL dan 2.300 mL",
+        "3.500 mL dan 2.300 mL",
+        "4.600 mL dan 1.100 mL",
+        "5.800 mL dan 1.200 mL"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kapasitas vital adalah volume terbesar yang dapat dihembuskan setelah inspirasi maksimum: 5.800 − 1.200 = 4.600 mL (volume tidal 500 + cadangan inspirasi 3.000 + cadangan ekspirasi 1.100). Kapasitas residu fungsional adalah volume di paru-paru pada akhir ekspirasi biasa, yaitu 2.300 mL (cadangan ekspirasi 1.100 + volume residu 1.200). Nilai 3.500 mL adalah kapasitas inspirasi, sedangkan 5.800 mL adalah kapasitas paru total.",
+      "gambar": {
+        "file": "15c-08.png",
+        "alt": "Spirogram volume udara paru terhadap waktu dengan napas biasa antara 2.300 dan 2.800 mL, inspirasi maksimum 5.800 mL, dan ekspirasi maksimum 1.200 mL"
+      }
+    },
+    {
+      "id": "15c-09",
+      "level": "OSP",
+      "teks": "Di sebuah puncak gunung, tekanan udara 460 mmHg dan fraksi O₂ di udara tetap 0,21. Udara yang dihirup menjadi jenuh uap air di saluran napas; tekanan uap air pada 37 °C adalah 47 mmHg. Tekanan parsial O₂ udara di dalam trakea pendaki tersebut sekitar ...",
+      "opsi": [
+        "97 mmHg",
+        "106 mmHg",
+        "150 mmHg",
+        "87 mmHg"
+      ],
+      "kunci": 3,
+      "pembahasan": "Uap air ikut menempati sebagian tekanan total, sehingga tekanan gas kering = 460 − 47 = 413 mmHg. PO₂ di trakea = 0,21 × 413 ≈ 87 mmHg. Nilai 97 mmHg diperoleh jika tekanan uap air lupa dikurangkan, sedangkan 150 mmHg adalah PO₂ trakea di permukaan laut (760 mmHg)."
+    },
+    {
+      "id": "15c-10",
+      "level": "OSP",
+      "teks": "Sebagian besar CO₂ dari jaringan diangkut darah dalam bentuk ion bikarbonat (HCO₃⁻). Di dalam eritrosit, enzim karbonat anhidrase mempercepat reaksi CO₂ + H₂O → H₂CO₃ → H⁺ + HCO₃⁻. Jika enzim ini dihambat oleh obat, akibat yang paling mungkin adalah ...",
+      "opsi": [
+        "pengangkutan O₂ meningkat karena hemoglobin tidak lagi mengikat CO₂",
+        "pengangkutan CO₂ dari jaringan ke paru-paru terhambat sehingga CO₂ cenderung menumpuk di jaringan",
+        "CO₂ diangkut seluruhnya dalam bentuk terlarut sehingga darah menjadi lebih basa dan napas melambat",
+        "pembentukan HCO₃⁻ justru makin cepat karena reaksinya tidak memerlukan enzim"
+      ],
+      "kunci": 1,
+      "pembahasan": "Tanpa karbonat anhidrase, reaksi CO₂ dengan air berlangsung sangat lambat sehingga hanya sedikit CO₂ yang diubah menjadi HCO₃⁻. Padahal bentuk bikarbonat membawa sebagian besar CO₂ dalam darah, sehingga pengangkutan CO₂ dari jaringan terganggu dan CO₂ menumpuk. CO₂ yang menumpuk cenderung membuat cairan tubuh lebih asam, bukan lebih basa."
+    },
+    {
+      "id": "15c-11",
+      "level": "OSP",
+      "teks": "Setelah menahan napas sekitar satu menit, seseorang merasakan dorongan yang sangat kuat untuk bernapas lagi. Pemicu utama dorongan tersebut adalah ...",
+      "opsi": [
+        "kadar CO₂ darah naik dan dideteksi kemoreseptor, lalu medula oblongata merangsang otot pernapasan",
+        "kadar O₂ dalam darah habis sama sekali sehingga paru-paru mengempis dan memaksa udara masuk",
+        "otot diafragma kehabisan ATP sehingga lelah dan tidak mampu menahan napas lebih lama",
+        "kadar CO₂ dalam darah turun dan dideteksi otak kecil, lalu otak kecil merangsang otot pernapasan"
+      ],
+      "kunci": 0,
+      "pembahasan": "Saat napas ditahan, CO₂ hasil respirasi terus menumpuk sehingga kadar CO₂ dan ion H⁺ dalam darah naik. Kemoreseptor yang sangat peka terhadap perubahan ini mengirim sinyal ke pusat pernapasan di medula oblongata, yang kemudian memaksa otot pernapasan berkontraksi. Dalam satu menit kadar O₂ darah baru turun sedikit, sehingga O₂ bukan pemicu utama pada orang sehat."
+    },
+    {
+      "id": "15c-12",
+      "level": "OSP",
+      "teks": "Pada insang ikan, air dan darah mengalir berlawanan arah. Misalkan air masuk dengan kadar O₂ relatif 100%, darah masuk ke insang dengan kadar O₂ relatif 0%, serta laju aliran dan kemampuan menampung O₂ keduanya sama. Jika aliran air dibuat searah dengan aliran darah, kadar O₂ tertinggi yang dapat dicapai darah adalah sekitar ...",
+      "opsi": [
+        "hampir 100%, karena difusi tetap terjadi di sepanjang lembaran insang",
+        "0%, karena sejak awal tidak ada selisih kadar O₂",
+        "50%, karena kadar O₂ darah dan air menjadi sama sehingga difusi berhenti",
+        "25%, karena separuh O₂ dipakai oleh sel-sel insang"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada aliran searah, darah yang miskin O₂ bertemu air yang kaya O₂ di awal, lalu kadar keduanya saling mendekat sampai seimbang di sekitar 50%, dan setelah itu tidak ada lagi difusi. Pada aliran berlawanan arah, darah selalu bertemu air yang kadar O₂-nya sedikit lebih tinggi di sepanjang lembaran insang, sehingga darah dapat mencapai kadar yang mendekati kadar air yang masuk. Karena itu susunan berlawanan arah membuat ikan mampu mengambil O₂ jauh lebih banyak."
+    },
+    {
+      "id": "15c-13",
+      "level": "OSN",
+      "teks": "Grafik berikut menunjukkan kurva disosiasi oksihemoglobin pada pH 7,4 dan pH 7,2. Darah meninggalkan paru-paru dengan PO₂ 100 mmHg dan pH 7,4 (titik A). Saat istirahat, darah di jaringan mencapai PO₂ 40 mmHg dengan pH 7,4 (titik B). Saat berolahraga, darah di otot aktif mencapai PO₂ 20 mmHg dengan pH 7,2 (titik C).\nPersentase hemoglobin yang melepaskan O₂ di jaringan saat istirahat dan di otot aktif saat berolahraga berturut-turut adalah ...",
+      "opsi": [
+        "75% dan 20%",
+        "22% dan 77%",
+        "22% dan 55%",
+        "25% dan 80%"
+      ],
+      "kunci": 1,
+      "pembahasan": "O₂ yang dilepas = saturasi saat meninggalkan paru-paru − saturasi di jaringan. Saat istirahat 97% − 75% = 22%, sedangkan di otot aktif 97% − 20% = 77%. Otot aktif melepas O₂ jauh lebih banyak karena PO₂-nya lebih rendah dan pH yang turun (akibat CO₂ dan asam laktat) menggeser kurva ke kanan, sehingga afinitas hemoglobin terhadap O₂ menurun (efek Bohr). Nilai 55% diperoleh jika titik B dipakai sebagai titik awal, padahal darah menuju otot datang langsung dari paru-paru.",
+      "gambar": {
+        "file": "15c-13.png",
+        "alt": "Dua kurva disosiasi oksihemoglobin berbentuk S untuk pH 7,4 dan pH 7,2 dengan titik A (97%), B (75%), dan C (20%)"
+      }
+    },
+    {
+      "id": "15c-14",
+      "level": "OSN",
+      "teks": "Seorang korban ditemukan pingsan di garasi tertutup dengan mesin mobil menyala. Hasil pemeriksaan darah arterinya: PO₂ 98 mmHg (normal), tetapi kandungan O₂ total darah hanya separuh dari normal. Korban juga tidak tampak terengah-engah. Penjelasan yang paling tepat adalah ...",
+      "opsi": [
+        "CO merusak dinding alveolus sehingga difusi O₂ ke darah terhambat, PO₂ arteri turun, dan pusat napas tertekan",
+        "CO bereaksi menjadi CO₂ di dalam darah sehingga kadar CO₂ naik tinggi dan pusat pernapasan berhenti bekerja",
+        "CO menghancurkan eritrosit sehingga jumlahnya berkurang dan darah tidak dapat membawa O₂ dalam jumlah normal",
+        "CO menempati tempat ikatan O₂ pada hemoglobin, sedangkan O₂ terlarut (penentu PO₂) tetap normal sehingga kemoreseptor tidak terpicu"
+      ],
+      "kunci": 3,
+      "pembahasan": "Afinitas CO terhadap hemoglobin sekitar 200 kali lebih besar daripada O₂, sehingga banyak hemoglobin terikat CO dan tidak dapat membawa O₂; kandungan O₂ total pun turun. PO₂ hanya mencerminkan O₂ yang terlarut dalam plasma, bukan O₂ yang terikat hemoglobin, dan nilainya tetap normal karena pertukaran gas di paru-paru tidak terganggu. Kemoreseptor peka terhadap PO₂ dan CO₂, bukan terhadap jumlah O₂ yang terikat hemoglobin, sehingga korban tidak sesak walaupun jaringannya kekurangan O₂. Jika alveolus rusak, PO₂ arteri seharusnya ikut turun."
+    },
+    {
+      "id": "15c-15",
+      "level": "OSN",
+      "teks": "Seorang atlet tinggal dan berlatih di dataran tinggi selama empat minggu, lalu bertanding di dataran rendah dengan daya tahan yang lebih baik. Rangkaian sebab-akibat yang paling tepat adalah ...",
+      "opsi": [
+        "PO₂ udara rendah → kadar O₂ darah turun → ginjal melepas eritropoietin → sumsum tulang membentuk lebih banyak eritrosit → daya angkut O₂ naik",
+        "PO₂ udara rendah → paru-paru membesar permanen → volume tidal bertambah → lebih banyak O₂ terlarut dalam plasma → otot menerima O₂ lebih banyak",
+        "PO₂ udara rendah → hati membentuk hemoglobin baru → hemoglobin tidak dapat lagi melepas O₂ → otot menerima lebih banyak O₂",
+        "PO₂ udara rendah → kadar CO₂ darah naik → limpa menghancurkan eritrosit tua → darah lebih encer sehingga mengalir lebih cepat ke otot"
+      ],
+      "kunci": 0,
+      "pembahasan": "Di dataran tinggi PO₂ udara rendah sehingga darah membawa O₂ lebih sedikit. Ginjal mendeteksi kekurangan O₂ ini dan melepaskan eritropoietin, hormon yang merangsang sumsum tulang membentuk eritrosit. Setelah beberapa minggu kadar eritrosit dan hemoglobin naik, sehingga di dataran rendah darah atlet dapat mengangkut O₂ lebih banyak. Ukuran paru-paru orang dewasa tidak bertambah permanen, dan hemoglobin yang tidak dapat melepas O₂ justru merugikan jaringan."
+    },
+    {
+      "id": "15c-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Andi tersedak ketika makan sambil tertawa terbahak-bahak. Bagian yang seharusnya menutup laring saat menelan sehingga makanan tidak masuk ke saluran napas adalah ....",
+      "opsi": [
+        "pita suara",
+        "epiglotis",
+        "tonsil (amandel)",
+        "tulang rawan tiroid (jakun)"
+      ],
+      "kunci": 1,
+      "pembahasan": "Epiglotis adalah katup tulang rawan yang menutup laring ketika kita menelan, sehingga makanan diarahkan ke kerongkongan. Saat tertawa atau berbicara laring sedang terbuka untuk mengalirkan udara, sehingga epiglotis tidak sempat menutup dan makanan bisa masuk ke laring. Pita suara berfungsi menghasilkan suara, tonsil melawan kuman, dan tulang rawan tiroid hanya penyusun dinding laring."
+    },
+    {
+      "id": "15c-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang anak tidak sengaja menghirup sebutir kacang kecil. Hasil rontgen menunjukkan kacang itu tersangkut di salah satu bronkus. Bronkus yang paling mungkin dimasuki kacang tersebut dan alasannya adalah ....",
+      "opsi": [
+        "bronkus kiri, karena lebih panjang dan lebih mendatar daripada yang kanan",
+        "bronkus kiri, karena paru-paru kiri lebih besar dan memiliki tiga lobus",
+        "bronkus kanan, karena dindingnya tidak diperkuat tulang rawan sama sekali",
+        "bronkus kanan, karena lebih lebar dan lebih tegak melanjutkan arah trakea"
+      ],
+      "kunci": 3,
+      "pembahasan": "Bronkus kanan lebih pendek, lebih lebar, dan lebih tegak sehingga hampir lurus melanjutkan arah trakea. Akibatnya benda kecil yang terhirup lebih sering jatuh ke bronkus kanan. Bronkus kiri memang lebih panjang dan mendatar, tetapi justru karena itu benda lebih jarang masuk ke sana. Paru-paru yang memiliki tiga lobus adalah paru-paru kanan, bukan kiri."
+    },
+    {
+      "id": "15c-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Setelah menghembuskan napas seperti biasa, Rina masih dapat meniup balon sekuat-kuatnya dengan tambahan udara sekitar 1.500 mL. Volume udara tambahan ini disebut ....",
+      "opsi": [
+        "udara suplementer (volume cadangan ekspirasi)",
+        "udara komplementer (volume cadangan inspirasi)",
+        "udara residu (volume sisa paru-paru)",
+        "volume tidal (udara pernapasan biasa)"
+      ],
+      "kunci": 0,
+      "pembahasan": "Udara yang masih dapat dihembuskan sekuat-kuatnya sesudah ekspirasi biasa disebut udara suplementer atau volume cadangan ekspirasi, sekitar 1.500 mL menurut buku SMA. Udara komplementer adalah udara yang masih bisa dihirup sesudah inspirasi biasa, jadi arahnya berlawanan. Udara residu justru tidak dapat dihembuskan sama sekali, sedangkan volume tidal adalah udara yang keluar masuk pada napas biasa."
+    },
+    {
+      "id": "15c-19",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang organ pernapasan manusia berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Paru-paru kanan terdiri atas tiga lobus, sedangkan paru-paru kiri terdiri atas dua lobus.",
+        "Pertukaran O₂ dan CO₂ sudah terjadi di sepanjang trakea dan bronkus.",
+        "Dinding trakea diperkuat cincin tulang rawan berbentuk huruf C sehingga selalu terbuka.",
+        "Dinding bronkiolus diperkuat cincin tulang rawan yang lengkap."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar: paru-paru kanan memiliki tiga lobus, sedangkan paru-paru kiri dua lobus karena sebagian ruangnya dipakai jantung. Pernyataan (2) salah karena trakea dan bronkus hanya saluran penghantar (ruang rugi); pertukaran gas terjadi di bronkiolus respirasi dan alveolus. Pernyataan (3) benar: 16 sampai 20 cincin tulang rawan berbentuk C menjaga trakea tetap terbuka. Pernyataan (4) salah karena bronkiolus tidak bertulang rawan; dindingnya berupa otot polos. Jadi yang benar (1) dan (3)."
+    },
+    {
+      "id": "15c-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Saat seseorang yang sedang duduk santai menghembuskan napas biasa (ekspirasi tenang), keadaan otot-otot pernapasannya adalah ....",
+      "opsi": [
+        "otot antartulang rusuk luar dan diafragma sama-sama berkontraksi",
+        "diafragma berkontraksi sehingga bentuknya melengkung ke atas",
+        "otot antartulang rusuk luar dan diafragma sama-sama relaksasi",
+        "otot dinding perut berkontraksi kuat mendorong diafragma naik"
+      ],
+      "kunci": 2,
+      "pembahasan": "Ekspirasi biasa bersifat pasif: otot antartulang rusuk luar dan diafragma relaksasi, lalu jaringan paru yang elastis mengerut sendiri sehingga rongga dada mengecil dan udara keluar. Diafragma melengkung ke atas justru karena relaksasi, bukan berkontraksi. Kontraksi otot dinding perut hanya terjadi pada ekspirasi kuat, misalnya saat meniup balon."
+    },
+    {
+      "id": "15c-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ibu yang sedang hamil tua lebih banyak bernapas dengan pernapasan dada daripada pernapasan perut. Penyebabnya adalah ....",
+      "opsi": [
+        "pernapasan perut hanya dapat terjadi ketika seseorang tidur",
+        "otot antartulang rusuk tidak dapat bekerja selama kehamilan",
+        "gerak diafragma ke bawah terhalang oleh rahim yang membesar",
+        "kebutuhan oksigen ibu hamil turun sehingga napasnya dangkal"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada pernapasan perut, diafragma berkontraksi dan turun ke arah rongga perut. Pada kehamilan tua, rahim yang besar mendesak organ perut ke atas sehingga diafragma sulit turun, dan ibu lebih mengandalkan otot antartulang rusuk (pernapasan dada). Pernapasan perut memang dominan saat tidur, tetapi tetap terjadi saat bangun. Kebutuhan oksigen ibu hamil justru meningkat, bukan turun."
+    },
+    {
+      "id": "15c-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Udara di permukaan laut bertekanan 760 mmHg dan mengandung 21% oksigen. Tekanan parsial O₂ udara tersebut sekitar ....",
+      "opsi": [
+        "160 mmHg",
+        "21 mmHg",
+        "100 mmHg",
+        "600 mmHg"
+      ],
+      "kunci": 0,
+      "pembahasan": "Tekanan parsial O₂ = fraksi O₂ × tekanan udara = 0,21 × 760 mmHg ≈ 160 mmHg. Angka 100 mmHg adalah PO₂ di dalam alveolus, yang lebih rendah karena udara segar bercampur dengan udara sisa dan uap air. Angka 600 mmHg diperoleh jika yang dihitung bagian 79% gas lain (terutama nitrogen), sedangkan 21 mmHg muncul karena persentasenya langsung ditulis sebagai tekanan."
+    },
+    {
+      "id": "15c-23",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Bernapas melalui hidung lebih baik bagi saluran pernapasan daripada bernapas melalui mulut.",
+      "alasan": "Rongga hidung memiliki rambut, selaput lendir, dan konka yang menyaring, menghangatkan, serta melembapkan udara.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: udara yang masuk lewat hidung lebih bersih, hangat, dan lembap saat mencapai trakea. Alasan juga benar: rambut hidung menyaring debu, sedangkan selaput lendir dan konka yang luas menghangatkan dan melembapkan udara. Alasan inilah yang menjelaskan mengapa bernapas lewat hidung lebih baik, karena mulut tidak memiliki alat-alat tersebut. Jadi keduanya benar dan berhubungan sebab akibat."
+    },
+    {
+      "id": "15c-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebagian besar oksigen diangkut darah dari paru-paru ke jaringan tubuh dalam bentuk ....",
+      "opsi": [
+        "oksigen yang larut dalam plasma darah",
+        "karbaminohemoglobin di sel darah merah",
+        "ion bikarbonat yang larut dalam plasma",
+        "oksihemoglobin di dalam sel darah merah"
+      ],
+      "kunci": 3,
+      "pembahasan": "Sekitar 97 sampai 98% O₂ diikat hemoglobin di dalam sel darah merah membentuk oksihemoglobin; hanya sisanya yang larut dalam plasma. Karbaminohemoglobin dan ion bikarbonat adalah bentuk pengangkutan CO₂, bukan O₂. Karena itu kekurangan hemoglobin (anemia) sangat mengurangi kemampuan darah mengangkut oksigen."
+    },
+    {
+      "id": "15c-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seekor cacing tanah tergeletak di atas jalan aspal di bawah terik matahari. Tidak lama kemudian cacing itu mati. Penyebab utamanya adalah ....",
+      "opsi": [
+        "paru-parunya rusak karena suhu terlalu panas",
+        "kulitnya kering sehingga O₂ sulit berdifusi masuk",
+        "insangnya tidak mendapat air untuk bernapas",
+        "darahnya tidak punya pigmen pengangkut O₂"
+      ],
+      "kunci": 1,
+      "pembahasan": "Cacing tanah bernapas melalui permukaan kulit yang lembap dengan kapiler rapat di bawahnya. Gas hanya dapat berdifusi jika larut dalam lapisan air di permukaan kulit, sehingga kulit yang kering membuat O₂ tidak dapat masuk dan cacing kekurangan oksigen. Cacing tanah tidak memiliki paru-paru maupun insang, dan darahnya justru mengandung pigmen pengangkut O₂."
+    },
+    {
+      "id": "15c-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Burung memiliki paru-paru dan pundi-pundi udara. Pertukaran gas O₂ dan CO₂ pada burung terjadi di ....",
+      "opsi": [
+        "pundi-pundi udara di rongga tubuh",
+        "trakea yang panjang di bagian leher",
+        "alveolus seperti pada paru mamalia",
+        "parabronkus di dalam paru-paru"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada burung, pertukaran gas terjadi di parabronkus, yaitu saluran halus di dalam paru-paru yang dialiri udara satu arah. Pundi-pundi udara hanya berfungsi seperti puputan yang memompa udara melewati paru-paru, jadi bukan tempat pertukaran gas. Paru-paru burung juga tidak memiliki alveolus seperti mamalia."
+    },
+    {
+      "id": "15c-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang zat dalam asap rokok berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Nikotin menyebabkan ketagihan dan mempercepat denyut jantung.",
+        "Tar melapisi saluran napas, melumpuhkan silia, dan mengandung zat penyebab kanker.",
+        "Karbon monoksida mengikat hemoglobin sehingga darah kurang mengangkut O₂.",
+        "Nikotin melebarkan pembuluh darah sehingga tekanan darah perokok turun."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar: nikotin membuat ketagihan dan mempercepat denyut jantung. Pernyataan (2) benar: tar melapisi saluran napas, melumpuhkan silia, dan berisi zat karsinogenik. Pernyataan (3) benar: CO diikat hemoglobin jauh lebih kuat daripada O₂ sehingga kemampuan darah mengangkut O₂ berkurang. Pernyataan (4) salah karena nikotin justru mempersempit pembuluh darah, sehingga tekanan darah cenderung naik. Jadi yang benar (1), (2), dan (3)."
+    },
+    {
+      "id": "15c-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pak Darto merokok rata-rata 12 batang per hari selama 20 tahun. Indeks Brinkman = rata-rata batang rokok per hari × lama merokok (tahun), dengan kategori ringan 0 sampai 199, sedang 200 sampai 599, dan berat 600 ke atas. Indeks Brinkman Pak Darto dan kategorinya adalah ....",
+      "opsi": [
+        "32, kategori ringan",
+        "240, kategori sedang",
+        "240, kategori ringan",
+        "240, kategori berat"
+      ],
+      "kunci": 1,
+      "pembahasan": "Indeks Brinkman = 12 × 20 = 240. Nilai 240 berada pada rentang 200 sampai 599, sehingga termasuk kategori sedang. Angka 32 muncul jika kedua bilangan dijumlahkan, padahal rumusnya perkalian. Makin tinggi indeksnya, makin besar risiko kanker paru dan penyakit paru obstruktif kronis."
+    },
+    {
+      "id": "15c-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Udara yang kita hembuskan sudah tidak mengandung oksigen sama sekali.",
+      "alasan": "Sebagian oksigen dari udara yang dihirup berdifusi ke dalam darah di alveolus.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah: udara hembusan masih mengandung sekitar 16% O₂ (udara yang dihirup sekitar 21%), itulah sebabnya napas buatan dari mulut ke mulut tetap bermanfaat. Alasan benar: di alveolus sebagian O₂ berdifusi ke darah karena PO₂ alveolus lebih tinggi daripada PO₂ darah vena. Karena hanya sebagian O₂ yang diserap, udara hembusan tetap berisi oksigen."
+    },
+    {
+      "id": "15c-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang perenang memakai snorkel (pipa napas) bervolume 150 mL. Tanpa snorkel ia bernapas 12 kali/menit dengan volume tidal 500 mL, dan ruang rugi saluran napasnya 150 mL. Agar ventilasi alveolusnya tetap sama ketika memakai snorkel dengan frekuensi napas yang sama, volume tidalnya harus menjadi ....",
+      "opsi": [
+        "500 mL",
+        "800 mL",
+        "650 mL",
+        "350 mL"
+      ],
+      "kunci": 2,
+      "pembahasan": "Tanpa snorkel, ventilasi alveolus = 12 × (500 − 150) = 4.200 mL/menit, artinya 350 mL udara segar sampai ke alveolus per napas. Snorkel menambah ruang rugi menjadi 150 + 150 = 300 mL, sehingga volume tidal yang diperlukan = 350 + 300 = 650 mL. Jika volume tidal tetap 500 mL, hanya 200 mL per napas yang sampai ke alveolus. Angka 800 mL muncul jika tambahan 150 mL dihitung dua kali."
+    },
+    {
+      "id": "15c-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Data uji spirometri tiga orang dewasa berikut.\nOrang normal: kapasitas vital 4.500 mL, udara yang dapat dihembuskan dalam 1 detik pertama 80% kapasitas vital.\nPasien X: kapasitas vital 4.300 mL, dalam 1 detik pertama hanya 45%.\nPasien Y: kapasitas vital 2.200 mL, dalam 1 detik pertama 85%.\nDugaan jenis gangguan pada pasien X dan pasien Y berturut-turut adalah ....",
+      "opsi": [
+        "X obstruktif seperti asma, Y restriktif seperti fibrosis paru",
+        "X restriktif seperti fibrosis paru, Y obstruktif seperti asma",
+        "X normal karena kapasitas vitalnya hampir normal, Y asma",
+        "X obstruktif seperti asma, Y normal karena udaranya keluar cepat"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pasien X memiliki kapasitas vital hampir normal tetapi hanya mampu menghembuskan 45% dalam detik pertama, berarti saluran napasnya menyempit sehingga udara sulit dihembuskan cepat: gangguan obstruktif seperti asma. Pasien Y dapat menghembuskan udara dengan cepat (85%) tetapi kapasitas vitalnya sangat kecil, berarti paru sulit mengembang: gangguan restriktif seperti fibrosis. Persentase yang tinggi pada Y tidak berarti normal, karena volume totalnya hanya sekitar separuh orang normal."
+    },
+    {
+      "id": "15c-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Obat semprot pereda serangan asma (bronkodilator) dapat membuat penderita kembali bernapas lega dalam beberapa menit. Cara kerja obat ini yang paling tepat adalah ....",
+      "opsi": [
+        "melemaskan otot polos bronkiolus sehingga saluran napas melebar",
+        "membunuh bakteri penyebab radang di dalam rongga alveolus",
+        "menambah jumlah alveolus sehingga luas permukaan bertambah",
+        "mengencangkan cincin tulang rawan pada dinding bronkiolus"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada serangan asma, otot polos bronkiolus mengerut dan selaput lendirnya membengkak sehingga saluran menyempit dan udara sulit dihembuskan. Bronkodilator melemaskan otot polos itu sehingga bronkiolus melebar kembali dan aliran udara lancar dalam beberapa menit. Asma bukan infeksi bakteri, jumlah alveolus tidak dapat bertambah dalam hitungan menit, dan bronkiolus tidak memiliki tulang rawan."
+    },
+    {
+      "id": "15c-33",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang gangguan sistem pernapasan berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Asma disebabkan oleh bakteri Streptococcus yang menginfeksi bronkiolus.",
+        "Pada pneumonia, alveolus terisi cairan dan sel radang sehingga pertukaran gas terganggu.",
+        "Pada emfisema, dinding alveolus menebal sehingga luas permukaan pertukaran gas bertambah.",
+        "Difteri dapat menyumbat jalan napas dan dapat dicegah dengan imunisasi DPT."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah: asma dipicu alergi, udara dingin, olahraga, atau stres, dan terjadi karena otot polos bronkiolus mengerut, bukan karena infeksi Streptococcus. Pernyataan (2) benar: pada pneumonia alveolus terisi cairan sehingga O₂ sulit berdifusi. Pernyataan (3) salah: pada emfisema dinding alveolus rusak dan menyatu menjadi kantong besar, sehingga luas permukaan justru berkurang. Pernyataan (4) benar: difteri membentuk selaput keabuan di faring dan dicegah dengan imunisasi DPT. Jadi yang benar (2) dan (4)."
+    },
+    {
+      "id": "15c-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Otot paha seorang pelari yang sedang berlari kencang mengalami beberapa perubahan. Kombinasi keadaan yang paling membantu hemoglobin melepaskan O₂ di otot tersebut adalah ....",
+      "opsi": [
+        "PO₂ tinggi, suhu turun, dan pH naik karena CO₂ berkurang",
+        "PO₂ rendah, suhu turun, dan pH naik karena CO₂ berkurang",
+        "PO₂ rendah, suhu naik, dan pH turun karena CO₂ bertambah",
+        "PO₂ tinggi, suhu naik, dan pH turun karena CO₂ bertambah"
+      ],
+      "kunci": 2,
+      "pembahasan": "Reaksi Hb + 4O₂ ⇌ Hb(O₂)₄ bergeser ke kiri (O₂ dilepas) ketika PO₂ rendah, suasana lebih asam, dan suhu lebih hangat. Otot yang bekerja keras memakai banyak O₂ dan menghasilkan CO₂ serta panas, sehingga ketiga keadaan itu terpenuhi; pelepasan O₂ yang dipermudah CO₂ dan H⁺ disebut efek Bohr. PO₂ tinggi, suhu rendah, dan pH tinggi adalah keadaan di paru-paru yang membuat hemoglobin justru mengikat O₂."
+    },
+    {
+      "id": "15c-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Di kapiler jaringan, CO₂ masuk ke sel darah merah lalu diubah menjadi H⁺ dan HCO₃⁻ dengan bantuan enzim karbonat anhidrase. Perpindahan ion melalui membran sel darah merah yang terjadi agar muatan listrik tetap seimbang adalah ....",
+      "opsi": [
+        "HCO₃⁻ masuk dari plasma, Cl⁻ keluar dari sel darah merah",
+        "HCO₃⁻ keluar ke plasma, Cl⁻ masuk ke dalam sel darah merah",
+        "H⁺ keluar ke plasma, Na⁺ masuk ke dalam sel darah merah",
+        "Cl⁻ dan HCO₃⁻ sama-sama keluar dari sel darah merah"
+      ],
+      "kunci": 1,
+      "pembahasan": "Ion HCO₃⁻ yang terbentuk di sel darah merah keluar ke plasma dan diangkut di sana (sekitar 70% CO₂ diangkut sebagai bikarbonat). Agar muatan tetap seimbang, ion Cl⁻ masuk ke sel darah merah; peristiwa ini disebut pergeseran klorida. Ion H⁺ tidak keluar, melainkan diikat hemoglobin sehingga pH darah tidak banyak berubah. Di paru-paru arah perpindahannya berbalik."
+    },
+    {
+      "id": "15c-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tekanan parsial O₂ udara luar sekitar 160 mmHg, tetapi PO₂ di dalam alveolus hanya sekitar 100 mmHg. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "sebagian O₂ diubah menjadi CO₂ di sepanjang saluran pernapasan",
+        "O₂ sudah diserap darah di sepanjang dinding trakea dan bronkus",
+        "selaput lendir di rongga hidung mengikat sebagian besar O₂",
+        "udara segar bercampur dengan uap air dan udara sisa yang kaya CO₂"
+      ],
+      "kunci": 3,
+      "pembahasan": "Setiap tarikan napas hanya membawa sekitar 350 mL udara segar ke alveolus, dan udara ini bercampur dengan sekitar 2.500 mL udara yang tertinggal di paru-paru sesudah ekspirasi biasa, yang kaya CO₂ dan miskin O₂. Udara yang dihirup juga dijenuhkan uap air sehingga bagian tekanan untuk O₂ berkurang. Trakea dan bronkus tidak menyerap O₂ karena merupakan ruang rugi, dan O₂ tidak diubah menjadi CO₂ di saluran napas."
+    },
+    {
+      "id": "15c-37",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Darah vena yang kembali ke paru-paru berwarna merah tua, bukan biru.",
+      "alasan": "Hemoglobin mengikat karbon monoksida sekitar 200 kali lebih kuat daripada oksigen.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: saat istirahat darah vena masih berisi sekitar 75% oksihemoglobin, sehingga warnanya merah tua; warna kebiruan pada pembuluh di kulit hanya efek cahaya. Alasan juga benar: CO diikat hemoglobin sekitar 200 sampai 250 kali lebih kuat daripada O₂. Namun daya ikat CO tidak menjelaskan warna darah vena orang sehat, jadi keduanya benar tetapi tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "15c-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Di sebuah kolam yang penuh ganggang, ikan-ikan sering tampak megap-megap di permukaan air menjelang pagi, tetapi tidak pada siang hari. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "ganggang menyerap O₂ terlarut untuk berfotosintesis sepanjang siang hari",
+        "sepanjang malam O₂ terlarut terus dipakai respirasi tanpa ada fotosintesis",
+        "ikan lebih aktif di pagi hari sehingga perlu menghirup udara secara langsung",
+        "kadar CO₂ air paling rendah menjelang pagi sehingga ikan merasa sesak"
+      ],
+      "kunci": 1,
+      "pembahasan": "Ikan menyerap O₂ yang terlarut di air, bukan memecah molekul air. Pada malam hari ganggang tidak berfotosintesis, tetapi ganggang, ikan, dan mikroorganisme terus berespirasi, sehingga O₂ terlarut makin berkurang dan paling rendah menjelang pagi. Pada siang hari fotosintesis ganggang justru menghasilkan O₂, bukan memakainya. CO₂ air menjelang pagi justru paling tinggi karena terus dihasilkan respirasi."
+    },
+    {
+      "id": "15c-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang siswa bernapas 12 kali/menit dengan volume tidal 500 mL. Udara yang dihirupnya mengandung 21% O₂, sedangkan udara yang dihembuskannya mengandung 16% O₂. Volume O₂ yang diserap tubuhnya setiap menit sekitar ....",
+      "opsi": [
+        "300 mL",
+        "25 mL",
+        "960 mL",
+        "1.260 mL"
+      ],
+      "kunci": 0,
+      "pembahasan": "Ventilasi semenit = 12 × 500 mL = 6.000 mL. Bagian O₂ yang diserap = 21% − 16% = 5%, sehingga O₂ yang diserap = 5% × 6.000 mL = 300 mL per menit. Angka 960 mL adalah O₂ yang masih keluar bersama udara hembusan (16%), 1.260 mL adalah seluruh O₂ yang dihirup (21%), dan 25 mL hanya O₂ yang diserap dari satu tarikan napas."
+    },
+    {
+      "id": "15c-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Seorang siswa membuat model paru-paru dari botol plastik yang dasarnya dipotong lalu ditutup lembaran karet. Di dalam botol terdapat sebuah balon yang terhubung dengan sedotan yang menembus tutup botol. Perhatikan pernyataan tentang model ini. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Menarik lembaran karet ke bawah meniru diafragma yang berkontraksi saat inspirasi.",
+        "Saat lembaran karet ditarik ke bawah, tekanan udara di dalam botol turun sehingga balon mengembang.",
+        "Balon mewakili paru-paru, sedotan mewakili trakea, dan botol mewakili rongga dada.",
+        "Model ini tidak dapat menunjukkan peran otot antartulang rusuk karena dinding botolnya kaku."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: lembaran karet yang ditarik ke bawah meniru diafragma yang berkontraksi dan mendatar. Pernyataan (2) benar: volume botol bertambah sehingga tekanannya turun (hukum Boyle) dan udara luar masuk mengembangkan balon. Pernyataan (3) benar: balon, sedotan, dan botol berturut-turut mewakili paru-paru, trakea, dan rongga dada. Pernyataan (4) benar: dinding botol tidak dapat bergerak, padahal pada pernapasan dada tulang rusuk terangkat oleh otot antartulang rusuk. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "15c-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seseorang menutup saluran napasnya, lalu mengangkat tulang rusuknya sehingga volume udara di paru-parunya bertambah dari 3,8 L menjadi 4,0 L pada suhu tetap. Tekanan awal udara di paru-paru 760 mmHg. Menurut hukum Boyle, tekanan udara di paru-parunya menjadi ....",
+      "opsi": [
+        "760 mmHg",
+        "800 mmHg",
+        "740 mmHg",
+        "722 mmHg"
+      ],
+      "kunci": 3,
+      "pembahasan": "Hukum Boyle: P₁ × V₁ = P₂ × V₂, sehingga P₂ = 760 × 3,8 ÷ 4,0 = 722 mmHg. Volume yang membesar membuat tekanan turun, dan saat saluran napas dibuka selisih tekanan inilah yang membuat udara mengalir masuk. Angka 800 mmHg muncul karena perbandingan volumenya terbalik (760 × 4,0 ÷ 3,8), padahal pengembangan rongga dada tidak mungkin menaikkan tekanan."
+    },
+    {
+      "id": "15c-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Ekspirasi biasa dapat berlangsung tanpa kontraksi otot pernapasan.",
+      "alasan": "Saat ekspirasi biasa, diafragma berkontraksi sehingga bentuknya melengkung ke atas.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: ekspirasi biasa bersifat pasif, otot hanya relaksasi dan jaringan paru yang elastis mengerut sendiri. Alasan salah: diafragma melengkung ke atas karena relaksasi dan didorong organ perut, bukan karena berkontraksi. Diafragma berkontraksi (mendatar dan turun) justru saat inspirasi."
+    },
+    {
+      "id": "15c-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seekor katak dewasa dapat bertahan berbulan-bulan di dasar kolam berlumpur selama musim dingin tanpa naik ke permukaan. Hal ini dapat terjadi karena ....",
+      "opsi": [
+        "katak dewasa kembali menumbuhkan insang seperti saat masih menjadi berudu",
+        "paru-paru katak dapat menyimpan cadangan O₂ yang cukup untuk berbulan-bulan",
+        "pertukaran gas berlangsung lewat kulitnya yang tipis, lembap, dan kaya kapiler",
+        "katak memecah molekul air di sekitarnya untuk mengambil atom oksigennya"
+      ],
+      "kunci": 2,
+      "pembahasan": "Katak dewasa bernapas dengan paru-paru, kulit, dan selaput rongga mulut. Kulitnya tipis, selalu lembap, dan banyak kapiler, sehingga O₂ terlarut di air dapat berdifusi masuk; pada suhu dingin kebutuhan O₂ katak juga sangat rendah. Insang hanya dimiliki berudu, paru-paru tidak dapat menyimpan O₂ untuk berbulan-bulan, dan hewan tidak memecah molekul air untuk mendapatkan O₂."
+    },
+    {
+      "id": "15c-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seekor belalang dimasukkan ke dalam respirometer sederhana berisi kristal KOH yang menyerap CO₂. Dalam 10 menit, setetes cairan berwarna di dalam pipa berskala bergerak 3 cm menuju tabung belalang. Luas penampang pipa 0,02 cm². Laju pemakaian O₂ belalang dan perkiraan gerak tetes cairan jika KOH tidak dipasang adalah ....",
+      "opsi": [
+        "0,36 mL/jam; tetes bergerak dua kali lebih jauh karena CO₂ ikut mendorong tetes ke arah tabung",
+        "0,06 mL/jam; tetes hampir diam karena volume CO₂ yang dihasilkan hampir sama dengan O₂ yang dipakai",
+        "0,36 mL/jam; tetes hampir diam karena volume CO₂ yang dihasilkan hampir sama dengan O₂ yang dipakai",
+        "3,6 mL/jam; tetes bergerak menjauhi tabung karena belalang menghasilkan banyak sekali uap air"
+      ],
+      "kunci": 2,
+      "pembahasan": "Volume O₂ yang dipakai = jarak × luas penampang = 3 cm × 0,02 cm² = 0,06 cm³ per 10 menit, atau 0,06 × 6 = 0,36 mL per jam. Tetes bergerak karena O₂ dipakai sedangkan CO₂ yang dihasilkan diserap KOH. Tanpa KOH, CO₂ tetap berada di dalam tabung; menurut reaksi C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O, volume CO₂ yang dihasilkan hampir sama dengan volume O₂ yang dipakai, sehingga tetes hampir tidak bergerak. Angka 0,06 mL/jam lupa mengubah 10 menit menjadi 1 jam."
+    },
+    {
+      "id": "15c-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang peneliti membiarkan seekor tikus menghirup udara yang molekul O₂-nya ditandai dengan isotop oksigen-18 (¹⁸O₂). Beberapa saat kemudian, atom ¹⁸O paling banyak ditemukan pada ....",
+      "opsi": [
+        "molekul CO₂ yang dihembuskan tikus lewat napas",
+        "molekul glukosa yang disimpan sebagai glikogen",
+        "ion bikarbonat yang terbentuk dari CO₂ di darah",
+        "molekul air yang terbentuk di mitokondria sel tubuh"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada respirasi seluler, O₂ menjadi penerima elektron terakhir di rantai transpor elektron dan bergabung dengan H⁺ membentuk air, sehingga atom ¹⁸O muncul di molekul H₂O. CO₂ yang dihembuskan berasal dari pembongkaran glukosa di siklus Krebs, bukan dari O₂ yang dihirup. Ion bikarbonat dibentuk dari CO₂ tersebut, sehingga juga tidak membawa ¹⁸O dari udara. Ini kesalahan umum: mengira O₂ yang dihirup langsung keluar lagi sebagai CO₂."
+    },
+    {
+      "id": "15c-46",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Laju difusi gas di alveolus sebanding dengan A × ΔP ÷ tebal membran, dengan A luas permukaan dan ΔP selisih tekanan parsial. Orang normal memiliki A = 70 m², tebal membran 0,5 µm, dan ΔP O₂ = 60 mmHg. Data tiga pasien:\nPasien P: A = 35 m², tebal 0,5 µm, ΔP 60 mmHg.\nPasien Q: A = 70 m², tebal 1,5 µm, ΔP 60 mmHg.\nPasien R: A = 70 m², tebal 0,5 µm, ΔP 20 mmHg (berada di dataran tinggi).\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Laju difusi O₂ pasien P turun menjadi seperempat laju normal.",
+        "Laju difusi O₂ pasien Q lebih besar daripada laju difusi O₂ pasien P.",
+        "Pasien P kemungkinan mengalami penebalan membran akibat fibrosis.",
+        "Laju difusi O₂ pasien Q dan pasien R sama besar, yaitu sepertiga laju normal."
+      ],
+      "kunci": 3,
+      "pembahasan": "Laju relatif: normal 70 × 60 ÷ 0,5 = 8.400; P = 35 × 60 ÷ 0,5 = 4.200 (setengah normal); Q = 70 × 60 ÷ 1,5 = 2.800 (sepertiga); R = 70 × 20 ÷ 0,5 = 2.800 (sepertiga). Pernyataan (1) salah karena P turun menjadi setengah, bukan seperempat. Pernyataan (2) salah karena laju Q (2.800) lebih kecil daripada P (4.200). Pernyataan (3) salah karena tebal membran P normal; yang berkurang luas permukaannya, seperti pada emfisema. Pernyataan (4) benar. Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "15c-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Setiap 100 mL darah arteri yang hemoglobinnya jenuh 100% membawa sekitar 20 mL O₂. Saat istirahat, darah vena masih 75% jenuh dan jantung memompa 5 L darah per menit. Saat olahraga berat, darah vena hanya 25% jenuh dan jantung memompa 20 L darah per menit. Anggap darah arteri selalu jenuh 100%. Volume O₂ yang dilepaskan ke jaringan setiap menit saat istirahat dan saat olahraga berat berturut-turut adalah ....",
+      "opsi": [
+        "250 mL dan 3.000 mL",
+        "250 mL dan 1.000 mL",
+        "750 mL dan 1.000 mL",
+        "1.000 mL dan 4.000 mL"
+      ],
+      "kunci": 0,
+      "pembahasan": "Saat istirahat darah vena membawa 75% × 20 = 15 mL O₂ per 100 mL, jadi yang dilepas 20 − 15 = 5 mL per 100 mL; dengan 5 L = 50 × 100 mL darah, O₂ yang dilepas = 5 × 50 = 250 mL/menit. Saat olahraga darah vena membawa 25% × 20 = 5 mL, sehingga yang dilepas 15 mL per 100 mL; dengan 20 L = 200 × 100 mL, hasilnya 15 × 200 = 3.000 mL/menit, atau 12 kali lipat. Angka 1.000 mL muncul jika hanya curah jantung yang diperhitungkan, dan 750 mL jika kadar O₂ darah vena dikira sebagai O₂ yang dilepas."
+    },
+    {
+      "id": "15c-48",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Pada keracunan sianida, yaitu racun yang menghentikan rantai transpor elektron di mitokondria, kadar O₂ dalam darah vena menjadi jauh lebih rendah daripada normal.",
+      "alasan": "Sianida membuat sel-sel tubuh memakai O₂ jauh lebih banyak daripada biasanya.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: jika rantai transpor elektron berhenti, O₂ tidak dapat lagi dipakai sebagai penerima elektron terakhir, sehingga sel hampir tidak mengambil O₂ dari darah. Akibatnya darah vena justru tetap kaya O₂, meskipun sel kekurangan energi. Alasan juga salah karena sianida menghentikan, bukan meningkatkan, pemakaian O₂ oleh sel. Jadi pernyataan dan alasan keduanya salah."
+    },
+    {
+      "id": "15c-49",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Pendaki yang baru tiba di ketinggian 4.000 m bernapas lebih cepat dan lebih dalam karena kadar O₂ darahnya turun. Ingat reaksi CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻. Akibat napas cepat dan dalam itu terhadap PCO₂ darah dan pH darah pendaki adalah ....",
+      "opsi": [
+        "PCO₂ turun dan pH darah turun (lebih asam)",
+        "PCO₂ turun dan pH darah naik (lebih basa)",
+        "PCO₂ naik dan pH darah turun (lebih asam)",
+        "PCO₂ naik dan pH darah naik (lebih basa)"
+      ],
+      "kunci": 1,
+      "pembahasan": "Napas cepat dan dalam membuang CO₂ lebih banyak daripada yang dihasilkan sel, sehingga PCO₂ darah turun. Menurut reaksi tersebut, berkurangnya CO₂ menggeser kesetimbangan ke kiri sehingga ion H⁺ ikut berkurang dan pH darah naik. Pilihan PCO₂ turun dengan pH turun keliru karena H⁺ berasal dari CO₂; makin sedikit CO₂, makin sedikit H⁺. Turunnya CO₂ ini juga melemahkan rangsangan kemoreseptor, sehingga napas pendaki tidak bisa naik setinggi yang diperlukan."
+    },
+    {
+      "id": "15c-50",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Dua hewan khayalan berbentuk kubus hanya bernapas lewat permukaan tubuhnya. Hewan P bersisi 1 mm dan hewan Q bersisi 1 cm. Kebutuhan O₂ sebanding dengan volume tubuh, sedangkan pasokan O₂ sebanding dengan luas permukaan. Jika pasokan O₂ hewan P tepat mencukupi kebutuhannya, maka pasokan O₂ lewat permukaan hewan Q hanya mencukupi ....",
+      "opsi": [
+        "sepersepuluh kebutuhannya, sehingga hewan besar perlu alat pernapasan khusus",
+        "seperseratus kebutuhannya, sehingga hewan besar perlu alat pernapasan khusus",
+        "seperseribu kebutuhannya, sehingga hewan besar perlu alat pernapasan khusus",
+        "seluruh kebutuhannya, karena luas dan volume tubuh bertambah sama besar"
+      ],
+      "kunci": 0,
+      "pembahasan": "Hewan P: luas 6 × 1² = 6 mm², volume 1 mm³, perbandingan luas terhadap volume 6. Hewan Q (sisi 10 mm): luas 6 × 10² = 600 mm², volume 10³ = 1.000 mm³, perbandingannya 0,6. Luas naik 100 kali, tetapi volume naik 1.000 kali, sehingga pasokan per satuan volume tinggal sepersepuluh. Itulah sebabnya hewan kecil seperti Amoeba cukup berdifusi lewat permukaan, sedangkan hewan besar memerlukan insang, trakea, atau paru-paru yang luas. Seperseratus dan seperseribu muncul jika hanya luas atau hanya volume yang diperhitungkan."
+    }
+  ]
+}

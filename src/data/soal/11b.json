@@ -1,0 +1,678 @@
+{
+  "id": "11b",
+  "judul": "Klasifikasi Makhluk Hidup",
+  "soal": [
+    {
+      "id": "11b-01",
+      "level": "OSK",
+      "teks": "Seorang siswa menulis tangan nama ilmiah harimau sumatra di buku catatannya. Cara penulisan yang benar adalah ...",
+      "opsi": [
+        "Panthera Tigris Sumatrae, setiap kata diawali huruf kapital dan digarisbawahi secara terpisah",
+        "Panthera tigris sumatrae, hanya huruf P yang kapital dan ketiga kata digarisbawahi dengan satu garis bersambung",
+        "panthera tigris sumatrae, semua huruf kecil dan tidak perlu digarisbawahi",
+        "Panthera tigris sumatrae, hanya huruf P yang kapital dan setiap kata digarisbawahi secara terpisah"
+      ],
+      "kunci": 3,
+      "pembahasan": "Nama genus diawali huruf kapital, sedangkan penunjuk spesies dan subspesies ditulis dengan huruf kecil semua. Jika ditulis tangan, setiap kata digarisbawahi terpisah karena huruf miring sulit dibuat dengan tangan. Garis bersambung dan huruf kapital di setiap kata menyalahi aturan tata nama."
+    },
+    {
+      "id": "11b-02",
+      "level": "OSK",
+      "teks": "Kucing (Felis catus) dan harimau (Panthera tigris) termasuk satu famili, yaitu Felidae. Kucing dan anjing (Canis lupus familiaris) termasuk satu ordo, yaitu Carnivora, tetapi berbeda famili.\nPernyataan yang benar adalah ...",
+      "opsi": [
+        "Kucing berkerabat lebih dekat dengan harimau daripada dengan anjing karena famili merupakan takson yang lebih rendah daripada ordo",
+        "Kucing berkerabat lebih dekat dengan anjing karena keduanya sama-sama hewan peliharaan",
+        "Kucing dan anjing memiliki lebih banyak persamaan ciri karena ordo mencakup lebih banyak anggota",
+        "Kekerabatan kucing dengan harimau dan anjing tidak dapat dibandingkan karena genus ketiganya berbeda"
+      ],
+      "kunci": 0,
+      "pembahasan": "Makin rendah takson yang sama-sama ditempati, makin banyak persamaan ciri dan makin dekat kekerabatannya. Kucing dan harimau sama sampai tingkat famili, sedangkan kucing dan anjing hanya sama sampai tingkat ordo. Status hewan peliharaan adalah dasar artifisial, bukan dasar kekerabatan."
+    },
+    {
+      "id": "11b-03",
+      "level": "OSK",
+      "teks": "Seorang petugas perpustakaan sekolah menyusun buku tentang tumbuhan ke dalam tiga rak: tanaman obat, tanaman hias, dan tanaman pangan.\nDasar pengelompokan tersebut termasuk sistem klasifikasi ...",
+      "opsi": [
+        "natural, karena berdasarkan persamaan struktur tubuh",
+        "artifisial, karena berdasarkan kegunaan bagi manusia",
+        "filogenetik, karena berdasarkan hubungan kekerabatan evolusioner",
+        "binomial, karena setiap tumbuhan memiliki dua nama"
+      ],
+      "kunci": 1,
+      "pembahasan": "Sistem artifisial mengelompokkan makhluk hidup berdasarkan ciri yang mudah diamati atau kegunaannya, seperti obat, hias, dan pangan. Sistem natural memakai persamaan morfologi dan anatomi, sedangkan sistem filogenetik memakai kekerabatan evolusioner. Binomial adalah aturan penamaan, bukan sistem pengelompokan."
+    },
+    {
+      "id": "11b-04",
+      "level": "OSK",
+      "teks": "Seorang siswa mengamati setetes air kolam. Ia menemukan organisme bersel satu yang memiliki membran inti, tidak memiliki kloroplas, bergerak dengan rambut getar (silia), dan menelan bakteri.\nDalam sistem lima kingdom, organisme tersebut termasuk kingdom ...",
+      "opsi": [
+        "Protista",
+        "Monera",
+        "Animalia",
+        "Fungi"
+      ],
+      "kunci": 0,
+      "pembahasan": "Organisme tersebut eukariot (memiliki membran inti) dan bersel satu, sehingga bukan Monera yang prokariot. Animalia selalu multiseluler, dan Fungi menyerap makanan serta tidak bergerak dengan silia. Ciri ini sesuai dengan Protista mirip hewan, misalnya Paramecium."
+    },
+    {
+      "id": "11b-05",
+      "level": "OSK",
+      "teks": "Seorang siswa akan menyusun kunci determinasi untuk tumbuhan di halaman sekolah. Pasangan ciri yang paling tepat dipakai pada satu kuplet adalah ...",
+      "opsi": [
+        "Bunga berwarna indah dan bunga berwarna kurang indah",
+        "Batang besar dan batang kecil",
+        "Daun bertulang sejajar dan daun bertulang menyirip",
+        "Daun berwarna hijau dan tumbuhan menghasilkan buah"
+      ],
+      "kunci": 2,
+      "pembahasan": "Satu kuplet harus berisi dua ciri yang saling berlawanan dan dapat diamati secara objektif. Tulang daun sejajar dan menyirip memenuhi syarat itu. Indah, besar, dan kecil bersifat relatif, sedangkan warna daun dan menghasilkan buah bukan dua keadaan dari ciri yang sama."
+    },
+    {
+      "id": "11b-06",
+      "level": "OSK",
+      "teks": "Perhatikan klasifikasi padi dan jagung berikut.\nPadi: Plantae, Spermatophyta, Monocotyledoneae, Poales, Poaceae, Oryza, Oryza sativa\nJagung: Plantae, Spermatophyta, Monocotyledoneae, Poales, Poaceae, Zea, Zea mays\nTakson paling rendah yang masih ditempati bersama oleh padi dan jagung adalah ...",
+      "opsi": [
+        "ordo Poales",
+        "genus Oryza",
+        "classis Monocotyledoneae",
+        "familia Poaceae"
+      ],
+      "kunci": 3,
+      "pembahasan": "Padi dan jagung sama mulai dari kingdom sampai familia Poaceae, lalu berpisah pada genus (Oryza dan Zea). Ordo dan kelas memang juga sama, tetapi keduanya lebih tinggi daripada familia. Genus Oryza hanya ditempati padi."
+    },
+    {
+      "id": "11b-07",
+      "level": "OSP",
+      "teks": "Gunakan kunci determinasi pada gambar untuk mengidentifikasi penyu laut. Penyu hidup di laut dan berenang dengan kaki berbentuk dayung, bertulang belakang, tidak berambut dan tidak berbulu, bernapas dengan paru-paru, serta kulitnya kering bersisik zat tanduk.\nUrutan langkah dan kelompok penyu yang benar adalah ...",
+      "opsi": [
+        "1a, 2b, 3b, 4b, 5a; kelompok S",
+        "1a, 2b, 3b, 4a; kelompok R",
+        "1a, 2b, 3b, 4b, 5b; kelompok T",
+        "1b, 6b; kelompok V"
+      ],
+      "kunci": 0,
+      "pembahasan": "Penyu bertulang belakang (1a), tidak berambut (2b), tidak berbulu (3b), bernapas dengan paru-paru (4b), dan kulitnya kering bersisik (5a), sehingga masuk kelompok S. Pengecoh kelompok R muncul karena penyu hidup di laut dan kakinya mirip sirip, padahal kunci memakai ciri cara bernapas. Kelompok T untuk hewan berkulit lembap tanpa sisik.",
+      "gambar": {
+        "file": "11b-07.png",
+        "alt": "Kunci determinasi hewan dari kuplet 1 sampai 6. Kuplet 1 tulang belakang, kuplet 2 rambut, kuplet 3 bulu, kuplet 4 cara bernapas, kuplet 5 jenis kulit, kuplet 6 kaki beruas, dengan hasil kelompok P sampai V."
+      }
+    },
+    {
+      "id": "11b-08",
+      "level": "OSP",
+      "teks": "Perhatikan kladogram berikut. Garis merah menandai munculnya ciri baru yang diwariskan ke semua cabang di atasnya.\nOrganisme yang kekerabatannya paling dekat dengan kadal, beserta ciri yang hanya dimiliki bersama oleh keduanya pada kladogram, adalah ...",
+      "opsi": [
+        "katak; empat anggota gerak",
+        "ikan mas; tulang belakang",
+        "katak; embrio beramnion",
+        "kucing; embrio beramnion"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada kladogram, kadal dan kucing berbagi titik percabangan paling akhir, setelah munculnya ciri embrio beramnion. Katak memang berkaki empat seperti kadal, tetapi ciri itu juga dimiliki kucing sehingga tidak menunjukkan kekerabatan khusus. Katak tidak memiliki embrio beramnion karena ia bercabang sebelum ciri itu muncul.",
+      "gambar": {
+        "file": "11b-08.png",
+        "alt": "Kladogram lima hewan dari cabang paling awal: cacing tanah, ikan mas, katak, kadal, kucing. Ciri baru di batang utama berurutan: tulang belakang, empat anggota gerak, embrio beramnion, serta rambut dan kelenjar susu menuju kucing."
+      }
+    },
+    {
+      "id": "11b-09",
+      "level": "OSP",
+      "teks": "Dalam sistem lima kingdom, Methanobacterium (penghasil gas metana di lumpur sawah) dan Escherichia coli sama-sama dimasukkan ke kingdom Monera. Dalam sistem tiga domain, keduanya dipisahkan ke domain yang berbeda.\nDasar utama pemisahan tersebut adalah ...",
+      "opsi": [
+        "Methanobacterium memiliki membran inti, sedangkan E. coli tidak",
+        "Bentuk sel Methanobacterium batang, sedangkan E. coli bulat",
+        "Urutan RNA ribosom dan susunan kimia membran serta dinding selnya sangat berbeda",
+        "Methanobacterium hidup di lumpur, sedangkan E. coli hidup di usus"
+      ],
+      "kunci": 2,
+      "pembahasan": "Carl Woese membandingkan RNA ribosom dan menemukan bahwa Archaea, termasuk Methanobacterium, sangat berbeda dari Bacteria seperti E. coli. Archaea juga tidak memiliki peptidoglikan dan lipid membrannya berikatan eter. Keduanya sama-sama prokariot tanpa membran inti, E. coli berbentuk batang, dan perbedaan habitat bukan dasar pengelompokan domain."
+    },
+    {
+      "id": "11b-10",
+      "level": "OSP",
+      "teks": "Perhatikan data klasifikasi lima hewan berikut (genus, famili, ordo).\nHarimau sumatra: Panthera, Felidae, Carnivora\nMacan tutul jawa: Panthera, Felidae, Carnivora\nKucing hutan: Prionailurus, Felidae, Carnivora\nMusang luwak: Paradoxurus, Viverridae, Carnivora\nSerigala: Canis, Canidae, Carnivora\n(1) Harimau sumatra berkerabat paling dekat dengan macan tutul jawa.\n(2) Kucing hutan berkerabat lebih dekat dengan musang luwak daripada dengan harimau sumatra.\n(3) Kelima hewan berada dalam satu ordo.\n(4) Persamaan ciri harimau sumatra dan kucing hutan lebih banyak daripada persamaan ciri harimau sumatra dan serigala.\nPernyataan yang benar adalah ...",
+      "opsi": [
+        "(1) dan (2)",
+        "(1), (3), dan (4)",
+        "(2), (3), dan (4)",
+        "(1), (2), dan (3)"
+      ],
+      "kunci": 1,
+      "pembahasan": "Harimau dan macan tutul satu genus Panthera, sehingga paling dekat. Kucing hutan satu famili Felidae dengan harimau, tetapi berbeda famili dengan musang luwak, jadi pernyataan (2) salah. Kelima hewan sama-sama ordo Carnivora, dan karena harimau dan kucing hutan sama sampai famili, persamaan cirinya lebih banyak daripada harimau dan serigala yang hanya sama sampai ordo."
+    },
+    {
+      "id": "11b-11",
+      "level": "OSP",
+      "teks": "Nama ilmiah kelapa adalah Cocos nucifera, sedangkan nama ilmiah kelapa sawit adalah Elaeis guineensis. Dalam bahasa sehari-hari keduanya sama-sama disebut kelapa.\nKesimpulan yang paling tepat dari nama ilmiah keduanya adalah ...",
+      "opsi": [
+        "Keduanya satu spesies karena nama daerahnya sama-sama kelapa",
+        "Keduanya berbeda genus sehingga pasti berbeda spesies, tetapi masih mungkin berada dalam satu famili",
+        "Keduanya pasti berbeda famili karena kata pertama nama ilmiahnya berbeda",
+        "Keduanya satu genus karena sama-sama tumbuhan palem penghasil minyak"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kata pertama nama ilmiah menunjukkan genus. Karena Cocos dan Elaeis berbeda, keduanya pasti berbeda spesies. Nama ilmiah tidak memuat nama famili, sehingga berbeda genus belum berarti berbeda famili; kenyataannya keduanya sama-sama famili Arecaceae. Nama daerah yang sama tidak menunjukkan kesamaan spesies."
+    },
+    {
+      "id": "11b-12",
+      "level": "OSP",
+      "teks": "Perhatikan data ciri lima tumbuhan berikut (+ = ada, − = tidak ada).\nLumut: pembuluh angkut −, biji −, bunga dan buah −\nPaku: pembuluh angkut +, biji −, bunga dan buah −\nPinus: pembuluh angkut +, biji +, bunga dan buah −\nMangga: pembuluh angkut +, biji +, bunga dan buah +\nPadi: pembuluh angkut +, biji +, bunga dan buah +\nJika disusun kladogram dari data tersebut, organisme yang memiliki nenek moyang bersama paling baru dengan pinus adalah ...",
+      "opsi": [
+        "paku",
+        "mangga dan padi bersama-sama",
+        "lumut",
+        "mangga saja"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pinus, mangga, dan padi sama-sama berpembuluh dan berbiji, sehingga ketiganya membentuk satu kelompok setelah paku memisah. Di dalam kelompok itu, mangga dan padi memisah dari pinus setelah muncul ciri bunga dan buah. Jadi kerabat terdekat pinus adalah kelompok mangga dan padi sekaligus, bukan salah satunya saja. Paku memang tidak berbunga seperti pinus, tetapi tidak berbiji."
+    },
+    {
+      "id": "11b-13",
+      "level": "OSN",
+      "teks": "Seorang siswa menyusun kunci determinasi berikut.\n1a. Berkembang biak dengan spora ..... ke 2\n1b. Berkembang biak dengan biji ..... ke 3\n2a. Memiliki pembuluh angkut ..... suplir\n2b. Tidak memiliki pembuluh angkut ..... Marchantia\n3a. Memiliki bunga ..... ke 4\n3b. Tidak berbunga, biji terletak pada sisik runjung ..... pinus\n4a. Daun berwarna hijau ..... jagung\n4b. Daun berwarna hijau tua ..... mangga\nBagian kunci yang keliru dan perbaikannya yang paling tepat adalah ...",
+      "opsi": [
+        "Kuplet 1, karena spora dan biji bukan dua keadaan yang berlawanan; ganti dengan tumbuhan besar dan tumbuhan kecil",
+        "Kuplet 2, karena pembuluh angkut sulit diamati; ganti dengan tumbuhan tinggi dan tumbuhan pendek",
+        "Kuplet 4, karena warna daun bersifat subjektif dan tidak saling meniadakan; ganti dengan tulang daun sejajar dan tulang daun menyirip",
+        "Kuplet 3, karena pinus seharusnya dikelompokkan bersama suplir yang sama-sama tidak berbunga"
+      ],
+      "kunci": 2,
+      "pembahasan": "Ciri pada kuplet harus berlawanan dan dapat diamati secara objektif. Hijau dan hijau tua tidak saling meniadakan dan penilaiannya bisa berbeda antarorang, sehingga kuplet 4 perlu diganti ciri pembeda monokotil dan dikotil seperti tulang daun. Ukuran besar, kecil, tinggi, atau pendek justru ciri relatif. Pinus berbiji, jadi tempatnya memang terpisah dari suplir."
+    },
+    {
+      "id": "11b-14",
+      "level": "OSN",
+      "teks": "Hiu dan paus sama-sama hidup di laut serta memiliki tubuh berbentuk torpedo dan sirip. Namun, kladogram pada gambar menempatkan paus lebih dekat dengan sapi.\nPenjelasan yang paling tepat adalah ...",
+      "opsi": [
+        "Paus dan sapi berbagi ciri turunan seperti kelenjar susu dan tulang jari, sedangkan kemiripan bentuk tubuh paus dengan hiu adalah adaptasi terhadap hidup di air",
+        "Kladogram tersebut keliru karena hewan yang hidup di habitat sama seharusnya dikelompokkan bersama",
+        "Paus lebih dekat dengan hiu karena keduanya memiliki sirip, sedangkan sapi tidak",
+        "Paus sama dekatnya dengan hiu dan sapi karena ketiganya bertulang belakang"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kladogram disusun dari ciri turunan bersama, bukan dari kemiripan bentuk secara umum. Paus dan sapi sama-sama memiliki kelenjar susu, dan sirip paus berisi tulang jari seperti anggota gerak hewan darat. Bentuk torpedo dan sirip pada hiu dan paus muncul terpisah sebagai adaptasi berenang. Tulang belakang dimiliki semua hewan dalam kladogram itu, sehingga tidak dapat membedakan kekerabatan.",
+      "gambar": {
+        "file": "11b-14.png",
+        "alt": "Kladogram lima hewan dari cabang paling awal: hiu, ikan tuna, katak, sapi, paus. Ciri baru di batang utama berurutan: rangka dari tulang keras, anggota gerak berjari, dan kelenjar susu."
+      }
+    },
+    {
+      "id": "11b-15",
+      "level": "OSN",
+      "teks": "Peneliti menemukan mikroorganisme di sumber air panas dengan ciri berikut.\n1. Bersel satu, tanpa membran inti.\n2. Dinding sel tidak mengandung peptidoglikan.\n3. Lipid membrannya berikatan eter.\n4. Tumbuh optimum pada suhu 85 °C dan tidak dihambat streptomisin.\nDalam sistem lima kingdom dan sistem tiga domain, organisme ini berturut-turut dikelompokkan ke ...",
+      "opsi": [
+        "kingdom Monera; domain Bacteria",
+        "kingdom Protista; domain Eukarya",
+        "kingdom Fungi; domain Archaea",
+        "kingdom Monera; domain Archaea"
+      ],
+      "kunci": 3,
+      "pembahasan": "Tidak adanya membran inti menunjukkan prokariot, sehingga dalam sistem lima kingdom masuk Monera. Dinding tanpa peptidoglikan, lipid berikatan eter, tahan suhu tinggi, dan tidak dihambat streptomisin adalah ciri Archaea, bukan Bacteria. Protista dan Fungi adalah eukariot yang memiliki membran inti."
+    },
+    {
+      "id": "11b-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada klasifikasi padi, nama takson Liliopsida, Poales, dan Poaceae berturut-turut menunjukkan tingkat ....",
+      "opsi": [
+        "ordo, famili, dan kelas",
+        "divisio, kelas, dan ordo",
+        "kelas, famili, dan ordo",
+        "kelas, ordo, dan famili"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada tumbuhan, akhiran -opsida menandai kelas, -ales menandai ordo, dan -aceae menandai famili. Akhiran -phyta dipakai untuk divisio, misalnya Spermatophyta. Dengan mengenali akhiran ini, tingkat takson dapat ditebak dari namanya saja."
+    },
+    {
+      "id": "11b-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang peneliti menemukan tumbuhan yang belum pernah dikenal. Urutan tahapan klasifikasi yang benar adalah ....",
+      "opsi": [
+        "memberi nama ilmiah, mencatat ciri-cirinya, lalu mengelompokkan ke takson yang cirinya sama",
+        "mengelompokkan ke takson yang mirip, memberi nama ilmiah, lalu mencatat ciri-cirinya",
+        "mencatat ciri-cirinya, mengelompokkan ke takson yang cirinya sama, lalu memberi nama ilmiah",
+        "mencatat ciri-cirinya, memberi nama ilmiah, lalu mengelompokkan ke takson yang cirinya sama"
+      ],
+      "kunci": 2,
+      "pembahasan": "Klasifikasi dimulai dengan identifikasi (pencandraan), yaitu mengamati dan mencatat ciri, kemudian pengelompokan ke takson yang cirinya sama, dan terakhir pemberian nama sesuai aturan tata nama. Nama ilmiah memuat nama genus, sehingga tidak dapat diberikan sebelum makhluk itu dikelompokkan."
+    },
+    {
+      "id": "11b-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ganggang hijau-biru (Cyanobacteria) dapat berfotosintesis, tetapi selnya tidak memiliki membran inti dan dinding selnya mengandung peptidoglikan. Dalam sistem enam kingdom, organisme ini termasuk kingdom ....",
+      "opsi": [
+        "Protista",
+        "Eubacteria",
+        "Plantae",
+        "Archaebacteria"
+      ],
+      "kunci": 1,
+      "pembahasan": "Tanpa membran inti berarti prokariot, dan dinding peptidoglikan adalah ciri bakteri sejati, sehingga Cyanobacteria termasuk Eubacteria. Kemampuan berfotosintesis dan sebutan ganggang sering menjebak, padahal Protista dan Plantae adalah eukariot. Archaebacteria tidak memiliki peptidoglikan."
+    },
+    {
+      "id": "11b-19",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Rumput laut digolongkan ke dalam kingdom Protista, bukan kingdom Plantae.",
+      "alasan": "Rumput laut memiliki akar, batang, dan daun sejati seperti rumput di darat.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: rumput laut adalah alga, yang dalam sistem enam kingdom dimasukkan ke Protista. Alasan salah karena rumput laut tidak memiliki akar, batang, dan daun sejati; tubuhnya berupa talus. Jika rumput laut memiliki organ sejati, ia justru lebih cocok dimasukkan ke Plantae."
+    },
+    {
+      "id": "11b-20",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang aturan penulisan nama ilmiah berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Nama genus diawali huruf kapital.",
+        "Penunjuk spesies ditulis dengan huruf kecil semua walaupun berasal dari nama orang, seperti pada Rafflesia arnoldii.",
+        "Nama penemu boleh ditulis di belakang nama ilmiah dengan huruf tegak, misalnya Oryza sativa L.",
+        "Nama famili seperti Felidae ditulis miring dan diawali huruf kecil."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar sesuai aturan tata nama binomial. Pernyataan (2) benar karena penunjuk spesies selalu huruf kecil, misalnya arnoldii dari nama Joseph Arnold. Pernyataan (3) benar karena nama penemu ditulis tegak dan boleh disingkat, misalnya L. untuk Linnaeus. Pernyataan (4) salah karena nama takson di atas genus diawali huruf kapital dan tidak dicetak miring."
+    },
+    {
+      "id": "11b-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Jamur tiram dulu sering dianggap tumbuhan karena tidak berpindah tempat. Dalam sistem lima kingdom, jamur tiram dipisahkan dari Plantae karena ....",
+      "opsi": [
+        "tidak berklorofil, dinding selnya dari kitin, dan memperoleh makanan dengan menyerap",
+        "berklorofil, dinding selnya dari selulosa, dan memperoleh makanan dengan menelan",
+        "tidak berklorofil, tidak berdinding sel sama sekali, dan memperoleh makanan dengan menelan",
+        "selnya prokariot, dinding selnya dari peptidoglikan, dan hidup sebagai pengurai"
+      ],
+      "kunci": 0,
+      "pembahasan": "Fungi bersifat heterotrof yang menyerap zat makanan dari lingkungannya dan memiliki dinding sel dari kitin, sedangkan Plantae berklorofil dan berdinding sel selulosa. Menelan makanan adalah ciri Animalia, dan sel prokariot dengan peptidoglikan adalah ciri bakteri. Jamur tiram adalah eukariot."
+    },
+    {
+      "id": "11b-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah tumbuhan berakar serabut, tulang daunnya sejajar, dan bagian bunganya berjumlah kelipatan tiga. Tumbuhan yang memiliki semua ciri tersebut adalah ....",
+      "opsi": [
+        "kacang tanah",
+        "mangga",
+        "kembang sepatu",
+        "jagung"
+      ],
+      "kunci": 3,
+      "pembahasan": "Akar serabut, tulang daun sejajar, dan bagian bunga kelipatan tiga adalah ciri monokotil, misalnya jagung, padi, dan kelapa. Kacang tanah, mangga, dan kembang sepatu adalah dikotil yang berakar tunggang, bertulang daun menyirip atau menjari, dan bagian bunganya kelipatan empat atau lima."
+    },
+    {
+      "id": "11b-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seekor hewan bertulang belakang berkulit lembap tanpa sisik. Larvanya hidup di air dan bernapas dengan insang, sedangkan hewan dewasanya bernapas dengan paru-paru dan kulit setelah mengalami metamorfosis. Hewan ini termasuk kelas ....",
+      "opsi": [
+        "Reptilia",
+        "Pisces",
+        "Amphibia",
+        "Aves"
+      ],
+      "kunci": 2,
+      "pembahasan": "Larva berinsang, dewasa bernapas dengan paru-paru dan kulit, kulit lembap, dan metamorfosis adalah ciri Amphibia, misalnya katak. Reptilia berkulit kering bersisik zat tanduk, Pisces bernapas dengan insang seumur hidup, dan Aves berbulu."
+    },
+    {
+      "id": "11b-24",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Tumbuhan paku dapat tumbuh jauh lebih tinggi daripada tumbuhan lumut.",
+      "alasan": "Tumbuhan paku sudah memiliki pembuluh angkut xilem dan floem, sedangkan lumut belum memiliki pembuluh angkut sejati.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: paku dapat tumbuh hingga beberapa meter, misalnya paku tiang, sedangkan lumut umumnya hanya beberapa sentimeter. Alasan juga benar: paku berpembuluh, sedangkan lumut belum. Pembuluh angkut memungkinkan air diangkut ke bagian tubuh yang tinggi sekaligus menopang tubuh, sehingga alasan menjelaskan pernyataan."
+    },
+    {
+      "id": "11b-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Robert H. Whittaker (1969) mengelompokkan makhluk hidup ke dalam lima kingdom. Dasar utama pengelompokannya adalah ....",
+      "opsi": [
+        "urutan RNA ribosom dan susunan kimia dinding sel",
+        "tipe sel, jumlah sel, dan cara memperoleh nutrisi",
+        "habitat, ukuran tubuh, dan kegunaannya bagi manusia",
+        "kemampuan bergerak serta ada tidaknya dinding sel"
+      ],
+      "kunci": 1,
+      "pembahasan": "Whittaker memakai tipe sel (prokariot atau eukariot), jumlah sel, dan cara memperoleh nutrisi (fotosintesis, menyerap, atau menelan). Urutan RNA ribosom menjadi dasar sistem enam kingdom dan tiga domain Woese. Habitat dan kegunaan adalah dasar artifisial, sedangkan dinding sel dan kemampuan bergerak adalah dasar sistem dua kingdom Linnaeus."
+    },
+    {
+      "id": "11b-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang kunci determinasi berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Pasangan ciri \"berukuran besar\" dan \"berukuran kecil\" baik dipakai dalam satu kuplet.",
+        "Kunci determinasi disusun untuk menggambarkan hubungan kekerabatan evolusioner.",
+        "Dalam satu kuplet, pernyataan a dan b boleh sama-sama benar untuk satu organisme.",
+        "Jalur yang dilalui saat memakai kunci dapat dicatat sebagai rumus determinasi, misalnya 1b-3a-4b."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena besar dan kecil adalah ciri relatif yang dapat dinilai berbeda oleh tiap orang. Pernyataan (2) salah karena kunci determinasi bertujuan mengenali nama makhluk hidup; hubungan kekerabatan digambarkan dengan kladogram. Pernyataan (3) salah karena kedua pernyataan dalam satu kuplet harus saling berlawanan. Pernyataan (4) benar, sehingga hanya (4) yang benar."
+    },
+    {
+      "id": "11b-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ubur-ubur dan Hydra bertubuh lunak dengan rongga tubuh berbentuk kantong dan tentakel di sekitar mulut. Keduanya termasuk filum ....",
+      "opsi": [
+        "Cnidaria",
+        "Porifera",
+        "Echinodermata",
+        "Mollusca"
+      ],
+      "kunci": 0,
+      "pembahasan": "Ubur-ubur dan Hydra termasuk Cnidaria atau Coelenterata, hewan berongga dengan tentakel penyengat. Porifera adalah hewan berpori seperti spons, Echinodermata adalah hewan berkulit duri seperti bintang laut, dan Mollusca adalah hewan lunak seperti cumi dan bekicot."
+    },
+    {
+      "id": "11b-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Daun putri malu segera menutup ketika disentuh, walaupun tumbuhan ini tidak berpindah tempat. Peristiwa ini menunjukkan ciri makhluk hidup, yaitu ....",
+      "opsi": [
+        "tumbuh dan berkembang menjadi besar",
+        "peka terhadap rangsang",
+        "berkembang biak",
+        "mengeluarkan zat sisa"
+      ],
+      "kunci": 1,
+      "pembahasan": "Menutupnya daun putri malu adalah tanggapan terhadap sentuhan, sehingga menunjukkan kepekaan terhadap rangsang; gerak seperti ini disebut seismonasti. Peristiwa ini terjadi dalam hitungan detik dan dapat kembali seperti semula, sehingga bukan pertumbuhan. Tumbuhan juga bergerak walaupun tidak berpindah tempat."
+    },
+    {
+      "id": "11b-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang peneliti menemukan anggrek genus Dendrobium yang belum dapat dipastikan nama spesiesnya. Penulisan yang benar untuk menyebut satu spesies Dendrobium yang belum pasti, dan untuk menyebut beberapa spesies Dendrobium sekaligus, berturut-turut adalah ....",
+      "opsi": [
+        "Dendrobium spp. dan Dendrobium sp.",
+        "Dendrobium sp. dan Dendrobium spp.",
+        "Dendrobium sp. dan Dendrobium sps.",
+        "Dendrobium spp. dan Dendrobium spps."
+      ],
+      "kunci": 1,
+      "pembahasan": "Jika spesiesnya belum pasti, nama genus diikuti sp. untuk satu spesies atau spp. untuk beberapa spesies. Nama genus tetap diawali huruf kapital, sedangkan singkatan sp. dan spp. ditulis huruf kecil dan tidak dicetak miring. Singkatan sps. dan spps. tidak dipakai dalam tata nama."
+    },
+    {
+      "id": "11b-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang siswa menyusun kunci dikotom untuk 12 jenis serangga sehingga setiap jenis berakhir pada namanya sendiri. Jumlah kuplet yang diperlukan dan jumlah seluruh pernyataan (a dan b) dalam kunci itu adalah ....",
+      "opsi": [
+        "12 kuplet dan 24 pernyataan",
+        "6 kuplet dan 12 pernyataan",
+        "11 kuplet dan 11 pernyataan",
+        "11 kuplet dan 22 pernyataan"
+      ],
+      "kunci": 3,
+      "pembahasan": "Setiap kuplet membagi satu kelompok menjadi dua, sehingga untuk memisahkan 12 jenis sampai masing-masing berdiri sendiri diperlukan 12 − 1 = 11 kuplet. Setiap kuplet berisi dua pernyataan, jadi seluruhnya 11 × 2 = 22 pernyataan. Angka 6 kuplet muncul jika 12 hanya dibagi 2, padahal kelompok harus terus dibagi sampai tiap jenis terpisah."
+    },
+    {
+      "id": "11b-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Euglena bersel satu, memiliki membran inti dan kloroplas, dapat berfotosintesis, tetapi juga bergerak dengan flagel dan dapat menyerap makanan di tempat gelap. Masalah yang ditimbulkan Euglena pada sistem dua kingdom dan penyelesaiannya dalam sistem lima kingdom adalah ....",
+      "opsi": [
+        "Euglena memiliki ciri tumbuhan sekaligus hewan; dimasukkan ke Protista",
+        "Euglena tidak memiliki ciri tumbuhan maupun hewan; dimasukkan ke Monera",
+        "Euglena hanya memiliki ciri tumbuhan; dimasukkan ke Plantae bersama lumut",
+        "Euglena memiliki ciri jamur; dimasukkan ke Fungi karena menyerap makanan"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada sistem dua kingdom, makhluk hidup harus masuk tumbuhan atau hewan, padahal Euglena berfotosintesis seperti tumbuhan tetapi bergerak aktif dan dapat heterotrof seperti hewan. Sistem lima kingdom menampungnya di Protista, kingdom untuk eukariot yang kebanyakan bersel satu. Euglena tidak dapat masuk Monera karena memiliki membran inti, dan Fungi tidak berklorofil."
+    },
+    {
+      "id": "11b-32",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Sistem klasifikasi tumbuhan Linnaeus yang didasarkan pada jumlah benang sari tergolong sistem filogenetik.",
+      "alasan": "Linnaeus menyusun hierarki takson dan memakai tata nama binomial secara konsisten.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena pengelompokan menurut satu ciri saja, yaitu jumlah benang sari, masih tergolong artifisial; sistem filogenetik baru berkembang setelah teori evolusi Darwin. Alasan benar, karena jasa terbesar Linnaeus adalah hierarki takson dan tata nama binomial dalam Species Plantarum dan Systema Naturae."
+    },
+    {
+      "id": "11b-33",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Nama ilmiah tumbuhan boleh berupa tautonim, yaitu nama genus dan penunjuk spesies yang sama seperti pada Gorilla gorilla.",
+      "alasan": "Kode tata nama tumbuhan (ICN) juga dipakai untuk menamai hewan.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena tautonim hanya diperbolehkan pada hewan, misalnya Gorilla gorilla dan Naja naja, sedangkan ICN melarangnya pada tumbuhan. Alasan juga salah karena hewan dinamai menurut ICZN, sedangkan ICN dipakai untuk tumbuhan, alga, dan jamur."
+    },
+    {
+      "id": "11b-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Genus Panthera beranggotakan sekitar 5 spesies, famili Felidae sekitar 40 spesies, dan ordo Carnivora sekitar 280 spesies. Ketiga takson itu sama-sama memuat harimau. Pernyataan yang benar adalah ....",
+      "opsi": [
+        "anggota genus Panthera memiliki persamaan ciri paling banyak karena takson ini paling rendah",
+        "anggota ordo Carnivora memiliki persamaan ciri paling banyak karena anggotanya paling banyak",
+        "famili Felidae lebih tinggi daripada ordo Carnivora karena nama famili berakhiran -idae",
+        "jumlah anggota tidak berkaitan dengan tingkat takson sehingga ketiganya tidak dapat dibandingkan"
+      ],
+      "kunci": 0,
+      "pembahasan": "Makin rendah takson, anggotanya makin sedikit tetapi persamaan cirinya makin banyak. Genus Panthera adalah takson terendah di antara ketiganya, sehingga anggotanya paling mirip satu sama lain. Ordo Carnivora adalah takson tertinggi dengan anggota terbanyak, sedangkan famili berada di antara genus dan ordo; akhiran -idae hanya penanda famili pada hewan."
+    },
+    {
+      "id": "11b-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Perhatikan data ciri empat hewan berikut (+ = ada, − = tidak ada).\nCacing tanah: tulang belakang −, rahang −, paru-paru −, rambut −\nHiu: tulang belakang +, rahang +, paru-paru −, rambut −\nKatak: tulang belakang +, rahang +, paru-paru +, rambut −\nTikus: tulang belakang +, rahang +, paru-paru +, rambut +\nJika disusun kladogram, kelompok luar (outgroup) dan ciri yang muncul paling akhir berturut-turut adalah ....",
+      "opsi": [
+        "tikus; tulang belakang",
+        "hiu; paru-paru",
+        "cacing tanah; tulang belakang",
+        "cacing tanah; rambut"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kelompok luar adalah kerabat terjauh yang tidak memiliki ciri-ciri turunan yang dibandingkan, yaitu cacing tanah. Ciri yang dimiliki paling banyak takson (tulang belakang dan rahang) muncul paling awal, sedangkan ciri yang dimiliki paling sedikit takson, yaitu rambut yang hanya dimiliki tikus, muncul paling akhir. Tikus bukan kelompok luar; ia justru memiliki semua ciri turunan."
+    },
+    {
+      "id": "11b-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Perhatikan sebagian klasifikasi tiga tumbuhan berikut (kelas, ordo, famili).\nKelapa: Liliopsida, Arecales, Arecaceae\nPadi: Liliopsida, Poales, Poaceae\nMangga: Magnoliopsida, Sapindales, Anacardiaceae\nPernyataan yang paling tepat adalah ....",
+      "opsi": [
+        "kelapa dan mangga berkerabat lebih dekat karena sama-sama pohon berbuah",
+        "kelapa dan padi berkerabat lebih dekat karena sama-sama kelas Liliopsida",
+        "padi dan mangga berkerabat lebih dekat karena sama-sama tanaman pangan",
+        "ketiganya sama dekat karena ordo dan familinya saling berbeda satu sama lain"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kelapa dan padi sama sampai tingkat kelas (Liliopsida, kelompok monokotil), sedangkan mangga sudah berbeda kelas (Magnoliopsida, kelompok dikotil). Makin rendah takson yang sama-sama ditempati, makin dekat kekerabatannya. Bentuk pohon dan kegunaan sebagai bahan pangan adalah dasar artifisial, bukan dasar kekerabatan."
+    },
+    {
+      "id": "11b-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Perhatikan ciri empat organisme berikut.\nP: prokariot, dinding sel mengandung peptidoglikan\nQ: eukariot, bersel satu, tanpa dinding sel, hidup sebagai parasit di dalam sel darah merah\nR: eukariot, bersel banyak, dinding sel dari kitin, menyerap makanan\nS: prokariot, dinding sel tanpa peptidoglikan, hidup di danau berkadar garam sangat tinggi\nDalam sistem enam kingdom, P, Q, R, dan S berturut-turut termasuk ....",
+      "opsi": [
+        "Eubacteria, Protista, Fungi, Archaebacteria",
+        "Archaebacteria, Protista, Fungi, Eubacteria",
+        "Eubacteria, Animalia, Plantae, Archaebacteria",
+        "Eubacteria, Protista, Plantae, Archaebacteria"
+      ],
+      "kunci": 0,
+      "pembahasan": "P adalah bakteri sejati karena prokariot dengan peptidoglikan. Q adalah Protista bersel satu seperti Plasmodium penyebab malaria; Animalia selalu bersel banyak. R adalah Fungi karena dinding selnya kitin dan menyerap makanan, sedangkan Plantae berdinding selulosa. S adalah Archaebacteria, misalnya Halobacterium, karena dinding selnya tanpa peptidoglikan dan hidup di lingkungan ekstrem."
+    },
+    {
+      "id": "11b-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Melinjo menghasilkan bagian yang sering disebut buah dan diolah menjadi emping. Namun, melinjo digolongkan ke tumbuhan biji terbuka (Gymnospermae), bukan biji tertutup. Alasan yang tepat adalah ....",
+      "opsi": [
+        "melinjo tidak menghasilkan biji sama sekali dan hanya dapat berkembang biak dengan spora",
+        "melinjo memiliki bunga sejati dengan putik yang membungkus bakal bijinya dengan rapat",
+        "bakal bijinya tidak dibungkus daun buah; yang disebut buah sebenarnya biji berselubung",
+        "bijinya terletak di permukaan bawah daun seperti sorus pada tumbuhan paku-pakuan"
+      ],
+      "kunci": 2,
+      "pembahasan": "Ciri utama Gymnospermae adalah bakal biji tidak dibungkus daun buah dan belum memiliki bunga sejati. Bagian melinjo yang dianggap buah adalah biji yang dibungkus selubung, bukan buah sejati yang berasal dari bakal buah. Melinjo berkembang biak dengan biji, bukan spora, dan sorus adalah tempat spora pada paku."
+    },
+    {
+      "id": "11b-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Buaya memiliki jantung empat ruang seperti burung dan mamalia, tetapi tetap digolongkan ke dalam Reptilia. Hal ini menunjukkan bahwa ....",
+      "opsi": [
+        "buaya seharusnya dipindahkan ke kelas Mammalia karena jantungnya empat ruang seperti jantung mamalia",
+        "jumlah ruang jantung adalah satu-satunya ciri yang selalu dipakai untuk membedakan kelas-kelas vertebrata",
+        "pengelompokan memakai banyak ciri, seperti sisik zat tanduk dan telur bercangkang, bukan satu ciri saja",
+        "semua anggota Reptilia sebenarnya memiliki jantung empat ruang dengan sekat bilik yang sudah sempurna"
+      ],
+      "kunci": 2,
+      "pembahasan": "Buaya memiliki sisik zat tanduk yang kering, bernapas dengan paru-paru, dan bertelur bercangkang, sehingga sebagian besar cirinya sesuai Reptilia. Klasifikasi memakai banyak ciri sekaligus karena satu ciri saja dapat menyesatkan. Reptilia lain umumnya berjantung tiga ruang dengan sekat bilik belum sempurna, dan buaya tidak berambut atau berkelenjar susu seperti mamalia."
+    },
+    {
+      "id": "11b-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Perhatikan ciri tiga tumbuhan berikut.\nP: berakar semu (rizoid), belum berpembuluh angkut, fase gametofit lebih dominan\nQ: berpembuluh angkut, daun muda menggulung, spora terkumpul dalam sorus\nR: bakal biji terletak terbuka pada sisik runjung, belum memiliki bunga sejati\nKelompok tumbuhan P, Q, dan R berturut-turut adalah ....",
+      "opsi": [
+        "lumut, paku, dan Gymnospermae",
+        "paku, lumut, dan Gymnospermae",
+        "lumut, paku, dan Angiospermae",
+        "lumut, Gymnospermae, dan paku"
+      ],
+      "kunci": 0,
+      "pembahasan": "Rizoid, tanpa pembuluh angkut sejati, dan gametofit dominan adalah ciri lumut. Daun muda menggulung dan sorus berisi spora adalah ciri paku, yang sudah berpembuluh dan sporofitnya dominan. Bakal biji terbuka pada runjung tanpa bunga sejati adalah ciri Gymnospermae seperti pinus; Angiospermae memiliki bunga sejati dan bakal biji terlindung daun buah."
+    },
+    {
+      "id": "11b-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dalam sistem dua kingdom (Linnaeus, 1735), jamur dan bakteri dimasukkan ke kingdom tumbuhan. Alasan pengelompokan itu dan bukti yang kemudian membuatnya berubah adalah ....",
+      "opsi": [
+        "keduanya berfotosintesis seperti tumbuhan; analisis RNA ribosom menunjukkan keduanya tidak berklorofil",
+        "keduanya berdinding sel dan tidak berpindah tempat; mikroskop memperlihatkan perbedaan jumlah dan tipe sel",
+        "keduanya hidup di tanah seperti tumbuhan; ditemukannya fosil jamur dan bakteri di dalam batuan purba",
+        "keduanya memiliki akar dan daun sejati; perhitungan jumlah spesies yang terus bertambah dari waktu ke waktu"
+      ],
+      "kunci": 1,
+      "pembahasan": "Linnaeus membagi makhluk hidup menurut dinding sel, cara makan, dan kemampuan bergerak, sehingga jamur dan bakteri yang berdinding sel dan tidak berpindah tempat dimasukkan ke tumbuhan. Mikroskop kemudian memperlihatkan makhluk bersel satu, dan mikroskop elektron memperlihatkan perbedaan sel prokariot dan eukariot, sehingga kingdom terus dipecah. Jamur dan sebagian besar bakteri tidak berfotosintesis dan tidak memiliki akar atau daun."
+    },
+    {
+      "id": "11b-42",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang kladogram berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Simpul (titik percabangan) menggambarkan nenek moyang bersama.",
+        "Takson di ujung cabang paling kanan adalah takson yang paling maju.",
+        "Kelompok luar (outgroup) adalah kerabat terjauh yang dipakai sebagai pembanding.",
+        "Memutar dua cabang pada satu simpul akan mengubah hubungan kekerabatan."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena setiap simpul mewakili nenek moyang bersama takson-takson di atasnya. Pernyataan (2) salah karena semua ujung cabang adalah makhluk yang hidup sekarang, dan posisi kiri atau kanan tidak menunjukkan tingkat kemajuan. Pernyataan (3) benar sesuai pengertian kelompok luar. Pernyataan (4) salah karena cabang pada satu simpul boleh diputar tanpa mengubah arti; kekerabatan dibaca dari simpul bersama yang paling baru."
+    },
+    {
+      "id": "11b-43",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang sistem tiga domain dan enam kingdom berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Archaea dan Bacteria sama-sama prokariot.",
+        "Dinding sel Archaea tidak mengandung peptidoglikan.",
+        "Domain merupakan takson di atas kingdom.",
+        "Sistem enam kingdom memecah Monera menjadi Eubacteria dan Archaebacteria."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena keduanya tidak memiliki membran inti. Pernyataan (2) benar karena peptidoglikan hanya terdapat pada dinding sel Bacteria. Pernyataan (3) benar karena domain adalah takson tertinggi yang membawahi kingdom. Pernyataan (4) benar karena perbedaan RNA ribosom dan dinding sel membuat Monera dipecah dua pada sistem enam kingdom. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "11b-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah kunci dikotom disusun untuk 6 jenis organisme, sehingga jumlah kupletnya selalu 5. Kunci itu disusun seseimbang mungkin, yaitu setiap kuplet membagi kelompok menjadi dua bagian yang jumlahnya sedekat mungkin. Banyaknya kuplet paling banyak yang harus dibaca untuk sampai pada satu nama organisme adalah ....",
+      "opsi": [
+        "5 kuplet",
+        "2 kuplet",
+        "6 kuplet",
+        "3 kuplet"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kuplet pertama membagi 6 jenis menjadi 3 dan 3. Setiap kelompok berisi 3 dibagi menjadi 1 dan 2, lalu kelompok berisi 2 dibagi menjadi 1 dan 1. Jadi jalur terpanjang melewati 3 kuplet, sedangkan jumlah kuplet tetap 1 + 2 + 2 = 5. Angka 5 adalah jalur terpanjang pada kunci yang hanya memisahkan satu organisme setiap langkah, dan 2 kuplet hanya cukup untuk paling banyak 4 organisme."
+    },
+    {
+      "id": "11b-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Tabel berikut menunjukkan jumlah perbedaan asam amino pada protein sitokrom c beberapa organisme dibandingkan dengan sitokrom c manusia.\nMonyet rhesus: 1\nAnjing: 11\nAyam: 13\nIkan tuna: 21\nKhamir: 44\nKesimpulan yang paling tepat dari data tersebut adalah ....",
+      "opsi": [
+        "anjing dan ayam berkerabat sangat dekat karena selisih angka keduanya hanya 2 saja",
+        "khamir berkerabat paling dekat dengan manusia karena angka perbedaannya terbesar",
+        "data protein termasuk dasar artifisial karena tidak dapat diamati dengan mata telanjang",
+        "monyet rhesus berkerabat paling dekat dengan manusia, sedangkan khamir paling jauh"
+      ],
+      "kunci": 3,
+      "pembahasan": "Makin sedikit perbedaan susunan asam amino, makin mirip proteinnya dan makin dekat kekerabatannya, sehingga monyet rhesus paling dekat dan khamir paling jauh dari manusia. Data ini hanya membandingkan tiap organisme dengan manusia, sehingga tidak dapat langsung menunjukkan kedekatan anjing dengan ayam; untuk itu sitokrom c anjing dan ayam harus dibandingkan langsung. Perbandingan biokimia termasuk dasar sistem filogenetik, bukan artifisial."
+    },
+    {
+      "id": "11b-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Perhatikan kunci determinasi berikut.\n1a. Memiliki kaki beruas ..... ke 2\n1b. Tidak memiliki kaki beruas ..... ke 4\n2a. Memiliki tiga pasang kaki ..... ke 3\n2b. Memiliki empat pasang kaki atau lebih ..... ke 5\n3a. Memiliki dua pasang sayap ..... capung\n3b. Tidak bersayap ..... semut pekerja\n4a. Tubuh beruas-ruas seperti cincin ..... cacing tanah\n4b. Tubuh tidak beruas dan dilindungi cangkang ..... bekicot\n5a. Memiliki empat pasang kaki ..... laba-laba\n5b. Memiliki lebih dari empat pasang kaki ..... udang\nKumbang memiliki tiga pasang kaki dan dua pasang sayap dengan sayap depan yang keras. Agar kumbang dapat ditambahkan ke kunci ini, perubahan yang paling tepat adalah ....",
+      "opsi": [
+        "kuplet 1 diganti karena kumbang tidak memiliki kaki beruas seperti serangga lain yang ada di dalam kunci",
+        "tidak perlu ada perubahan karena kumbang cukup diberi nama capung ketika sampai pada kuplet 3a",
+        "3a diarahkan ke kuplet 6 baru yang membedakan sayap depan keras (kumbang) dan semua sayap tipis (capung)",
+        "kuplet 3 diberi pernyataan ketiga, yaitu 3c, yang khusus berisi ciri sayap depan keras untuk kumbang"
+      ],
+      "kunci": 2,
+      "pembahasan": "Mengikuti kunci, kumbang sampai pada 3a bersama capung karena sama-sama berkaki tiga pasang dan bersayap dua pasang. Agar keduanya terpisah, 3a diarahkan ke kuplet baru dengan pasangan ciri yang berlawanan dan objektif, misalnya sayap depan keras dan semua sayap tipis. Kunci dikotom hanya boleh berisi dua pernyataan per kuplet, sehingga 3c tidak tepat. Kunci baru untuk 7 organisme berisi 6 kuplet, sesuai rumus jumlah organisme dikurangi 1."
+    },
+    {
+      "id": "11b-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah biakan campuran berisi bakteri patogen dan Archaea penghasil metana. Peneliti ingin menghentikan pertumbuhan bakteri tanpa mengganggu Archaea. Pilihan antibiotik dan alasannya yang paling tepat adalah ....",
+      "opsi": [
+        "streptomisin, karena Bacteria terhambat streptomisin sedangkan Archaea tidak",
+        "streptomisin, karena Archaea memiliki peptidoglikan yang tahan streptomisin",
+        "tidak ada, karena Bacteria dan Archaea sama-sama prokariot sehingga responsnya sama",
+        "obat antijamur, karena Archaea dan jamur sama-sama tergolong organisme eukariot"
+      ],
+      "kunci": 0,
+      "pembahasan": "Tabel ciri tiga domain menunjukkan bahwa Bacteria terhambat streptomisin, sedangkan Archaea dan Eukarya tidak. Karena itu streptomisin dapat menekan bakteri tanpa mengganggu Archaea. Archaea tidak memiliki peptidoglikan, dan walaupun sama-sama prokariot, Archaea dan Bacteria berbeda dalam banyak ciri biokimia. Archaea juga bukan eukariot."
+    },
+    {
+      "id": "11b-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Platipus bertelur, memiliki paruh mirip bebek, dan kakinya berselaput. Namun, platipus memiliki rambut dan kelenjar susu untuk menyusui anaknya. Penggolongan yang tepat beserta alasannya adalah ....",
+      "opsi": [
+        "Aves, karena bertelur dan berparuh adalah ciri utama yang hanya dimiliki oleh burung",
+        "Reptilia, karena bertelur dan berdarah dingin seperti hewan kadal, ular, dan buaya",
+        "Mammalia, karena rambut dan kelenjar susu adalah ciri khas yang hanya dimiliki kelas ini",
+        "kelas tersendiri di luar vertebrata, karena cirinya bercampur dan tidak cocok di mana pun"
+      ],
+      "kunci": 2,
+      "pembahasan": "Rambut dan kelenjar susu adalah ciri yang hanya dimiliki Mammalia, sehingga platipus dan ekidna termasuk mamalia walaupun bertelur. Bertelur juga dijumpai pada Reptilia dan Aves, sehingga tidak khas, dan paruh platipus berupa moncong lunak yang berbeda dengan paruh burung. Platipus bertulang belakang dan berdarah panas, jadi tetap vertebrata dan bukan reptil."
+    },
+    {
+      "id": "11b-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Perhatikan nama ilmiah empat tumbuhan yang semuanya termasuk famili Malvaceae berikut.\nKembang sepatu: Hibiscus rosa-sinensis\nRosela: Hibiscus sabdariffa\nKapas: Gossypium hirsutum\nOkra: Abelmoschus esculentus\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kapas dan okra termasuk satu genus.",
+        "Kembang sepatu berkerabat lebih dekat dengan rosela daripada dengan kapas.",
+        "Penunjuk spesies rosa-sinensis ditulis keliru karena memakai tanda hubung.",
+        "Keempat tumbuhan tersebut pasti termasuk dalam ordo yang sama."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena nama genus keduanya berbeda, yaitu Gossypium dan Abelmoschus. Pernyataan (2) benar karena kembang sepatu dan rosela sama-sama genus Hibiscus, takson yang lebih rendah daripada famili. Pernyataan (3) salah karena pada tumbuhan, penunjuk spesies yang terdiri atas dua kata disambung dengan tanda hubung. Pernyataan (4) benar karena satu famili pasti berada di dalam satu ordo, sesuai susunan takson yang berjenjang."
+    },
+    {
+      "id": "11b-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Archaea berkerabat lebih dekat dengan Eukarya daripada dengan Bacteria.",
+      "alasan": "Banyak Archaea dapat hidup di lingkungan ekstrem seperti sumber air panas dan danau berkadar garam tinggi.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: perbandingan urutan RNA ribosom oleh Carl Woese menunjukkan Archaea lebih dekat dengan Eukarya, didukung kesamaan seperti metionin sebagai asam amino awal sintesis protein dan adanya histon pada beberapa Archaea. Alasan juga benar, tetapi kemampuan hidup di lingkungan ekstrem tidak menjelaskan kekerabatan; Eukarya justru umumnya tidak hidup di lingkungan seperti itu. Jadi keduanya benar tetapi tidak berhubungan sebab akibat."
+    }
+  ]
+}

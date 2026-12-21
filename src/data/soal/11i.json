@@ -1,0 +1,674 @@
+{
+  "id": "11i",
+  "judul": "Evolusi",
+  "soal": [
+    {
+      "id": "11i-01",
+      "level": "OSK",
+      "teks": "Louis Pasteur merebus kaldu di dalam labu berleher panjang yang dilengkungkan seperti leher angsa. Ujung labu dibiarkan terbuka ke udara, tetapi kaldu tetap jernih selama berminggu-minggu. Kaldu tetap jernih karena ....",
+      "opsi": [
+        "udara tidak dapat masuk sama sekali ke dalam labu",
+        "debu dan mikroorganisme dari udara tertahan pada lekukan leher labu",
+        "kaldu kehilangan seluruh zat makanannya saat direbus",
+        "pemanasan menghasilkan zat yang membunuh mikroorganisme yang datang kemudian"
+      ],
+      "kunci": 1,
+      "pembahasan": "Udara tetap dapat masuk karena labu terbuka, tetapi debu yang membawa mikroorganisme terperangkap di lekukan leher yang basah. Kaldu baru menjadi keruh jika leher dipatahkan atau kaldu dimiringkan sampai menyentuh lekukan. Percobaan ini menunjukkan mikroorganisme berasal dari mikroorganisme lain, bukan muncul dari kaldu, dan sekaligus membantah alasan bahwa udara tidak masuk."
+    },
+    {
+      "id": "11i-02",
+      "level": "OSK",
+      "teks": "Pernyataan berikut yang sesuai dengan penjelasan Darwin tentang leher jerapah yang panjang adalah ....",
+      "opsi": [
+        "Jerapah terus menjulurkan lehernya sehingga lehernya memanjang dan sifat itu diwariskan",
+        "Leher jerapah yang jarang digunakan akan memendek pada generasi berikutnya",
+        "Jerapah memanjangkan lehernya karena kebutuhan, lalu lingkungan memilih jerapah yang paling keras berusaha menjangkau daun",
+        "Jerapah berleher panjang lebih mudah mendapat makanan sehingga lebih banyak yang bertahan dan berketurunan"
+      ],
+      "kunci": 3,
+      "pembahasan": "Darwin menjelaskan bahwa dalam populasi sudah ada variasi panjang leher, lalu individu yang paling sesuai dengan lingkungan lebih banyak bertahan dan mewariskan sifatnya (seleksi alam). Gagasan leher memanjang karena terus digunakan lalu diwariskan adalah teori Lamarck tentang penggunaan organ dan pewarisan sifat yang diperoleh. Sifat yang diperoleh selama hidup tidak diwariskan karena tidak mengubah gen di sel kelamin."
+    },
+    {
+      "id": "11i-03",
+      "level": "OSK",
+      "teks": "Pasangan organ berikut yang merupakan organ homolog adalah ....",
+      "opsi": [
+        "sayap kelelawar dan sirip dada paus",
+        "sayap burung dan sayap kupu-kupu",
+        "mata gurita dan mata manusia",
+        "sirip punggung hiu dan sirip punggung lumba-lumba"
+      ],
+      "kunci": 0,
+      "pembahasan": "Sayap kelelawar dan sirip dada paus memiliki susunan tulang yang sama (humerus, radius, ulna, tulang jari) karena berasal dari nenek moyang yang sama, walaupun fungsinya berbeda. Sayap burung dan kupu-kupu, mata gurita dan mata manusia, serta sirip punggung hiu dan lumba-lumba memiliki fungsi atau bentuk mirip tetapi asal-usul strukturnya berbeda, jadi termasuk organ analog."
+    },
+    {
+      "id": "11i-04",
+      "level": "OSK",
+      "teks": "Seekor kelinci betina dapat melahirkan puluhan anak setiap tahun, tetapi jumlah kelinci di suatu padang rumput dari tahun ke tahun relatif tetap. Berdasarkan pengamatan seperti ini, Darwin menyimpulkan bahwa ....",
+      "opsi": [
+        "kelinci betina dengan sendirinya mengurangi jumlah anaknya ketika makanan berkurang",
+        "semua kelinci memiliki peluang yang sama untuk bertahan hidup dan berkembang biak",
+        "terjadi perjuangan untuk hidup sehingga sebagian besar keturunan mati sebelum bereproduksi",
+        "variasi di antara kelinci akan hilang setelah beberapa generasi karena perkawinan"
+      ],
+      "kunci": 2,
+      "pembahasan": "Darwin melihat bahwa makhluk hidup menghasilkan keturunan lebih banyak daripada yang dapat didukung lingkungan, padahal ukuran populasi relatif tetap. Artinya banyak keturunan mati karena persaingan memperoleh makanan, tempat, dan menghindari pemangsa. Peluang bertahan tidak sama, karena individu dengan variasi yang menguntungkan lebih berhasil."
+    },
+    {
+      "id": "11i-05",
+      "level": "OSK",
+      "teks": "Dalam percobaan Miller dan Urey (1953), campuran gas metana, amonia, hidrogen, dan uap air diberi loncatan listrik terus-menerus. Loncatan listrik tersebut berperan sebagai tiruan dari ... dan hasil yang ditemukan adalah ....",
+      "opsi": [
+        "petir di atmosfer bumi purba; asam amino",
+        "sinar matahari; protein utuh",
+        "petir di atmosfer bumi purba; sel prokariot sederhana",
+        "aktivitas gunung api; DNA"
+      ],
+      "kunci": 0,
+      "pembahasan": "Loncatan listrik meniru petir yang diduga sering terjadi di atmosfer bumi purba. Setelah sekitar seminggu, air dalam alat mengandung senyawa organik sederhana, termasuk beberapa asam amino. Percobaan ini mendukung evolusi kimia, tetapi tidak menghasilkan protein utuh, DNA, apalagi sel hidup."
+    },
+    {
+      "id": "11i-06",
+      "level": "OSK",
+      "teks": "Kuda dan keledai dapat kawin dan menghasilkan bagal yang sehat dan kuat, tetapi bagal hampir selalu mandul. Mekanisme yang menjaga kuda dan keledai tetap sebagai dua spesies berbeda adalah ....",
+      "opsi": [
+        "isolasi prazigotik berupa perbedaan musim kawin",
+        "isolasi prazigotik berupa perbedaan perilaku kawin",
+        "isolasi pascazigotik berupa kemandulan hibrida",
+        "isolasi mekanik karena alat kelamin tidak cocok"
+      ],
+      "kunci": 2,
+      "pembahasan": "Perkawinan dan pembuahan berhasil terjadi karena bagal lahir, jadi hambatannya muncul setelah zigot terbentuk (pascazigotik). Bagal mandul sehingga gen tidak dapat mengalir ke generasi berikutnya. Isolasi musim, perilaku, dan mekanik adalah prazigotik, yaitu mencegah perkawinan atau pembuahan, padahal pada kasus ini pembuahan terjadi."
+    },
+    {
+      "id": "11i-07",
+      "level": "OSP",
+      "teks": "Albino disebabkan alel resesif a. Di sebuah kota berpenduduk 50.000 orang yang memenuhi kesetimbangan Hardy-Weinberg, 1 dari setiap 10.000 orang adalah albino. Perkiraan jumlah orang normal pembawa alel albino (Aa) di kota itu adalah ....",
+      "opsi": [
+        "5 orang",
+        "500 orang",
+        "1.000 orang",
+        "990 orang"
+      ],
+      "kunci": 3,
+      "pembahasan": "Frekuensi aa = q² = 1/10.000, jadi q = 0,01 dan p = 0,99. Frekuensi pembawa = 2pq = 2 × 0,99 × 0,01 = 0,0198, sehingga jumlahnya 0,0198 × 50.000 = 990 orang. Angka 5 adalah jumlah orang albino, 500 berasal dari q × 50.000, dan 1.000 berasal dari 2q × 50.000 tanpa mengalikan p."
+    },
+    {
+      "id": "11i-08",
+      "level": "OSP",
+      "teks": "Grafik berikut menunjukkan persentase ngengat Biston betularia bentuk gelap di sekitar sebuah kota industri di Inggris. Penjelasan yang paling tepat untuk kenaikan persentase hingga sekitar tahun 1900 dan penurunannya setelah tahun 1960-an adalah ....",
+      "opsi": [
+        "Ngengat terang menyesuaikan diri dengan mengubah warna tubuhnya menjadi gelap karena terkena jelaga, lalu mewariskan warna itu dan kembali terang setelah udara bersih",
+        "Batang pohon yang menghitam oleh jelaga membuat ngengat terang mudah dimangsa burung, lalu setelah udara bersih giliran ngengat gelap yang lebih mudah terlihat dan dimangsa",
+        "Polusi udara menyebabkan mutasi warna gelap secara massal pada ngengat terang, lalu mutasi itu berhenti dan berbalik setelah undang-undang udara bersih berlaku",
+        "Ngengat gelap lebih tahan terhadap racun dalam jelaga sehingga hidup lebih lama, lalu kalah bersaing memperebutkan makanan dengan ngengat terang setelah udara bersih"
+      ],
+      "kunci": 1,
+      "pembahasan": "Warna ngengat ditentukan gen yang sudah ada dalam populasi. Saat jelaga menghitamkan batang pohon, ngengat terang lebih mudah terlihat dan dimangsa burung sehingga frekuensi bentuk gelap naik. Setelah udara bersih dan batang pohon kembali terang, arah seleksi berbalik dan bentuk gelap menurun. Ngengat tidak berubah warna karena jelaga (itu cara berpikir Lamarck), dan polusi tidak memicu mutasi yang terarah.",
+      "gambar": {
+        "file": "11i-08.png",
+        "alt": "Grafik garis persentase ngengat Biston betularia bentuk gelap dari tahun 1850 sampai 2005, naik hingga sekitar 95% lalu turun setelah garis tahun 1956"
+      }
+    },
+    {
+      "id": "11i-09",
+      "level": "OSP",
+      "teks": "Data rumah sakit menunjukkan bahwa bayi dengan berat lahir sangat rendah dan bayi dengan berat lahir sangat tinggi memiliki angka kematian lebih tinggi daripada bayi dengan berat lahir sedang (sekitar 3 kg). Jika keadaan ini berlangsung lama, pola seleksi yang terjadi dan akibatnya terhadap sebaran berat lahir adalah ....",
+      "opsi": [
+        "seleksi direksional; rata-rata berat lahir bergeser ke arah lebih berat",
+        "seleksi disruptif; sebaran terpecah menjadi dua puncak",
+        "seleksi stabilisasi; rata-rata berat lahir bergeser ke arah lebih ringan",
+        "seleksi stabilisasi; sebaran menyempit di sekitar nilai tengah"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kedua ujung sebaran (sangat ringan dan sangat berat) dirugikan, sedangkan nilai tengah diuntungkan. Pola ini adalah seleksi stabilisasi, yang mempertahankan rata-rata dan mengurangi variasi sehingga sebaran menyempit. Seleksi direksional menggeser rata-rata ke satu arah, sedangkan seleksi disruptif justru menguntungkan kedua ujung."
+    },
+    {
+      "id": "11i-10",
+      "level": "OSP",
+      "teks": "Tabel berikut menunjukkan jumlah perbedaan asam amino pada protein sitokrom c beberapa makhluk hidup dibandingkan dengan sitokrom c manusia.\nSimpanse: 0\nMonyet rhesus: 1\nKuda: 12\nAyam: 13\nIkan tuna: 21\nKhamir (ragi): 44\nKesimpulan yang paling tepat berdasarkan data tersebut adalah ....",
+      "opsi": [
+        "Kuda berkerabat lebih dekat dengan manusia daripada ikan tuna",
+        "Ayam berkerabat lebih dekat dengan manusia daripada kuda",
+        "Manusia berasal langsung dari simpanse karena sitokrom c keduanya sama persis",
+        "Khamir tidak memiliki hubungan kekerabatan dengan manusia"
+      ],
+      "kunci": 0,
+      "pembahasan": "Semakin sedikit perbedaan asam amino, semakin dekat kekerabatannya. Kuda (12) lebih dekat dengan manusia daripada ikan tuna (21). Ayam (13) berbeda lebih banyak daripada kuda, sehingga tidak lebih dekat. Kesamaan sitokrom c menunjukkan nenek moyang bersama, bukan bahwa manusia berasal dari simpanse, dan khamir tetap berkerabat walaupun jauh karena sama-sama memiliki sitokrom c."
+    },
+    {
+      "id": "11i-11",
+      "level": "OSP",
+      "teks": "Contoh berikut yang merupakan spesiasi simpatrik adalah ....",
+      "opsi": [
+        "Dua populasi tupai terpisah oleh ngarai yang dalam, lalu masing-masing beradaptasi dan berkembang menjadi spesies yang berbeda",
+        "Ikan di sebuah danau terbagi menjadi dua kelompok oleh daratan yang terangkat, lalu lama-kelamaan menjadi spesies yang berbeda",
+        "Tumbuhan tetraploid muncul di tengah populasi diploid dan tidak dapat menghasilkan keturunan subur bila disilangkan dengan induknya",
+        "Sekelompok burung finch terbawa angin ke pulau lain yang jauh dan berkembang menjadi spesies baru di sana"
+      ],
+      "kunci": 2,
+      "pembahasan": "Spesiasi simpatrik terjadi tanpa pemisahan geografis. Poliploidi pada tumbuhan dapat langsung menghasilkan individu yang terisolasi reproduksi dari induknya walaupun tumbuh di tempat yang sama. Tiga contoh lain melibatkan penghalang geografis (ngarai, daratan, laut), sehingga termasuk spesiasi alopatrik."
+    },
+    {
+      "id": "11i-12",
+      "level": "OSP",
+      "teks": "Sebuah populasi kumbang di pulau kecil memiliki frekuensi alel B = 0,5. Badai besar membunuh 90% kumbang secara acak, tanpa memandang genotipenya. Pada generasi berikutnya frekuensi alel B menjadi 0,8. Perubahan ini paling tepat dijelaskan sebagai ....",
+      "opsi": [
+        "seleksi alam karena kumbang pembawa alel B lebih tahan terhadap badai",
+        "efek leher botol (hanyutan genetik) karena syarat populasi besar tidak terpenuhi",
+        "mutasi karena tekanan badai mengubah sebagian alel b menjadi alel B pada kumbang yang selamat",
+        "aliran gen karena kumbang dari pulau lain datang dan kawin setelah badai"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kematian terjadi secara acak, sehingga perubahan frekuensi alel tidak disebabkan keunggulan alel B. Penyusutan populasi yang drastis membuat frekuensi alel pada sisa populasi menyimpang secara kebetulan, yang disebut efek leher botol. Hardy-Weinberg mensyaratkan populasi besar, dan syarat inilah yang dilanggar. Seleksi alam keliru karena badai tidak memilih genotipe."
+    },
+    {
+      "id": "11i-13",
+      "level": "OSN",
+      "teks": "Buta warna merah-hijau disebabkan alel resesif yang terpaut kromosom X. Di sebuah populasi yang memenuhi kesetimbangan Hardy-Weinberg, 8% laki-laki menderita buta warna. Persentase perempuan yang buta warna dan perempuan pembawa (normal heterozigot) berturut-turut adalah ....",
+      "opsi": [
+        "0,64% dan 14,72%",
+        "8% dan 92%",
+        "0,64% dan 7,36%",
+        "4% dan 8%"
+      ],
+      "kunci": 0,
+      "pembahasan": "Laki-laki hanya memiliki satu kromosom X, jadi frekuensi laki-laki buta warna sama dengan frekuensi alel, q = 0,08 dan p = 0,92. Perempuan buta warna memerlukan dua alel resesif: q² = 0,0064 = 0,64%. Perempuan pembawa: 2pq = 2 × 0,92 × 0,08 = 0,1472 = 14,72%. Nilai 7,36% muncul jika lupa mengalikan dengan 2."
+    },
+    {
+      "id": "11i-14",
+      "level": "OSN",
+      "teks": "Grafik berikut menunjukkan persentase C-14 yang tersisa pada sisa organisme sejak organisme itu mati (waktu paruh C-14 sekitar 5.730 tahun). Sepotong arang dari situs purba mengandung 20% C-14 dibandingkan kayu hidup. Umur arang tersebut dan alasan metode C-14 tidak dipakai untuk menentukan umur fosil dinosaurus (sekitar 66 juta tahun) adalah ....",
+      "opsi": [
+        "sekitar 13.300 tahun; C-14 hanya terdapat pada tumbuhan sehingga tidak ada pada tulang hewan",
+        "sekitar 11.460 tahun; C-14 yang tersisa pada fosil berumur jutaan tahun terlalu sedikit untuk diukur",
+        "sekitar 4.600 tahun; fosil dinosaurus terlalu besar untuk diuji",
+        "sekitar 13.300 tahun; C-14 yang tersisa pada fosil berumur jutaan tahun terlalu sedikit untuk diukur"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada grafik, 20% berada di antara dua waktu paruh (25%, 11.460 tahun) dan tiga waktu paruh (12,5%, 17.190 tahun), yaitu sekitar 13.300 tahun. Setelah 66 juta tahun (lebih dari 11.000 kali waktu paruh), C-14 yang tersisa praktis nol sehingga tidak dapat diukur; umur seperti itu ditentukan dengan isotop berwaktu paruh panjang pada batuan. Hewan juga mengandung C-14 dari makanannya, dan 11.460 tahun adalah umur untuk 25%, bukan 20%.",
+      "gambar": {
+        "file": "11i-14.png",
+        "alt": "Grafik peluruhan C-14: persentase C-14 tersisa terhadap waktu sejak organisme mati, dari 0 sampai 30.000 tahun"
+      }
+    },
+    {
+      "id": "11i-15",
+      "level": "OSN",
+      "teks": "Pada suatu populasi tikus, alel a bersifat letal: tikus aa selalu mati sebelum bereproduksi. Pada generasi awal, frekuensi alel a = 0,2 dan genotipe tersebar sesuai Hardy-Weinberg saat lahir. Frekuensi alel a di antara tikus yang berhasil bereproduksi adalah sekitar ....",
+      "opsi": [
+        "0,20",
+        "0,16",
+        "0,17",
+        "0,04"
+      ],
+      "kunci": 2,
+      "pembahasan": "Saat lahir: AA = 0,64, Aa = 0,32, aa = 0,04. Tikus aa mati, jadi yang bereproduksi tinggal 0,96 bagian. Alel a hanya ada pada Aa, yaitu 0,32 ÷ 2 = 0,16 dari seluruh alel awal, sehingga frekuensinya di antara yang tersisa = 0,16 ÷ 0,96 ≈ 0,17. Jawaban 0,16 lupa membagi dengan sisa populasi, sedangkan 0,20 mengabaikan seleksi."
+    },
+    {
+      "id": "11i-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Francesco Redi menyiapkan dua toples berisi daging. Toples pertama dibiarkan terbuka, sedangkan toples kedua ditutup kain kasa. Beberapa hari kemudian belatung hanya muncul pada daging di toples terbuka, sedangkan telur lalat ditemukan menempel di atas kain kasa. Kesimpulan yang paling tepat dari percobaan ini adalah ....",
+      "opsi": [
+        "belatung hanya muncul dari daging bila tersedia cukup udara segar",
+        "daging dalam toples tertutup kasa tidak membusuk sama sekali",
+        "belatung berasal dari telur lalat yang diletakkan pada daging",
+        "kain kasa mengandung zat yang mencegah daging berubah menjadi belatung"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kain kasa tetap meloloskan udara, tetapi menghalangi lalat menyentuh daging, dan ternyata belatung tidak muncul pada daging itu. Artinya belatung berasal dari telur lalat, bukan dari daging busuk, sehingga hasil ini mendukung biogenesis. Dugaan bahwa udara menjadi penentu keliru karena udara tetap masuk melalui kasa, dan daging di toples kasa tetap membusuk."
+    },
+    {
+      "id": "11i-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "August Weismann memotong ekor tikus selama 22 generasi berturut-turut, tetapi setiap tikus yang lahir tetap berekor normal. Hasil ini paling kuat melemahkan gagasan ....",
+      "opsi": [
+        "Lamarck bahwa sifat yang diperoleh selama hidup diwariskan ke keturunan",
+        "Darwin bahwa individu dengan variasi menguntungkan lebih banyak berketurunan",
+        "de Vries bahwa mutasi menjadi sumber variasi baru dalam populasi",
+        "Malthus bahwa jumlah keturunan melebihi daya dukung lingkungan"
+      ],
+      "kunci": 0,
+      "pembahasan": "Ekor yang dipotong adalah perubahan pada sel tubuh (somatik) yang terjadi selama hidup, bukan perubahan pada sel kelamin. Karena keturunannya tetap berekor normal, sifat yang diperoleh tidak diwariskan, dan ini membantah Lamarck. Percobaan ini tidak menguji seleksi alam Darwin, mutasi de Vries, ataupun gagasan Malthus tentang kelebihan keturunan."
+    },
+    {
+      "id": "11i-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Paus modern tidak memiliki kaki belakang, tetapi pada kerangkanya terdapat tulang panggul kecil yang tidak terhubung dengan tulang belakang. Tulang panggul ini paling tepat ditafsirkan sebagai ....",
+      "opsi": [
+        "organ analog yang muncul karena paus dan ikan hidup di lingkungan yang sama",
+        "bakal kaki baru yang sedang terbentuk agar paus kelak dapat berjalan di darat",
+        "hasil pengecilan karena setiap paus tidak memakai kakinya selama hidup",
+        "organ vestigial, sisa dari nenek moyang paus yang berkaki empat"
+      ],
+      "kunci": 3,
+      "pembahasan": "Organ vestigial adalah organ yang mengecil dan fungsinya berkurang dibandingkan organ serupa pada kerabatnya. Tulang panggul paus menunjukkan bahwa nenek moyang paus adalah mamalia berkaki empat. Evolusi tidak memiliki tujuan sehingga tulang itu bukan bakal kaki baru, dan penjelasan karena tidak dipakai selama hidup adalah cara berpikir Lamarck."
+    },
+    {
+      "id": "11i-19",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang pokok pikiran Darwin berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Individu dalam satu spesies memiliki variasi, dan sebagian variasi itu dapat diwariskan.",
+        "Individu mengubah sifat tubuhnya sesuai kebutuhan, lalu sifat baru itu diwariskan.",
+        "Makhluk hidup menghasilkan keturunan lebih banyak daripada yang dapat didukung lingkungannya.",
+        "Spesies tidak pernah berubah sejak pertama kali muncul di bumi."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena variasi yang diwariskan adalah bahan bagi seleksi alam. Pernyataan (2) salah karena perubahan sesuai kebutuhan lalu diwariskan adalah gagasan Lamarck. Pernyataan (3) benar, inilah pengamatan kelebihan keturunan yang dipengaruhi tulisan Malthus. Pernyataan (4) salah karena Darwin justru menjelaskan bahwa perubahan kecil yang menumpuk dapat menghasilkan spesies baru."
+    },
+    {
+      "id": "11i-20",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Penggunaan antibiotik yang berlebihan dapat meningkatkan proporsi bakteri resisten dalam suatu populasi bakteri.",
+      "alasan": "Antibiotik membunuh bakteri yang peka, sedangkan bakteri yang sudah membawa alel resisten bertahan dan memperbanyak diri.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: setelah pemakaian antibiotik berulang, sebagian besar bakteri yang tersisa adalah bakteri resisten. Alasan juga benar dan menjelaskan pernyataan, karena antibiotik bertindak sebagai faktor seleksi terhadap variasi yang sudah ada. Antibiotik tidak menciptakan alel resisten; alel itu muncul dari mutasi acak sebelum seleksi terjadi."
+    },
+    {
+      "id": "11i-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Fosil Archaeopteryx memiliki gigi, cakar pada sayap, dan ekor bertulang panjang, tetapi juga memiliki bulu. Fosil ini penting sebagai petunjuk evolusi karena ....",
+      "opsi": [
+        "membuktikan bahwa burung modern dapat berubah kembali menjadi reptil",
+        "menunjukkan ciri peralihan antara kelompok reptil dan burung",
+        "menunjukkan bahwa reptil dan burung tidak berkerabat sama sekali",
+        "membuktikan bahwa bulu muncul karena reptil berusaha untuk terbang"
+      ],
+      "kunci": 1,
+      "pembahasan": "Archaeopteryx memiliki campuran ciri reptil (gigi, cakar, ekor bertulang) dan ciri burung (bulu), sehingga disebut fosil peralihan. Fosil ini mendukung gagasan bahwa burung berkerabat dengan reptil purba. Bulu tidak muncul karena usaha individu, dan evolusi tidak berjalan mundur ke bentuk nenek moyang."
+    },
+    {
+      "id": "11i-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Di sebuah tebing batuan sedimen yang lapisannya tidak terganggu, fosil trilobit ditemukan di lapisan paling bawah, fosil ikan di lapisan tengah, dan fosil mamalia di lapisan paling atas. Kesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "mamalia hidup lebih dahulu daripada trilobit karena letaknya paling atas",
+        "ketiganya hidup pada masa yang sama tetapi terkubur di kedalaman berbeda",
+        "trilobit hidup lebih dahulu daripada ikan dan mamalia di lokasi itu",
+        "umur fosil ikan dalam tahun dapat ditentukan hanya dari letak lapisannya"
+      ],
+      "kunci": 2,
+      "pembahasan": "Lapisan sedimen terbentuk berurutan, sehingga lapisan bawah umumnya lebih tua (umur relatif). Jadi trilobit hidup lebih dahulu daripada ikan dan mamalia. Letak lapisan hanya memberi urutan, bukan umur dalam tahun; umur absolut memerlukan pengukuran peluruhan unsur radioaktif."
+    },
+    {
+      "id": "11i-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Polidaktili (jari lebih) jauh lebih sering ditemukan pada komunitas Amish di Pennsylvania daripada pada penduduk Amerika pada umumnya. Komunitas ini berasal dari sedikit keluarga pendatang dan jarang menikah dengan orang luar. Peristiwa ini merupakan contoh ....",
+      "opsi": [
+        "efek pendiri, karena populasi baru dibentuk oleh sedikit individu",
+        "seleksi alam, karena jari lebih memberi keuntungan saat bekerja",
+        "aliran gen, karena alel itu terus dibawa masuk oleh pendatang baru",
+        "mutasi berulang, karena perkawinan antarkerabat memicu alel baru"
+      ],
+      "kunci": 0,
+      "pembahasan": "Efek pendiri terjadi ketika beberapa individu mendirikan populasi baru, sehingga alel yang langka di populasi asal bisa menjadi umum secara kebetulan. Komunitas yang tertutup membuat frekuensi alel itu tetap tinggi. Tidak ada bukti jari lebih memberi keuntungan, dan aliran gen justru kecil karena warganya jarang menikah dengan orang luar."
+    },
+    {
+      "id": "11i-24",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan contoh mekanisme isolasi reproduksi berikut. Contoh yang termasuk isolasi prazigotik adalah ....",
+      "pernyataan": [
+        "Hibrid kambing dan domba umumnya mati ketika masih berupa embrio.",
+        "Dua spesies sigung di wilayah yang sama kawin pada musim yang berbeda.",
+        "Hibrid kapas generasi pertama subur, tetapi generasi keduanya lemah dan mandul.",
+        "Sperma bulu babi tidak dapat mengenali dan membuahi sel telur spesies lain."
+      ],
+      "kunci": 2,
+      "pembahasan": "Isolasi prazigotik mencegah terbentuknya zigot. Pernyataan (1) bukan prazigotik karena zigot sudah terbentuk lalu embrionya mati (hibrid tidak viabel). Pernyataan (2) prazigotik, yaitu isolasi musim. Pernyataan (3) bukan prazigotik karena merupakan kerusakan hibrid pada generasi kedua. Pernyataan (4) prazigotik, yaitu isolasi gamet, karena pembuahan tidak terjadi."
+    },
+    {
+      "id": "11i-25",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Stromatolit termasuk bukti kehidupan tertua yang ditemukan di bumi.",
+      "alasan": "Stromatolit adalah fosil tulang hewan bertulang belakang pertama yang hidup sekitar 3,5 miliar tahun lalu.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena fosil stromatolit berumur sekitar 3,5 miliar tahun dan termasuk jejak kehidupan tertua. Alasan salah karena stromatolit adalah gundukan batu yang dibentuk lapisan bakteri fotosintetik, bukan tulang hewan. Hewan bertulang belakang baru muncul jauh kemudian dalam sejarah bumi."
+    },
+    {
+      "id": "11i-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dalam suatu populasi yang memenuhi kesetimbangan Hardy-Weinberg, frekuensi alel dominan T adalah 0,7. Frekuensi individu heterozigot Tt adalah ....",
+      "opsi": [
+        "0,21",
+        "0,49",
+        "0,09",
+        "0,42"
+      ],
+      "kunci": 3,
+      "pembahasan": "Frekuensi alel resesif q = 1 − 0,7 = 0,3. Frekuensi heterozigot = 2pq = 2 × 0,7 × 0,3 = 0,42. Nilai 0,21 muncul jika lupa mengalikan dengan 2, sedangkan 0,49 dan 0,09 berturut-turut adalah frekuensi TT (p²) dan tt (q²)."
+    },
+    {
+      "id": "11i-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Salah satu syarat agar suatu populasi berada dalam kesetimbangan Hardy-Weinberg adalah ....",
+      "opsi": [
+        "ukuran populasi kecil dan terisolasi",
+        "perkawinan terjadi secara acak",
+        "individu unggul lebih banyak berketurunan",
+        "individu sering berpindah antarpopulasi"
+      ],
+      "kunci": 1,
+      "pembahasan": "Syarat Hardy-Weinberg adalah populasi sangat besar, perkawinan acak, tanpa mutasi, tanpa migrasi, dan tanpa seleksi. Populasi kecil memicu hanyutan genetik, individu unggul yang lebih banyak berketurunan berarti ada seleksi alam, dan perpindahan individu adalah aliran gen. Ketiga keadaan itu mengubah frekuensi alel."
+    },
+    {
+      "id": "11i-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Burung finch di Kepulauan Galapagos kini terdiri atas sekitar 15 spesies dengan bentuk paruh yang berbeda-beda, misalnya pemecah biji keras, pemakan serangga, dan pengguna ranting. Semuanya diduga berasal dari satu spesies nenek moyang dari daratan. Peristiwa ini disebut ....",
+      "opsi": [
+        "evolusi konvergen",
+        "seleksi buatan",
+        "radiasi adaptif",
+        "hanyutan genetik"
+      ],
+      "kunci": 2,
+      "pembahasan": "Radiasi adaptif adalah bercabangnya satu spesies nenek moyang menjadi banyak spesies yang menempati lingkungan dan sumber makanan berbeda. Evolusi konvergen justru membuat kelompok yang tidak berkerabat dekat menjadi mirip, dan seleksi buatan dilakukan oleh manusia. Hanyutan genetik bersifat acak sehingga tidak menjelaskan kecocokan bentuk paruh dengan makanannya."
+    },
+    {
+      "id": "11i-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Data fosil dan DNA menunjukkan bahwa manusia dan simpanse memiliki nenek moyang bersama yang hidup sekitar 6 sampai 7 juta tahun lalu. Pernyataan yang paling tepat berdasarkan data ini adalah ....",
+      "opsi": [
+        "Manusia dan simpanse sama-sama terus berevolusi dari satu leluhur",
+        "Manusia berasal dari simpanse yang berevolusi selama 6 sampai 7 juta tahun",
+        "Simpanse adalah tahap awal yang kelak akan berevolusi menjadi manusia",
+        "Simpanse berhenti berevolusi sejak garis keturunan manusia memisahkan diri"
+      ],
+      "kunci": 0,
+      "pembahasan": "Nenek moyang bersama berarti garis keturunan manusia dan simpanse bercabang dari satu leluhur, lalu masing-masing terus berevolusi. Simpanse yang hidup sekarang bukan leluhur manusia, sehingga manusia tidak berasal dari simpanse. Simpanse juga tidak berhenti berevolusi dan tidak sedang menuju bentuk manusia, karena evolusi tidak memiliki tujuan."
+    },
+    {
+      "id": "11i-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sampel kayu yang masih hidup memancarkan 16 peluruhan C-14 per menit untuk setiap gram karbon. Sepotong arang dari sebuah gua purba hanya memancarkan 2 peluruhan per menit per gram karbon. Jika waktu paruh C-14 adalah 5.730 tahun, umur arang tersebut adalah ....",
+      "opsi": [
+        "11.460 tahun",
+        "22.920 tahun",
+        "45.840 tahun",
+        "17.190 tahun"
+      ],
+      "kunci": 3,
+      "pembahasan": "Aktivitas C-14 turun dari 16 menjadi 2, yaitu menjadi 1/8 bagian: 16 → 8 → 4 → 2, artinya tiga kali waktu paruh. Umur arang = 3 × 5.730 = 17.190 tahun. Nilai 11.460 tahun hanya dua waktu paruh, 22.920 tahun muncul jika salah menghitung empat kali paruh, dan 45.840 tahun berasal dari 8 × 5.730 karena mengira peluruhan berlangsung linear."
+    },
+    {
+      "id": "11i-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Data genotipe sebuah populasi bunga berjumlah 500 individu adalah sebagai berikut.\nAA: 200 individu\nAa: 200 individu\naa: 100 individu\nFrekuensi alel a dan keadaan populasi terhadap kesetimbangan Hardy-Weinberg adalah ....",
+      "opsi": [
+        "q = 0,4; seimbang karena nilai p ditambah q tepat sama dengan 1",
+        "q = 0,4; tidak seimbang karena Aa kurang dari harapan 240",
+        "q ≈ 0,45; seimbang karena q dihitung dari akar frekuensi aa",
+        "q = 0,2; tidak seimbang karena jumlah AA dan Aa sama besar"
+      ],
+      "kunci": 1,
+      "pembahasan": "Jumlah alel a = 2 × 100 + 200 = 400 dari 1.000 alel, jadi q = 0,4 dan p = 0,6. Jika seimbang, jumlah yang diharapkan adalah AA = 0,36 × 500 = 180, Aa = 0,48 × 500 = 240, dan aa = 0,16 × 500 = 80. Data menunjukkan heterozigot lebih sedikit dan homozigot lebih banyak dari harapan, jadi populasi tidak seimbang, misalnya karena perkawinan tidak acak. Menghitung q dari akar frekuensi aa hanya sah jika populasi sudah diketahui seimbang, dan p + q = 1 selalu berlaku sehingga bukan bukti kesetimbangan."
+    },
+    {
+      "id": "11i-32",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Seorang siswa menjalankan simulasi hanyutan genetik dengan banyak populasi terpisah yang semuanya dimulai dari frekuensi alel A = 0,5, tanpa seleksi, mutasi, dan migrasi. Pernyataan yang benar tentang hasil simulasi adalah ....",
+      "pernyataan": [
+        "Pada populasi berukuran 10 individu, frekuensi alel A lebih cepat menyimpang jauh dari 0,5 daripada pada populasi berukuran 1.000 individu.",
+        "Setelah banyak generasi, sebagian populasi kecil dapat kehilangan alel A sepenuhnya, sedangkan sebagian lain hanya memiliki alel A.",
+        "Alel yang hilang atau terfiksasi pada setiap populasi ditentukan secara kebetulan, bukan karena keunggulan alel tersebut.",
+        "Frekuensi alel A pada sebagian besar populasi akan naik karena alel A bersifat dominan."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena pengambilan gamet secara acak menimbulkan penyimpangan yang jauh lebih besar pada populasi kecil. Pernyataan (2) benar: lama-kelamaan alel dapat hilang atau terfiksasi, dan populasi yang berbeda bisa berakhir berbeda. Pernyataan (3) benar karena tanpa seleksi tidak ada alel yang diuntungkan. Pernyataan (4) salah karena sifat dominan tidak menaikkan frekuensi alel; tanpa seleksi, peluang alel A terfiksasi sama dengan frekuensi awalnya, yaitu 0,5."
+    },
+    {
+      "id": "11i-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tabel berikut menunjukkan persentase perbedaan urutan DNA suatu gen di antara empat spesies kerabat P, Q, R, dan S.\nP dengan Q: 2%\nP dengan R: 8%\nQ dengan R: 8%\nP dengan S: 12%\nQ dengan S: 12%\nR dengan S: 12%\nKesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "R berkerabat lebih dekat dengan P daripada Q berkerabat dengan P",
+        "P adalah nenek moyang langsung Q karena perbedaan keduanya paling kecil",
+        "S memisahkan diri paling awal dari nenek moyang bersama keempat spesies",
+        "R dan S membentuk satu kelompok karena keduanya jauh dari P dan Q"
+      ],
+      "kunci": 2,
+      "pembahasan": "P dan Q paling mirip (2%), sehingga keduanya bercabang paling akhir. R berbeda 8% dari P maupun Q, jadi R bergabung dengan kelompok P dan Q lebih awal. S berbeda 12% dari ketiganya, artinya S memisahkan diri paling awal. Spesies yang hidup sekarang tidak menjadi nenek moyang spesies lain yang juga hidup sekarang, dan R lebih mirip P daripada S (8% dibanding 12%) sehingga R dan S tidak satu kelompok."
+    },
+    {
+      "id": "11i-34",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Hanyutan genetik berpengaruh sangat kuat terhadap populasi badak jawa yang tinggal sekitar 70 ekor.",
+      "alasan": "Mutasi memunculkan alel yang benar-benar baru, tetapi lajunya rendah.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena pada populasi kecil, perubahan frekuensi alel secara kebetulan sangat besar sehingga keragaman gen badak jawa rendah. Alasan juga benar, mutasi memang sumber alel baru dengan laju rendah. Namun alasan tidak menjelaskan pernyataan, karena kuatnya hanyutan genetik disebabkan kecilnya ukuran populasi, bukan oleh mutasi."
+    },
+    {
+      "id": "11i-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Di sebuah pulau tersedia biji kecil yang lunak dan biji besar yang sangat keras, tetapi hampir tidak ada biji berukuran sedang. Sebaran kedalaman paruh burung pemakan biji di pulau itu tercatat sebagai berikut.\nKedalaman paruh (mm): 8; 10; 12; 14; 16\nGenerasi awal (%): 10; 20; 40; 20; 10\nSetelah 10 generasi (%): 25; 20; 10; 20; 25\nPola seleksi yang terjadi dan penjelasannya adalah ....",
+      "opsi": [
+        "seleksi disruptif, karena burung berparuh sedang kurang cocok dengan biji yang tersedia",
+        "seleksi stabilisasi, karena burung berparuh 12 mm masih ada pada generasi akhir",
+        "seleksi direksional, karena burung berparuh dalam terus bertambah banyak",
+        "hanyutan genetik, karena perubahan sebaran terjadi secara kebetulan saja"
+      ],
+      "kunci": 0,
+      "pembahasan": "Persentase burung berparuh sedang (12 mm) turun dari 40% menjadi 10%, sedangkan kedua ujung (8 mm dan 16 mm) naik dari 10% menjadi 25%. Kedua ujung diuntungkan karena paruh kecil cocok untuk biji kecil dan paruh besar cocok untuk biji keras, sehingga terjadi seleksi disruptif. Seleksi direksional hanya menggeser rata-rata ke satu arah, padahal paruh dangkal juga bertambah, dan pola yang sesuai dengan jenis makanan menunjukkan seleksi, bukan kebetulan."
+    },
+    {
+      "id": "11i-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Di sebuah kota berpenduduk 2.000 orang yang memenuhi kesetimbangan Hardy-Weinberg, 720 orang bergolongan darah O dan 900 orang bergolongan darah A. Perkiraan jumlah orang bergolongan darah AB adalah ....",
+      "opsi": [
+        "60 orang",
+        "260 orang",
+        "380 orang",
+        "120 orang"
+      ],
+      "kunci": 3,
+      "pembahasan": "Frekuensi golongan O = r² = 720 ÷ 2.000 = 0,36, jadi r = 0,6. Golongan A ditambah O = (p + r)² = 1.620 ÷ 2.000 = 0,81, sehingga p + r = 0,9 dan p = 0,3. Maka q = 1 − 0,3 − 0,6 = 0,1, dan golongan AB = 2pq = 2 × 0,3 × 0,1 = 0,06, yaitu 120 orang. Angka 380 adalah sisa penduduk (golongan B dan AB sekaligus), 260 adalah jumlah golongan B, dan 60 muncul jika lupa mengalikan dengan 2."
+    },
+    {
+      "id": "11i-37",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Sebuah populasi kadal di pulau diamati selama beberapa generasi. Keadaan berikut yang dapat mengubah frekuensi alel populasi tersebut adalah ....",
+      "pernyataan": [
+        "Kadal kawin secara acak tanpa memilih pasangan berdasarkan warna sisik.",
+        "Populasi kadal berukuran sangat besar dan tidak ada kadal yang datang atau pergi.",
+        "Semua genotipe kadal memiliki peluang hidup dan berkembang biak yang sama.",
+        "Sekelompok kadal dari pulau tetangga terbawa batang kayu hanyut lalu kawin dengan kadal setempat."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena perkawinan acak adalah salah satu syarat kesetimbangan Hardy-Weinberg, jadi tidak mengubah frekuensi alel. Pernyataan (2) salah karena populasi besar tanpa migrasi juga syarat kesetimbangan. Pernyataan (3) salah karena peluang hidup yang sama berarti tidak ada seleksi. Pernyataan (4) benar karena kadal pendatang membawa alel dari populasi lain (aliran gen), sehingga frekuensi alel berubah."
+    },
+    {
+      "id": "11i-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Rumput Anthoxanthum yang tumbuh di tanah bekas tambang yang tercemar logam berbunga sekitar satu minggu lebih awal daripada rumput sejenis di tanah normal tepat di sebelahnya. Kedua kelompok bersebelahan tanpa penghalang apa pun. Jenis spesiasi yang sedang berlangsung dan mekanisme isolasinya adalah ....",
+      "opsi": [
+        "spesiasi alopatrik dengan isolasi oleh penghalang geografis",
+        "spesiasi parapatrik dengan isolasi waktu berbunga",
+        "spesiasi simpatrik melalui poliploidi dengan isolasi gamet",
+        "spesiasi parapatrik dengan isolasi berupa hibrid yang mandul"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kedua kelompok bersebelahan tetapi menempati lingkungan berbeda (tanah tercemar dan tanah normal), ciri spesiasi parapatrik. Perbedaan waktu berbunga mengurangi penyerbukan silang, jadi isolasinya adalah isolasi waktu yang termasuk prazigotik. Tidak ada penghalang geografis sehingga bukan alopatrik, dan soal tidak menyebut poliploidi maupun hibrid mandul."
+    },
+    {
+      "id": "11i-39",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Menurut teori Darwin, individu yang hidup paling lama selalu merupakan individu yang paling fit.",
+      "alasan": "Dalam teori Darwin, kebugaran (fitness) diukur dari keberhasilan individu meninggalkan keturunan.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena individu yang berumur panjang tetapi sedikit atau tidak berketurunan tidak menyumbang banyak gen ke generasi berikutnya, jadi tidak dianggap paling fit. Alasan benar: fit berarti paling cocok dengan lingkungan sehingga meninggalkan keturunan paling banyak. Karena pernyataan salah, keduanya tidak dapat berhubungan sebab akibat."
+    },
+    {
+      "id": "11i-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah populasi siput darat di pulau berjumlah 900 ekor dengan frekuensi alel B = 0,2. Sebanyak 100 siput dari daratan yang memiliki frekuensi alel B = 0,8 terbawa banjir lalu bergabung dengan populasi pulau. Frekuensi alel B pada populasi gabungan adalah ....",
+      "opsi": [
+        "0,50",
+        "0,28",
+        "0,26",
+        "0,74"
+      ],
+      "kunci": 2,
+      "pembahasan": "Frekuensi gabungan adalah rata-rata yang ditimbang dengan jumlah individu: (900 × 0,2 + 100 × 0,8) ÷ 1.000 = (180 + 80) ÷ 1.000 = 0,26. Nilai 0,50 muncul jika kedua frekuensi dirata-ratakan begitu saja tanpa memperhatikan jumlah individu, sedangkan 0,28 muncul jika 0,08 ditambahkan langsung ke 0,2. Aliran gen ini membuat populasi pulau sedikit lebih mirip dengan populasi daratan."
+    },
+    {
+      "id": "11i-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada tahap awal perkembangan, embrio manusia memiliki lengkung faring seperti embrio ikan. Struktur yang berkembang dari lengkung faring pada manusia dan makna kemiripan tersebut adalah ....",
+      "opsi": [
+        "telinga tengah dan kelenjar leher; tanda program perkembangan dari leluhur bersama",
+        "insang yang berfungsi sebentar; manusia bernapas dengan insang selama di dalam rahim",
+        "paru-paru dan trakea; manusia berasal langsung dari ikan yang hidup sekarang",
+        "tulang ekor dan apendiks; kedua organ itu adalah sisa insang yang tidak berfungsi"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada ikan, lengkung faring berkembang menjadi insang, sedangkan pada manusia menjadi bagian telinga tengah, tulang lidah, dan kelenjar di leher. Kemiripan tahap awal menunjukkan program perkembangan yang diwarisi dari nenek moyang bersama. Embrio manusia tidak pernah bernapas dengan insang, dan manusia tidak berasal dari ikan yang hidup sekarang."
+    },
+    {
+      "id": "11i-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada suatu peternakan yang memenuhi kesetimbangan Hardy-Weinberg terdapat 1.600 domba, dan 144 di antaranya berbulu hitam. Warna hitam ditentukan alel resesif b. Perkiraan jumlah domba putih yang homozigot (BB) adalah ....",
+      "opsi": [
+        "672 ekor",
+        "1.456 ekor",
+        "1.120 ekor",
+        "784 ekor"
+      ],
+      "kunci": 3,
+      "pembahasan": "Frekuensi bb = q² = 144 ÷ 1.600 = 0,09, jadi q = 0,3 dan p = 0,7. Frekuensi BB = p² = 0,49, sehingga jumlahnya 0,49 × 1.600 = 784 ekor. Angka 672 adalah jumlah domba heterozigot (2pq × 1.600), 1.456 adalah seluruh domba putih, dan 1.120 berasal dari p × 1.600 tanpa dikuadratkan."
+    },
+    {
+      "id": "11i-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Needham memanaskan kaldu sebentar lalu menutup wadahnya, dan beberapa hari kemudian kaldu ditumbuhi mikroba. Spallanzani merebus kaldu lebih lama lalu menyegel labunya, dan kaldu tetap jernih. Perbedaan hasil kedua percobaan paling tepat dijelaskan oleh ....",
+      "opsi": [
+        "kaldu Needham lebih bergizi sehingga mikroba dapat muncul sendiri dari kaldunya",
+        "pemanasan Needham terlalu singkat sehingga tidak semua mikroba dalam kaldu mati",
+        "perebusan lama Spallanzani menghabiskan seluruh zat makanan di dalam kaldu",
+        "udara di labu Spallanzani berubah menjadi racun bagi mikroba saat disegel"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pemanasan yang singkat tidak membunuh semua mikroba, dan wadah Needham yang tidak tersegel rapat masih memungkinkan mikroba masuk, sehingga kaldu tetap ditumbuhi mikroba. Spallanzani merebus lebih lama dan menyegel labu, sehingga tidak ada mikroba yang tersisa maupun masuk. Mikroba tidak muncul sendiri dari kaldu, dan kaldu rebusan tetap mengandung zat makanan, terbukti dari Pasteur yang kaldunya keruh ketika leher labunya dipatahkan."
+    },
+    {
+      "id": "11i-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Di daerah endemis malaria, alel S penyebab anemia sel sabit bertahan dalam populasi. Pada suatu generasi, saat lahir frekuensi alel S = 0,1 dan genotipe tersebar sesuai Hardy-Weinberg. Hingga dewasa, peluang hidup orang AA adalah 80% (sebagian meninggal karena malaria), orang AS 100%, dan orang SS 0%. Frekuensi alel S di antara orang dewasa dan penjelasannya adalah ....",
+      "opsi": [
+        "sekitar 0,09; alel S berkurang karena seluruh orang SS meninggal sebelum mencapai usia dewasa",
+        "sekitar 0,22; alel S meningkat dua kali lipat karena heterozigot paling tahan terhadap malaria",
+        "sekitar 0,11; heterozigot paling tahan sehingga alel S bertahan walaupun SS tidak bertahan hidup",
+        "tetap 0,10; frekuensi alel tidak berubah karena seleksi hanya bekerja pada fenotipe individu"
+      ],
+      "kunci": 2,
+      "pembahasan": "Saat lahir: AA = 0,81, AS = 0,18, SS = 0,01. Yang bertahan sampai dewasa: AA = 0,81 × 0,8 = 0,648, AS = 0,18, SS = 0, totalnya 0,828. Alel S hanya ada pada AS, yaitu 0,18 ÷ 2 = 0,09, sehingga frekuensinya = 0,09 ÷ 0,828 ≈ 0,11. Nilai 0,09 muncul jika kematian AA akibat malaria diabaikan (0,09 ÷ 0,99), dan 0,22 muncul jika lupa membagi 0,18 dengan 2. Keunggulan heterozigot membuat alel S tetap bertahan meskipun SS letal."
+    },
+    {
+      "id": "11i-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Kemampuan mengecap rasa pahit PTC ditentukan alel dominan T. Di suatu populasi yang memenuhi kesetimbangan Hardy-Weinberg, 64% penduduk dapat mengecap PTC. Dua orang pengecap yang dipilih secara acak menikah. Peluang anak pertama mereka tidak dapat mengecap PTC adalah sekitar ....",
+      "opsi": [
+        "14%",
+        "5,8%",
+        "56%",
+        "36%"
+      ],
+      "kunci": 0,
+      "pembahasan": "Bukan pengecap (tt) = 36%, jadi q = 0,6 dan p = 0,4. Di antara pengecap, peluang seseorang heterozigot = 2pq ÷ (p² + 2pq) = 0,48 ÷ 0,64 = 0,75. Anak tt hanya mungkin jika kedua orang tua heterozigot, dengan peluang 1/4, sehingga peluangnya = 0,75 × 0,75 × 0,25 ≈ 0,14 atau 14%. Nilai 5,8% muncul jika memakai 2pq = 0,48 tanpa membatasi pada pengecap, 56% muncul jika lupa faktor 1/4, dan 36% adalah frekuensi tt pada seluruh populasi."
+    },
+    {
+      "id": "11i-46",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Pada musim kemarau panjang di sebuah pulau Galapagos, biji kecil yang lunak hampir habis sehingga burung finch terpaksa memakan biji besar yang keras. Banyak burung mati, dan burung yang bertahan rata-rata berparuh lebih dalam. Rata-rata kedalaman paruh anak-anak mereka pada generasi berikutnya juga lebih besar daripada sebelum kemarau. Pernyataan yang benar tentang peristiwa ini adalah ....",
+      "pernyataan": [
+        "Peristiwa ini merupakan seleksi direksional terhadap kedalaman paruh.",
+        "Kedalaman paruh setidaknya sebagian diwariskan, karena rata-rata generasi berikutnya ikut bergeser.",
+        "Burung tidak memperdalam paruhnya selama hidup; yang berubah adalah komposisi populasinya.",
+        "Jika kemudian hujan lebat membuat biji kecil kembali melimpah, arah seleksi dapat berbalik."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena individu di satu ujung sebaran (paruh dalam) diuntungkan sehingga rata-rata bergeser. Pernyataan (2) benar karena seleksi hanya mengubah generasi berikutnya jika sifat itu diwariskan. Pernyataan (3) benar karena perubahan terjadi melalui berbedanya kelangsungan hidup individu yang sudah bervariasi, bukan karena individu berubah. Pernyataan (4) benar karena arah seleksi bergantung pada lingkungan, sehingga sifat yang menguntungkan dapat menjadi kurang menguntungkan saat lingkungan berubah."
+    },
+    {
+      "id": "11i-47",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Pada populasi yang berada dalam kesetimbangan Hardy-Weinberg, frekuensi genotipe AA, Aa, dan aa selalu sama besar, yaitu masing-masing sepertiga.",
+      "alasan": "Dalam kesetimbangan Hardy-Weinberg, frekuensi alel dominan akan terus meningkat dari generasi ke generasi.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena frekuensi genotipe ditentukan oleh p², 2pq, dan q²; jika AA dan aa masing-masing sepertiga, maka p dan q masing-masing sekitar 0,58 sehingga p + q tidak sama dengan 1, jadi keadaan itu mustahil. Alasan juga salah karena dalam kesetimbangan, frekuensi alel tetap dari generasi ke generasi, dan sifat dominan tidak membuat alel bertambah."
+    },
+    {
+      "id": "11i-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Laju perubahan netral pada suatu gen diperkirakan 2 perbedaan basa per 10 juta tahun pada setiap garis keturunan. Gen yang sama pada spesies P dan spesies Q berbeda 24 basa. Perkiraan waktu sejak P dan Q memisah dari nenek moyang bersamanya adalah ....",
+      "opsi": [
+        "120 juta tahun",
+        "30 juta tahun",
+        "240 juta tahun",
+        "60 juta tahun"
+      ],
+      "kunci": 3,
+      "pembahasan": "Setelah memisah, perubahan menumpuk pada kedua garis keturunan sekaligus, jadi perbedaan antara P dan Q bertambah 2 + 2 = 4 basa setiap 10 juta tahun. Waktu = 24 ÷ 4 × 10 juta = 60 juta tahun. Nilai 120 juta tahun muncul jika lupa bahwa kedua garis keturunan sama-sama berubah, sedangkan 240 juta tahun berasal dari 24 × 10 juta."
+    },
+    {
+      "id": "11i-49",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Populasi I seluruhnya bergenotipe AA dan populasi II seluruhnya bergenotipe aa, dengan jumlah individu yang sama. Kedua populasi digabung dan kawin secara acak, tanpa seleksi, mutasi, atau migrasi lanjutan. Frekuensi genotipe Aa pada keturunan generasi pertama dan keadaan populasinya adalah ....",
+      "opsi": [
+        "0; keturunan tetap homozigot karena seluruh induknya hanya bergenotipe homozigot",
+        "0,50; proporsi genotipe sudah sesuai Hardy-Weinberg setelah satu generasi kawin acak",
+        "0,25; proporsi heterozigot baru separuh dari harapan Hardy-Weinberg pada generasi ini",
+        "0,50; frekuensi alel A naik menjadi 0,75 karena alel A bersifat dominan terhadap a"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada populasi gabungan p = q = 0,5. Dengan kawin acak, gamet A dan a bertemu sesuai peluangnya, sehingga keturunan pertama sudah AA = 0,25, Aa = 0,50, dan aa = 0,25, yaitu proporsi Hardy-Weinberg. Keturunan tidak tetap homozigot karena perkawinan AA dengan aa menghasilkan Aa. Frekuensi alel tetap 0,5 karena dominansi tidak mengubah frekuensi alel."
+    },
+    {
+      "id": "11i-50",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Tabel berikut menunjukkan data beberapa fosil hominin.\nFosil K: volume otak sekitar 450 cc, umur sekitar 3,2 juta tahun\nFosil M: volume otak sekitar 950 cc, umur sekitar 1 juta tahun\nFosil N: volume otak sekitar 400 cc, tinggi sekitar 1,1 m, umur sekitar 60.000 sampai 100.000 tahun, ditemukan di Flores bersama alat batu\nFosil L: volume otak sekitar 1.350 cc, berdagu, muncul sekitar 300.000 tahun lalu dan bertahan sampai sekarang\nPenafsiran yang paling tepat adalah ....",
+      "opsi": [
+        "Volume otak selalu bertambah lurus terhadap waktu, sehingga N pasti lebih tua daripada K",
+        "L adalah keturunan langsung N karena keduanya hidup pada rentang waktu yang berdekatan",
+        "Pohon evolusi hominin bercabang, karena hominin berotak kecil seperti N hidup sezaman dengan L",
+        "K dan N adalah satu spesies yang sama karena volume otak keduanya hampir sama besar"
+      ],
+      "kunci": 2,
+      "pembahasan": "Fosil N (seperti Homo floresiensis) berotak kecil tetapi hidup ketika L (Homo sapiens) sudah ada, sehingga evolusi hominin tidak berupa satu garis lurus dari otak kecil ke otak besar, melainkan bercabang. Umur N jauh lebih muda daripada K, jadi volume otak tidak dapat dipakai untuk menentukan umur. Hidup sezaman tidak berarti keturunan langsung, dan volume otak yang mirip tidak cukup untuk menyatakan K dan N satu spesies karena umur dan ciri lainnya sangat berbeda."
+    }
+  ]
+}

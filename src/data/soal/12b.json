@@ -1,0 +1,674 @@
+{
+  "id": "12b",
+  "judul": "Jaringan Hewan",
+  "soal": [
+    {
+      "id": "12b-01",
+      "level": "OSK",
+      "teks": "Dinding alveolus paru-paru tersusun atas jaringan epitel yang sesuai dengan fungsinya sebagai tempat pertukaran gas. Jenis epitel tersebut dan alasannya adalah ....",
+      "opsi": [
+        "epitel pipih selapis, karena sangat tipis sehingga gas mudah berdifusi",
+        "epitel pipih berlapis banyak, karena tahan terhadap gesekan udara",
+        "epitel silindris selapis bersilia, karena silia menggerakkan oksigen masuk",
+        "epitel kubus selapis, karena menyekresikan gas oksigen ke darah"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pertukaran gas berlangsung secara difusi, dan difusi paling cepat melalui lapisan yang sangat tipis. Epitel pipih selapis hanya satu lapis sel gepeng sehingga cocok untuk alveolus. Epitel berlapis banyak justru memperlambat difusi, epitel bersilia terdapat di saluran napas (trakea), dan oksigen tidak disekresikan oleh sel."
+    },
+    {
+      "id": "12b-02",
+      "level": "OSK",
+      "teks": "Kandung kemih dapat mengembang besar ketika penuh berisi urin tanpa robek, lalu kembali mengecil setelah dikosongkan. Kemampuan ini terutama didukung oleh jaringan epitel jenis ....",
+      "opsi": [
+        "epitel pipih selapis",
+        "epitel silindris berlapis semu",
+        "epitel transisional",
+        "epitel kubus berlapis"
+      ],
+      "kunci": 2,
+      "pembahasan": "Epitel transisional terdiri atas beberapa lapis sel yang bentuknya dapat berubah: membulat saat kandung kemih kosong dan menjadi gepeng saat teregang. Epitel ini terdapat pada kandung kemih dan ureter. Epitel pipih selapis terlalu tipis untuk menahan regangan dan urin, sedangkan epitel silindris berlapis semu terdapat di saluran napas."
+    },
+    {
+      "id": "12b-03",
+      "level": "OSK",
+      "teks": "Hasil pengamatan sebuah preparat otot: sel bergaris melintang, bercabang, memiliki satu atau dua inti di tengah sel, dan terdapat cakram (diskus) interkalar di antara sel. Otot tersebut bekerja ....",
+      "opsi": [
+        "secara sadar dan cepat lelah",
+        "tanpa disadari dan terus-menerus berirama",
+        "secara sadar dan lambat",
+        "tanpa disadari dan hanya ketika ada rangsang dari saraf otonom"
+      ],
+      "kunci": 1,
+      "pembahasan": "Ciri bergaris, bercabang, inti di tengah, dan diskus interkalar adalah otot jantung. Otot jantung bekerja di luar kesadaran dan berkontraksi berirama sepanjang hidup karena memiliki pemacu sendiri (nodus SA); saraf otonom hanya mempercepat atau memperlambat detaknya. Bekerja secara sadar adalah ciri otot rangka."
+    },
+    {
+      "id": "12b-04",
+      "level": "OSK",
+      "teks": "Daun telinga dapat dilipat lalu kembali ke bentuk semula. Jenis tulang rawan yang menyusun daun telinga adalah ....",
+      "opsi": [
+        "tulang rawan hialin",
+        "tulang rawan fibrosa",
+        "tulang kompak",
+        "tulang rawan elastis"
+      ],
+      "kunci": 3,
+      "pembahasan": "Tulang rawan elastis mengandung banyak serabut elastin sehingga lentur dan kembali ke bentuk semula; terdapat pada daun telinga dan epiglotis. Tulang rawan hialin terdapat di ujung tulang panjang, trakea, dan hidung, sedangkan tulang rawan fibrosa yang kuat menahan tekanan terdapat pada cakram antarruas tulang belakang."
+    },
+    {
+      "id": "12b-05",
+      "level": "OSK",
+      "teks": "Arah perjalanan impuls saraf pada sebuah neuron yang benar adalah ....",
+      "opsi": [
+        "akson → badan sel → dendrit → ujung akson",
+        "badan sel → dendrit → akson → ujung akson",
+        "ujung akson → akson → badan sel → dendrit",
+        "dendrit → badan sel → akson → ujung akson"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dendrit menerima rangsang dan meneruskannya ke badan sel. Dari badan sel, impuls dibawa menjauh melalui akson menuju ujung akson, tempat neurotransmiter dilepaskan ke sinapsis. Pada sinapsis kimia impuls hanya dapat berjalan satu arah, sehingga urutan yang dibalik tidak terjadi pada neuron normal."
+    },
+    {
+      "id": "12b-06",
+      "level": "OSK",
+      "teks": "Darah digolongkan ke dalam jaringan ikat walaupun bentuknya cair. Alasan yang paling tepat adalah ....",
+      "opsi": [
+        "darah mengikat dan menghubungkan semua organ menjadi satu kesatuan secara fisik",
+        "darah terdiri atas sel-sel yang tersebar di dalam matriks ekstraseluler berupa plasma",
+        "darah tersusun atas sel-sel yang berdempetan rapat tanpa ruang antarsel",
+        "darah mampu berkontraksi sendiri sehingga dapat mengalir ke seluruh tubuh tanpa jantung"
+      ],
+      "kunci": 1,
+      "pembahasan": "Ciri jaringan ikat adalah sel-sel yang tersebar dalam banyak matriks (bahan antarsel). Pada darah, sel darah merah, sel darah putih, dan keping darah tersebar dalam plasma sebagai matriks cair. Sel yang tersusun rapat tanpa ruang antarsel adalah ciri epitel, dan kemampuan berkontraksi adalah ciri otot."
+    },
+    {
+      "id": "12b-07",
+      "level": "OSP",
+      "teks": "Untuk menghitung sel darah merah, darah diencerkan 200 kali lalu dimasukkan ke hemositometer. Setiap kotak kecil berukuran 0,2 mm × 0,2 mm dengan kedalaman 0,1 mm. Jumlah eritrosit pada 5 kotak kecil adalah 500 sel. Jumlah eritrosit dalam darah adalah ....",
+      "opsi": [
+        "25.000 sel per mm³",
+        "25.000.000 sel per mm³",
+        "5.000.000 sel per mm³",
+        "1.000.000 sel per mm³"
+      ],
+      "kunci": 2,
+      "pembahasan": "Volume satu kotak kecil = 0,2 × 0,2 × 0,1 = 0,004 mm³, jadi volume 5 kotak = 0,02 mm³. Jumlah sel = 500 ÷ 0,02 × 200 = 5.000.000 sel per mm³, nilai yang normal bagi orang dewasa. Hasil 25.000 diperoleh jika lupa mengalikan faktor pengenceran, sedangkan 25.000.000 diperoleh jika volume yang dipakai hanya satu kotak."
+    },
+    {
+      "id": "12b-08",
+      "level": "OSP",
+      "teks": "Gambar berikut adalah sarkomer otot rangka saat relaksasi. Saat otot berkontraksi, panjang sarkomer berkurang menjadi 2,0 µm, sedangkan panjang filamen aktin dan miosin tidak berubah. Panjang pita I dan zona H setelah kontraksi berturut-turut adalah ....",
+      "opsi": [
+        "0,4 µm dan 0 µm",
+        "0,8 µm dan 0,4 µm",
+        "0,4 µm dan 0,4 µm",
+        "0,8 µm dan 0 µm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pita A sama dengan panjang miosin dan tetap 1,6 µm. Pita I = panjang sarkomer − pita A = 2,0 − 1,6 = 0,4 µm (sebelumnya 0,8 µm). Zona H = panjang sarkomer − 2 × panjang aktin = 2,0 − 2,0 = 0 µm, artinya ujung-ujung aktin bertemu di tengah. Filamen tidak memendek; yang terjadi adalah aktin bergeser masuk di antara miosin.",
+      "gambar": {
+        "file": "12b-08.png",
+        "alt": "Skema sarkomer saat relaksasi: panjang sarkomer 2,4 µm antara dua garis Z, filamen miosin 1,6 µm di tengah, dan filamen aktin 1,0 µm dari setiap garis Z"
+      }
+    },
+    {
+      "id": "12b-09",
+      "level": "OSP",
+      "teks": "Dinding lambung tersusun atas beberapa jaringan yang bekerja sama. Jaringan yang menghasilkan gerak meremas (peristaltik) dan jaringan yang menyekresikan pepsinogen berturut-turut adalah ....",
+      "opsi": [
+        "jaringan otot lurik dan jaringan ikat",
+        "jaringan otot polos dan jaringan epitel kelenjar",
+        "jaringan saraf dan jaringan otot polos",
+        "jaringan epitel kelenjar dan jaringan otot polos"
+      ],
+      "kunci": 1,
+      "pembahasan": "Lapisan muskularis lambung tersusun atas otot polos yang berkontraksi tanpa disadari untuk mengaduk dan meremas makanan. Pepsinogen disekresikan oleh sel-sel kelenjar lambung yang merupakan epitel kelenjar pada lapisan mukosa. Otot lurik tidak terdapat di dinding lambung, dan jaringan saraf mengatur kontraksi tetapi tidak menghasilkan gerak itu sendiri."
+    },
+    {
+      "id": "12b-10",
+      "level": "OSP",
+      "teks": "Pada penyakit multiple sclerosis, selubung mielin pada neuron di otak dan sumsum tulang belakang rusak. Akibat yang terjadi dan sel neuroglia yang selubungnya rusak berturut-turut adalah ....",
+      "opsi": [
+        "penghantaran impuls makin cepat; sel Schwann",
+        "penghantaran impuls melambat; sel Schwann",
+        "penghantaran impuls melambat; oligodendrosit",
+        "impuls berhenti di badan sel; astrosit"
+      ],
+      "kunci": 2,
+      "pembahasan": "Mielin membuat impuls melompat dari satu nodus Ranvier ke nodus berikutnya (hantaran saltatori), sehingga kerusakan mielin memperlambat atau mengacaukan penghantaran impuls. Di sistem saraf pusat (otak dan sumsum tulang belakang), mielin dibentuk oleh oligodendrosit. Sel Schwann membentuk mielin di sistem saraf tepi."
+    },
+    {
+      "id": "12b-11",
+      "level": "OSP",
+      "teks": "Osteosit pada tulang kompak terkurung di dalam lakuna yang dikelilingi matriks keras berkapur, tetapi tetap hidup dan memperoleh zat makanan. Zat makanan sampai ke osteosit melalui ....",
+      "opsi": [
+        "kanalikuli yang menghubungkan lakuna dengan saluran Havers berisi pembuluh darah",
+        "difusi langsung menembus matriks kapur yang keras dari permukaan luar tulang",
+        "pembuluh darah kecil yang masuk dan menembus setiap lakuna",
+        "cairan sendi yang meresap dari ujung tulang melalui tulang rawan dan sumsum"
+      ],
+      "kunci": 0,
+      "pembahasan": "Saluran Havers di tengah setiap sistem Havers (osteon) berisi pembuluh darah dan saraf. Dari lakuna terdapat saluran halus (kanalikuli) yang berisi juluran osteosit dan menghubungkan lakuna satu dengan lainnya hingga ke saluran Havers, sehingga zat dapat berpindah. Matriks berkapur sangat sulit ditembus zat secara langsung, dan pembuluh darah tidak masuk ke setiap lakuna."
+    },
+    {
+      "id": "12b-12",
+      "level": "OSP",
+      "teks": "Gambar berikut menunjukkan skema tiga jenis sel otot P, Q, dan R. Pasangan jenis otot dan contoh letaknya yang benar adalah ....",
+      "opsi": [
+        "P pada dinding jantung, Q pada otot bisep lengan, R pada dinding usus",
+        "P pada dinding usus, Q pada dinding jantung, R pada otot bisep lengan",
+        "P pada otot bisep lengan, Q pada dinding usus, R pada dinding jantung",
+        "P pada otot bisep lengan, Q pada dinding jantung, R pada dinding usus"
+      ],
+      "kunci": 3,
+      "pembahasan": "P berbentuk silinder panjang, bergaris, dan memiliki banyak inti di tepi, yaitu otot rangka seperti otot bisep. Q bergaris, bercabang, berinti di tengah, dan dibatasi diskus interkalar, yaitu otot jantung. R berbentuk gelendong tanpa garis dengan satu inti di tengah, yaitu otot polos pada dinding usus. Garis melintang pada otot jantung sering membuat siswa mengira itu otot rangka, padahal otot rangka tidak bercabang dan berinti banyak.",
+      "gambar": {
+        "file": "12b-12.png",
+        "alt": "Skema tiga jenis sel otot: P silinder panjang bergaris dengan banyak inti di tepi, Q bergaris bercabang dengan inti di tengah dan diskus interkalar, R berbentuk gelendong tanpa garis dengan satu inti"
+      }
+    },
+    {
+      "id": "12b-13",
+      "level": "OSN",
+      "teks": "Saraf siatik katak yang masih terhubung dengan otot betisnya dirangsang listrik pada dua titik. Titik pertama berjarak 1,0 cm dari otot dan titik kedua berjarak 3,0 cm dari otot. Waktu dari rangsangan sampai otot mulai berkontraksi adalah 4,0 ms untuk titik pertama dan 4,5 ms untuk titik kedua. Kecepatan rambat impuls dan jenis serabut saraf tersebut adalah ....",
+      "opsi": [
+        "40 m/s; serabut tidak bermielin",
+        "6,7 m/s; serabut tidak bermielin",
+        "40 m/s; serabut bermielin",
+        "4 m/s; serabut bermielin"
+      ],
+      "kunci": 2,
+      "pembahasan": "Selisih waktu (4,5 − 4,0 = 0,5 ms) hanya disebabkan selisih jarak yang ditempuh impuls (3,0 − 1,0 = 2,0 cm), sedangkan waktu di sambungan saraf-otot dan waktu kontraksi sama untuk kedua titik. Kecepatan = 0,020 m ÷ 0,0005 s = 40 m/s. Kecepatan setinggi ini menunjukkan hantaran saltatori pada serabut bermielin, karena serabut tak bermielin umumnya hanya sekitar 0,5 sampai 2 m/s. Nilai 6,7 m/s diperoleh jika jarak 3,0 cm langsung dibagi 4,5 ms, padahal waktu itu juga memuat waktu di sambungan saraf-otot dan waktu kontraksi otot."
+    },
+    {
+      "id": "12b-14",
+      "level": "OSN",
+      "teks": "Hasil pemeriksaan darah seorang pasien menunjukkan jumlah leukosit 8.000 sel per mm³. Pada hitung jenis dari 200 leukosit diperoleh: neutrofil 122, limfosit 50, monosit 10, eosinofil 16, dan basofil 2. Nilai normal eosinofil adalah 1% sampai 4%. Jumlah eosinofil pasien dan dugaan penyebab yang paling sesuai adalah ....",
+      "opsi": [
+        "640 sel per mm³; infeksi bakteri akut",
+        "640 sel per mm³; infeksi cacing atau alergi",
+        "160 sel per mm³; infeksi cacing atau alergi",
+        "1.280 sel per mm³; infeksi virus"
+      ],
+      "kunci": 1,
+      "pembahasan": "Persentase eosinofil = 16 ÷ 200 = 8%, di atas nilai normal. Jumlah mutlaknya = 8% × 8.000 = 640 sel per mm³. Eosinofil meningkat terutama pada infeksi cacing dan reaksi alergi. Infeksi bakteri akut terutama meningkatkan neutrofil, sedangkan persentase neutrofil pasien (61%) masih dalam batas umum."
+    },
+    {
+      "id": "12b-15",
+      "level": "OSN",
+      "teks": "Pada awal abad ke-20, peneliti mengikat saluran pankreas anjing. Beberapa minggu kemudian sel-sel penghasil enzim pencernaan (asinus) rusak, tetapi kadar gula darah anjing tetap normal. Sebaliknya, anjing yang seluruh pankreasnya diangkat menderita diabetes. Kesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "Pengatur gula darah dihasilkan pulau Langerhans (bagian endokrin) dan masuk langsung ke darah tanpa saluran",
+        "Zat pengatur gula darah dihasilkan oleh sel asinus dan dialirkan melalui saluran pankreas",
+        "Enzim pencernaan pankreas berperan menurunkan kadar gula darah",
+        "Pengikatan saluran pankreas merusak seluruh jaringan pankreas sehingga pankreas tidak berperan dalam pengaturan gula darah"
+      ],
+      "kunci": 0,
+      "pembahasan": "Setelah saluran diikat, bagian eksokrin (asinus) yang menyalurkan enzim lewat saluran rusak, tetapi gula darah tetap normal. Artinya pengatur gula darah tidak berasal dari asinus dan tidak memerlukan saluran. Pengangkatan seluruh pankreas menimbulkan diabetes, jadi pengatur itu tetap berada di pankreas, yaitu pulau Langerhans yang bersifat endokrin dan menyekresikan insulin langsung ke darah."
+    },
+    {
+      "id": "12b-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Permukaan dalam usus halus dilapisi epitel yang selnya tinggi, tersusun satu lapis, bermikrovili, dan diselingi sel goblet. Jenis epitel tersebut dan tugas utamanya adalah ....",
+      "opsi": [
+        "epitel pipih berlapis; melindungi dinding usus dari gesekan makanan",
+        "epitel kubus selapis; menyaring darah dan menghasilkan urin primer",
+        "epitel silindris berlapis semu bersilia; menyapu debu ke tenggorokan",
+        "epitel silindris selapis; menyerap sari makanan dan menghasilkan lendir"
+      ],
+      "kunci": 3,
+      "pembahasan": "Sel tinggi yang tersusun satu lapis adalah epitel silindris selapis. Mikrovili memperluas permukaan penyerapan, sedangkan sel goblet menghasilkan lendir pelindung. Epitel pipih berlapis terdapat di kerongkongan dan rongga mulut, epitel kubus selapis di tubulus ginjal, dan epitel bersilia berlapis semu di saluran napas."
+    },
+    {
+      "id": "12b-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Tendon Achilles menghubungkan otot betis dengan tulang tumit dan harus kuat menahan tarikan ke satu arah. Jaringan penyusun tendon adalah ....",
+      "opsi": [
+        "jaringan ikat longgar",
+        "jaringan ikat padat teratur",
+        "jaringan ikat padat tidak teratur",
+        "tulang rawan hialin"
+      ],
+      "kunci": 1,
+      "pembahasan": "Tendon tersusun atas serabut kolagen yang rapat dan sejajar, ciri jaringan ikat padat teratur, sehingga sangat kuat menahan tarikan searah. Jaringan ikat padat tidak teratur, seperti dermis, serabutnya berjalinan ke segala arah. Jaringan ikat longgar serabutnya jarang, dan tulang rawan hialin terdapat di ujung tulang pada sendi."
+    },
+    {
+      "id": "12b-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kelenjar minyak (sebasea) di kulit mengeluarkan sekret dengan cara seluruh sel kelenjar hancur dan menjadi bagian dari sekret. Cara sekresi ini disebut ....",
+      "opsi": [
+        "merokrin",
+        "apokrin",
+        "holokrin",
+        "endokrin"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada sekresi holokrin seluruh sel hancur menjadi sekret, seperti pada kelenjar sebasea. Pada merokrin sekret keluar lewat eksositosis dan sel tetap utuh, sedangkan pada apokrin hanya ujung atas sel yang ikut terlepas, misalnya kelenjar susu. Endokrin bukan cara sekresi eksokrin, melainkan kelenjar tanpa saluran yang hasilnya masuk ke darah."
+    },
+    {
+      "id": "12b-19",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang jaringan epitel berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Sel-sel epitel tersusun rapat dengan sedikit sekali bahan di antaranya.",
+        "Jaringan epitel bertumpu pada lapisan tipis yang disebut membran basal.",
+        "Jaringan epitel tidak memiliki pembuluh darah.",
+        "Sel epitel memperoleh zat makanan melalui difusi dari jaringan ikat di bawahnya."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena sel epitel rapat dan hampir tanpa matriks. Pernyataan (2) benar karena seluruh epitel bertumpu pada membran basal. Pernyataan (3) benar karena epitel bersifat avaskular, walaupun dapat berisi ujung saraf. Pernyataan (4) benar karena tanpa pembuluh darah, makanan dan oksigen sampai ke sel epitel melalui difusi dari jaringan ikat di bawahnya."
+    },
+    {
+      "id": "12b-20",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Epitel silindris berlapis semu tersusun atas beberapa lapis sel.",
+      "alasan": "Inti sel-sel epitel silindris berlapis semu terletak pada ketinggian yang berbeda-beda.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena epitel berlapis semu sebenarnya hanya selapis; setiap selnya tetap menyentuh membran basal. Alasan benar: letak inti yang berbeda-beda tingginya membuat epitel ini tampak berlapis. Karena pernyataannya salah, tidak ada hubungan sebab akibat yang dapat dinilai."
+    },
+    {
+      "id": "12b-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Saat jarimu tertusuk duri, impuls dibawa dari reseptor nyeri di kulit menuju sumsum tulang belakang. Neuron yang membawa impuls tersebut adalah ....",
+      "opsi": [
+        "neuron sensorik (aferen)",
+        "neuron motorik (eferen)",
+        "interneuron (penghubung)",
+        "sel Schwann (neuroglia)"
+      ],
+      "kunci": 0,
+      "pembahasan": "Neuron sensorik atau aferen membawa impuls dari reseptor menuju sistem saraf pusat. Neuron motorik membawa perintah dari pusat ke otot atau kelenjar, interneuron menghubungkan neuron di dalam otak dan sumsum tulang belakang, sedangkan sel Schwann adalah sel glia pembentuk mielin yang tidak menghantarkan impuls."
+    },
+    {
+      "id": "12b-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kelenjar berikut yang hasilnya langsung masuk ke dalam darah tanpa melalui saluran adalah ....",
+      "opsi": [
+        "kelenjar ludah",
+        "kelenjar keringat",
+        "kelenjar susu",
+        "kelenjar tiroid"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kelenjar tiroid adalah kelenjar endokrin yang tidak bersaluran, sehingga hormonnya langsung masuk ke darah. Kelenjar ludah, keringat, dan susu adalah kelenjar eksokrin yang mengalirkan hasilnya melalui saluran ke rongga organ atau permukaan tubuh."
+    },
+    {
+      "id": "12b-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ketika kadar kalsium darah turun, tubuh melepaskan kalsium dari matriks tulang ke dalam darah. Sel tulang yang berperan meluruhkan matriks tulang tersebut adalah ....",
+      "opsi": [
+        "osteoblas",
+        "osteoklas",
+        "osteosit",
+        "kondrosit"
+      ],
+      "kunci": 1,
+      "pembahasan": "Osteoklas adalah sel besar berinti banyak yang meluruhkan matriks tulang sehingga kalsium terlepas ke darah. Osteoblas justru membentuk matriks tulang baru, osteosit merawat matriks dari dalam lakuna, dan kondrosit adalah sel tulang rawan."
+    },
+    {
+      "id": "12b-24",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan berikut. Pernyataan yang sesuai dengan ciri otot polos adalah ....",
+      "pernyataan": [
+        "Sel berbentuk gelendong dengan satu inti di tengah.",
+        "Memiliki garis melintang gelap terang yang jelas.",
+        "Bekerja di luar kesadaran dan tidak mudah lelah.",
+        "Terdapat pada otot bisep lengan dan otot lidah."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena sel otot polos berbentuk gelendong dengan satu inti di tengah. Pernyataan (2) salah karena otot polos tidak bergaris melintang; garis itu ciri otot lurik dan otot jantung. Pernyataan (3) benar karena otot polos dikendalikan saraf otonom dan tahan lama berkontraksi. Pernyataan (4) salah karena otot bisep dan lidah adalah otot lurik."
+    },
+    {
+      "id": "12b-25",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Penyembuhan cedera tulang rawan berlangsung jauh lebih lambat daripada penyembuhan luka kulit.",
+      "alasan": "Tulang rawan tidak memiliki pembuluh darah sehingga zat makanan hanya sampai ke selnya melalui difusi.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar karena cedera tulang rawan, misalnya pada meniskus lutut, sangat lambat pulih. Alasan benar karena tulang rawan avaskular dan kondrosit hanya memperoleh zat makanan melalui difusi lewat matriks. Kurangnya pasokan darah inilah yang menyebabkan penyembuhan lambat, jadi keduanya berhubungan sebab akibat."
+    },
+    {
+      "id": "12b-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada sebuah preparat terlihat sel-sel besar yang tampak kosong seperti jaring sarang lebah, dengan inti pipih yang terdesak ke tepi sel. Jaringan tersebut adalah ....",
+      "opsi": [
+        "jaringan tulang rawan hialin",
+        "jaringan epitel kubus",
+        "jaringan lemak (adiposa)",
+        "jaringan otot jantung"
+      ],
+      "kunci": 2,
+      "pembahasan": "Sel lemak berisi butir lemak besar yang larut saat preparat dibuat, sehingga sel tampak kosong dan intinya terdesak ke tepi. Tulang rawan hialin menunjukkan kondrosit di dalam lakuna pada matriks licin, epitel kubus berupa sel rapat berbentuk kotak, dan otot jantung berupa serabut bercabang dan bergaris."
+    },
+    {
+      "id": "12b-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sel neuroglia di otak dan sumsum tulang belakang yang berperan memakan sisa sel mati dan mikroba adalah ....",
+      "opsi": [
+        "mikroglia",
+        "astrosit",
+        "sel ependima",
+        "oligodendrosit"
+      ],
+      "kunci": 0,
+      "pembahasan": "Mikroglia adalah fagosit di sistem saraf pusat yang memakan sisa sel dan mikroba. Astrosit menopang neuron dan ikut membentuk sawar darah-otak, sel ependima ikut membuat cairan serebrospinal, dan oligodendrosit membentuk mielin."
+    },
+    {
+      "id": "12b-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Berdasarkan tugasnya, hati termasuk ke dalam dua sistem organ, yaitu sistem ....",
+      "opsi": [
+        "peredaran darah dan pernapasan",
+        "hormon dan gerak",
+        "limfatik dan reproduksi",
+        "pencernaan dan ekskresi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Hati menghasilkan empedu yang membantu pencernaan lemak, sehingga termasuk sistem pencernaan. Hati juga membuang sisa metabolisme, misalnya membentuk urea dan pigmen empedu dari perombakan sel darah merah tua, sehingga termasuk sistem ekskresi. Hati tidak berperan utama dalam pernapasan, gerak, atau reproduksi."
+    },
+    {
+      "id": "12b-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Epitel yang melapisi rongga mulut dan epidermis kulit sama-sama berupa epitel pipih berlapis. Perbedaan keduanya adalah ....",
+      "opsi": [
+        "rongga mulut berlapis keratin, sedangkan epidermis kulit tidak",
+        "epidermis kulit berlapis keratin, sedangkan rongga mulut tidak",
+        "epidermis kulit hanya selapis, sedangkan rongga mulut berlapis",
+        "rongga mulut bersilia, sedangkan epidermis kulit bermikrovili"
+      ],
+      "kunci": 1,
+      "pembahasan": "Epidermis kulit adalah epitel pipih berlapis berkeratin yang tahan kekeringan dan gesekan. Rongga mulut, kerongkongan, dan vagina dilapisi epitel pipih berlapis tanpa keratin yang tetap lembap. Keduanya sama-sama berlapis banyak, dan keduanya tidak bersilia."
+    },
+    {
+      "id": "12b-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Saat relaksasi, panjang sarkomer otot rangka 2,6 µm dan zona H 0,6 µm. Panjang filamen miosin 1,6 µm. Saat berkontraksi, panjang sarkomer menjadi 2,2 µm, sedangkan panjang filamen tidak berubah. Panjang zona H dan pita I saat kontraksi berturut-turut adalah ....",
+      "opsi": [
+        "0,4 µm dan 0,6 µm",
+        "0,2 µm dan 1,0 µm",
+        "0,2 µm dan 0,6 µm",
+        "0 µm dan 0,2 µm"
+      ],
+      "kunci": 2,
+      "pembahasan": "Panjang aktin dari satu garis Z = (2,6 − 0,6) ÷ 2 = 1,0 µm. Saat kontraksi, zona H = 2,2 − 2 × 1,0 = 0,2 µm dan pita I = 2,2 − 1,6 = 0,6 µm. Zona H berkurang sebanyak pemendekan sarkomer (0,4 µm), bukan separuhnya, sehingga 0,4 µm keliru, sedangkan 1,0 µm adalah pita I saat relaksasi."
+    },
+    {
+      "id": "12b-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Darah yang diberi zat antipembekuan disentrifugasi dalam tabung kapiler. Tinggi seluruh kolom darah 50 mm, endapan merah di dasar setinggi 20 mm, di atasnya lapisan tipis keputihan setinggi 1 mm, dan sisanya cairan kekuningan. Persentase volume sel darah merah (hematokrit) dan isi lapisan tipis keputihan berturut-turut adalah ....",
+      "opsi": [
+        "40%; leukosit dan trombosit",
+        "40%; plasma yang membeku",
+        "42%; eritrosit yang masih muda",
+        "58%; leukosit dan trombosit"
+      ],
+      "kunci": 0,
+      "pembahasan": "Hematokrit = 20 ÷ 50 × 100% = 40%. Lapisan tipis keputihan di atas endapan merah berisi leukosit dan trombosit, yang jumlahnya jauh lebih sedikit daripada eritrosit. Cairan kekuningan adalah plasma, yaitu 29 ÷ 50 = 58%, dan plasma tidak membeku karena darah diberi zat antipembekuan."
+    },
+    {
+      "id": "12b-32",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang neuroglia berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Oligodendrosit membentuk selubung mielin pada saraf tepi.",
+        "Satu oligodendrosit dapat membungkus beberapa akson sekaligus.",
+        "Selubung mielin merupakan bagian dari membran sel neuron itu sendiri.",
+        "Sel ependima ikut membuat dan mengalirkan cairan serebrospinal."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena mielin saraf tepi dibentuk sel Schwann, sedangkan oligodendrosit bekerja di otak dan sumsum tulang belakang. Pernyataan (2) benar karena juluran satu oligodendrosit dapat membungkus banyak akson. Pernyataan (3) salah karena mielin adalah membran sel glia yang menggulung akson berulang-ulang. Pernyataan (4) benar karena sel ependima melapisi rongga otak dan ikut menghasilkan cairan serebrospinal."
+    },
+    {
+      "id": "12b-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Akson neuron motorik yang menuju otot kaki panjangnya 0,9 m. Jika impuls merambat 90 m/s pada akson bermielin dan 1,5 m/s pada akson tanpa mielin, waktu tempuh impuls sepanjang akson tersebut berturut-turut adalah ....",
+      "opsi": [
+        "1 ms dan 60 ms",
+        "100 ms dan 6.000 ms",
+        "10 ms dan 60 ms",
+        "10 ms dan 600 ms"
+      ],
+      "kunci": 3,
+      "pembahasan": "Waktu = jarak ÷ kecepatan. Akson bermielin: 0,9 ÷ 90 = 0,01 s = 10 ms. Akson tanpa mielin: 0,9 ÷ 1,5 = 0,6 s = 600 ms. Hantaran saltatori pada akson bermielin membuat impuls 60 kali lebih cepat; pilihan angka lain muncul dari kesalahan mengubah detik menjadi milidetik."
+    },
+    {
+      "id": "12b-34",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Saat otot rangka berkontraksi, panjang pita A pada sarkomer berkurang.",
+      "alasan": "Saat kontraksi, filamen miosin memendek karena ditarik oleh filamen aktin.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena pita A sama dengan panjang filamen miosin, dan panjang itu tetap saat kontraksi; yang menyempit adalah pita I dan zona H. Alasan juga salah karena menurut teori pergeseran filamen, kepala miosin menarik aktin ke tengah sarkomer dan tidak ada filamen yang memendek."
+    },
+    {
+      "id": "12b-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Otot lurik dan otot jantung diberi rangsang listrik beruntun 20 kali per detik. Gaya otot lurik naik dan bertahan tinggi tanpa jeda relaksasi, sedangkan otot jantung tetap berkontraksi dan berelaksasi bergantian, dan sebagian rangsang diabaikan. Penjelasan yang paling tepat untuk perbedaan ini adalah ....",
+      "opsi": [
+        "otot jantung tidak memiliki filamen aktin dan miosin seperti yang dimiliki otot lurik",
+        "otot jantung memiliki periode refrakter panjang sehingga tidak dapat mengalami tetanus",
+        "otot jantung kekurangan ion Ca²⁺ di dalam selnya sehingga kontraksinya selalu lemah",
+        "otot jantung sama sekali tidak dapat dirangsang oleh arus listrik dari luar tubuhnya"
+      ],
+      "kunci": 1,
+      "pembahasan": "Selama periode refrakter, sel otot tidak dapat dirangsang lagi. Periode refrakter otot jantung berlangsung hampir sepanjang kontraksinya, sehingga rangsang beruntun diabaikan dan kontraksi tidak dapat menyatu menjadi tetanus. Hal ini penting agar jantung sempat berelaksasi dan terisi darah. Otot jantung tetap memiliki aktin dan miosin (karena itu bergaris), dan masih menanggapi sebagian rangsang listrik."
+    },
+    {
+      "id": "12b-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sayatan melintang dinding trakea diamati dari arah rongga (lumen) ke arah luar. Urutan jaringan yang paling tepat adalah ....",
+      "opsi": [
+        "epitel pipih berlapis tanpa keratin, otot lurik, tulang rawan elastis",
+        "epitel transisional bersel goblet, jaringan ikat, tulang rawan fibrosa",
+        "epitel silindris berlapis semu bersilia, jaringan ikat, tulang rawan hialin",
+        "epitel kubus selapis bermikrovili, tulang kompak, jaringan otot polos"
+      ],
+      "kunci": 2,
+      "pembahasan": "Rongga trakea dilapisi epitel silindris berlapis semu bersilia dengan sel goblet. Di bawahnya terdapat jaringan ikat yang membawa pembuluh darah, lalu cincin tulang rawan hialin berbentuk huruf C yang menjaga trakea tetap terbuka. Tulang rawan elastis terdapat di daun telinga dan epiglotis, tulang rawan fibrosa di cakram antarruas tulang belakang, dan epitel transisional di kandung kemih."
+    },
+    {
+      "id": "12b-37",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang jaringan tulang berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Osteoblas mengeluarkan matriks untuk membentuk tulang baru.",
+        "Osteosit adalah osteoblas yang sudah terkurung di dalam lakuna.",
+        "Tulang spons tidak memiliki osteon dan berisi trabekula dengan sumsum merah di sela-selanya.",
+        "Tulang adalah jaringan mati sehingga tidak dapat menyambung kembali ketika patah."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena osteoblas adalah sel pembentuk tulang yang mengeluarkan matriks. Pernyataan (2) benar karena osteoblas yang terkurung matriks di dalam lakuna berubah menjadi osteosit. Pernyataan (3) benar karena tulang spons tersusun atas batang-batang trabekula tanpa sistem Havers. Pernyataan (4) salah karena tulang adalah jaringan hidup yang berpembuluh darah dan terus dirombak osteoklas serta dibangun osteoblas, sehingga dapat menyambung kembali."
+    },
+    {
+      "id": "12b-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Obat kemoterapi bekerja dengan merusak sel-sel yang aktif membelah. Pasien kemoterapi sering mengalami gangguan pencernaan seperti diare dan sariawan. Jaringan yang paling cepat terganggu dan alasannya adalah ....",
+      "opsi": [
+        "epitel saluran pencernaan, karena selnya terus diganti dalam beberapa hari",
+        "otot jantung, karena selnya terus berkontraksi sepanjang hidup seseorang",
+        "neuron otak, karena aktivitas listriknya paling tinggi di antara sel tubuh",
+        "tulang rawan sendi, karena jaringannya tidak memiliki pembuluh darah"
+      ],
+      "kunci": 0,
+      "pembahasan": "Epitel saluran pencernaan beregenerasi sangat cepat; epitel usus diganti kira-kira setiap 3 sampai 5 hari, sehingga selnya terus membelah dan mudah dirusak obat kemoterapi. Akibatnya lapisan usus dan mulut menipis sehingga timbul diare dan sariawan. Otot jantung dan neuron jarang membelah, sedangkan tidak adanya pembuluh darah pada tulang rawan tidak berkaitan dengan laju pembelahan."
+    },
+    {
+      "id": "12b-39",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Neuron motorik termasuk neuron multipolar.",
+      "alasan": "Neuron motorik membawa perintah dari sistem saraf pusat ke otot atau kelenjar.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena neuron motorik memiliki banyak dendrit dan satu akson, ciri neuron multipolar. Alasan juga benar karena neuron motorik bersifat eferen. Namun alasan menjelaskan arah hantaran, bukan jumlah juluran sel, sehingga alasan tidak menjelaskan mengapa neuron motorik multipolar."
+    },
+    {
+      "id": "12b-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pasangan jenis epitel dan contoh letaknya yang benar adalah ....",
+      "opsi": [
+        "epitel pipih selapis; epidermis kulit dan telapak kaki",
+        "epitel silindris selapis; trakea dan bronkus utama",
+        "epitel transisional; kerongkongan dan rongga mulut",
+        "epitel kubus selapis; tubulus ginjal dan folikel tiroid"
+      ],
+      "kunci": 3,
+      "pembahasan": "Epitel kubus selapis melapisi tubulus ginjal dan folikel kelenjar tiroid, tempat sekresi dan penyerapan. Epidermis kulit adalah epitel pipih berlapis berkeratin, trakea dan bronkus dilapisi epitel silindris berlapis semu bersilia, dan kerongkongan serta rongga mulut dilapisi epitel pipih berlapis tanpa keratin. Epitel transisional terdapat di kandung kemih dan ureter."
+    },
+    {
+      "id": "12b-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kulit tersusun atas epidermis, dermis, dan lapisan di bawah kulit (hipodermis). Pasangan lapisan dan jaringan penyusun utamanya yang benar adalah ....",
+      "opsi": [
+        "epidermis; epitel pipih selapis",
+        "dermis; jaringan ikat padat tidak teratur",
+        "hipodermis; jaringan ikat padat teratur",
+        "epidermis; epitel transisional"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dermis tersusun atas jaringan ikat padat tidak teratur yang serabut kolagennya berjalinan ke segala arah, sehingga kulit kuat ditarik dari berbagai arah. Epidermis adalah epitel pipih berlapis berkeratin, bukan selapis atau transisional. Hipodermis didominasi jaringan lemak, sedangkan jaringan ikat padat teratur menyusun tendon dan ligamen."
+    },
+    {
+      "id": "12b-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Saraf tepi di lengan bawah seseorang terputus akibat kecelakaan, tetapi badan sel neuronnya tetap hidup. Jarak dari titik putus ke ujung jari adalah 9 cm, dan akson saraf tepi dapat tumbuh sekitar 1 mm per hari. Perkiraan waktu yang dibutuhkan akson untuk tumbuh kembali sampai ujung jari dan sel yang membimbing pertumbuhannya adalah ....",
+      "opsi": [
+        "sekitar 9 hari; sel Schwann",
+        "sekitar 90 hari; oligodendrosit",
+        "sekitar 90 hari; sel Schwann",
+        "sekitar 900 hari; astrosit"
+      ],
+      "kunci": 2,
+      "pembahasan": "9 cm = 90 mm, sehingga waktunya 90 mm ÷ 1 mm per hari = 90 hari, sekitar tiga bulan. Pertumbuhan kembali akson saraf tepi dibimbing oleh sel Schwann. Oligodendrosit dan astrosit adalah sel glia di otak dan sumsum tulang belakang, tempat pemulihan akson jauh lebih sulit."
+    },
+    {
+      "id": "12b-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Cacing filaria dapat menyumbat pembuluh limfa di tungkai. Akibat yang paling mungkin terjadi dan penjelasannya adalah ....",
+      "opsi": [
+        "tungkai membengkak karena cairan jaringan tidak dapat kembali ke pembuluh darah",
+        "tungkai mengecil karena darah arteri tidak dapat mengalir ke otot di tungkai",
+        "tungkai pucat karena sel darah merah tertahan di dalam pembuluh limfa",
+        "tungkai kebal infeksi karena limfosit menumpuk di tempat penyumbatan"
+      ],
+      "kunci": 0,
+      "pembahasan": "Limfa adalah cairan jaringan yang masuk ke pembuluh limfa lalu dikembalikan ke pembuluh darah balik di dekat jantung. Jika pembuluh limfa tersumbat, cairan jaringan menumpuk sehingga tungkai membengkak, seperti pada penyakit kaki gajah. Pembuluh limfa tidak membawa darah arteri ataupun sel darah merah, dan penyumbatan justru melemahkan pertahanan di daerah itu."
+    },
+    {
+      "id": "12b-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Hasil pemeriksaan darah tiga orang dewasa (per mm³) adalah sebagai berikut.\nP: eritrosit 3,0 juta; leukosit 7.000; trombosit 250.000\nQ: eritrosit 5,0 juta; leukosit 22.000; trombosit 300.000\nR: eritrosit 4,8 juta; leukosit 6.000; trombosit 60.000\nNilai normal: eritrosit 4,5 sampai 5,5 juta; leukosit 5.000 sampai 10.000; trombosit 150.000 sampai 400.000.\nKeadaan yang paling mungkin dialami P, Q, dan R berturut-turut adalah ....",
+      "opsi": [
+        "mudah memar dan berdarah; mudah lelah dan pucat; sedang melawan infeksi",
+        "sedang melawan infeksi; mudah memar dan berdarah; mudah lelah dan pucat",
+        "mudah lelah dan pucat; mudah memar dan berdarah; sedang melawan infeksi",
+        "mudah lelah dan pucat; sedang melawan infeksi; mudah memar dan berdarah"
+      ],
+      "kunci": 3,
+      "pembahasan": "P memiliki eritrosit rendah (anemia), sehingga pengangkutan oksigen berkurang dan ia mudah lelah serta pucat. Q memiliki leukosit jauh di atas normal, tanda tubuh sedang melawan infeksi. R memiliki trombosit sangat rendah sehingga pembekuan darah terganggu dan ia mudah memar atau berdarah, seperti pada demam berdarah. Nilai lain pada setiap orang masih dalam batas normal."
+    },
+    {
+      "id": "12b-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang dewasa memiliki volume darah 5 L dengan jumlah eritrosit 5 juta sel per mm³ (1 L = 1.000.000 mm³). Jika tubuh manusia tersusun atas sekitar 30 triliun sel, jumlah seluruh eritrosit dan perkiraan bagiannya terhadap seluruh sel tubuh adalah ....",
+      "opsi": [
+        "2,5 × 10¹⁰ sel; sekitar 0,08% dari seluruh sel tubuh",
+        "2,5 × 10¹³ sel; sekitar 83% dari seluruh sel tubuh",
+        "2,5 × 10¹³ sel; sekitar 8% dari seluruh sel tubuh",
+        "1,1 × 10¹³ sel; sekitar 37% dari seluruh sel tubuh"
+      ],
+      "kunci": 1,
+      "pembahasan": "Volume darah = 5 × 10⁶ mm³, sehingga jumlah eritrosit = 5 × 10⁶ × 5 × 10⁶ = 2,5 × 10¹³ sel. Bagiannya = 2,5 × 10¹³ ÷ 3 × 10¹³ ≈ 0,83 atau sekitar 83%. Jadi sebagian besar sel tubuh manusia adalah eritrosit, walaupun volumenya kecil. Nilai 2,5 × 10¹⁰ muncul jika 1 L dianggap 1.000 mm³, dan 1,1 × 10¹³ muncul jika hasilnya keliru dikalikan hematokrit 45%, padahal jumlah per mm³ dihitung dari darah utuh."
+    },
+    {
+      "id": "12b-46",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Otot betis katak dirangsang listrik dengan frekuensi berbeda, lalu gaya kontraksinya dicatat.\n1 rangsang per detik: kedutan terpisah, gaya puncak 20%\n10 rangsang per detik: kedutan menyatu sebagian, gaya puncak 60%\n50 rangsang per detik: kontraksi mulus tanpa relaksasi, gaya 100%\nSetelah 2 menit pada 50 rangsang per detik, gaya turun menjadi 40%\nPernyataan yang benar berdasarkan data tersebut adalah ....",
+      "pernyataan": [
+        "Pada 50 rangsang per detik, otot sempat berelaksasi sempurna di antara dua rangsang.",
+        "Penurunan gaya setelah 2 menit menunjukkan bahwa otot lurik tidak mudah lelah.",
+        "Otot jantung yang diberi 50 rangsang per detik akan menunjukkan pola gaya yang sama.",
+        "Gaya meningkat karena kontraksi berikutnya dimulai sebelum relaksasi selesai sehingga gayanya saling menjumlah."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena kontraksi mulus tanpa relaksasi (tetanus) berarti otot tidak sempat berelaksasi. Pernyataan (2) salah karena gaya turun dari 100% menjadi 40%, tanda otot lurik mudah lelah. Pernyataan (3) salah karena otot jantung memiliki periode refrakter panjang sehingga tidak dapat mengalami tetanus. Pernyataan (4) benar karena pada frekuensi tinggi kontraksi baru dimulai sebelum relaksasi selesai, sehingga gayanya bertumpuk (sumasi) sampai mencapai tetanus."
+    },
+    {
+      "id": "12b-47",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Kecepatan hantaran impuls pada akson bermielin jauh lebih tinggi daripada akson tak bermielin yang berdiameter sama.",
+      "alasan": "Pada akson bermielin, potensial aksi terjadi di sepanjang seluruh membran akson di bawah selubung mielin.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena hantaran saltatori membuat impuls pada akson bermielin jauh lebih cepat. Alasan salah karena mielin bersifat penyekat, sehingga potensial aksi hanya terjadi di nodus Ranvier, yaitu celah di antara selubung mielin. Impuls seolah melompat dari nodus ke nodus, dan itulah yang membuatnya cepat."
+    },
+    {
+      "id": "12b-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Pengamatan mikroskop elektron pada kelenjar susu menunjukkan dua cara pengeluaran sekret. Butir lemak susu keluar dengan terbungkus sebagian membran dan sitoplasma ujung atas sel, sedangkan protein susu dikemas dalam vesikel yang menyatu dengan membran sel tanpa ada bagian sel yang terlepas. Kesimpulan yang tepat adalah ....",
+      "opsi": [
+        "lemak disekresikan secara holokrin, sedangkan protein secara merokrin",
+        "lemak disekresikan secara merokrin, sedangkan protein secara apokrin",
+        "lemak disekresikan secara apokrin, sedangkan protein secara merokrin",
+        "lemak dan protein disekresikan secara endokrin langsung ke darah"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada sekresi apokrin, ujung atas sel ikut terlepas bersama sekret, sesuai dengan butir lemak yang terbungkus membran dan sitoplasma. Protein yang keluar melalui eksositosis tanpa ada bagian sel yang lepas disekresikan secara merokrin. Holokrin memerlukan seluruh sel hancur, dan susu dialirkan melalui saluran sehingga bukan sekresi endokrin."
+    },
+    {
+      "id": "12b-49",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Racun kurare menghambat penerusan rangsang dari saraf motorik ke serabut otot rangka. Hewan yang terkena kurare berhenti bernapas, tetapi jantungnya masih berdetak beberapa saat. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "otot napas adalah otot rangka yang memerlukan perintah saraf, sedangkan detak jantung dipicu pemacu di jantung sendiri",
+        "otot jantung adalah otot polos yang tidak berhubungan dengan saraf, sehingga sepenuhnya kebal terhadap racun kurare",
+        "kurare hanya bekerja pada otot tanpa garis melintang seperti diafragma, sedangkan otot jantung bergaris melintang",
+        "jantung tersusun atas lebih banyak serabut otot, sehingga racun memerlukan waktu lebih lama untuk melumpuhkannya"
+      ],
+      "kunci": 0,
+      "pembahasan": "Diafragma dan otot antartulang rusuk adalah otot rangka yang hanya berkontraksi jika menerima rangsang dari saraf motorik, sehingga kurare melumpuhkannya dan pernapasan berhenti. Detak jantung dipicu nodus SA di jantung sendiri; saraf hanya mengatur cepat lambatnya. Otot jantung bukan otot polos, dan diafragma adalah otot bergaris melintang."
+    },
+    {
+      "id": "12b-50",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Pada perokok berat, sebagian epitel bronkus yang semula silindris berlapis semu bersilia dapat berubah menjadi epitel pipih berlapis tanpa silia. Akibat yang paling mungkin adalah ....",
+      "opsi": [
+        "pertukaran gas di bronkus meningkat karena epitel berlapis lebih tebal sehingga lebih kuat dan tahan lama",
+        "produksi lendir berhenti total sehingga saluran napas menjadi bersih, kering, dan bebas dari kuman",
+        "oksigen lebih cepat berdifusi ke darah karena epitel pipih berlapis lebih tipis daripada epitel bersilia",
+        "lendir dan debu sulit disapu keluar karena silia hilang, sehingga perokok sering batuk dan mudah terinfeksi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada saluran napas normal, lendir dari sel goblet menangkap debu dan silia menyapunya ke tenggorokan. Tanpa silia, lendir dan debu menumpuk sehingga perokok harus batuk untuk mengeluarkannya dan kuman lebih mudah berkembang. Pertukaran gas tidak terjadi di bronkus melainkan di alveolus, dan epitel berlapis justru lebih tebal sehingga tidak mempercepat difusi."
+    }
+  ]
+}

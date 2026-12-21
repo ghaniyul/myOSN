@@ -1,0 +1,678 @@
+{
+  "id": "04e",
+  "judul": "Pesawat Sederhana",
+  "soal": [
+    {
+      "id": "04e-01",
+      "level": "OSK",
+      "teks": "Perhatikan tiga alat berikut: pembuka tutup botol, pinset, dan gunting. Jenis tuas ketiga alat itu berturut-turut adalah ....",
+      "opsi": [
+        "jenis 1, jenis 3, dan jenis 2",
+        "jenis 2, jenis 1, dan jenis 3",
+        "jenis 3, jenis 2, dan jenis 1",
+        "jenis 2, jenis 3, dan jenis 1"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada pembuka tutup botol, beban (tutup) berada di antara titik tumpu dan kuasa, jadi jenis 2. Pada pinset, kuasa (jari) berada di tengah, jadi jenis 3. Pada gunting, titik tumpu (paku engsel) berada di tengah, jadi jenis 1."
+    },
+    {
+      "id": "04e-02",
+      "level": "OSK",
+      "teks": "Sebuah linggis sepanjang 2 m dipakai untuk mengungkit batu seberat 800 N. Titik tumpu diletakkan 40 cm dari ujung linggis yang menyentuh batu. Gaya minimum yang harus diberikan di ujung lainnya adalah ....",
+      "opsi": [
+        "200 N",
+        "160 N",
+        "400 N",
+        "4.000 N"
+      ],
+      "kunci": 0,
+      "pembahasan": "Lengan beban 0,4 m dan lengan kuasa 2 − 0,4 = 1,6 m. Syarat seimbang: 800 × 0,4 = F × 1,6, sehingga F = 200 N. Nilai 160 N muncul jika lengan kuasa dianggap 2 m, padahal lengan kuasa diukur dari titik tumpu."
+    },
+    {
+      "id": "04e-03",
+      "level": "OSK",
+      "teks": "Sebuah ember berisi air seberat 200 N diangkat dengan sebuah katrol bebas (katrol bergerak). Massa katrol dan gesekan diabaikan. Gaya tarik yang diperlukan dan jarak tali yang harus ditarik untuk menaikkan ember setinggi 1 m berturut-turut adalah ....",
+      "opsi": [
+        "200 N dan 1 m",
+        "100 N dan 2 m",
+        "100 N dan 1 m",
+        "200 N dan 2 m"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada katrol bebas, beban ditopang dua bagian tali, sehingga KM = 2 dan gaya tarik = 200 ÷ 2 = 100 N. Karena usaha tidak bisa dihemat, gaya yang setengahnya harus dibayar dengan jarak dua kalinya: 2 m. Jawaban 100 N dan 1 m melanggar prinsip usaha masukan sama dengan usaha keluaran."
+    },
+    {
+      "id": "04e-04",
+      "level": "OSK",
+      "teks": "Sebuah peti seberat 1.000 N dinaikkan ke bak truk setinggi 1 m melalui papan miring licin sepanjang 5 m. Gaya dorong minimum sejajar papan dan keuntungan mekanisnya berturut-turut adalah ....",
+      "opsi": [
+        "1.000 N dan 1",
+        "200 N dan 0,2",
+        "200 N dan 5",
+        "5.000 N dan 5"
+      ],
+      "kunci": 2,
+      "pembahasan": "Usaha mendorong sama dengan usaha mengangkat: F × 5 = 1.000 × 1, sehingga F = 200 N. Keuntungan mekanis = s ÷ h = 5 ÷ 1 = 5, atau w ÷ F = 1.000 ÷ 200 = 5. Nilai 0,2 adalah kebalikan KM."
+    },
+    {
+      "id": "04e-05",
+      "level": "OSK",
+      "teks": "Andi (30 kg) duduk 2 m dari titik tumpu jungkat-jungkit. Budi (40 kg) akan duduk di sisi lainnya. Agar jungkat-jungkit seimbang mendatar, Budi harus duduk pada jarak ... dari titik tumpu.",
+      "opsi": [
+        "2,7 m",
+        "2,0 m",
+        "1,5 m",
+        "1,0 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Syarat seimbang: berat × lengan di kedua sisi sama. 300 × 2 = 400 × x, sehingga x = 1,5 m. Anak yang lebih berat harus duduk lebih dekat ke titik tumpu; jawaban 2,7 m muncul dari perbandingan yang terbalik."
+    },
+    {
+      "id": "04e-06",
+      "level": "OSK",
+      "teks": "Lengan bawah manusia bekerja sebagai tuas dengan siku sebagai titik tumpu. Otot bisep menempel 5 cm dari siku, dan sebuah beban 20 N dipegang 35 cm dari siku seperti pada gambar. Massa lengan diabaikan. Gaya yang harus diberikan otot bisep agar lengan bawah tetap mendatar adalah ....",
+      "opsi": [
+        "20 N",
+        "140 N",
+        "2,9 N",
+        "700 N"
+      ],
+      "kunci": 1,
+      "pembahasan": "Lengan bawah adalah tuas jenis 3 karena kuasa (otot) berada di antara titik tumpu dan beban. Syarat seimbang: F × 5 = 20 × 35, sehingga F = 140 N, tujuh kali berat beban. Tuas jenis 3 merugikan gaya, tetapi tangan dapat bergerak jauh dan cepat hanya dengan sedikit pemendekan otot. Nilai 2,9 N diperoleh dari perbandingan lengan yang terbalik.",
+      "gambar": {
+        "file": "04e-06.png",
+        "alt": "Lengan bawah mendatar dengan titik tumpu di siku, otot bisep menarik ke atas pada jarak 5 cm dari siku, beban 20 N di tangan pada jarak 35 cm dari siku"
+      }
+    },
+    {
+      "id": "04e-07",
+      "level": "OSP",
+      "teks": "Beban 900 N diangkat dengan susunan katrol seperti pada gambar. Massa katrol, massa tali, dan gesekan diabaikan. Gaya tarik F yang diperlukan untuk mengangkat beban dengan kecepatan tetap, dan panjang tali yang harus ditarik agar beban naik 0,5 m, berturut-turut adalah ....",
+      "opsi": [
+        "450 N dan 1,0 m",
+        "300 N dan 1,5 m",
+        "300 N dan 0,5 m",
+        "225 N dan 2,0 m"
+      ],
+      "kunci": 1,
+      "pembahasan": "Blok bawah yang membawa beban ditopang oleh tiga bagian tali yang mengarah ke atas, sehingga KM = 3 dan F = 900 ÷ 3 = 300 N. Agar beban naik 0,5 m, setiap bagian penopang harus memendek 0,5 m, jadi tali yang ditarik 3 × 0,5 = 1,5 m. Tali yang ditarik tangan tidak dihitung sebagai penopang karena tidak menahan blok bawah; jika ikut dihitung diperoleh 225 N yang keliru.",
+      "gambar": {
+        "file": "04e-07.png",
+        "alt": "Dua katrol tetap di blok atas dan satu katrol bergerak di blok bawah yang membawa beban 900 N; ujung tali diikat ke blok bawah, melewati ketiga katrol, lalu ditarik ke bawah dengan gaya F"
+      }
+    },
+    {
+      "id": "04e-08",
+      "level": "OSP",
+      "teks": "Sebuah peti seberat 800 N didorong naik pada bidang miring sepanjang 4 m dengan ketinggian 1 m. Karena ada gesekan, gaya dorong yang diperlukan 250 N. Efisiensi bidang miring tersebut adalah ....",
+      "opsi": [
+        "80%",
+        "31%",
+        "125%",
+        "75%"
+      ],
+      "kunci": 0,
+      "pembahasan": "Usaha keluaran = 800 × 1 = 800 J dan usaha masukan = 250 × 4 = 1.000 J, sehingga efisiensinya 800 ÷ 1.000 × 100% = 80%. Cara lain: KM nyata = 800 ÷ 250 = 3,2 dan KM ideal = 4 ÷ 1 = 4, sehingga efisiensi = 3,2 ÷ 4 = 80%. Efisiensi tidak mungkin melebihi 100%, jadi 125% pasti terbalik."
+    },
+    {
+      "id": "04e-09",
+      "level": "OSP",
+      "teks": "Roda gigi A yang memiliki 12 gigi berputar 90 rpm searah jarum jam dan bersinggungan langsung dengan roda gigi B yang memiliki 36 gigi. Putaran roda gigi B adalah ....",
+      "opsi": [
+        "30 rpm searah jarum jam",
+        "270 rpm berlawanan arah jarum jam",
+        "270 rpm searah jarum jam",
+        "30 rpm berlawanan arah jarum jam"
+      ],
+      "kunci": 3,
+      "pembahasan": "Gigi yang bersinggungan bergerak dengan laju tepi sama, sehingga jumlah gigi × rpm sama: 12 × 90 = 36 × nB, jadi nB = 30 rpm. Dua roda gigi yang bersinggungan langsung selalu berputar berlawanan arah. Roda gigi besar berputar lebih lambat tetapi memberikan momen gaya lebih besar."
+    },
+    {
+      "id": "04e-10",
+      "level": "OSP",
+      "teks": "Sebuah batang homogen sepanjang 2 m dan seberat 100 N ditumpu 0,5 m dari ujung kirinya. Di ujung kiri diletakkan beban 400 N, dan di ujung kanan diberi gaya F ke bawah seperti pada gambar. Agar batang seimbang mendatar, besar F adalah ....",
+      "opsi": [
+        "100 N",
+        "133 N",
+        "167 N",
+        "1.200 N"
+      ],
+      "kunci": 0,
+      "pembahasan": "Berat batang bekerja di tengah batang, yaitu 0,5 m di kanan titik tumpu, sehingga ikut membantu F. Syarat seimbang terhadap titik tumpu: 400 × 0,5 = F × 1,5 + 100 × 0,5, sehingga F = 150 ÷ 1,5 = 100 N. Nilai 133 N muncul jika berat batang diabaikan, dan 167 N muncul jika berat batang dianggap berada di sisi beban.",
+      "gambar": {
+        "file": "04e-10.png",
+        "alt": "Batang 2 m ditumpu 0,5 m dari ujung kiri; beban 400 N di ujung kiri dan gaya F ke bawah di ujung kanan yang berjarak 1,5 m dari titik tumpu"
+      }
+    },
+    {
+      "id": "04e-11",
+      "level": "OSP",
+      "teks": "Kerekan sumur memiliki poros berjari-jari 10 cm dan engkol (pemutar) berjari-jari 30 cm. Ember berisi air seberat 150 N diangkat dengan memutar engkol. Gesekan diabaikan. Gaya minimum pada engkol, dan jumlah putaran engkol untuk menaikkan ember setinggi 5 m, kira-kira adalah ....",
+      "opsi": [
+        "50 N dan 3 putaran",
+        "50 N dan 8 putaran",
+        "450 N dan 8 putaran",
+        "150 N dan 16 putaran"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kerekan adalah roda berporos dengan KM = R ÷ r = 30 ÷ 10 = 3, sehingga F = 150 ÷ 3 = 50 N. Setiap putaran, tali tergulung sepanjang keliling poros 2π × 0,1 ≈ 0,63 m, sehingga untuk 5 m diperlukan sekitar 5 ÷ 0,63 ≈ 8 putaran. Gaya yang kecil dibayar dengan jarak tempuh tangan yang jauh lebih panjang."
+    },
+    {
+      "id": "04e-12",
+      "level": "OSP",
+      "teks": "Perhatikan pernyataan berikut.\n(1) Katrol tetap tidak memperkecil gaya, tetapi mengubah arah gaya sehingga lebih nyaman.\n(2) Tuas jenis 3 selalu memiliki keuntungan mekanis lebih dari 1.\n(3) Bidang miring yang lebih landai memerlukan gaya lebih kecil, tetapi lintasannya lebih panjang.\n(4) Pesawat sederhana ideal membuat usaha yang diperlukan lebih kecil daripada mengangkat beban secara langsung.\nPernyataan yang benar adalah ....",
+      "opsi": [
+        "(1) dan (3)",
+        "(1) dan (2)",
+        "(2) dan (4)",
+        "(3) dan (4)"
+      ],
+      "kunci": 0,
+      "pembahasan": "Katrol tetap memiliki KM = 1 dan hanya mengubah arah gaya, jadi pernyataan (1) benar. Bidang miring menukar gaya dengan jarak, jadi pernyataan (3) benar. Tuas jenis 3 memiliki lengan kuasa lebih pendek dari lengan beban sehingga KM < 1, dan tidak ada pesawat sederhana yang menghemat usaha, jadi (2) dan (4) salah."
+    },
+    {
+      "id": "04e-13",
+      "level": "OSN",
+      "teks": "Sebuah peti seberat 500 N ditarik naik pada bidang miring licin sepanjang 5 m dengan ketinggian 3 m. Sebuah katrol bebas dipasang pada peti; salah satu ujung tali diikat di puncak bidang miring, dan ujung lainnya ditarik sejajar bidang miring. Massa katrol dan tali diabaikan. Gaya tarik minimum yang diperlukan agar peti naik dengan kecepatan tetap adalah ....",
+      "opsi": [
+        "300 N",
+        "250 N",
+        "100 N",
+        "150 N"
+      ],
+      "kunci": 3,
+      "pembahasan": "Gaya yang diperlukan sejajar bidang miring licin adalah w × h ÷ s = 500 × 3 ÷ 5 = 300 N. Katrol bebas ditopang dua bagian tali yang sejajar bidang, sehingga gaya tarik menjadi 300 ÷ 2 = 150 N. Nilai 300 N mengabaikan katrol, sedangkan 250 N mengabaikan bidang miring."
+    },
+    {
+      "id": "04e-14",
+      "level": "OSN",
+      "teks": "Dalam percobaan tuas, beban digantung pada lengan beban 0,2 m yang dibuat tetap. Siswa mengubah lengan kuasa dan mencatat gaya kuasa yang diperlukan agar tuas seimbang:\nlengan kuasa (m): 0,3; 0,4; 0,5; 0,6; 0,8\ngaya kuasa (N): 40; 30; 20; 20; 15\nSatu data ternyata salah catat. Berat beban dan data yang salah berturut-turut adalah ....",
+      "opsi": [
+        "60 N dan data pada lengan kuasa 0,6 m",
+        "50 N dan data pada lengan kuasa 0,5 m",
+        "60 N dan data pada lengan kuasa 0,5 m",
+        "12 N dan data pada lengan kuasa 0,8 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada tuas seimbang, gaya kuasa × lengan kuasa = berat × lengan beban, yang bernilai tetap. Hasil kalinya: 12; 12; 10; 12; 12 N·m, jadi data pada lengan kuasa 0,5 m menyimpang (seharusnya 24 N). Berat beban = 12 ÷ 0,2 = 60 N. Nilai 12 N adalah momen gaya dalam N·m, belum dibagi lengan beban."
+    },
+    {
+      "id": "04e-15",
+      "level": "OSN",
+      "teks": "Beban 360 N diangkat dengan sebuah katrol bebas yang beratnya 40 N. Ujung tali yang satu diikat ke langit-langit dan ujung lainnya ditarik vertikal ke atas. Gesekan dan massa tali diabaikan. Gaya tarik yang diperlukan untuk mengangkat beban dengan kecepatan tetap dan efisiensi sistem berturut-turut adalah ....",
+      "opsi": [
+        "180 N dan 100%",
+        "200 N dan 80%",
+        "200 N dan 90%",
+        "220 N dan 90%"
+      ],
+      "kunci": 2,
+      "pembahasan": "Dua bagian tali menahan beban sekaligus katrolnya: 2F = 360 + 40, jadi F = 200 N. Jika beban naik h, tangan menarik 2h, sehingga efisiensi = (360 × h) ÷ (200 × 2h) × 100% = 90%. Berat katrol ikut diangkat tetapi bukan hasil yang diinginkan, sehingga efisiensi kurang dari 100%. Nilai 180 N muncul jika berat katrol diabaikan."
+    },
+    {
+      "id": "04e-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Saat memancing, satu tangan memegang pangkal joran dan menjadi titik tumpu, sedangkan tangan lainnya mengangkat joran di bagian tengah. Ikan yang tertangkap berada di ujung joran. Jenis tuas joran dan titik yang berada di tengah adalah ....",
+      "opsi": [
+        "jenis 2, beban di tengah",
+        "jenis 1, tumpu di tengah",
+        "jenis 3, kuasa di tengah",
+        "jenis 3, beban di tengah"
+      ],
+      "kunci": 2,
+      "pembahasan": "Urutannya titik tumpu (pangkal), kuasa (tangan di tengah), lalu beban (ikan di ujung), yaitu T-K-B. Karena kuasa berada di tengah, joran termasuk tuas jenis 3. Tuas jenis 2 memiliki beban di tengah, seperti gerobak dorong."
+    },
+    {
+      "id": "04e-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pemecah kemiri memiliki lengan kuasa 15 cm dan lengan beban 3 cm. Jika tangan menekan gagangnya dengan gaya 20 N, gaya yang diterima kemiri adalah ....",
+      "opsi": [
+        "100 N",
+        "4 N",
+        "60 N",
+        "300 N"
+      ],
+      "kunci": 0,
+      "pembahasan": "Keuntungan mekanis KM = lk ÷ lb = 15 ÷ 3 = 5, sehingga gaya pada kemiri = 5 × 20 = 100 N. Dari syarat seimbang: w × 3 = 20 × 15, jadi w = 100 N. Nilai 4 N muncul jika KM dibalik, sedangkan 300 N adalah momen gaya 20 × 15 yang belum dibagi lengan beban."
+    },
+    {
+      "id": "04e-18",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang penerapan bidang miring berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Ulir sekrup merupakan bidang miring yang dililitkan pada batang.",
+        "Kapak dan pisau bekerja sebagai baji, yaitu dua bidang miring yang menyatu.",
+        "Jalur landai untuk kursi roda menerapkan prinsip bidang miring.",
+        "Makin rapat jarak antar-ulir sekrup, makin sulit sekrup diputar masuk."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1), (2), dan (3) benar: sekrup adalah bidang miring yang digulung, kapak adalah baji, dan jalur landai memperpanjang lintasan agar gaya lebih kecil. Pernyataan (4) salah karena ulir yang lebih rapat berarti bidang miringnya lebih landai, sehingga sekrup justru lebih mudah diputar masuk walaupun perlu lebih banyak putaran."
+    },
+    {
+      "id": "04e-19",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Jalan menuju puncak gunung dibuat berkelok-kelok agar kendaraan lebih mudah menanjak.",
+      "alasan": "Untuk ketinggian yang sama, jalan berkelok lebih panjang sehingga tanjakannya lebih landai dan gaya yang diperlukan lebih kecil.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar. Alasan juga benar: jalan berkelok adalah bidang miring dengan s besar untuk h yang sama, sehingga KM = s ÷ h besar dan gaya dorong mesin yang dibutuhkan lebih kecil. Alasan ini menjelaskan pernyataan, jadi keduanya berhubungan sebab akibat."
+    },
+    {
+      "id": "04e-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang pekerja hanya mampu mendorong dengan gaya 250 N. Ia akan menaikkan peti seberat 1.000 N ke lantai panggung setinggi 1,2 m dengan papan miring yang licin. Panjang papan minimum yang diperlukan adalah ....",
+      "opsi": [
+        "4,0 m",
+        "0,3 m",
+        "2,4 m",
+        "4,8 m"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada bidang miring licin F × s = w × h, sehingga s = 1.000 × 1,2 ÷ 250 = 4,8 m. Nilai 4,0 m adalah keuntungan mekanis yang dibutuhkan (1.000 ÷ 250), bukan panjang papan, sedangkan 0,3 m muncul jika perbandingannya dibalik."
+    },
+    {
+      "id": "04e-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Gagang obeng berjari-jari 1,5 cm dan batang obeng berjari-jari 0,3 cm. Jika tangan memberi gaya 10 N pada tepi gagang, gaya yang dihasilkan pada tepi batang obeng adalah ....",
+      "opsi": [
+        "2 N",
+        "50 N",
+        "15 N",
+        "10 N"
+      ],
+      "kunci": 1,
+      "pembahasan": "Obeng adalah roda berporos dengan KM = R ÷ r = 1,5 ÷ 0,3 = 5, sehingga gaya pada batang = 5 × 10 = 50 N (dari F × R = w × r). Nilai 2 N muncul jika KM dibalik, sedangkan 10 N menganggap obeng tidak melipatgandakan gaya."
+    },
+    {
+      "id": "04e-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah takal dengan 3 utas tali penopang beban dipakai mengangkat beban 600 N. Gesekan dan berat katrol diabaikan. Gaya tarik yang diperlukan dan tinggi kenaikan beban jika tali ditarik sejauh 6 m berturut-turut adalah ....",
+      "opsi": [
+        "200 N dan 18 m",
+        "200 N dan 2 m",
+        "1.800 N dan 2 m",
+        "600 N dan 6 m"
+      ],
+      "kunci": 1,
+      "pembahasan": "Takal dengan n = 3 memiliki KM = 3, sehingga F = 600 ÷ 3 = 200 N. Usaha tidak bisa dihemat, maka beban naik 6 ÷ 3 = 2 m. Nilai 18 m muncul jika jarak tali dikali 3, padahal gaya yang kecil harus dibayar dengan jarak tarik yang lebih panjang."
+    },
+    {
+      "id": "04e-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Peti seberat 500 N didorong naik melalui papan miring licin sepanjang 3 m ke bak truk setinggi 1,2 m. Usaha yang dilakukan untuk mendorong peti sampai ke bak truk adalah ....",
+      "opsi": [
+        "1.500 J",
+        "200 J",
+        "1.800 J",
+        "600 J"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada bidang miring licin, usaha mendorong sama dengan usaha mengangkat langsung: W = w × h = 500 × 1,2 = 600 J (gayanya 200 N sepanjang 3 m, hasilnya juga 600 J). Nilai 1.500 J muncul jika berat dikali panjang papan, padahal gaya dorongnya bukan 500 N. Nilai 200 J adalah gaya dorong yang ditulis sebagai usaha."
+    },
+    {
+      "id": "04e-24",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang tuas pada tubuh manusia berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Gerakan kepala mengangguk bekerja seperti tuas jenis 1.",
+        "Gerakan berjinjit bekerja seperti tuas jenis 3.",
+        "Lengan bawah yang mengangkat beban dengan otot bisep bekerja seperti tuas jenis 3.",
+        "Otot bisep meluruskan lengan dengan cara mendorong tulang lengan bawah."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar: sendi leher menjadi titik tumpu di antara beban (wajah) dan kuasa (otot tengkuk). Pernyataan (2) salah: berjinjit adalah tuas jenis 2 karena beban berada di tengah. Pernyataan (3) benar: kuasa (bisep) berada di antara siku dan beban. Pernyataan (4) salah karena otot hanya dapat menarik; yang meluruskan lengan adalah otot trisep."
+    },
+    {
+      "id": "04e-25",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Katrol tetap tidak memberikan keuntungan mekanis lebih dari 1.",
+      "alasan": "Katrol tetap mengubah arah gaya sehingga kita dapat menarik tali ke bawah dengan memanfaatkan berat badan sendiri.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: pada katrol tetap, lengan beban dan lengan kuasa sama dengan jari-jari katrol, sehingga KM = 1. Alasan juga benar, katrol tetap memang berguna untuk mengubah arah gaya. Namun alasan itu menjelaskan manfaat katrol tetap, bukan penyebab KM-nya sama dengan 1, sehingga keduanya tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "04e-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah sepeda memiliki gir depan 36 gigi dan gir belakang 12 gigi yang dihubungkan rantai. Keliling roda belakang 2,1 m. Jarak yang ditempuh sepeda untuk satu kali kayuhan penuh adalah ....",
+      "opsi": [
+        "6,3 m",
+        "0,7 m",
+        "2,1 m",
+        "25,2 m"
+      ],
+      "kunci": 0,
+      "pembahasan": "Rantai memindahkan gigi yang sama banyak, sehingga satu putaran gir depan (36 gigi) memutar gir belakang 36 ÷ 12 = 3 kali. Roda belakang menyatu dengan gir belakang, jadi jaraknya 3 × 2,1 = 6,3 m. Nilai 0,7 m muncul jika perbandingan gigi dibalik."
+    },
+    {
+      "id": "04e-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Gerobak dorong beroda satu mengangkut muatan seberat 600 N. Titik berat muatan berjarak 0,4 m dari poros roda, dan tangan memegang gagang pada jarak 1,2 m dari poros roda. Berat gerobak diabaikan. Gaya angkat minimum pada gagang adalah ....",
+      "opsi": [
+        "1.800 N",
+        "300 N",
+        "200 N",
+        "600 N"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gerobak adalah tuas jenis 2 dengan titik tumpu di poros roda: w × lb = F × lk, sehingga F = 600 × 0,4 ÷ 1,2 = 200 N. Nilai 300 N muncul jika lengan kuasa diukur dari muatan (0,8 m), padahal semua lengan diukur dari titik tumpu. Nilai 1.800 N muncul jika lengan dibalik."
+    },
+    {
+      "id": "04e-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Saat menyendok pasir, tangan kiri memegang ujung gagang sekop dan diam sebagai titik tumpu, sedangkan tangan kanan mengangkat bagian tengah gagang. Keuntungan menggunakan sekop dengan cara ini adalah ....",
+      "opsi": [
+        "gaya tangan kanan lebih kecil dari berat pasir",
+        "usaha yang diperlukan menjadi lebih kecil",
+        "keuntungan mekanisnya lebih dari 1",
+        "ujung sekop bergerak lebih jauh dan cepat"
+      ],
+      "kunci": 3,
+      "pembahasan": "Susunannya T-K-B (kuasa di tengah), yaitu tuas jenis 3 dengan KM < 1. Tuas ini tidak menghemat gaya, tetapi gerakan kecil tangan kanan membuat ujung sekop bergerak lebih jauh dan lebih cepat. Usaha tidak pernah dihemat oleh pesawat sederhana mana pun."
+    },
+    {
+      "id": "04e-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah takal dengan 4 utas tali penopang dipakai mengangkat beban 800 N. Karena ada gesekan dan berat katrol, gaya tarik yang sebenarnya diperlukan 250 N. Efisiensi takal tersebut adalah ....",
+      "opsi": [
+        "125%",
+        "80%",
+        "31%",
+        "320%"
+      ],
+      "kunci": 1,
+      "pembahasan": "KM ideal = 4 dan KM nyata = 800 ÷ 250 = 3,2, sehingga efisiensi = 3,2 ÷ 4 × 100% = 80%. Efisiensi selalu kurang dari 100%, sehingga 125% pasti salah (perbandingan dibalik). Nilai 320% adalah KM nyata yang langsung ditulis sebagai persen."
+    },
+    {
+      "id": "04e-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Di sisi kiri sebuah jungkat-jungkit duduk Rani (30 kg) pada jarak 2 m dan Sita (20 kg) pada jarak 1,5 m dari titik tumpu. Di sisi kanan, Dodi (40 kg) akan duduk. Massa papan diabaikan. Agar jungkat-jungkit seimbang mendatar, Dodi harus duduk pada jarak ... dari titik tumpu.",
+      "opsi": [
+        "1,50 m",
+        "2,50 m",
+        "2,25 m",
+        "1,75 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jumlah momen di kiri harus sama dengan momen di kanan: 30 × 2 + 20 × 1,5 = 40 × x, sehingga 90 = 40x dan x = 2,25 m (g dapat dicoret). Nilai 1,50 m muncul jika Sita dilupakan, sedangkan 2,50 m muncul jika massa kedua anak dijumlahkan lalu dianggap duduk 2 m."
+    },
+    {
+      "id": "04e-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Peti seberat 1.200 N didorong naik pada papan miring sepanjang 6 m ke ketinggian 1,5 m. Karena ada gesekan, gaya dorong yang diperlukan 400 N. Besar gaya gesek antara peti dan papan adalah ....",
+      "opsi": [
+        "100 N",
+        "400 N",
+        "300 N",
+        "600 N"
+      ],
+      "kunci": 0,
+      "pembahasan": "Usaha masukan 400 × 6 = 2.400 J dan usaha keluaran 1.200 × 1,5 = 1.800 J. Selisih 600 J dipakai melawan gesekan sepanjang 6 m, sehingga gaya gesek = 600 ÷ 6 = 100 N. Nilai 300 N adalah gaya dorong ideal tanpa gesekan, sedangkan 600 adalah usaha melawan gesekan dalam joule, bukan gaya."
+    },
+    {
+      "id": "04e-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kerekan sumur memiliki engkol berjari-jari 40 cm dan poros berjari-jari 10 cm. Tali yang tergulung pada poros dihubungkan ke sebuah katrol bebas yang menahan beban 800 N, sedangkan ujung tali yang lain diikat ke balok tetap di atas sumur. Gesekan dan berat katrol diabaikan. Gaya minimum pada engkol untuk mengangkat beban adalah ....",
+      "opsi": [
+        "100 N",
+        "200 N",
+        "50 N",
+        "400 N"
+      ],
+      "kunci": 0,
+      "pembahasan": "Katrol bebas membagi beban ke dua utas tali, sehingga tegangan tali yang tergulung di poros = 800 ÷ 2 = 400 N. Pada roda berporos F × 40 = 400 × 10, jadi F = 100 N (KM total = 2 × 4 = 8). Nilai 200 N mengabaikan katrol bebas, sedangkan 400 N mengabaikan engkol."
+    },
+    {
+      "id": "04e-33",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Tiga tuas ringan dipakai mengangkat beban 60 N dengan data berikut.\nTuas P: lengan kuasa 10 cm, lengan beban 30 cm\nTuas Q: lengan kuasa 40 cm, lengan beban 10 cm\nTuas R: lengan kuasa 5 cm, lengan beban 25 cm\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Keuntungan mekanis tuas P adalah 3.",
+        "Gaya kuasa yang diperlukan tuas Q adalah 15 N.",
+        "Tuas R menghemat gaya.",
+        "Ujung beban tuas R bergerak 5 kali lebih jauh daripada titik kuasanya."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah: KM P = 10 ÷ 30 = 1/3. Pernyataan (2) benar: F = 60 × 10 ÷ 40 = 15 N. Pernyataan (3) salah: KM R = 5 ÷ 25 = 0,2, sehingga gaya kuasanya 300 N, lebih besar dari beban. Pernyataan (4) benar: perbandingan jarak gerak sama dengan perbandingan lengan, 25 ÷ 5 = 5 kali."
+    },
+    {
+      "id": "04e-34",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Makin besar keuntungan mekanis sebuah takal, makin cepat beban dapat diangkat ke ketinggian tertentu.",
+      "alasan": "Pada takal dengan keuntungan mekanis n, tali harus ditarik sejauh n kali tinggi kenaikan beban.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah: KM besar membuat gaya kecil, tetapi tali yang harus ditarik makin panjang, sehingga dengan kecepatan tarik yang sama pekerjaan justru lebih lama. Alasan benar karena usaha tidak bisa dihemat: F × s tali = w × h, sehingga s tali = n × h."
+    },
+    {
+      "id": "04e-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dongkrak ulir memiliki jarak antar-ulir 0,5 cm. Gagang pemutarnya berjari-jari 25 cm, sehingga satu putaran gagang menaikkan beban sejauh satu jarak ulir. Gesekan diabaikan. Gaya minimum pada ujung gagang untuk mengangkat mobil seberat 6.280 N adalah .... (π = 3,14)",
+      "opsi": [
+        "10 N",
+        "40 N",
+        "20 N",
+        "125,6 N"
+      ],
+      "kunci": 2,
+      "pembahasan": "Dalam satu putaran, ujung gagang menempuh 2π × 25 = 157 cm, sedangkan beban naik 0,5 cm, sehingga KM = 157 ÷ 0,5 = 314. Gaya = 6.280 ÷ 314 = 20 N. Nilai 125,6 N muncul jika jari-jari gagang langsung dibagi jarak ulir tanpa memakai keliling, dan 40 N muncul jika keliling dihitung dengan πr."
+    },
+    {
+      "id": "04e-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Lengan bawah seseorang mendatar dengan siku sebagai titik tumpu. Otot bisep menempel 5 cm dari siku. Berat lengan bawah 20 N bekerja 15 cm dari siku, dan bola seberat 50 N dipegang 35 cm dari siku. Gaya otot bisep yang diperlukan adalah ....",
+      "opsi": [
+        "350 N",
+        "410 N",
+        "490 N",
+        "70 N"
+      ],
+      "kunci": 1,
+      "pembahasan": "Momen beban total = 20 × 15 + 50 × 35 = 300 + 1.750 = 2.050 N·cm, sehingga F × 5 = 2.050 dan F = 410 N. Nilai 350 N mengabaikan berat lengan bawah, sedangkan 490 N menganggap berat lengan bekerja di tangan. Nilai 70 N adalah jumlah kedua beban tanpa memperhatikan lengan."
+    },
+    {
+      "id": "04e-37",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Peti seberat 600 N dinaikkan melalui tiga papan miring licin yang berbeda.\nPapan A: panjang 2 m, tinggi 1 m\nPapan B: panjang 4 m, tinggi 1 m\nPapan C: panjang 3 m, tinggi 1,5 m\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Gaya dorong pada papan A lebih kecil daripada gaya dorong pada papan C.",
+        "Keuntungan mekanis papan C paling besar.",
+        "Usaha melalui papan B lebih kecil daripada usaha melalui papan A.",
+        "Usaha melalui papan C lebih besar daripada usaha melalui papan A."
+      ],
+      "kunci": 3,
+      "pembahasan": "Gaya dorong F = w × h ÷ s: papan A 300 N, B 150 N, C 300 N, sehingga (1) salah karena gaya pada papan A sama dengan papan C. KM = s ÷ h: A = 2, B = 4, C = 2, sehingga (2) salah. Usaha = w × h: papan A maupun papan B sama-sama 600 J, sehingga (3) salah. Papan C mencapai ketinggian 1,5 m sehingga usahanya 900 J, lebih besar dari A, jadi (4) benar."
+    },
+    {
+      "id": "04e-38",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Tuas jenis 2 selalu menghemat gaya.",
+      "alasan": "Pada tuas jenis 2, titik tumpu selalu berada di antara titik beban dan titik kuasa.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: pada tuas jenis 2 beban berada di tengah, sehingga lengan kuasa selalu lebih panjang dari lengan beban dan KM > 1. Alasan salah karena titik tumpu di tengah adalah ciri tuas jenis 1; urutan tuas jenis 2 adalah T-B-K."
+    },
+    {
+      "id": "04e-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tiga roda gigi tersusun berderet dan saling bersinggungan: roda P (40 gigi) bersinggungan dengan roda Q (20 gigi), dan roda Q bersinggungan dengan roda R (10 gigi). Roda P berputar 15 rpm searah jarum jam. Putaran roda R adalah ....",
+      "opsi": [
+        "60 rpm, berlawanan jarum jam",
+        "30 rpm, searah jarum jam",
+        "3,75 rpm, searah jarum jam",
+        "60 rpm, searah jarum jam"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jumlah gigi yang lewat per menit sama: 15 × 40 = 600 gigi per menit, sehingga R berputar 600 ÷ 10 = 60 rpm (roda Q hanya penghubung). Setiap pasangan roda gigi yang bersinggungan berputar berlawanan arah: P searah jarum jam, Q berlawanan, R kembali searah jarum jam. Nilai 3,75 rpm muncul jika perbandingan gigi dibalik."
+    },
+    {
+      "id": "04e-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pesepeda menanjak di jalan sepanjang 500 m memakai gir depan 40 gigi dan gir belakang 32 gigi. Keliling roda belakang 2 m dan roda tidak slip. Banyak kayuhan penuh yang diperlukan untuk menempuh tanjakan tersebut adalah ....",
+      "opsi": [
+        "250 kayuhan",
+        "313 kayuhan",
+        "200 kayuhan",
+        "400 kayuhan"
+      ],
+      "kunci": 2,
+      "pembahasan": "Satu kayuhan memutar gir belakang 40 ÷ 32 = 1,25 kali, sehingga sepeda maju 1,25 × 2 = 2,5 m per kayuhan dan perlu 500 ÷ 2,5 = 200 kayuhan. Nilai 313 muncul jika perbandingan gigi dibalik (1,6 m per kayuhan), dan 250 jika roda dianggap berputar satu kali per kayuhan."
+    },
+    {
+      "id": "04e-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Timbangan dacin terdiri atas batang ringan yang digantung pada seutas tali. Beban digantung 5 cm dari tali penggantung di satu sisi, dan anak timbangan bermassa 0,5 kg digeser di sisi lain sampai batang seimbang mendatar pada jarak 40 cm dari tali penggantung. Massa beban adalah ....",
+      "opsi": [
+        "8 kg",
+        "0,06 kg",
+        "20 kg",
+        "4 kg"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dacin adalah tuas jenis 1 dengan tali penggantung sebagai titik tumpu: m × 5 = 0,5 × 40, sehingga m = 20 ÷ 5 = 4 kg. Nilai 8 kg hanya perbandingan lengan tanpa memperhitungkan massa anak timbangan, 20 kg lupa membagi dengan lengan beban, dan 0,06 kg muncul jika lengannya tertukar."
+    },
+    {
+      "id": "04e-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Ember berisi air seberat 120 N diangkat dari kedalaman sumur 10 m menggunakan kerekan dengan keuntungan mekanis ideal 4. Efisiensi kerekan 80%. Usaha yang dilakukan tangan untuk mengangkat ember sampai ke bibir sumur adalah ....",
+      "opsi": [
+        "1.500 J",
+        "1.200 J",
+        "960 J",
+        "300 J"
+      ],
+      "kunci": 0,
+      "pembahasan": "Usaha keluaran = 120 × 10 = 1.200 J. Efisiensi 80% berarti usaha keluaran hanya 80% dari usaha masukan, sehingga usaha tangan = 1.200 ÷ 0,8 = 1.500 J. Nilai 960 J muncul jika usaha keluaran dikali 80%, padahal usaha masukan selalu lebih besar. Nilai 300 J muncul jika usaha dibagi KM, padahal KM hanya memperkecil gaya, bukan usaha."
+    },
+    {
+      "id": "04e-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Satu ujung tali diikat ke langit-langit, lalu tali melewati katrol bebas yang menahan beban, naik melewati katrol tetap di langit-langit, dan ujung lainnya ditarik ke bawah oleh seorang pekerja bermassa 60 kg yang berdiri di lantai. Berat katrol dan gesekan diabaikan, g = 10 m/s². Berat beban terbesar yang dapat diangkat pekerja tanpa membuat dirinya ikut terangkat adalah ....",
+      "opsi": [
+        "600 N",
+        "1.200 N",
+        "300 N",
+        "2.400 N"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pekerja menarik ke bawah, sehingga gaya tarik terbesarnya sama dengan beratnya sendiri, 600 N; jika lebih, ia akan terangkat. Katrol bebas ditopang 2 utas tali bertegangan 600 N, sehingga beban maksimum 2 × 600 = 1.200 N. Katrol tetap hanya mengubah arah gaya. Nilai 300 N muncul jika KM dibalik."
+    },
+    {
+      "id": "04e-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Gerobak dorong beroda satu beratnya 150 N dengan titik berat gerobak 0,6 m dari poros roda. Gerobak mengangkut muatan 600 N yang titik beratnya 0,5 m dari poros roda. Tangan memegang gagang pada jarak 1,5 m dari poros roda. Gaya angkat minimum pada gagang agar gerobak terangkat adalah ....",
+      "opsi": [
+        "200 N",
+        "260 N",
+        "250 N",
+        "390 N"
+      ],
+      "kunci": 1,
+      "pembahasan": "Momen terhadap poros roda (titik tumpu): F × 1,5 = 600 × 0,5 + 150 × 0,6 = 300 + 90 = 390 N·m, sehingga F = 260 N. Nilai 200 N mengabaikan berat gerobak, 250 N menganggap berat gerobak bekerja di titik berat muatan, dan 390 adalah momen gaya (N·m) yang belum dibagi lengan kuasa."
+    },
+    {
+      "id": "04e-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Siswa menarik balok seberat 20 N dengan kecepatan tetap pada papan sepanjang 1 m yang ujungnya dinaikkan ke berbagai ketinggian, lalu mencatat gaya tarik sejajar papan.\nTinggi 0,2 m: gaya 6 N\nTinggi 0,4 m: gaya 10 N\nTinggi 0,6 m: gaya 14 N\nKesimpulan yang tepat dari data tersebut adalah ....",
+      "opsi": [
+        "Makin curam papan, gaya makin besar dan efisiensinya makin tinggi",
+        "Makin curam papan, gaya makin besar dan efisiensinya makin rendah",
+        "Efisiensi ketiga susunan sama karena papan dan baloknya sama",
+        "Makin landai papan, gaya makin kecil dan efisiensinya makin tinggi"
+      ],
+      "kunci": 0,
+      "pembahasan": "Efisiensi = (w × h) ÷ (F × s): untuk 0,2 m = 4 ÷ 6 ≈ 67%, untuk 0,4 m = 8 ÷ 10 = 80%, untuk 0,6 m = 12 ÷ 14 ≈ 86%. Jadi gaya bertambah dan efisiensi juga naik saat papan makin curam, karena porsi usaha untuk melawan gesekan makin kecil dibanding usaha menaikkan balok. Anggapan bahwa papan landai pasti lebih efisien keliru: landai hanya memperkecil gaya."
+    },
+    {
+      "id": "04e-46",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Seseorang yang beratnya 600 N berjinjit pada satu kaki. Pangkal jari kaki yang menempel di lantai menjadi titik tumpu. Berat badan disalurkan melalui tulang kering pada titik yang berjarak 12 cm dari titik tumpu, sedangkan tendon Achilles menarik tumit ke atas pada titik yang berjarak 16 cm dari titik tumpu. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kaki saat berjinjit bekerja sebagai tuas jenis 2.",
+        "Gaya tarik otot betis melalui tendon Achilles 450 N.",
+        "Keuntungan mekanis sistem ini 4/3.",
+        "Jika tumit terangkat 4 cm, titik tempat berat badan bekerja terangkat 3 cm."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: urutannya T-B-K dengan beban di tengah. Pernyataan (2) benar: F × 16 = 600 × 12, jadi F = 450 N. Pernyataan (3) benar: KM = lk ÷ lb = 16 ÷ 12 = 4/3. Pernyataan (4) benar: jarak gerak sebanding dengan lengan, sehingga titik beban naik 4 × 12 ÷ 16 = 3 cm. Semua pernyataan benar."
+    },
+    {
+      "id": "04e-47",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Sistem katrol yang memerlukan gaya 150 N untuk mengangkat beban 600 N setinggi 1 m dengan menarik tali sejauh 5 m memiliki efisiensi 120%.",
+      "alasan": "Efisiensi pesawat sederhana dihitung dari usaha masukan dibagi usaha keluaran.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: usaha keluaran 600 × 1 = 600 J dan usaha masukan 150 × 5 = 750 J, sehingga efisiensi = 600 ÷ 750 × 100% = 80%. Efisiensi tidak mungkin melebihi 100%. Alasan juga salah karena efisiensi adalah usaha keluaran dibagi usaha masukan; jika dibalik hasilnya 125%, bukan nilai efisiensi."
+    },
+    {
+      "id": "04e-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Engkol pedal sepeda panjangnya 17,5 cm. Gir depan memiliki 44 gigi dan gir belakang 11 gigi (jari-jari gir sebanding dengan jumlah giginya). Jari-jari roda belakang 35 cm. Jika kaki menekan pedal dengan gaya 300 N tegak lurus engkol, gaya dorong yang dihasilkan pada tepi roda belakang adalah ....",
+      "opsi": [
+        "75 N",
+        "150 N",
+        "600 N",
+        "37,5 N"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pedal dan gir depan adalah roda berporos: tegangan rantai = 300 × 17,5 ÷ R depan. Gir belakang dan roda juga roda berporos: gaya di tepi roda = tegangan rantai × R belakang ÷ 35. Hasilnya 300 × (17,5 ÷ 35) × (11 ÷ 44) = 300 × 0,5 × 0,25 = 37,5 N. Nilai 150 N mengabaikan perbandingan gir, dan 600 N membalik perbandingan gir. Gir kecil di belakang membuat roda cepat tetapi gaya dorongnya kecil."
+    },
+    {
+      "id": "04e-49",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Beban 800 N digantung pada katrol bebas P. Satu ujung tali katrol P diikat ke langit-langit, sedangkan ujung lainnya diikat ke poros katrol bebas Q. Satu ujung tali katrol Q juga diikat ke langit-langit, dan ujung lainnya ditarik vertikal ke atas oleh tangan. Setiap katrol beratnya 20 N, semua tali vertikal, dan gesekan diabaikan. Gaya tarik tangan agar beban naik dengan kecepatan tetap adalah ....",
+      "opsi": [
+        "200 N",
+        "210 N",
+        "215 N",
+        "205 N"
+      ],
+      "kunci": 2,
+      "pembahasan": "Katrol P menahan beban dan beratnya sendiri dengan dua utas tali: 2T₁ = 800 + 20, jadi T₁ = 410 N. Katrol Q menahan tarikan T₁ dan beratnya sendiri: 2F = 410 + 20, jadi F = 215 N. Nilai 200 N mengabaikan berat katrol, sedangkan 210 N muncul jika berat kedua katrol dijumlahkan dengan beban lalu dibagi 4, padahal berat katrol Q hanya dibagi 2."
+    },
+    {
+      "id": "04e-50",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Otot bisep menempel 4 cm dari siku, sedangkan bola dipegang di telapak tangan yang berjarak 36 cm dari siku. Saat melempar, otot bisep memendek 2 cm dalam waktu 0,1 s dengan laju tetap. Kelajuan rata-rata tangan selama gerakan itu adalah ....",
+      "opsi": [
+        "1,8 m/s",
+        "0,2 m/s",
+        "18 m/s",
+        "0,9 m/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Lengan bawah adalah tuas jenis 3, jarak gerak sebanding dengan jarak dari siku: tangan bergerak 2 × 36 ÷ 4 = 18 cm dalam 0,1 s. Kelajuannya 0,18 m ÷ 0,1 s = 1,8 m/s, sembilan kali kelajuan pemendekan otot (0,2 m/s). Inilah keuntungan tuas jenis 3: gerak kecil otot menjadi gerak cepat di ujung. Nilai 18 m/s muncul karena salah mengubah cm ke m."
+    }
+  ]
+}

@@ -1,0 +1,678 @@
+{
+  "id": "16b",
+  "judul": "Pembelahan Sel",
+  "soal": [
+    {
+      "id": "16b-01",
+      "level": "OSK",
+      "teks": "Sel kulit manusia dengan 46 kromosom membelah secara mitosis. Hasil pembelahan tersebut adalah ...",
+      "opsi": [
+        "2 sel anak, masing-masing 23 kromosom",
+        "2 sel anak, masing-masing 46 kromosom",
+        "4 sel anak, masing-masing 23 kromosom",
+        "2 sel anak, masing-masing 92 kromosom"
+      ],
+      "kunci": 1,
+      "pembahasan": "Mitosis membagi kromosom yang sudah digandakan secara rata ke dua sel anak, sehingga jumlah kromosomnya sama dengan sel induk (2n menjadi 2n). Empat sel anak dengan 23 kromosom adalah hasil meiosis pada pembentukan gamet. Angka 92 adalah jumlah kromatid sebelum dibagi, bukan jumlah kromosom sel anak."
+    },
+    {
+      "id": "16b-02",
+      "level": "OSK",
+      "teks": "Pada pengamatan preparat ujung akar bawang, terlihat sebuah sel dengan sentromer yang sudah membelah dan kromatid saudara yang bergerak menuju kutub berlawanan. Sel tersebut berada pada tahap ...",
+      "opsi": [
+        "metafase",
+        "profase",
+        "telofase",
+        "anafase"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada anafase, sentromer membelah sehingga kromatid saudara berpisah dan ditarik benang spindel ke kutub yang berlawanan. Pada metafase kromosom masih berjajar di bidang ekuator, sedangkan pada telofase kromosom sudah sampai di kutub dan membran inti terbentuk kembali."
+    },
+    {
+      "id": "16b-03",
+      "level": "OSK",
+      "teks": "Setelah fase S pada siklus sel tubuh manusia, pernyataan yang benar adalah ...",
+      "opsi": [
+        "jumlah kromosom menjadi 92 karena setiap kromosom digandakan",
+        "kandungan DNA dan jumlah kromosom sama-sama tidak berubah",
+        "kandungan DNA menjadi dua kali lipat, tetapi jumlah kromosom tetap 46",
+        "jumlah kromosom berkurang menjadi 23 karena DNA dipadatkan"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada fase S, DNA direplikasi sehingga kandungannya naik dari 2c menjadi 4c. Setiap kromosom kini terdiri atas dua kromatid saudara yang masih menyatu di satu sentromer. Kromosom dihitung dari jumlah sentromer, jadi jumlahnya tetap 46."
+    },
+    {
+      "id": "16b-04",
+      "level": "OSK",
+      "teks": "Sel tumbuhan tidak membagi sitoplasmanya dengan cara melekuk seperti sel hewan. Sitokinesis pada sel tumbuhan terjadi dengan cara ...",
+      "opsi": [
+        "gelembung dari badan Golgi berkumpul di tengah membentuk lempeng sel yang menjadi dinding sel baru",
+        "cincin aktin dan miosin di bawah membran sel mengerut ke arah dalam sampai sel terbelah menjadi dua",
+        "sentriol menarik dinding sel ke arah kutub sampai terputus",
+        "dinding sel lama larut di bagian tengah lalu sel terbelah dua oleh tekanan vakuola yang membesar"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dinding sel tumbuhan kaku sehingga tidak dapat dilekukkan oleh cincin aktin-miosin seperti pada sel hewan. Vesikel dari badan Golgi yang berisi bahan dinding sel berkumpul di bidang ekuator membentuk lempeng sel, lalu tumbuh ke tepi dan menjadi dinding pemisah. Sel tumbuhan tingkat tinggi juga tidak memiliki sentriol."
+    },
+    {
+      "id": "16b-05",
+      "level": "OSK",
+      "teks": "Sel tubuh ayam memiliki 78 kromosom (2n = 78). Jumlah kromosom pada sel hasil meiosis dan pada sel hasil mitosis berturut-turut adalah ...",
+      "opsi": [
+        "39 dan 78",
+        "78 dan 39",
+        "39 dan 39",
+        "78 dan 156"
+      ],
+      "kunci": 0,
+      "pembahasan": "Meiosis mengurangi jumlah kromosom menjadi separuh (2n menjadi n), sehingga gamet ayam memiliki 39 kromosom. Mitosis mempertahankan jumlah kromosom (2n menjadi 2n), sehingga sel anaknya tetap 78 kromosom. Jumlah kromosom tidak berlipat dua pada sel hasil mitosis."
+    },
+    {
+      "id": "16b-06",
+      "level": "OSK",
+      "teks": "Sel tubuh lalat buah memiliki 2n = 8. Pada tahap metafase mitosis, sel tersebut memiliki ...",
+      "opsi": [
+        "16 kromosom dan 16 kromatid",
+        "4 kromosom dan 8 kromatid",
+        "8 kromosom dan 16 kromatid",
+        "8 kromosom dan 8 kromatid"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada metafase, DNA sudah direplikasi sehingga setiap kromosom terdiri atas dua kromatid saudara yang menyatu di sentromer. Jumlah kromosom tetap 8 (dihitung dari jumlah sentromer), sedangkan kromatidnya 8 × 2 = 16. Kromatid baru dihitung sebagai kromosom tersendiri setelah berpisah pada anafase."
+    },
+    {
+      "id": "16b-07",
+      "level": "OSP",
+      "teks": "Grafik menunjukkan perubahan kandungan DNA per sel selama suatu sel membelah. Pemisahan kromosom homolog terjadi pada peralihan ...",
+      "opsi": [
+        "dari S ke T",
+        "dari P ke Q",
+        "dari Q ke R",
+        "dari R ke S"
+      ],
+      "kunci": 3,
+      "pembahasan": "Grafik berakhir pada 1c, separuh kandungan awal (2c), sehingga pembelahan ini adalah meiosis. Q adalah fase S, ketika DNA direplikasi dari 2c menjadi 4c. Penurunan pertama dari R (4c) ke S (2c) terjadi pada akhir meiosis I, ketika kromosom homolog dipisahkan ke dua sel. Penurunan kedua dari S ke T terjadi pada meiosis II, ketika kromatid saudara yang berpisah.",
+      "gambar": {
+        "file": "16b-07.png",
+        "alt": "Grafik kandungan DNA per sel terhadap waktu dengan bagian P pada 2c, Q naik, R pada 4c, S pada 2c, dan T pada 1c"
+      }
+    },
+    {
+      "id": "16b-08",
+      "level": "OSP",
+      "teks": "Dari preparat ujung akar bawang, seorang siswa menghitung jumlah sel pada setiap tahap siklus sel. Hasilnya ditunjukkan grafik. Jika satu siklus sel berlangsung 24 jam dan lama setiap tahap sebanding dengan jumlah sel yang teramati pada tahap itu, lama metafase adalah ...",
+      "opsi": [
+        "3 jam",
+        "30 menit",
+        "4 jam",
+        "10 menit"
+      ],
+      "kunci": 1,
+      "pembahasan": "Jumlah seluruh sel = 420 + 30 + 10 + 8 + 12 = 480. Bagian sel yang berada pada metafase = 10/480, sehingga lamanya 10/480 × 24 jam = 0,5 jam = 30 menit. Angka 3 jam adalah lama seluruh fase mitosis (60/480 × 24 jam), sedangkan 4 jam didapat jika jumlah sel metafase keliru dibagi jumlah sel mitosis saja (10/60 × 24 jam).",
+      "gambar": {
+        "file": "16b-08.png",
+        "alt": "Diagram batang jumlah sel: interfase 420, profase 30, metafase 10, anafase 8, dan telofase 12"
+      }
+    },
+    {
+      "id": "16b-09",
+      "level": "OSP",
+      "teks": "Perhatikan pernyataan berikut tentang meiosis.\n(1) Pindah silang terjadi antara kromatid bukan saudara pada profase I.\n(2) Kromosom homolog berpisah pada anafase I.\n(3) Kromatid saudara berpisah pada anafase II.\n(4) Jumlah kromosom berkurang dari 2n menjadi n pada meiosis II.\nPernyataan yang benar adalah ...",
+      "opsi": [
+        "(1), (2), dan (4)",
+        "(2), (3), dan (4)",
+        "(1), (2), dan (3)",
+        "(1) dan (4)"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada profase I, kromosom homolog berpasangan dan kromatid bukan saudaranya dapat bertukar potongan (pindah silang). Pengurangan jumlah kromosom dari 2n menjadi n terjadi pada meiosis I, saat homolog berpisah di anafase I. Meiosis II mirip mitosis: kromatid saudara berpisah pada anafase II, dan jumlah kromosom tiap sel tetap n."
+    },
+    {
+      "id": "16b-10",
+      "level": "OSP",
+      "teks": "Gambar menunjukkan sebuah sel hewan yang sedang membelah. Warna merah muda dan biru menandakan kromosom yang berasal dari induk berbeda. Tahap pembelahan dan jumlah kromosom sel induknya adalah ...",
+      "opsi": [
+        "anafase I meiosis, dari sel 2n = 4",
+        "anafase mitosis, dari sel 2n = 4",
+        "anafase II meiosis, dari sel 2n = 8",
+        "anafase I meiosis, dari sel 2n = 2"
+      ],
+      "kunci": 0,
+      "pembahasan": "Setiap kutub menerima kromosom yang masih terdiri atas dua kromatid, dan pasangan kromosom yang bentuknya sama (homolog) dipisahkan ke kutub berbeda. Ciri ini khas anafase I. Pada anafase mitosis dan anafase II, yang bergerak ke kutub adalah kromatid tunggal. Sel induk memiliki dua pasang homolog (panjang dan pendek), sehingga 2n = 4.",
+      "gambar": {
+        "file": "16b-10.png",
+        "alt": "Sel hewan dengan benang spindel; di setiap kutub terdapat satu kromosom panjang dan satu kromosom pendek berbentuk X, berwarna merah muda dan biru"
+      }
+    },
+    {
+      "id": "16b-11",
+      "level": "OSP",
+      "teks": "Suatu hewan memiliki 2n = 8. Jika tidak terjadi pindah silang, banyaknya kombinasi kromosom berbeda yang mungkin terbentuk pada gametnya akibat susunan acak kromosom homolog pada metafase I adalah ...",
+      "opsi": [
+        "8",
+        "16",
+        "4",
+        "256"
+      ],
+      "kunci": 1,
+      "pembahasan": "Hewan dengan 2n = 8 memiliki 4 pasang kromosom homolog. Setiap pasang dapat menghadap kutub mana pun secara acak, sehingga kombinasi gamet = 2⁴ = 16. Angka 256 adalah kombinasi zigot dari dua induk (16 × 16), bukan kombinasi gamet. Pada manusia dengan 23 pasang kromosom, kombinasinya mencapai 2²³ atau sekitar 8,4 juta."
+    },
+    {
+      "id": "16b-12",
+      "level": "OSP",
+      "teks": "Kolkisin adalah zat yang menghambat pembentukan benang spindel. Akibat yang paling mungkin bila kolkisin diberikan pada sel ujung akar yang sedang aktif membelah adalah ...",
+      "opsi": [
+        "replikasi DNA pada fase S terhenti sehingga kromosom tidak pernah digandakan dan sel tertahan di fase G1",
+        "sitokinesis terjadi dua kali sehingga terbentuk empat sel anak",
+        "kromatid saudara berpisah lebih cepat sebelum berjajar di bidang ekuator sehingga sel anak kekurangan atau kelebihan kromosom",
+        "kromosom tidak dapat ditarik ke kutub, sel tertahan seperti metafase, dan jumlah kromosomnya dapat berlipat ganda"
+      ],
+      "kunci": 3,
+      "pembahasan": "Benang spindel diperlukan untuk menarik kromatid ke kutub pada anafase. Tanpa spindel, kromosom yang sudah digandakan tidak terbagi dan sel tertahan di tahap seperti metafase. Jika inti kemudian terbentuk kembali tanpa pembagian, sel memiliki dua kali jumlah kromosom semula (poliploid). Prinsip ini dipakai untuk membuat tanaman poliploid seperti semangka 4n."
+    },
+    {
+      "id": "16b-13",
+      "level": "OSN",
+      "teks": "Peneliti mengukur jumlah kromosom dan kandungan DNA empat jenis sel dari testis manusia (1c = kandungan DNA satu set kromosom haploid yang belum bereplikasi):\nSel P: 46 kromosom, 4c\nSel Q: 23 kromosom, 2c\nSel R: 23 kromosom, 1c\nSel S: 46 kromosom, 2c\nSpermatosit sekunder dan spermatid berturut-turut adalah sel ...",
+      "opsi": [
+        "P dan Q",
+        "S dan R",
+        "Q dan S",
+        "Q dan R"
+      ],
+      "kunci": 3,
+      "pembahasan": "Spermatosit sekunder adalah hasil meiosis I: kromosomnya tinggal 23, tetapi setiap kromosom masih terdiri atas dua kromatid, sehingga DNA-nya 2c. Spermatid adalah hasil meiosis II dengan 23 kromosom berkromatid tunggal, sehingga DNA-nya 1c. Sel P (46 kromosom, 4c) adalah spermatosit primer, sedangkan S (46 kromosom, 2c) adalah spermatogonium yang belum bereplikasi."
+    },
+    {
+      "id": "16b-14",
+      "level": "OSN",
+      "teks": "Pada pembentukan sperma, satu spermatosit primer menjalani meiosis I secara normal. Namun pada meiosis II, kromatid saudara salah satu kromosom gagal berpisah di salah satu dari dua sel saja. Persentase sperma dengan jumlah kromosom normal yang dihasilkan dari spermatosit primer tersebut adalah ...",
+      "opsi": [
+        "0%",
+        "50%",
+        "25%",
+        "75%"
+      ],
+      "kunci": 1,
+      "pembahasan": "Meiosis I yang normal menghasilkan dua spermatosit sekunder yang normal. Sel yang meiosis II-nya normal menghasilkan dua sperma normal (n), sedangkan sel yang mengalami gagal berpisah menghasilkan satu sperma n + 1 dan satu sperma n − 1. Jadi dari empat sperma, dua normal atau 50%. Jika gagal berpisah terjadi pada meiosis I, keempat sperma menjadi tidak normal."
+    },
+    {
+      "id": "16b-15",
+      "level": "OSN",
+      "teks": "Dalam suatu percobaan, dua sel manusia pada fase berbeda difusikan sehingga dua inti berada dalam satu sitoplasma:\n(1) Sel fase G1 + sel fase S: inti G1 segera mulai mereplikasi DNA.\n(2) Sel fase G2 + sel fase S: inti G2 tidak mereplikasi DNA-nya lagi.\nKesimpulan yang paling tepat dari kedua hasil tersebut adalah ...",
+      "opsi": [
+        "Sitoplasma sel fase S mengandung faktor pemicu replikasi, tetapi DNA yang sudah disalin tidak disalin ulang dalam siklus yang sama",
+        "Inti G1 dan inti G2 sama-sama tidak dapat dipengaruhi oleh sitoplasma sel lain",
+        "Inti G2 tidak bereplikasi karena DNA-nya belum selesai disalin pada fase S",
+        "Replikasi DNA hanya dikendalikan oleh inti, sehingga inti G1 memulai replikasi sendiri dan sitoplasma sel fase S tidak berperan"
+      ],
+      "kunci": 0,
+      "pembahasan": "Inti G1 mulai bereplikasi lebih awal setelah bergabung dengan sitoplasma sel fase S, sehingga sitoplasma itu pasti mengandung zat pemicu replikasi. Inti G2 tidak ikut bereplikasi walaupun terpapar zat yang sama, karena DNA-nya sudah selesai disalin pada fase S sebelumnya. Mekanisme ini menjamin DNA hanya disalin satu kali dalam setiap siklus sel."
+    },
+    {
+      "id": "16b-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sel saraf dewasa keluar dari siklus sel dan berhenti membelah. Sel seperti ini berada pada fase ....",
+      "opsi": [
+        "G1",
+        "G2",
+        "G0",
+        "S"
+      ],
+      "kunci": 2,
+      "pembahasan": "Sel yang keluar dari siklus dan tidak lagi bersiap membelah disebut berada di fase G0, contohnya sel saraf dan sel otot jantung dewasa. G1, S, dan G2 adalah bagian interfase pada sel yang masih akan membelah, misalnya G1 untuk tumbuh dan S untuk replikasi DNA."
+    },
+    {
+      "id": "16b-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Tahap mitosis yang ditandai dengan kromatin memendek menjadi kromosom, nukleolus menghilang, dan benang spindel mulai terbentuk adalah ....",
+      "opsi": [
+        "profase",
+        "metafase",
+        "anafase",
+        "telofase"
+      ],
+      "kunci": 0,
+      "pembahasan": "Ciri-ciri tersebut adalah ciri profase. Pada metafase kromosom sudah berjajar di bidang ekuator, pada anafase kromatid saudara berpisah, dan pada telofase justru terjadi kebalikan profase: kromosom kembali menjadi kromatin serta nukleolus dan membran inti terbentuk lagi."
+    },
+    {
+      "id": "16b-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada tumbuhan berbunga, pembelahan meiosis terjadi di ....",
+      "opsi": [
+        "ujung akar dan ujung batang",
+        "kambium dan jaringan daun",
+        "biji dan buah yang matang",
+        "kepala sari dan bakal biji"
+      ],
+      "kunci": 3,
+      "pembahasan": "Meiosis terjadi di organ reproduksi: sel induk mikrospora di ruang sari (kepala sari) dan sel induk megaspora di bakal biji. Ujung akar, ujung batang, dan kambium adalah jaringan meristem yang membelah secara mitosis untuk pertumbuhan."
+    },
+    {
+      "id": "16b-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dalam kondisi ideal, bakteri E. coli membelah setiap 20 menit. Jumlah bakteri yang terbentuk dari satu sel setelah 2 jam adalah ....",
+      "opsi": [
+        "12",
+        "64",
+        "32",
+        "128"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dalam 2 jam (120 menit) terjadi 120 ÷ 20 = 6 kali pembelahan, dan setiap pembelahan menggandakan jumlah sel, sehingga jumlahnya 2⁶ = 64 sel. Angka 12 didapat jika pertumbuhan keliru dianggap bertambah 2 sel setiap pembelahan, sedangkan 32 dan 128 berasal dari salah menghitung jumlah generasi."
+    },
+    {
+      "id": "16b-20",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang mitosis dan meiosis berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Mitosis menghasilkan empat sel anak dari satu sel induk.",
+        "Sel anak hasil mitosis identik secara genetik dengan sel induknya.",
+        "Sinapsis kromosom homolog terjadi pada profase mitosis.",
+        "Sel anak hasil meiosis memiliki separuh jumlah kromosom induk."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena mitosis menghasilkan dua sel anak; empat sel anak adalah hasil meiosis. Pernyataan (2) benar karena kromatid saudara yang identik dibagi rata. Pernyataan (3) salah karena sinapsis hanya terjadi pada profase I meiosis. Pernyataan (4) benar: meiosis mengubah 2n menjadi n."
+    },
+    {
+      "id": "16b-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dari 5 spermatosit primer dan 5 oosit primer yang menyelesaikan meiosis secara normal, jumlah sperma dan ovum fungsional yang terbentuk adalah ....",
+      "opsi": [
+        "20 sperma dan 5 ovum",
+        "20 sperma dan 20 ovum",
+        "10 sperma dan 5 ovum",
+        "5 sperma dan 20 ovum"
+      ],
+      "kunci": 0,
+      "pembahasan": "Setiap spermatosit primer menghasilkan 4 sperma fungsional, sehingga 5 × 4 = 20 sperma. Setiap oosit primer hanya menghasilkan 1 ovum fungsional karena sitoplasma dibagi tidak rata; sel lainnya menjadi badan polar. Jadi terbentuk 5 ovum, bukan 20."
+    },
+    {
+      "id": "16b-22",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Tahap metafase adalah tahap yang paling tepat untuk menghitung dan memotret kromosom.",
+      "alasan": "Pada metafase, kromosom berada dalam keadaan paling pendek dan tebal serta berjajar di bidang ekuator.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar karena kariotipe dibuat dari foto kromosom metafase. Alasan juga benar dan menjelaskan pernyataan: kromosom yang paling memadat dan berjajar rapi di bidang ekuator paling mudah dibedakan dan dihitung. Pada profase kromosom belum memadat penuh, sedangkan pada anafase kromatid sudah berpisah."
+    },
+    {
+      "id": "16b-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pembelahan langsung tanpa melalui tahap profase sampai telofase dan tanpa benang spindel, seperti pada bakteri, disebut ....",
+      "opsi": [
+        "mitosis",
+        "meiosis",
+        "sitokinesis",
+        "amitosis"
+      ],
+      "kunci": 3,
+      "pembahasan": "Amitosis atau pembelahan biner terjadi pada sel prokariot: kromosom sirkuler direplikasi dari satu titik asal, sel memanjang, lalu terbelah dua tanpa benang spindel. Mitosis dan meiosis melalui tahap-tahap dengan benang spindel, sedangkan sitokinesis hanya pembagian sitoplasma."
+    },
+    {
+      "id": "16b-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada profase I meiosis, kromosom homolog mulai saling menjauh tetapi masih tertaut di titik silang yang disebut kiasma. Subtahap ini disebut ....",
+      "opsi": [
+        "pakiten",
+        "diploten",
+        "zigoten",
+        "leptoten"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada diploten, pasangan homolog mulai memisah tetapi masih tertaut di kiasma, yaitu bekas tempat pindah silang. Pindah silang sendiri terjadi pada pakiten, sinapsis pada zigoten, dan kromatin baru mulai memendek pada leptoten."
+    },
+    {
+      "id": "16b-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Oosit sekunder manusia dilepaskan saat ovulasi dalam keadaan tertahan di metafase II. Meiosis II pada oosit tersebut baru selesai ketika ....",
+      "opsi": [
+        "folikel de Graaf matang",
+        "perempuan mencapai pubertas",
+        "sperma masuk ke dalam oosit",
+        "janin masih dalam kandungan"
+      ],
+      "kunci": 2,
+      "pembahasan": "Oosit sekunder baru menuntaskan meiosis II jika dimasuki sperma, lalu menghasilkan ovum dan badan polar kedua. Oosit primer terbentuk sejak janin dan tertahan di profase I, sedangkan meiosis I dilanjutkan menjelang ovulasi setelah pubertas."
+    },
+    {
+      "id": "16b-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang pengendalian siklus sel berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Di titik pemeriksaan G1/S, sel memeriksa ukuran, nutrien, dan kerusakan DNA.",
+        "Protein p53 dapat menghentikan siklus sel jika DNA rusak.",
+        "Anafase baru dimulai setelah semua kromosom terikat benang spindel dari kedua kutub.",
+        "Kanker terjadi karena titik pemeriksaan bekerja terlalu ketat."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar: di G1/S sel memeriksa apakah ukurannya cukup, nutrien tersedia, dan DNA tidak rusak. Pernyataan (2) benar: p53 menghentikan siklus di G1/S bila DNA rusak. Pernyataan (3) benar: itulah titik pemeriksaan metafase (spindel). Pernyataan (4) salah karena kanker terjadi ketika titik pemeriksaan rusak, sehingga sel membelah tanpa kendali."
+    },
+    {
+      "id": "16b-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada kepala sari, setiap sel induk mikrospora membelah meiosis lalu diikuti pembelahan mitosis sampai terbentuk inti sperma. Jumlah inti sperma yang dihasilkan dari 10 sel induk mikrospora adalah ....",
+      "opsi": [
+        "40",
+        "80",
+        "20",
+        "160"
+      ],
+      "kunci": 1,
+      "pembahasan": "Satu sel induk mikrospora menghasilkan 4 mikrospora (meiosis). Setiap mikrospora menjadi serbuk sari dengan satu inti generatif, yang membelah menjadi 2 inti sperma, sehingga 1 sel induk menghasilkan 8 inti sperma. Jadi 10 × 8 = 80. Angka 40 adalah jumlah serbuk sari."
+    },
+    {
+      "id": "16b-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Sebelum meiosis II dimulai, terjadi replikasi DNA pada interkinesis.",
+      "alasan": "Meiosis II memisahkan kromatid saudara seperti pada mitosis.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena interkinesis tidak memiliki fase S, sehingga DNA tidak direplikasi lagi; kromosom hasil meiosis I masih terdiri atas dua kromatid. Alasan benar: pada anafase II kromatid saudara berpisah seperti pada anafase mitosis, dan jumlah kromosom tetap n."
+    },
+    {
+      "id": "16b-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada tumbuhan Angiospermae, ploidi endosperma dan zigot hasil pembuahan ganda berturut-turut adalah ....",
+      "opsi": [
+        "2n dan 3n",
+        "n dan 2n",
+        "3n dan 2n",
+        "3n dan n"
+      ],
+      "kunci": 2,
+      "pembahasan": "Satu inti sperma (n) membuahi sel telur (n) membentuk zigot 2n. Inti sperma lainnya (n) membuahi inti kandung lembaga sekunder (2n), sehingga terbentuk endosperma 3n. Endosperma haploid (n) terdapat pada Gymnospermae yang hanya mengalami pembuahan tunggal."
+    },
+    {
+      "id": "16b-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sel tubuh suatu hewan memiliki 2n = 20. Pada tahap metafase II meiosis, setiap sel memiliki ....",
+      "opsi": [
+        "10 kromosom, 20 kromatid, dan DNA 2c",
+        "20 kromosom, 40 kromatid, dan DNA 4c",
+        "10 kromosom, 10 kromatid, dan DNA 1c",
+        "20 kromosom, 20 kromatid, dan DNA 2c"
+      ],
+      "kunci": 0,
+      "pembahasan": "Setelah meiosis I, setiap sel hanya memiliki satu kromosom dari tiap pasangan homolog, yaitu 10 kromosom. Kromosom itu masih terdiri atas dua kromatid karena kromatid saudara baru berpisah pada anafase II, sehingga ada 20 kromatid dan DNA 2c. Pilihan 20 kromosom dan 4c adalah keadaan metafase I."
+    },
+    {
+      "id": "16b-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah kultur sel hewan awalnya berisi 2 × 10⁴ sel. Setelah 72 jam, jumlahnya menjadi 1,6 × 10⁵ sel. Jika semua sel membelah serempak, lama satu siklus sel adalah ....",
+      "opsi": [
+        "9 jam",
+        "36 jam",
+        "12 jam",
+        "24 jam"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jumlah sel naik 1,6 × 10⁵ ÷ 2 × 10⁴ = 8 kali lipat, yaitu 2³, sehingga terjadi 3 kali pembelahan. Lama satu siklus = 72 jam ÷ 3 = 24 jam. Angka 9 jam muncul jika 72 jam keliru dibagi 8 (kelipatan jumlah sel), bukan dibagi jumlah pembelahan."
+    },
+    {
+      "id": "16b-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dari satu sel induk megaspora di bakal biji, terbentuk kandung lembaga dewasa. Jumlah megaspora yang mati, jumlah pembelahan mitosis yang dialami inti megaspora yang bertahan, dan jumlah inti dalam kandung lembaga berturut-turut adalah ....",
+      "opsi": [
+        "3, 8 kali, dan 8 inti",
+        "1, 3 kali, dan 8 inti",
+        "3, 2 kali, dan 4 inti",
+        "3, 3 kali, dan 8 inti"
+      ],
+      "kunci": 3,
+      "pembahasan": "Meiosis sel induk megaspora menghasilkan 4 megaspora; 3 mati dan 1 bertahan. Inti megaspora itu membelah mitosis tiga kali berturut-turut (2, 4, lalu 8 inti), membentuk kandung lembaga berinti 8. Angka 8 kali adalah jumlah inti, bukan jumlah pembelahan."
+    },
+    {
+      "id": "16b-33",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang sumber variasi genetik pada reproduksi seksual berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Pindah silang pada profase I menghasilkan kromatid dengan kombinasi alel baru.",
+        "Arah setiap pasangan homolog di metafase I bersifat acak.",
+        "Fertilisasi acak memperbesar jumlah kemungkinan kombinasi zigot.",
+        "Pada manusia, pemilahan bebas saja dapat menghasilkan sekitar 8,4 juta kombinasi gamet."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: pertukaran potongan antara kromatid bukan saudara menghasilkan kombinasi alel baru. Pernyataan (2) benar: arah pasangan homolog acak, dasar pemilahan bebas. Pernyataan (3) benar: gamet mana pun dapat bertemu gamet mana pun. Pernyataan (4) benar: dengan n = 23, kombinasinya 2²³ ≈ 8,4 juta, tanpa memperhitungkan pindah silang."
+    },
+    {
+      "id": "16b-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Jagung memiliki 2n = 20. Jumlah kromosom dalam inti sel endosperma, sel embrio, dan sel antipoda jagung berturut-turut adalah ....",
+      "opsi": [
+        "20, 20, dan 10",
+        "30, 20, dan 10",
+        "30, 20, dan 20",
+        "30, 10, dan 10"
+      ],
+      "kunci": 1,
+      "pembahasan": "Endosperma berasal dari inti sperma (n = 10) dan inti kandung lembaga sekunder (2n = 20), sehingga 3n = 30. Embrio berkembang dari zigot 2n = 20. Antipoda adalah bagian kandung lembaga yang terbentuk dari megaspora haploid melalui mitosis, sehingga n = 10."
+    },
+    {
+      "id": "16b-35",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Ovum manusia berukuran jauh lebih besar daripada sel sperma.",
+      "alasan": "Oosit primer membagi sitoplasmanya secara rata sehingga terbentuk empat ovum fungsional.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena ovum menyimpan hampir seluruh sitoplasma hasil oogenesis sebagai cadangan makanan. Alasan salah: pembagian sitoplasma pada oogenesis justru tidak rata, sehingga satu oosit primer menghasilkan satu ovum besar dan dua atau tiga badan polar kecil. Pembagian rata yang menghasilkan empat sel fungsional terjadi pada spermatogenesis."
+    },
+    {
+      "id": "16b-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Suatu hewan memiliki 2n = 12 dan tidak mengalami pindah silang. Peluang satu gametnya hanya membawa kromosom yang berasal dari induk betinanya (ibunya) adalah ....",
+      "opsi": [
+        "1/12",
+        "1/6",
+        "1/64",
+        "1/32"
+      ],
+      "kunci": 2,
+      "pembahasan": "Hewan ini memiliki 6 pasang kromosom homolog, masing-masing satu dari ayah dan satu dari ibu. Pada metafase I, setiap pasangan menghadap kutub secara acak, sehingga peluang kromosom dari ibu masuk ke gamet tertentu adalah 1/2 untuk setiap pasangan. Peluang keenamnya dari ibu = (1/2)⁶ = 1/64. Angka 1/12 dan 1/6 muncul jika peluang keliru dihitung dari jumlah kromosom."
+    },
+    {
+      "id": "16b-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kandungan DNA 1.000 sel dari sebuah kultur diukur. Hasilnya: 600 sel mengandung 2c, 250 sel mengandung antara 2c dan 4c, dan 150 sel mengandung 4c. Jika satu siklus sel lamanya 20 jam dan lama setiap fase sebanding dengan jumlah selnya, lama fase S dan lama gabungan fase G2 + M berturut-turut adalah ....",
+      "opsi": [
+        "5 jam dan 3 jam",
+        "12 jam dan 3 jam",
+        "5 jam dan 12 jam",
+        "2,5 jam dan 1,5 jam"
+      ],
+      "kunci": 0,
+      "pembahasan": "Sel dengan DNA antara 2c dan 4c sedang mereplikasi DNA (fase S): 250/1.000 × 20 jam = 5 jam. Sel 4c sudah selesai bereplikasi tetapi belum membelah, yaitu G2 dan M: 150/1.000 × 20 jam = 3 jam. Sel 2c berada di G1 (12 jam); angka ini sering keliru dianggap fase S."
+    },
+    {
+      "id": "16b-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah sel dengan 2n = 6 diamati di bawah mikroskop. Terlihat tiga pasang kromosom homolog berkromatid ganda yang berjajar berdua-dua di bidang ekuator. Sel tersebut berada pada tahap ....",
+      "opsi": [
+        "metafase mitosis",
+        "metafase II meiosis",
+        "metafase I meiosis",
+        "profase II meiosis"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kromosom homolog yang berpasangan (bivalen) dan berjajar berdua-dua di ekuator adalah ciri metafase I. Pada metafase mitosis, keenam kromosom berjajar satu-satu tanpa berpasangan. Pada metafase II hanya ada 3 kromosom yang berjajar satu-satu karena homolognya sudah berpisah pada meiosis I."
+    },
+    {
+      "id": "16b-39",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang spermatogenesis dan oogenesis pada manusia berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Spermatogenesis berlangsung di tubulus seminiferus testis.",
+        "Satu oosit primer menghasilkan empat ovum fungsional.",
+        "Oosit primer sudah terbentuk sebelum lahir dan tertahan di profase I.",
+        "Hormon LH merangsang sel Sertoli untuk menghasilkan testosteron."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar: spermatogenesis terjadi di tubulus seminiferus. Pernyataan (2) salah karena satu oosit primer hanya menghasilkan satu ovum fungsional dan dua atau tiga badan polar. Pernyataan (3) benar: oogenesis dimulai sebelum lahir dan oosit primer tertahan di profase I. Pernyataan (4) salah karena LH merangsang sel Leydig membuat testosteron, sedangkan FSH merangsang sel Sertoli."
+    },
+    {
+      "id": "16b-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sel tubuh manusia pada fase G1 mengandung 6,4 pg DNA. Kandungan DNA sel pada metafase mitosis, spermatosit sekunder, dan sperma berturut-turut adalah ....",
+      "opsi": [
+        "12,8 pg; 3,2 pg; dan 3,2 pg",
+        "6,4 pg; 6,4 pg; dan 3,2 pg",
+        "12,8 pg; 6,4 pg; dan 1,6 pg",
+        "12,8 pg; 6,4 pg; dan 3,2 pg"
+      ],
+      "kunci": 3,
+      "pembahasan": "Sel G1 mengandung 2c = 6,4 pg, sehingga 1c = 3,2 pg. Pada metafase mitosis DNA sudah direplikasi (4c = 12,8 pg). Spermatosit sekunder hasil meiosis I memiliki n kromosom berkromatid ganda (2c = 6,4 pg), dan sperma hasil meiosis II mengandung 1c = 3,2 pg. Angka 3,2 pg untuk spermatosit sekunder keliru karena kromatid saudaranya belum berpisah."
+    },
+    {
+      "id": "16b-41",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Sel hati dewasa dapat kembali membelah ketika jaringan hati rusak.",
+      "alasan": "Fase G1 adalah fase yang paling bervariasi panjangnya dalam siklus sel.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: sel hati biasanya berada di G0, tetapi dapat masuk kembali ke siklus sel jika jaringannya rusak. Alasan juga benar, karena panjang G1 sangat berbeda antarjenis sel. Namun variasi panjang G1 tidak menjelaskan kemampuan sel hati kembali membelah; penyebabnya adalah sel hati dapat keluar dari G0 bila dirangsang."
+    },
+    {
+      "id": "16b-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada oogenesis manusia, badan polar pertama ikut membelah sehingga satu oosit primer menghasilkan satu ovum dan tiga badan polar. Jumlah seluruh kromosom yang terdapat pada ketiga badan polar tersebut adalah ....",
+      "opsi": [
+        "46",
+        "69",
+        "23",
+        "92"
+      ],
+      "kunci": 1,
+      "pembahasan": "Badan polar pertama hasil meiosis I berisi 23 kromosom berkromatid ganda. Ketika membelah, kromatidnya berpisah sehingga terbentuk dua badan polar dengan masing-masing 23 kromosom. Badan polar kedua dari meiosis II juga berisi 23 kromosom. Totalnya 3 × 23 = 69. Angka 46 adalah jumlah kromosom sel tubuh."
+    },
+    {
+      "id": "16b-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kadar protein siklin tertentu naik selama G2, mencapai puncak pada metafase, lalu turun tajam karena diuraikan saat anafase. Jika sel diberi siklin versi mutan yang tidak dapat diuraikan, akibat yang paling mungkin adalah ....",
+      "opsi": [
+        "sel tertahan di mitosis dan gagal menyelesaikan pembelahan",
+        "sel melewati fase G2 lebih lambat lalu membelah dua kali",
+        "sel langsung keluar dari siklus sel dan masuk ke fase G0",
+        "sel mereplikasi DNA berulang kali tanpa pernah memasuki mitosis"
+      ],
+      "kunci": 0,
+      "pembahasan": "Siklin bersama CDK mendorong sel masuk dan bertahan dalam mitosis. Penguraian siklin saat anafase menurunkan aktivitas CDK sehingga sel dapat menyelesaikan mitosis. Jika siklin tidak dapat diuraikan, aktivitas CDK tetap tinggi dan sel tertahan di mitosis. Sel tidak akan masuk G0 atau mengulang replikasi, karena sinyal pemicu mitosis justru terus menyala."
+    },
+    {
+      "id": "16b-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seekor hewan jantan bergenotipe AaBb, dengan gen A dan gen B terletak pada kromosom berbeda. Jika tidak terjadi pindah silang, banyaknya macam sperma yang dihasilkan oleh satu spermatosit primer dan oleh seluruh testisnya berturut-turut adalah ....",
+      "opsi": [
+        "2 macam dan 4 macam",
+        "4 macam dan 4 macam",
+        "1 macam dan 2 macam",
+        "2 macam dan 2 macam"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dalam satu spermatosit primer, kedua pasang homolog hanya dapat mengambil satu susunan di metafase I, misalnya AB ke satu kutub dan ab ke kutub lain, sehingga keempat spermanya hanya 2 macam (2 AB dan 2 ab). Spermatosit lain dapat mengambil susunan sebaliknya (Ab dan aB). Jadi seluruh testis menghasilkan 4 macam sperma dengan jumlah sama."
+    },
+    {
+      "id": "16b-45",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Sebuah sel hewan dengan 2n = 8 diamati sedang memanjang. Di setiap kutubnya terdapat 8 kromosom yang masing-masing terdiri atas satu kromatid. Perhatikan pernyataan berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Sel tersebut berada pada tahap anafase I meiosis.",
+        "Jumlah seluruh kromosom di dalam sel saat itu adalah 8.",
+        "Sel anak yang akan terbentuk bersifat haploid.",
+        "Kandungan DNA sel saat itu adalah 4c."
+      ],
+      "kunci": 3,
+      "pembahasan": "Setiap kutub menerima 8 kromosom berkromatid tunggal, sama dengan 2n, sehingga ini anafase mitosis. Pernyataan (1) salah karena pada anafase I yang bergerak adalah kromosom berkromatid ganda, 4 ke tiap kutub. Pernyataan (2) salah karena saat itu ada 16 kromosom di dalam sel. Pernyataan (3) salah karena setiap sel anak menerima 8 kromosom (diploid). Pernyataan (4) benar: DNA hasil replikasi (4c) belum terbagi karena sitokinesis belum terjadi."
+    },
+    {
+      "id": "16b-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Kultur sel diberi ³H-timidin (penanda DNA) selama 10 menit, lalu dicuci. Setiap jam dihitung persentase sel yang sedang mitosis dan intinya berlabel. Hasilnya: 0% sampai jam ke-3, naik merata hingga 100% pada jam ke-4, tetap 100% hingga jam ke-11, lalu turun merata hingga 0% pada jam ke-12. Lama fase G2 dan fase S berturut-turut adalah ....",
+      "opsi": [
+        "4 jam dan 7 jam",
+        "3 jam dan 8 jam",
+        "3 jam dan 11 jam",
+        "1 jam dan 8 jam"
+      ],
+      "kunci": 1,
+      "pembahasan": "Penanda hanya masuk ke sel yang sedang di fase S. Mitosis berlabel pertama muncul setelah sel yang berada di ujung akhir fase S melewati G2, sehingga G2 sekitar 3 jam; kenaikan dari 0% ke 100% selama 1 jam menunjukkan lama mitosis. Lama S diukur antara titik 50% saat naik (jam ke-3,5) dan titik 50% saat turun (jam ke-11,5), yaitu 8 jam. Angka 7 jam didapat jika hanya bagian datar 100% yang dihitung."
+    },
+    {
+      "id": "16b-47",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Pada akhir telofase I, setiap sel anak sudah haploid dan setiap kromosomnya terdiri atas satu kromatid.",
+      "alasan": "Kromatid saudara berpisah ke kutub berlawanan pada anafase I.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: sel anak hasil meiosis I memang sudah haploid, tetapi setiap kromosomnya masih terdiri atas dua kromatid. Alasan juga salah, karena yang berpisah pada anafase I adalah kromosom homolog, sedangkan kromatid saudara baru berpisah pada anafase II."
+    },
+    {
+      "id": "16b-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Tanaman jagung betina bergenotipe Aa diserbuki serbuk sari dari tanaman aa. Inti-inti dalam kandung lembaga berasal dari satu megaspora melalui mitosis. Genotipe endosperma yang mungkin terbentuk adalah ....",
+      "opsi": [
+        "Aaa (satu A, dua a) atau aaa",
+        "AAa, Aaa (satu A, dua a), atau aaa",
+        "Aa (satu A, satu a) atau aa",
+        "AAa (dua A, satu a) atau aaa"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kandung lembaga berasal dari satu megaspora haploid (A atau a), sehingga sel telur dan kedua inti kutubnya memiliki alel yang sama. Jika megaspora membawa A, inti kandung lembaga sekunder AA dibuahi sperma a menjadi endosperma AAa; jika membawa a, hasilnya aaa. Genotipe Aaa tidak mungkin karena dua inti kutub tidak pernah membawa alel berbeda. Aa atau aa adalah genotipe embrio, bukan endosperma."
+    },
+    {
+      "id": "16b-49",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Kultur sel diberi zat X. Setelah 24 jam, persentase sel dengan DNA 2c turun dari 60% menjadi 5%, sel dengan DNA 4c naik dari 15% menjadi 90%, dan hampir tidak ditemukan sel dengan kromosom memadat. Cara kerja zat X yang paling mungkin adalah ....",
+      "opsi": [
+        "menghambat benang spindel sehingga sel tertahan di metafase",
+        "menghambat replikasi DNA sehingga sel tertahan di fase G1",
+        "menahan sel di fase G2 sehingga sel gagal masuk mitosis",
+        "memicu sel keluar dari siklus dan berhenti di fase G0"
+      ],
+      "kunci": 2,
+      "pembahasan": "Sel menumpuk dengan DNA 4c, berarti replikasi tetap berjalan tetapi sel tidak membelah. Tidak adanya kromosom memadat menunjukkan sel belum masuk profase, sehingga sel tertahan di G2. Penghambat spindel juga menghasilkan sel 4c, tetapi kromosomnya memadat karena sel tertahan di metafase. Penghambat replikasi atau pemicu G0 akan menumpuk sel 2c."
+    },
+    {
+      "id": "16b-50",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seekor hewan memiliki 2n = 6 dan setiap pasang kromosom homolognya membawa alel yang berbeda. Pada setiap meiosis, satu pasang kromosom tertentu selalu mengalami tepat satu pindah silang di antara dua gen yang heterozigot, sedangkan dua pasang lainnya tidak pernah mengalami pindah silang. Banyaknya macam gamet yang mungkin dihasilkan hewan itu adalah ....",
+      "opsi": [
+        "8",
+        "16",
+        "32",
+        "64"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pasangan yang mengalami pindah silang menghasilkan 4 macam kromatid: 2 parental dan 2 rekombinan. Dua pasangan lainnya masing-masing menyumbang 2 macam kromosom. Karena pemilahan bebas, jumlah macam gamet = 4 × 2 × 2 = 16. Angka 8 (2³) adalah hasil tanpa pindah silang, sedangkan 64 adalah jumlah kombinasi bila ketiga pasangan mengalami pindah silang."
+    }
+  ]
+}

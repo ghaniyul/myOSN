@@ -1,0 +1,674 @@
+{
+  "id": "06c",
+  "judul": "Bunyi",
+  "soal": [
+    {
+      "id": "06c-01",
+      "level": "OSK",
+      "teks": "Sonar sebuah kapal memancarkan pulsa ultrasonik ke dasar laut. Pantulannya diterima kembali 0,8 s kemudian. Jika cepat rambat bunyi di air laut 1.500 m/s, kedalaman laut di bawah kapal adalah ....",
+      "opsi": [
+        "1.200 m",
+        "300 m",
+        "1.875 m",
+        "600 m"
+      ],
+      "kunci": 3,
+      "pembahasan": "Waktu 0,8 s dipakai pulsa untuk pergi ke dasar laut dan kembali, sehingga h = v·t/2 = 1.500 × 0,8 / 2 = 600 m. Nilai 1.200 m muncul jika lupa membagi dua."
+    },
+    {
+      "id": "06c-02",
+      "level": "OSK",
+      "teks": "Seekor kelelawar memancarkan bunyi berfrekuensi 50.000 Hz untuk mencari mangsa. Jika cepat rambat bunyi di udara 340 m/s, panjang gelombang bunyi itu dan golongannya adalah ....",
+      "opsi": [
+        "6,8 mm; infrasonik",
+        "6,8 mm; ultrasonik",
+        "68 mm; ultrasonik",
+        "147 m; ultrasonik"
+      ],
+      "kunci": 1,
+      "pembahasan": "λ = v/f = 340/50.000 = 0,0068 m = 6,8 mm. Frekuensinya di atas 20.000 Hz sehingga tergolong ultrasonik dan tidak terdengar oleh manusia. Panjang gelombang yang sangat pendek ini membuat kelelawar dapat mendeteksi serangga kecil."
+    },
+    {
+      "id": "06c-03",
+      "level": "OSK",
+      "teks": "Gambar berikut menunjukkan tampilan empat bunyi pada layar osiloskop dengan pengaturan skala yang sama. Bunyi yang nadanya paling tinggi sekaligus paling keras adalah ....",
+      "opsi": [
+        "bunyi P",
+        "bunyi Q",
+        "bunyi R",
+        "bunyi S"
+      ],
+      "kunci": 2,
+      "pembahasan": "Tinggi nada ditentukan oleh frekuensi (banyaknya gelombang dalam layar), sedangkan kuat bunyi ditentukan oleh amplitudo (tinggi puncak). Bunyi R memiliki 4 gelombang dan amplitudo terbesar. Bunyi Q nadanya sama tinggi tetapi lebih lemah, sedangkan P sama keras tetapi nadanya lebih rendah.",
+      "gambar": {
+        "file": "06c-03.png",
+        "alt": "Empat tampilan osiloskop berlabel P, Q, R, S dengan skala sama: P beramplitudo besar dengan 2 gelombang, Q beramplitudo kecil dengan 4 gelombang, R beramplitudo besar dengan 4 gelombang, S beramplitudo kecil dengan 2 gelombang"
+      }
+    },
+    {
+      "id": "06c-04",
+      "level": "OSK",
+      "teks": "Perhatikan pernyataan tentang bunyi berikut.\n(1) Bunyi merambat lebih cepat di air daripada di udara.\n(2) Bunyi dapat merambat di ruang hampa.\n(3) Bunyi merambat lebih cepat di baja daripada di air.\n(4) Cepat rambat bunyi di udara bertambah jika suhu udara naik.\nPernyataan yang benar adalah ....",
+      "opsi": [
+        "(1), (3), dan (4)",
+        "(1) dan (2)",
+        "(2), (3), dan (4)",
+        "(1), (2), dan (3)"
+      ],
+      "kunci": 0,
+      "pembahasan": "Bunyi adalah gelombang mekanik sehingga membutuhkan medium dan tidak merambat di ruang hampa. Umumnya bunyi paling cepat di zat padat, lalu zat cair, lalu gas (baja sekitar 5.000 m/s, air sekitar 1.500 m/s, udara sekitar 340 m/s). Di udara, cepat rambat bertambah seiring kenaikan suhu, sehingga (4) juga benar."
+    },
+    {
+      "id": "06c-05",
+      "level": "OSK",
+      "teks": "Saat hujan badai, seorang anak melihat kilat dan baru mendengar guntur 3 sekon kemudian. Jika cepat rambat bunyi di udara 340 m/s, jarak tempat petir itu dari anak adalah ....",
+      "opsi": [
+        "510 m",
+        "1.020 m",
+        "113 m",
+        "2.040 m"
+      ],
+      "kunci": 1,
+      "pembahasan": "Cahaya kilat tiba hampir seketika, sehingga selisih 3 s adalah waktu tempuh bunyi guntur. Jaraknya s = v·t = 340 × 3 = 1.020 m. Di sini bunyi hanya menempuh satu arah, jadi tidak perlu dibagi dua seperti pada gema atau sonar."
+    },
+    {
+      "id": "06c-06",
+      "level": "OSK",
+      "teks": "Senar gitar sepanjang 60 cm menghasilkan nada dasar 300 Hz. Senar kemudian ditekan pada sebuah fret sehingga panjang bagian yang bergetar tinggal 40 cm. Jika tegangan senar tetap, frekuensi nada dasarnya menjadi ....",
+      "opsi": [
+        "200 Hz",
+        "300 Hz",
+        "600 Hz",
+        "450 Hz"
+      ],
+      "kunci": 3,
+      "pembahasan": "Nada dasar dawai f = v/2L. Dengan tegangan dan senar yang sama, v tetap, sehingga f berbanding terbalik dengan L. f baru = 300 × 60/40 = 450 Hz. Jawaban 200 Hz muncul jika frekuensi dianggap sebanding dengan panjang senar."
+    },
+    {
+      "id": "06c-07",
+      "level": "OSP",
+      "teks": "Nada atas pertama sebuah pipa organa tertutup sepanjang 25 cm beresonansi dengan nada dasar sebuah pipa organa terbuka. Jika cepat rambat bunyi di udara 340 m/s, panjang pipa organa terbuka adalah ....",
+      "opsi": [
+        "25 cm",
+        "50 cm",
+        "16,7 cm",
+        "33,3 cm"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pipa tertutup hanya memiliki harmonik ganjil, sehingga nada atas pertamanya f = 3v/4L = 3 × 340 / 1 = 1.020 Hz. Nada dasar pipa terbuka f = v/2L', jadi L' = 340/(2 × 1.020) ≈ 0,167 m = 16,7 cm. Jawaban 25 cm muncul jika nada atas pertama pipa tertutup dianggap 2f₁."
+    },
+    {
+      "id": "06c-08",
+      "level": "OSP",
+      "teks": "Gambar menunjukkan percobaan tabung resonansi dengan garpu tala 480 Hz. Dengungan keras pertama terdengar saat panjang kolom udara 18 cm dan dengungan keras kedua saat 54 cm. Cepat rambat bunyi di udara berdasarkan data tersebut adalah ....",
+      "opsi": [
+        "345,6 m/s",
+        "172,8 m/s",
+        "259,2 m/s",
+        "518,4 m/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Selisih dua panjang resonansi berurutan pada kolom udara adalah ½λ, sehingga ½λ = 54 − 18 = 36 cm dan λ = 0,72 m. Cepat rambat v = λf = 0,72 × 480 = 345,6 m/s. Nilai 172,8 m/s muncul jika selisih 36 cm dianggap satu panjang gelombang.",
+      "gambar": {
+        "file": "06c-08.png",
+        "alt": "Dua tabung resonansi berisi air dengan garpu tala 480 Hz di atasnya; kolom udara 18 cm pada resonansi ke-1 dan 54 cm pada resonansi ke-2"
+      }
+    },
+    {
+      "id": "06c-09",
+      "level": "OSP",
+      "teks": "Pada jarak 2 m dari sebuah mesin, taraf intensitas bunyinya 70 dB. Sepuluh mesin identik kemudian dinyalakan bersamaan di tempat yang sama. Taraf intensitas yang terdengar oleh seseorang pada jarak 20 m dari mesin-mesin itu adalah ....",
+      "opsi": [
+        "80 dB",
+        "70 dB",
+        "50 dB",
+        "60 dB"
+      ],
+      "kunci": 3,
+      "pembahasan": "Sepuluh sumber identik menambah taraf intensitas 10 log 10 = 10 dB, menjadi 80 dB pada jarak 2 m. Jarak dijadikan 10 kali sehingga intensitas tinggal 1/100 kali dan taraf intensitas berkurang 20 log 10 = 20 dB. Hasilnya 80 − 20 = 60 dB. Jawaban 70 dB muncul jika pengurangan akibat jarak dianggap hanya 10 dB."
+    },
+    {
+      "id": "06c-10",
+      "level": "OSP",
+      "teks": "Sebuah ambulans membunyikan sirene 640 Hz sambil melaju 20 m/s. Dari arah berlawanan, seorang pengendara sepeda motor melaju 10 m/s sehingga keduanya saling mendekat. Jika cepat rambat bunyi di udara 340 m/s, frekuensi sirene yang didengar pengendara motor adalah ....",
+      "opsi": [
+        "700 Hz",
+        "680 Hz",
+        "660 Hz",
+        "586,7 Hz"
+      ],
+      "kunci": 0,
+      "pembahasan": "fp = (v + vp)/(v − vs) × fs = (340 + 10)/(340 − 20) × 640 = 350/320 × 640 = 700 Hz. Karena keduanya saling mendekat, frekuensi yang didengar harus lebih besar dari 640 Hz. Nilai 680 Hz hanya memperhitungkan gerak sumber, dan 586,7 Hz muncul jika tandanya terbalik."
+    },
+    {
+      "id": "06c-11",
+      "level": "OSP",
+      "teks": "Senar piano dibunyikan bersamaan dengan garpu tala 440 Hz dan terdengar 4 layangan per sekon. Ketika tegangan senar sedikit dikurangi, layangannya berkurang menjadi 2 layangan per sekon. Frekuensi senar mula-mula adalah ....",
+      "opsi": [
+        "436 Hz",
+        "444 Hz",
+        "442 Hz",
+        "438 Hz"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dengan 4 layangan, frekuensi senar mula-mula 436 Hz atau 444 Hz. Mengurangi tegangan menurunkan frekuensi senar. Jika mula-mula 444 Hz, frekuensinya turun mendekati 440 Hz sehingga layangan berkurang, sesuai pengamatan. Jika mula-mula 436 Hz, frekuensinya makin menjauhi 440 Hz dan layangan justru bertambah."
+    },
+    {
+      "id": "06c-12",
+      "level": "OSP",
+      "teks": "Di telinga tengah, getaran dari gendang telinga diteruskan oleh tulang-tulang pendengaran ke jendela oval. Luas gendang telinga sekitar 55 mm² dan luas jendela oval sekitar 3,2 mm². Tulang-tulang pendengaran juga bekerja seperti tuas yang memperbesar gaya sekitar 1,3 kali. Tekanan bunyi pada jendela oval kira-kira lebih besar daripada tekanan pada gendang telinga sebanyak ....",
+      "opsi": [
+        "17 kali",
+        "13 kali",
+        "22 kali",
+        "1,3 kali"
+      ],
+      "kunci": 2,
+      "pembahasan": "Tekanan p = F/A. Gaya diperbesar 1,3 kali oleh tulang pendengaran, sedangkan luas bidang yang menerima gaya mengecil dari 55 mm² menjadi 3,2 mm². Perbesaran tekanan = 1,3 × 55/3,2 ≈ 22 kali. Nilai 17 kali hanya memperhitungkan perbandingan luas, sedangkan 13 kali muncul jika faktor tuas justru dibagi."
+    },
+    {
+      "id": "06c-13",
+      "level": "OSN",
+      "teks": "Seekor kelelawar terbang dengan kelajuan 10 m/s lurus menuju dinding gua sambil memancarkan bunyi ultrasonik 40 kHz. Bunyi dipantulkan dinding dan didengar kembali oleh kelelawar itu. Jika cepat rambat bunyi di udara 340 m/s, frekuensi pantulan yang didengar kelelawar adalah ....",
+      "opsi": [
+        "42,4 kHz",
+        "41,2 kHz",
+        "40,0 kHz",
+        "37,7 kHz"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kerjakan dua tahap. Dinding yang diam menerima f₁ = 340/(340 − 10) × 40 kHz karena sumber mendekat. Dinding lalu memantulkan f₁ sebagai sumber diam, dan kelelawar yang mendekat mendengar f₂ = (340 + 10)/340 × f₁ = 350/330 × 40 ≈ 42,4 kHz. Nilai 41,2 kHz hanya menghitung satu tahap Doppler."
+    },
+    {
+      "id": "06c-14",
+      "level": "OSN",
+      "teks": "Dua pengeras suara dipasang saling berhadapan pada jarak 3 m dan dihubungkan ke generator yang sama sehingga memancarkan bunyi 680 Hz secara sefase. Seorang pengamat berdiri tepat di tengah-tengah keduanya lalu berjalan perlahan ke arah salah satu pengeras suara di sepanjang garis penghubungnya. Jika cepat rambat bunyi 340 m/s, jarak dari titik tengah ke titik terdekat tempat bunyi terdengar paling lemah adalah ....",
+      "opsi": [
+        "25 cm",
+        "50 cm",
+        "6,25 cm",
+        "12,5 cm"
+      ],
+      "kunci": 3,
+      "pembahasan": "λ = 340/680 = 0,5 m. Di titik tengah selisih lintasan nol sehingga bunyi paling kuat. Jika pengamat bergeser x, jarak ke satu pengeras suara bertambah x dan ke yang lain berkurang x, sehingga selisih lintasan 2x. Bunyi terlemah pertama terjadi saat 2x = ½λ, jadi x = λ/4 = 12,5 cm. Jawaban 25 cm muncul jika selisih lintasan dianggap sama dengan x."
+    },
+    {
+      "id": "06c-15",
+      "level": "OSN",
+      "teks": "Sebuah pipa organa terbuka sepanjang 50 cm berbunyi pada nada dasarnya. Di dekatnya terdapat dawai sepanjang 40 cm bermassa 4 g. Nada atas pertama dawai itu beresonansi dengan nada dasar pipa organa. Jika cepat rambat bunyi di udara 340 m/s, besar tegangan dawai adalah ....",
+      "opsi": [
+        "740 N",
+        "82 N",
+        "185 N",
+        "46 N"
+      ],
+      "kunci": 2,
+      "pembahasan": "Nada dasar pipa terbuka f = v/2L = 340/1 = 340 Hz. Nada atas pertama dawai adalah harmonik kedua: f = 2v'/2L = v'/0,4, sehingga v' = 136 m/s. Dengan μ = 0,004/0,4 = 0,01 kg/m, tegangan F = μv'² = 0,01 × 136² ≈ 185 N. Nilai 740 N muncul jika yang beresonansi dianggap nada dasar dawai."
+    },
+    {
+      "id": "06c-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Cepat rambat bunyi di dalam gas helium bersuhu 300 K adalah 1.000 m/s. Jika suhu helium dinaikkan menjadi 1.200 K, cepat rambat bunyi di dalamnya menjadi ....",
+      "opsi": [
+        "4.000 m/s",
+        "1.000 m/s",
+        "2.000 m/s",
+        "1.500 m/s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Untuk gas yang sama, cepat rambat bunyi sebanding dengan akar suhu mutlak: v₂ = v₁ × √(T₂/T₁) = 1.000 × √(1.200/300) = 1.000 × √4 = 2.000 m/s. Jawaban 4.000 m/s muncul jika v dianggap sebanding langsung dengan T, padahal yang benar sebanding dengan √T."
+    },
+    {
+      "id": "06c-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah bunyi memiliki frekuensi 15 Hz. Golongan bunyi tersebut dan hewan yang dapat mendengarnya adalah ....",
+      "opsi": [
+        "infrasonik; dapat didengar gajah",
+        "ultrasonik; dapat didengar kelelawar",
+        "audiosonik; dapat didengar manusia",
+        "infrasonik; dapat didengar kelelawar"
+      ],
+      "kunci": 0,
+      "pembahasan": "Bunyi di bawah 20 Hz termasuk infrasonik, dan gajah, paus, serta jangkrik dapat mendengarnya. Kelelawar justru memakai bunyi ultrasonik (di atas 20.000 Hz), sedangkan manusia hanya mendengar 20 Hz sampai 20.000 Hz."
+    },
+    {
+      "id": "06c-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang anak berteriak menghadap dinding tebing dan mendengar gemanya 1,5 s kemudian. Jika cepat rambat bunyi di udara 340 m/s, jarak anak ke tebing adalah ....",
+      "opsi": [
+        "510 m",
+        "127,5 m",
+        "226,7 m",
+        "255 m"
+      ],
+      "kunci": 3,
+      "pembahasan": "Waktu 1,5 s dipakai bunyi untuk pergi ke tebing dan kembali, sehingga d = v × t / 2 = 340 × 1,5 / 2 = 255 m. Jawaban 510 m muncul jika lupa membagi dua, sedangkan 226,7 m berasal dari membagi v dengan t."
+    },
+    {
+      "id": "06c-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seutas dawai sepanjang 80 cm menghantarkan gelombang dengan cepat rambat 240 m/s. Frekuensi nada atas kedua dawai tersebut adalah ....",
+      "opsi": [
+        "300 Hz",
+        "450 Hz",
+        "150 Hz",
+        "600 Hz"
+      ],
+      "kunci": 1,
+      "pembahasan": "Nada atas kedua adalah harmonik ketiga (n = 3), sehingga f₃ = 3v/2L = 3 × 240 / (2 × 0,8) = 450 Hz. Jawaban 300 Hz adalah nada atas pertama (n = 2), hasil dari menganggap nada atas kedua sama dengan harmonik kedua."
+    },
+    {
+      "id": "06c-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah pipa organa tertutup panjangnya 85 cm. Jika cepat rambat bunyi di udara 340 m/s, frekuensi nada dasar pipa tersebut adalah ....",
+      "opsi": [
+        "200 Hz",
+        "400 Hz",
+        "300 Hz",
+        "100 Hz"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada pipa organa tertutup, nada dasar terjadi saat L = ¼λ, sehingga f₁ = v/4L = 340 / (4 × 0,85) = 100 Hz. Jawaban 200 Hz memakai rumus pipa terbuka (v/2L), sedangkan 300 Hz adalah nada atas pertama pipa tertutup (3f₁)."
+    },
+    {
+      "id": "06c-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Intensitas bunyi pada jarak 3 m dari sebuah sumber titik adalah 0,08 W/m². Intensitas bunyi pada jarak 6 m dari sumber yang sama adalah ....",
+      "opsi": [
+        "0,04 W/m²",
+        "0,02 W/m²",
+        "0,16 W/m²",
+        "0,32 W/m²"
+      ],
+      "kunci": 1,
+      "pembahasan": "Intensitas berbanding terbalik dengan kuadrat jarak: I₂ = I₁ × (r₁/r₂)² = 0,08 × (3/6)² = 0,08 × ¼ = 0,02 W/m². Jawaban 0,04 W/m² muncul jika intensitas dianggap berbanding terbalik dengan jarak saja, bukan kuadratnya."
+    },
+    {
+      "id": "06c-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Intensitas bunyi sebuah mesin pemotong rumput yang terukur di telinga operator adalah 10⁻⁵ W/m². Jika ambang pendengaran 10⁻¹² W/m², taraf intensitas bunyi tersebut adalah ....",
+      "opsi": [
+        "70 dB",
+        "50 dB",
+        "7 dB",
+        "17 dB"
+      ],
+      "kunci": 0,
+      "pembahasan": "TI = 10 log (I/I₀) = 10 log (10⁻⁵/10⁻¹²) = 10 log 10⁷ = 70 dB. Jawaban 7 dB muncul jika lupa mengalikan dengan 10, sedangkan 50 dB berasal dari salah menghitung selisih pangkat 10⁻⁵ dan 10⁻¹²."
+    },
+    {
+      "id": "06c-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah sirene pabrik yang diam berbunyi dengan frekuensi 680 Hz. Seorang pengendara motor bergerak mendekati pabrik dengan kelajuan 20 m/s. Jika cepat rambat bunyi di udara 340 m/s, frekuensi yang didengar pengendara adalah ....",
+      "opsi": [
+        "640 Hz",
+        "722,5 Hz",
+        "720 Hz",
+        "680 Hz"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pendengar mendekati sumber diam, jadi f_p = (v + v_p)/v × f_s = (340 + 20)/340 × 680 = 720 Hz. Jawaban 640 Hz memakai tanda yang salah (seperti menjauh), sedangkan 722,5 Hz muncul jika yang bergerak dianggap sumbernya."
+    },
+    {
+      "id": "06c-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dua garpu tala berfrekuensi 256 Hz dan 260 Hz dibunyikan bersamaan. Banyaknya layangan yang terdengar selama 5 sekon adalah ....",
+      "opsi": [
+        "4 layangan",
+        "20 layangan",
+        "10 layangan",
+        "40 layangan"
+      ],
+      "kunci": 1,
+      "pembahasan": "Frekuensi layangan = |260 − 256| = 4 Hz, artinya 4 kali keras tiap sekon. Dalam 5 s terdengar 4 × 5 = 20 layangan. Jawaban 10 layangan muncul jika frekuensi layangan keliru dianggap ½|f₁ − f₂|."
+    },
+    {
+      "id": "06c-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Garpu tala yang dipasang di atas kotak kayu berlubang terdengar jauh lebih keras daripada garpu tala yang dipegang di udara. Penyebab utama gejala ini adalah ....",
+      "opsi": [
+        "kotak kayu menaikkan frekuensi getaran garpu tala tersebut",
+        "kotak kayu memantulkan bunyi berulang sehingga terdengar gema",
+        "udara dalam kotak ikut bergetar beresonansi dengan garpu tala",
+        "kotak kayu membuat bunyi merambat lebih cepat di udara"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kotak kayu dirancang sehingga frekuensi alami udara di dalamnya sama dengan frekuensi garpu tala. Udara itu ikut bergetar (resonansi) sehingga bunyi diperkuat. Frekuensi garpu tala tidak berubah, dan cepat rambat bunyi di udara juga tidak bergantung pada kotak."
+    },
+    {
+      "id": "06c-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang karakteristik bunyi berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Tinggi rendahnya nada ditentukan oleh frekuensi bunyi.",
+        "Keras lemahnya bunyi ditentukan oleh panjang gelombang bunyi.",
+        "Warna bunyi (timbre) ditentukan oleh campuran harmonik yang dihasilkan sumber.",
+        "Di udara yang sama, bunyi infrasonik merambat lebih lambat daripada bunyi ultrasonik."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar: makin besar frekuensi, makin tinggi nadanya. Pernyataan (2) salah karena keras lemahnya bunyi ditentukan amplitudo dan jarak ke sumber. Pernyataan (3) benar, itulah sebabnya biola dan seruling terdengar berbeda walaupun nadanya sama. Pernyataan (4) salah karena cepat rambat bunyi ditentukan medium dan suhunya, bukan frekuensinya. Jadi yang benar (1) dan (3)."
+    },
+    {
+      "id": "06c-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang pemantulan bunyi berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Gaung terjadi jika bunyi pantul baru tiba setelah bunyi asli selesai diucapkan.",
+        "Bunyi pantul dari dinding yang sangat dekat dapat memperkuat bunyi asli.",
+        "Dinding ruang konser dilapisi bahan keras dan licin untuk mencegah gaung.",
+        "Pengukuran kedalaman laut dengan sonar memanfaatkan pemantulan bunyi."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena yang dijelaskan adalah gema; gaung terjadi saat bunyi pantul tiba ketika bunyi asli belum selesai. Pernyataan (2) benar karena bunyi pantul tiba hampir bersamaan dengan bunyi asli. Pernyataan (3) salah karena ruang konser dilapisi bahan lunak yang menyerap bunyi. Pernyataan (4) benar karena sonar mengukur waktu bolak-balik pulsa yang dipantulkan dasar laut. Jadi yang benar (2) dan (4)."
+    },
+    {
+      "id": "06c-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Dua astronaut yang berdiri berdekatan di permukaan Bulan tidak dapat bercakap-cakap hanya dengan berteriak tanpa alat komunikasi radio.",
+      "alasan": "Bunyi adalah gelombang mekanik yang memerlukan medium untuk merambat.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar karena Bulan hampir tidak memiliki atmosfer. Alasan juga benar: bunyi merambat melalui rapatan dan regangan partikel medium. Karena tidak ada udara yang bisa menghantarkan bunyi, teriakan tidak sampai ke astronaut lain, sehingga alasan menjelaskan pernyataan."
+    },
+    {
+      "id": "06c-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Menekan senar gitar pada sebuah fret membuat nada senar tersebut menjadi lebih rendah.",
+      "alasan": "Frekuensi nada dasar dawai berbanding terbalik dengan panjang bagian dawai yang bergetar.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah: menekan senar pada fret memperpendek bagian yang bergetar sehingga nadanya justru lebih tinggi. Alasan benar karena f₁ = v/2L, jadi L yang lebih kecil memberi f yang lebih besar. Karena pernyataannya salah, jawabannya pernyataan salah dan alasan benar."
+    },
+    {
+      "id": "06c-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seutas dawai sepanjang 1 m bermassa 10 g dipasang dengan kedua ujung terikat. Saat dipetik, dawai menghasilkan nada dasar 100 Hz. Besar tegangan dawai adalah ....",
+      "opsi": [
+        "400 N",
+        "100 N",
+        "200 N",
+        "1.600 N"
+      ],
+      "kunci": 0,
+      "pembahasan": "Nada dasar dawai: f₁ = v/2L, jadi v = 2Lf₁ = 2 × 1 × 100 = 200 m/s. Massa per panjang μ = 0,01 kg / 1 m = 0,01 kg/m, sehingga F = μv² = 0,01 × 200² = 400 N. Jawaban 100 N muncul jika v dianggap sama dengan f₁ × L, yaitu lupa faktor 2."
+    },
+    {
+      "id": "06c-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah pipa organa tertutup dan sebuah pipa organa terbuka memiliki panjang yang sama. Perbandingan frekuensi nada atas pertama pipa tertutup terhadap nada atas pertama pipa terbuka adalah ....",
+      "opsi": [
+        "3 : 2",
+        "1 : 2",
+        "2 : 3",
+        "3 : 4"
+      ],
+      "kunci": 3,
+      "pembahasan": "Nada atas pertama pipa tertutup adalah harmonik ketiga: f = 3v/4L. Nada atas pertama pipa terbuka adalah n = 2: f = 2v/2L = v/L. Perbandingannya (3v/4L) : (v/L) = 3 : 4. Jawaban 3 : 2 muncul jika nada atas pertama pipa terbuka keliru diambil sebagai nada dasarnya."
+    },
+    {
+      "id": "06c-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada percobaan tabung resonansi dengan sebuah garpu tala, dengungan keras pertama terdengar saat panjang kolom udara 20 cm dan dengungan keras kedua saat 60 cm. Cepat rambat bunyi di udara 340 m/s dan koreksi ujung diabaikan. Frekuensi garpu tala dan panjang kolom udara saat dengungan keras ketiga adalah ....",
+      "opsi": [
+        "425 Hz dan 80 cm",
+        "425 Hz dan 100 cm",
+        "850 Hz dan 100 cm",
+        "212,5 Hz dan 140 cm"
+      ],
+      "kunci": 1,
+      "pembahasan": "Selisih dua resonansi berurutan adalah ½λ: 60 − 20 = 40 cm, jadi λ = 0,8 m dan f = v/λ = 340/0,8 = 425 Hz. Resonansi ketiga terjadi pada L₃ = 5λ/4 = 100 cm (atau 60 + 40 cm). Jawaban 850 Hz muncul jika 40 cm dianggap sebagai λ penuh."
+    },
+    {
+      "id": "06c-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada jarak 4 m dari sebuah pengeras suara, taraf intensitasnya 70 dB. Agar taraf intensitas di titik yang berjarak 40 m menjadi 60 dB, banyaknya pengeras suara identik yang harus dinyalakan bersamaan di tempat yang sama adalah ....",
+      "opsi": [
+        "100 buah",
+        "1 buah",
+        "10 buah",
+        "20 buah"
+      ],
+      "kunci": 2,
+      "pembahasan": "Satu pengeras suara pada jarak 40 m: TI = 70 − 20 log (40/4) = 70 − 20 = 50 dB. Untuk menaikkan menjadi 60 dB perlu tambahan 10 dB = 10 log n, sehingga n = 10. Jawaban 1 buah muncul jika lupa bahwa TI turun 20 dB saat jarak dijadikan 10 kali."
+    },
+    {
+      "id": "06c-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah ambulans membunyikan sirene 600 Hz sambil melaju 20 m/s mendekati seorang pejalan kaki yang diam. Saat itu angin bertiup 20 m/s dari arah pejalan kaki ke arah ambulans. Jika cepat rambat bunyi di udara tenang 340 m/s, frekuensi yang didengar pejalan kaki adalah ....",
+      "opsi": [
+        "637,5 Hz",
+        "635,3 Hz",
+        "600 Hz",
+        "640 Hz"
+      ],
+      "kunci": 3,
+      "pembahasan": "Angin bertiup dari pendengar ke sumber, sehingga cepat rambat bunyi efektif menjadi 340 − 20 = 320 m/s. Sumber mendekat: f_p = 320/(320 − 20) × 600 = 320/300 × 600 = 640 Hz. Jawaban 637,5 Hz muncul jika pengaruh angin diabaikan (340/320 × 600)."
+    },
+    {
+      "id": "06c-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dua dawai identik masing-masing menghasilkan nada dasar 200 Hz. Tegangan salah satu dawai kemudian dinaikkan 21%. Jika kedua dawai dibunyikan pada nada dasarnya, frekuensi layangan yang terdengar adalah ....",
+      "opsi": [
+        "20 Hz",
+        "42 Hz",
+        "10 Hz",
+        "40 Hz"
+      ],
+      "kunci": 0,
+      "pembahasan": "Frekuensi dawai sebanding dengan akar tegangan: f₂ = 200 × √1,21 = 200 × 1,1 = 220 Hz. Frekuensi layangan = 220 − 200 = 20 Hz. Jawaban 42 Hz muncul jika frekuensi dianggap naik sebanding langsung dengan tegangan (21% dari 200 Hz)."
+    },
+    {
+      "id": "06c-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Modulus Bulk air laut sekitar 2,25 × 10⁹ N/m² dan massa jenisnya dianggap 1.000 kg/m³. Sonar kapal menerima pantulan pulsa dari dasar laut 0,4 s setelah pulsa dipancarkan. Kedalaman laut di bawah kapal adalah ....",
+      "opsi": [
+        "600 m",
+        "150 m",
+        "300 m",
+        "450 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Cepat rambat bunyi di zat cair v = √(B/ρ) = √(2,25 × 10⁹ / 1.000) = √(2,25 × 10⁶) = 1.500 m/s. Kedalaman h = v × t / 2 = 1.500 × 0,4 / 2 = 300 m. Jawaban 600 m muncul jika lupa bahwa 0,4 s adalah waktu pergi dan pulang."
+    },
+    {
+      "id": "06c-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Gas hidrogen (M = 2 g/mol) bersuhu 300 K dan gas oksigen (M = 32 g/mol) bersuhu 1.200 K sama-sama memiliki tetapan Laplace γ = 1,4. Perbandingan cepat rambat bunyi di hidrogen terhadap di oksigen adalah ....",
+      "opsi": [
+        "4 : 1",
+        "2 : 1",
+        "1 : 2",
+        "1 : 1"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dari v = √(γRT/M), untuk γ sama berlaku v ∝ √(T/M). Hidrogen: √(300/2) = √150; oksigen: √(1.200/32) = √37,5. Perbandingannya √(150/37,5) = √4 = 2, jadi 2 : 1. Jawaban 4 : 1 muncul jika hanya massa molar yang diperhitungkan dan suhu diabaikan."
+    },
+    {
+      "id": "06c-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah pipa organa memiliki dua frekuensi resonansi berurutan 510 Hz dan 850 Hz, dan tidak ada frekuensi resonansi di antara keduanya. Jika cepat rambat bunyi di udara 340 m/s, jenis dan panjang pipa tersebut adalah ....",
+      "opsi": [
+        "pipa terbuka, panjang 50 cm",
+        "pipa tertutup, panjang 25 cm",
+        "pipa terbuka, panjang 100 cm",
+        "pipa tertutup, panjang 50 cm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Selisih dua resonansi berurutan 850 − 510 = 340 Hz. Jika pipa terbuka, f₁ = 340 Hz dan 510 Hz bukan kelipatan bulat dari 340 Hz, jadi tidak mungkin. Jika pipa tertutup, selisihnya 2f₁ sehingga f₁ = 170 Hz, dan 510 = 3f₁ serta 850 = 5f₁ (harmonik ganjil). Panjangnya L = v/4f₁ = 340/680 = 0,5 m = 50 cm."
+    },
+    {
+      "id": "06c-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah mobil polisi membunyikan sirene 640 Hz sambil melaju 20 m/s mengejar sebuah sepeda motor yang melaju 10 m/s searah di depannya. Jika cepat rambat bunyi di udara 340 m/s, frekuensi sirene yang didengar pengendara motor adalah ....",
+      "opsi": [
+        "660 Hz",
+        "700 Hz",
+        "586,7 Hz",
+        "622,2 Hz"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pengendara motor (pendengar) menjauhi sumber, jadi v_p = −10 m/s. Mobil polisi (sumber) mendekati pendengar, jadi v_s = −20 m/s. f_p = (340 − 10)/(340 − 20) × 640 = 330/320 × 640 = 660 Hz. Jawaban 700 Hz muncul jika pendengar dianggap ikut mendekat (tanda v_p terbalik)."
+    },
+    {
+      "id": "06c-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Sebuah pipa organa tertutup panjangnya 34 cm dan cepat rambat bunyi di udara 340 m/s. Pernyataan yang benar tentang pipa tersebut adalah ....",
+      "pernyataan": [
+        "Frekuensi nada dasarnya 250 Hz.",
+        "Frekuensi nada atas pertamanya 750 Hz.",
+        "Panjang gelombang nada dasarnya 1,36 m.",
+        "Pipa ini dapat beresonansi dengan garpu tala 1.000 Hz."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar: f₁ = v/4L = 340/1,36 = 250 Hz. Pernyataan (2) benar karena nada atas pertama pipa tertutup adalah harmonik ketiga, 3 × 250 = 750 Hz. Pernyataan (3) benar karena λ = 4L = 4 × 0,34 = 1,36 m. Pernyataan (4) salah karena 1.000 Hz = 4f₁, harmonik genap yang tidak dimiliki pipa tertutup. Jadi yang benar (1), (2), dan (3)."
+    },
+    {
+      "id": "06c-41",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Sebuah sumber bunyi titik memancarkan bunyi ke segala arah. Pada jarak 1 m dari sumber, taraf intensitasnya 80 dB (I₀ = 10⁻¹² W/m²). Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Intensitas bunyi pada jarak 2 m adalah setengah intensitas pada jarak 1 m.",
+        "Taraf intensitas pada jarak 10 m adalah 70 dB.",
+        "Dua sumber identik yang dinyalakan bersamaan di tempat itu menghasilkan 160 dB pada jarak 1 m.",
+        "Intensitas bunyi pada jarak 1 m adalah 10⁻⁴ W/m²."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena intensitas sebanding 1/r², jadi pada 2 m intensitasnya ¼ kali. Pernyataan (2) salah karena TI berkurang 20 log 10 = 20 dB, menjadi 60 dB. Pernyataan (3) salah karena yang dijumlahkan intensitasnya; dua sumber hanya menambah 10 log 2 ≈ 3 dB menjadi sekitar 83 dB. Pernyataan (4) benar: I = I₀ × 10^(80/10) = 10⁻¹² × 10⁸ = 10⁻⁴ W/m². Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "06c-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Nada dasar pipa organa tertutup lebih rendah daripada nada dasar pipa organa terbuka yang panjangnya sama.",
+      "alasan": "Pipa organa tertutup hanya menghasilkan harmonik-harmonik ganjil.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: nada dasar pipa tertutup v/4L, setengah dari nada dasar pipa terbuka v/2L. Alasan juga benar karena pipa tertutup hanya memiliki f₁, 3f₁, 5f₁, dan seterusnya. Namun nada dasar yang lebih rendah disebabkan panjang gelombangnya 4L (bukan 2L), bukan karena harmoniknya ganjil. Jadi keduanya benar tetapi tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "06c-43",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Bunyi merambat lebih cepat di udara yang panas daripada di udara yang dingin.",
+      "alasan": "Udara panas lebih rapat sehingga partikelnya lebih mudah meneruskan dorongan.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena cepat rambat bunyi dalam gas sebanding dengan √T. Alasan salah: udara panas justru lebih renggang (massa jenisnya lebih kecil). Cepat rambat naik karena partikel bergerak lebih cepat pada suhu tinggi, bukan karena udara lebih rapat. Jadi pernyataan benar dan alasan salah."
+    },
+    {
+      "id": "06c-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah sumber bunyi diam memancarkan bunyi 680 Hz ke arah sebuah mobil yang bergerak mendekati sumber dengan kelajuan 20 m/s. Bunyi dipantulkan oleh mobil dan diterima kembali oleh detektor di tempat sumber. Bunyi pantul dan bunyi asli bertumpuk di detektor. Jika cepat rambat bunyi 340 m/s, frekuensi layangan yang terdeteksi adalah ....",
+      "opsi": [
+        "40 Hz",
+        "80 Hz",
+        "85 Hz",
+        "45 Hz"
+      ],
+      "kunci": 2,
+      "pembahasan": "Tahap 1, mobil sebagai pendengar yang mendekat: f₁ = (340 + 20)/340 × 680 = 720 Hz. Tahap 2, mobil sebagai sumber yang mendekati detektor: f₂ = 340/(340 − 20) × 720 = 765 Hz. Frekuensi layangan = 765 − 680 = 85 Hz. Jawaban 40 Hz hanya memakai tahap pertama, sedangkan 80 Hz muncul dari menggandakan hasil tahap pertama."
+    },
+    {
+      "id": "06c-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah pesawat terbang mendatar pada ketinggian 2.000 m dengan kelajuan 680 m/s, sedangkan cepat rambat bunyi di udara 340 m/s. Seorang pengamat di tanah mendengar dentuman sonik dari pesawat itu. Saat dentuman terdengar, jarak mendatar pesawat dari pengamat adalah sekitar ....",
+      "opsi": [
+        "2,00 km",
+        "3,46 km",
+        "1,15 km",
+        "4,00 km"
+      ],
+      "kunci": 1,
+      "pembahasan": "Setengah sudut kerucut gelombang kejut memenuhi sin θ = v/v_s = 340/680 = ½, jadi θ = 30°. Dentuman terdengar saat permukaan kerucut menyentuh pengamat, sehingga tan 30° = h/x dan x = 2.000/tan 30° = 2.000√3 ≈ 3.464 m ≈ 3,46 km. Jawaban 2,00 km muncul jika dentuman dianggap terdengar tepat saat pesawat di atas kepala."
+    },
+    {
+      "id": "06c-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang siswa melakukan percobaan tabung resonansi dengan beberapa garpu tala dan mencatat panjang kolom udara saat resonansi pertama.\nf (Hz) | L₁ (cm)\n340 | 24,4\n425 | 19,4\n680 | 11,9\nKoreksi ujung e memenuhi L₁ + e = λ/4. Cepat rambat bunyi dan koreksi ujung berdasarkan data tersebut adalah ....",
+      "opsi": [
+        "331,8 m/s dan 0 cm",
+        "340 m/s dan 1,2 cm",
+        "345 m/s dan 0,6 cm",
+        "340 m/s dan 0,6 cm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dari L₁ + e = v/4f, selisih dua data menghilangkan e: 24,4 − 19,4 = 5,0 cm = (v/4)(1/340 − 1/425) = (v/4)(1/1.700), sehingga v = 0,05 × 4 × 1.700 = 340 m/s. Untuk 340 Hz, λ/4 = 340/(4 × 340) = 0,25 m = 25 cm, jadi e = 25 − 24,4 = 0,6 cm (data 680 Hz: 12,5 − 11,9 = 0,6 cm juga cocok). Jawaban 331,8 m/s muncul jika koreksi ujung diabaikan (v = 4fL₁)."
+    },
+    {
+      "id": "06c-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang pekerja berada 2 m dari mesin P dan 4 m dari mesin Q yang identik. Saat hanya mesin P menyala, taraf intensitas di tempat pekerja 80 dB. Jika kedua mesin menyala bersamaan, taraf intensitas di tempat pekerja sekitar .... (log 1,25 ≈ 0,1)",
+      "opsi": [
+        "81 dB",
+        "83 dB",
+        "74 dB",
+        "154 dB"
+      ],
+      "kunci": 0,
+      "pembahasan": "Mesin Q dua kali lebih jauh, jadi intensitasnya di tempat pekerja ¼ intensitas dari P. Intensitas total = I + ¼I = 1,25I, sehingga TI = 80 + 10 log 1,25 ≈ 80 + 1 = 81 dB. Jawaban 83 dB muncul jika kedua mesin dianggap sama jauhnya, sedangkan 154 dB berasal dari menjumlahkan desibel 80 + 74."
+    },
+    {
+      "id": "06c-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah mobil bergerak lurus menuju tebing dengan kelajuan tetap 20 m/s. Pengemudi membunyikan klakson dan mendengar gemanya 2 s kemudian. Jika cepat rambat bunyi di udara 340 m/s, jarak mobil ke tebing saat klakson dibunyikan adalah ....",
+      "opsi": [
+        "340 m",
+        "360 m",
+        "320 m",
+        "380 m"
+      ],
+      "kunci": 1,
+      "pembahasan": "Selama 2 s bunyi menempuh 340 × 2 = 680 m dan mobil maju 20 × 2 = 40 m. Bunyi pergi sejauh d lalu kembali sejauh d − 40, jadi 2d − 40 = 680 dan d = 360 m. Jawaban 340 m muncul jika gerak mobil diabaikan, sedangkan 320 m muncul jika jarak tempuh mobil dikurangkan, bukan ditambahkan."
+    },
+    {
+      "id": "06c-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Sebuah sumber bunyi 680 Hz bergerak lurus ke kanan dengan kelajuan 20 m/s di udara tenang (v = 340 m/s). Pengamat P diam di depan sumber, sedangkan pengamat Q diam di belakang sumber. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Pengamat P mendengar bunyi berfrekuensi 722,5 Hz.",
+        "Pengamat Q mendengar bunyi berfrekuensi sekitar 642,2 Hz.",
+        "Panjang gelombang bunyi di depan sumber sekitar 0,47 m.",
+        "Jika P bergerak menjauhi sumber dengan kelajuan 20 m/s, P mendengar bunyi 680 Hz."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: f = 340/(340 − 20) × 680 = 722,5 Hz. Pernyataan (2) benar: f = 340/(340 + 20) × 680 ≈ 642,2 Hz. Pernyataan (3) benar karena muka gelombang di depan sumber merapat: λ = (v − v_s)/f_s = 320/680 ≈ 0,47 m. Pernyataan (4) benar: f = (340 − 20)/(340 − 20) × 680 = 680 Hz, karena jarak P dan sumber tidak berubah. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "06c-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Jika sumber bunyi dan pendengar sama-sama diam sementara angin bertiup dari sumber ke arah pendengar, frekuensi yang didengar lebih tinggi daripada frekuensi sumber.",
+      "alasan": "Angin yang searah rambatan bunyi memperpendek panjang gelombang bunyi di udara.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: dengan sumber dan pendengar diam, f_p = (v + v_a)/(v + v_a) × f_s = f_s, jadi frekuensinya tidak berubah. Alasan juga salah karena angin searah membuat cepat rambat terhadap tanah menjadi v + v_a, sehingga panjang gelombang λ = (v + v_a)/f justru lebih panjang. Jadi pernyataan dan alasan keduanya salah."
+    }
+  ]
+}

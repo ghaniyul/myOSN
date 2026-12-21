@@ -1,0 +1,674 @@
+{
+  "id": "07a",
+  "judul": "Cermin, Lensa, dan Alat Optik",
+  "soal": [
+    {
+      "id": "07a-01",
+      "level": "OSK",
+      "teks": "Seorang siswa bertinggi badan 160 cm ingin melihat seluruh bayangan tubuhnya pada cermin datar yang dipasang tegak di dinding. Panjang cermin minimum yang diperlukan adalah ....",
+      "opsi": [
+        "80 cm",
+        "160 cm",
+        "40 cm",
+        "120 cm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Sinar dari ujung kaki dan ujung kepala dipantulkan ke mata pada titik-titik di cermin yang tingginya setengah jarak ke mata. Akibatnya cermin minimum setinggi setengah tinggi badan, yaitu 80 cm, berapa pun jarak siswa ke cermin. Banyak yang mengira cermin harus setinggi badan karena bayangannya sama besar dengan benda."
+    },
+    {
+      "id": "07a-02",
+      "level": "OSK",
+      "teks": "Dua cermin datar disusun berhadapan dengan sudut apit 45°. Sebuah benda diletakkan di antara kedua cermin. Jumlah bayangan yang terbentuk adalah ....",
+      "opsi": [
+        "8",
+        "6",
+        "7",
+        "4"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jumlah bayangan pada dua cermin bersudut α adalah n = 360°/α − 1 = 360/45 − 1 = 7. Angka 8 muncul jika lupa mengurangi satu (benda aslinya ikut terhitung)."
+    },
+    {
+      "id": "07a-03",
+      "level": "OSK",
+      "teks": "Sebuah benda diletakkan 18 cm di depan lensa cembung yang jarak fokusnya 12 cm. Letak dan sifat bayangan yang terbentuk adalah ....",
+      "opsi": [
+        "36 cm di depan lensa; maya, tegak, diperbesar 2 kali",
+        "36 cm di belakang lensa; nyata, terbalik, diperbesar 2 kali",
+        "7,2 cm di belakang lensa; nyata, terbalik, diperkecil",
+        "36 cm di belakang lensa; nyata, tegak, diperbesar 2 kali"
+      ],
+      "kunci": 1,
+      "pembahasan": "1/s' = 1/12 − 1/18 = 1/36, sehingga s' = 36 cm (positif, bayangan nyata di belakang lensa). Perbesaran M = 36/18 = 2. Bayangan nyata yang dibentuk satu lensa cembung selalu terbalik, sehingga pilihan nyata dan tegak tidak mungkin."
+    },
+    {
+      "id": "07a-04",
+      "level": "OSK",
+      "teks": "Sebuah cermin rias berupa cermin cekung dengan jarak fokus 30 cm. Seseorang bercermin dengan wajah berjarak 20 cm dari cermin. Sifat bayangan wajahnya adalah ....",
+      "opsi": [
+        "nyata, terbalik, diperbesar 3 kali",
+        "maya, tegak, diperkecil 0,6 kali",
+        "nyata, tegak, diperbesar 1,5 kali",
+        "maya, tegak, diperbesar 3 kali"
+      ],
+      "kunci": 3,
+      "pembahasan": "1/s' = 1/30 − 1/20 = −1/60, sehingga s' = −60 cm. Tanda negatif berarti bayangan maya di belakang cermin dan tegak. Perbesarannya |s'/s| = 60/20 = 3 kali. Inilah alasan cermin rias berupa cermin cekung: wajah yang lebih dekat dari titik fokus tampak tegak dan diperbesar."
+    },
+    {
+      "id": "07a-05",
+      "level": "OSK",
+      "teks": "Seorang siswa hanya dapat melihat dengan jelas benda yang jaraknya paling jauh 40 cm. Agar dapat melihat benda yang sangat jauh dengan jelas, ia memerlukan kacamata dengan kuat lensa ....",
+      "opsi": [
+        "+2,5 D",
+        "−0,4 D",
+        "−2,5 D",
+        "−40 D"
+      ],
+      "kunci": 2,
+      "pembahasan": "Siswa ini menderita miopi (rabun jauh) dengan titik jauh 40 cm, sehingga memerlukan lensa cekung. P = −100/PR = −100/40 = −2,5 D. Nilai −0,4 D muncul jika jarak 40 cm hanya diubah ke meter (0,4 m) tanpa dibalik, sedangkan tanda positif berarti lensa cembung yang justru memperparah keadaan."
+    },
+    {
+      "id": "07a-06",
+      "level": "OSK",
+      "teks": "Kamera dan mata memiliki bagian-bagian dengan fungsi yang mirip. Pasangan bagian kamera dan bagian mata yang fungsinya sama adalah ....",
+      "opsi": [
+        "diafragma dengan iris",
+        "lensa kamera dengan retina",
+        "sensor dengan pupil",
+        "diafragma dengan lensa mata"
+      ],
+      "kunci": 0,
+      "pembahasan": "Diafragma kamera mengatur besar bukaan agar banyaknya cahaya yang masuk sesuai, sama seperti iris yang mengatur lebar pupil. Sensor atau film adalah tempat bayangan terbentuk, setara dengan retina. Lensa kamera setara dengan lensa mata, bukan dengan retina."
+    },
+    {
+      "id": "07a-07",
+      "level": "OSP",
+      "teks": "Titik dekat seorang kakek 75 cm, sedangkan titik jauhnya normal. Agar dapat membaca koran pada jarak 25 cm, kakek tersebut memerlukan kacamata dengan kuat lensa ....",
+      "opsi": [
+        "−2,67 D",
+        "+1,33 D",
+        "+5,33 D",
+        "+2,67 D"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kacamata harus membuat koran di s = 25 cm membentuk bayangan maya di titik dekat, s' = −75 cm. P = 100/25 − 100/75 = 4 − 1,33 = +2,67 D (lensa cembung). Nilai +5,33 D muncul karena tanda bayangan maya diabaikan sehingga kedua suku dijumlahkan."
+    },
+    {
+      "id": "07a-08",
+      "level": "OSP",
+      "teks": "Sebuah lup memiliki kuat lensa 10 dioptri dan dipakai oleh orang bermata normal (titik dekat 25 cm) dengan mata berakomodasi maksimum. Perbesaran lup dan jarak benda dari lup adalah ....",
+      "opsi": [
+        "2,5 kali; benda 10 cm dari lup",
+        "3,5 kali; benda 7,1 cm dari lup",
+        "3,5 kali; benda 10 cm dari lup",
+        "2,5 kali; benda 7,1 cm dari lup"
+      ],
+      "kunci": 1,
+      "pembahasan": "Jarak fokus lup f = 100/10 = 10 cm. Saat berakomodasi maksimum, bayangan berada di titik dekat (s' = −25 cm), sehingga 1/s = 1/10 + 1/25 = 7/50 dan s ≈ 7,1 cm. Perbesarannya M = 25/10 + 1 = 3,5 kali. Perbesaran 2,5 kali dengan benda di titik fokus adalah keadaan mata tidak berakomodasi."
+    },
+    {
+      "id": "07a-09",
+      "level": "OSP",
+      "teks": "Sebuah mikroskop memiliki lensa objektif berfokus 1 cm dan lensa okuler berfokus 4 cm. Preparat diletakkan 1,2 cm di depan objektif, dan pengamat bermata normal (titik dekat 25 cm) melihat tanpa berakomodasi. Perbesaran total dan panjang tabung mikroskop adalah ....",
+      "opsi": [
+        "36,25 kali; 10 cm",
+        "31,25 kali; 7,2 cm",
+        "31,25 kali; 10 cm",
+        "25 kali; 10 cm"
+      ],
+      "kunci": 2,
+      "pembahasan": "Objektif: 1/s' = 1/1 − 1/1,2 sehingga s' = 6 cm dan Mob = 6/1,2 = 5. Okuler tanpa akomodasi: Mok = 25/4 = 6,25, sehingga M = 5 × 6,25 = 31,25 kali. Bayangan objektif harus tepat di titik fokus okuler, jadi panjang tabung d = 6 + 4 = 10 cm. Nilai 36,25 kali adalah perbesaran untuk mata berakomodasi maksimum."
+    },
+    {
+      "id": "07a-10",
+      "level": "OSP",
+      "teks": "Sebuah teropong bintang yang digunakan dengan mata tidak berakomodasi memiliki perbesaran 25 kali dan panjang 104 cm. Jarak fokus lensa objektif dan okulernya berturut-turut adalah ....",
+      "opsi": [
+        "4 cm dan 100 cm",
+        "100 cm dan 4 cm",
+        "96 cm dan 8 cm",
+        "80 cm dan 24 cm"
+      ],
+      "kunci": 1,
+      "pembahasan": "Untuk teropong bintang tanpa akomodasi, M = fob/fok = 25 dan d = fob + fok = 104 cm. Substitusi fob = 25fok memberi 26fok = 104, jadi fok = 4 cm dan fob = 100 cm. Objektif teropong selalu berfokus panjang, sehingga urutan terbalik tidak mungkin."
+    },
+    {
+      "id": "07a-11",
+      "level": "OSP",
+      "teks": "Dalam percobaan lensa, seorang siswa mengukur jarak benda s dan jarak bayangan nyata s' untuk beberapa posisi benda, lalu membuat grafik 1/s' terhadap 1/s seperti gambar. Jarak fokus dan kuat lensa tersebut adalah ....",
+      "opsi": [
+        "20 cm dan +5 D",
+        "0,05 cm dan +20 D",
+        "40 cm dan +2,5 D",
+        "10 cm dan +10 D"
+      ],
+      "kunci": 0,
+      "pembahasan": "Rumus 1/s + 1/s' = 1/f membuat grafik berupa garis lurus yang memotong kedua sumbu di 1/f. Dari grafik, perpotongannya 0,05 cm⁻¹, sehingga f = 1/0,05 = 20 cm = 0,2 m dan P = 1/0,2 = +5 D. Angka 0,05 adalah 1/f, bukan jarak fokusnya.",
+      "gambar": {
+        "file": "07a-11.png",
+        "alt": "Grafik 1/s' terhadap 1/s dalam cm⁻¹: lima titik data terletak pada garis lurus menurun yang memotong sumbu tegak di 0,05 dan sumbu mendatar di 0,05"
+      }
+    },
+    {
+      "id": "07a-12",
+      "level": "OSP",
+      "teks": "Kaca spion sebuah sepeda motor berupa cermin cembung dengan jari-jari kelengkungan 40 cm. Sebuah mobil setinggi 1,5 m berada 5 m di belakang spion. Sifat dan tinggi bayangan mobil adalah ....",
+      "opsi": [
+        "nyata, terbalik, diperkecil, tingginya sekitar 6,3 cm",
+        "maya, tegak, diperkecil, tingginya sekitar 11 cm",
+        "maya, tegak, diperbesar, tingginya sekitar 39 cm",
+        "maya, tegak, diperkecil, tingginya sekitar 5,8 cm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Cermin cembung memiliki f = −R/2 = −20 cm. 1/s' = −1/20 − 1/500 = −26/500, sehingga s' ≈ −19,2 cm (maya, tegak). Perbesaran 19,2/500 ≈ 0,038, jadi tinggi bayangan ≈ 0,038 × 150 ≈ 5,8 cm. Nilai 6,3 cm muncul jika jarak fokus diberi tanda positif seperti cermin cekung, sedangkan 11 cm muncul jika jari-jari kelengkungan 40 cm dipakai sebagai jarak fokus."
+    },
+    {
+      "id": "07a-13",
+      "level": "OSN",
+      "teks": "Dua lensa cembung disusun sesumbu seperti pada gambar. Lensa 1 berfokus 10 cm dan lensa 2 berfokus 5 cm, berjarak 40 cm satu sama lain. Sebuah benda diletakkan 15 cm di depan lensa 1. Bayangan akhir yang dibentuk susunan lensa ini adalah ....",
+      "opsi": [
+        "10 cm di belakang lensa 2; nyata, terbalik, diperbesar 2 kali",
+        "10 cm di belakang lensa 2; nyata, tegak, diperbesar 2 kali",
+        "30 cm di belakang lensa 2; nyata, terbalik, diperbesar 2 kali",
+        "10 cm di depan lensa 2; maya, tegak, diperbesar 2 kali"
+      ],
+      "kunci": 1,
+      "pembahasan": "Lensa 1: 1/s₁' = 1/10 − 1/15 sehingga s₁' = 30 cm, bayangan nyata dan terbalik dengan M₁ = 2. Bayangan ini menjadi benda bagi lensa 2 pada jarak 40 − 30 = 10 cm. Lensa 2: 1/s₂' = 1/5 − 1/10 sehingga s₂' = 10 cm dengan M₂ = 1, juga membalik bayangan. Dua kali terbalik menjadi tegak, jadi bayangan akhir nyata, tegak, dan diperbesar 2 × 1 = 2 kali.",
+      "gambar": {
+        "file": "07a-13.png",
+        "alt": "Susunan dua lensa cembung sesumbu: benda 15 cm di depan lensa 1 (f = 10 cm), lensa 2 (f = 5 cm) berada 40 cm di belakang lensa 1"
+      }
+    },
+    {
+      "id": "07a-14",
+      "level": "OSN",
+      "teks": "Seseorang penderita miopi memiliki titik jauh 50 cm. Karena kacamatanya hilang, ia meminjam kacamata temannya yang berkekuatan −1,5 D. Dengan kacamata pinjaman itu, jarak terjauh benda yang masih dapat ia lihat dengan jelas adalah ....",
+      "opsi": [
+        "28,6 cm",
+        "66,7 cm",
+        "200 cm",
+        "tak terhingga"
+      ],
+      "kunci": 2,
+      "pembahasan": "Benda terlihat jelas jika kacamata membentuk bayangan maya di titik jauhnya, s' = −50 cm. Dengan f = −100/1,5 = −66,7 cm: 1/s = 1/f − 1/s' = −0,015 + 0,02 = 0,005 cm⁻¹, sehingga s = 200 cm. Penglihatan sampai tak terhingga baru tercapai dengan kacamata −2 D yang sesuai ukurannya."
+    },
+    {
+      "id": "07a-15",
+      "level": "OSN",
+      "teks": "Seorang lansia memiliki titik dekat 100 cm dan titik jauh tak terhingga. Ia membaca dengan kacamata baca +3 D. Selama memakai kacamata itu, rentang jarak benda yang dapat ia lihat dengan jelas adalah ....",
+      "opsi": [
+        "25 cm sampai 33,3 cm",
+        "25 cm sampai tak terhingga",
+        "33,3 cm sampai 100 cm",
+        "20 cm sampai 33,3 cm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Jarak fokus kacamata f = 100/3 = 33,3 cm. Benda terjauh yang terlihat jelas membentuk bayangan di tak terhingga, yaitu benda di titik fokus, 33,3 cm. Benda terdekat membentuk bayangan maya di titik dekat 100 cm: 1/s = 3/100 + 1/100, sehingga s = 25 cm. Karena itu orang yang memakai kacamata baca melihat kabur benda jauh dan perlu melepasnya atau memakai lensa bifokal."
+    },
+    {
+      "id": "07a-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah benda diletakkan 30 cm di depan lensa cekung yang jarak fokusnya 15 cm. Letak dan sifat bayangan yang terbentuk adalah ....",
+      "opsi": [
+        "30 cm di belakang lensa; nyata, terbalik, sama besar",
+        "10 cm di depan lensa; maya, tegak, diperkecil",
+        "10 cm di belakang lensa; nyata, terbalik, diperkecil",
+        "30 cm di depan lensa; maya, tegak, diperbesar"
+      ],
+      "kunci": 1,
+      "pembahasan": "Untuk lensa cekung f = −15 cm, sehingga 1/s' = 1/f − 1/s = −1/15 − 1/30 = −3/30, jadi s' = −10 cm (maya, di depan lensa). Perbesaran M = 10/30 = ⅓, jadi bayangan tegak dan diperkecil. Jawaban 30 cm di belakang lensa muncul jika f lensa cekung keliru diberi tanda positif."
+    },
+    {
+      "id": "07a-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah kacamata memiliki label kuat lensa −4 D. Jenis lensa dan jarak fokus kacamata tersebut adalah ....",
+      "opsi": [
+        "lensa cembung dengan jarak fokus 25 cm",
+        "lensa cekung dengan jarak fokus 4 cm",
+        "lensa cekung dengan jarak fokus 2,5 cm",
+        "lensa cekung dengan jarak fokus 25 cm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kuat lensa negatif menandakan lensa cekung. Jarak fokusnya f = 100/P = 100/(−4) = −25 cm, artinya lensa cekung dengan jarak fokus 25 cm. Jawaban 4 cm muncul jika angka dioptri langsung dianggap sebagai jarak fokus dalam sentimeter."
+    },
+    {
+      "id": "07a-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah benda diletakkan 20 cm di depan lensa cembung yang jarak fokusnya 10 cm. Letak dan sifat bayangan yang terbentuk adalah ....",
+      "opsi": [
+        "20 cm di belakang lensa; nyata, terbalik, sama besar",
+        "10 cm di belakang lensa; nyata, terbalik, diperkecil",
+        "20 cm di depan lensa; maya, tegak, sama besar",
+        "40 cm di belakang lensa; nyata, terbalik, diperbesar"
+      ],
+      "kunci": 0,
+      "pembahasan": "1/s' = 1/10 − 1/20 = 1/20, jadi s' = 20 cm (positif, nyata di belakang lensa) dan M = 20/20 = 1. Benda berada tepat di 2F, sehingga bayangannya juga di 2F, nyata, terbalik, dan sama besar. Jawaban 10 cm muncul jika jarak bayangan keliru disamakan dengan jarak fokus."
+    },
+    {
+      "id": "07a-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang penderita hipermetropi memiliki titik dekat 100 cm. Agar dapat membaca pada jarak baca normal 25 cm, ia memerlukan kacamata dengan kuat lensa ....",
+      "opsi": [
+        "−3 D",
+        "+1 D",
+        "+3 D",
+        "+4 D"
+      ],
+      "kunci": 2,
+      "pembahasan": "Untuk hipermetropi, P = 4 − 100/PP = 4 − 100/100 = 4 − 1 = +3 D (lensa cembung). Jawaban +1 D muncul jika hanya memakai 100/PP, sedangkan −3 D memakai tanda lensa cekung yang justru untuk miopi."
+    },
+    {
+      "id": "07a-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah lup memiliki kuat lensa 25 dioptri dan dipakai oleh orang bermata normal (titik dekat 25 cm) dengan mata tidak berakomodasi. Perbesaran lup tersebut adalah ....",
+      "opsi": [
+        "7,25 kali",
+        "4 kali",
+        "6,25 kali",
+        "25 kali"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jarak fokus lup f = 100/25 = 4 cm. Untuk mata tidak berakomodasi, M = PP/f = 25/4 = 6,25 kali. Jawaban 7,25 kali adalah perbesaran untuk mata berakomodasi maksimum (PP/f + 1), bukan untuk mata santai."
+    },
+    {
+      "id": "07a-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah teropong bintang memiliki lensa objektif berfokus 150 cm dan lensa okuler berfokus 5 cm. Untuk mata tidak berakomodasi, perbesaran dan panjang teropong adalah ....",
+      "opsi": [
+        "30 kali dan 155 cm",
+        "30 kali dan 145 cm",
+        "155 kali dan 30 cm",
+        "31 kali dan 155 cm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Untuk mata tidak berakomodasi, M = f_ob/f_ok = 150/5 = 30 kali, dan panjang teropong d = f_ob + f_ok = 150 + 5 = 155 cm. Jawaban 145 cm muncul jika fokus okuler dikurangkan, padahal pengurangan hanya berlaku untuk teropong panggung yang okulernya cekung."
+    },
+    {
+      "id": "07a-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah teropong bumi memiliki lensa objektif berfokus 40 cm, lensa pembalik berfokus 4 cm, dan lensa okuler berfokus 5 cm. Panjang teropong untuk mata tidak berakomodasi adalah ....",
+      "opsi": [
+        "49 cm",
+        "53 cm",
+        "45 cm",
+        "61 cm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Panjang teropong bumi tak berakomodasi d = f_ob + 4f_p + f_ok = 40 + 4 × 4 + 5 = 61 cm. Lensa pembalik menambah panjang 4f_p karena benda dan bayangannya masing-masing berada di 2f_p. Jawaban 45 cm muncul jika lensa pembalik tidak diperhitungkan, dan 49 cm jika hanya ditambah f_p."
+    },
+    {
+      "id": "07a-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah benda diletakkan 30 cm di depan cermin cekung yang jari-jari kelengkungannya 20 cm. Letak dan sifat bayangan yang terbentuk adalah ....",
+      "opsi": [
+        "60 cm di depan cermin; nyata, terbalik, diperbesar",
+        "15 cm di depan cermin; nyata, terbalik, diperkecil",
+        "15 cm di belakang cermin; maya, tegak, diperkecil",
+        "12 cm di depan cermin; nyata, terbalik, diperkecil"
+      ],
+      "kunci": 1,
+      "pembahasan": "Jarak fokus cermin f = R/2 = 10 cm. 1/s' = 1/10 − 1/30 = 2/30, jadi s' = 15 cm (positif, nyata di depan cermin) dan M = 15/30 = ½. Bayangan nyata, terbalik, diperkecil. Jawaban 60 cm muncul jika jari-jari 20 cm langsung dipakai sebagai jarak fokus."
+    },
+    {
+      "id": "07a-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Mata dapat melihat jelas benda dekat maupun benda jauh walaupun jarak lensa mata ke retina tetap. Bagian mata yang berperan mengubah kecembungan lensa mata adalah ....",
+      "opsi": [
+        "otot siliaris",
+        "iris dan pupil",
+        "bintik kuning",
+        "saraf optik"
+      ],
+      "kunci": 0,
+      "pembahasan": "Otot siliaris menegang atau mengendur untuk mengubah kecembungan lensa mata; kemampuan ini disebut daya akomodasi. Iris dan pupil mengatur banyaknya cahaya yang masuk, bintik kuning adalah bagian retina yang paling peka, dan saraf optik meneruskan sinyal ke otak."
+    },
+    {
+      "id": "07a-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Teleskop-teleskop raksasa modern hampir semuanya berupa teropong pantul yang memakai cermin cekung sebagai objektif. Alasan utamanya adalah ....",
+      "opsi": [
+        "cermin cekung selalu membentuk bayangan yang tegak dan diperbesar",
+        "cermin cekung lebih mudah dibuat berukuran sangat besar daripada lensa",
+        "cermin cekung membuat teropong tidak lagi memerlukan lensa okuler",
+        "cermin cekung memperbesar lebih kuat daripada lensa berfokus sama"
+      ],
+      "kunci": 1,
+      "pembahasan": "Objektif yang besar mengumpulkan lebih banyak cahaya, dan cermin lebih mudah dibuat besar daripada lensa karena hanya satu permukaannya yang perlu dibentuk dan dapat ditopang dari belakang. Teropong pantul tetap memakai okuler, dan perbesarannya tetap ditentukan perbandingan jarak fokus, bukan jenis objektifnya."
+    },
+    {
+      "id": "07a-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang cacat mata dan cara menolongnya berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Miopi ditolong dengan kacamata berlensa cekung.",
+        "Pada hipermetropi, bayangan benda dekat jatuh di depan retina.",
+        "Astigmatisme ditolong dengan kacamata berlensa silindris.",
+        "Presbiopi disebabkan oleh bola mata yang terlalu panjang."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena lensa cekung menyebarkan cahaya agar bayangan benda jauh mundur ke retina. Pernyataan (2) salah karena pada hipermetropi bayangan benda dekat jatuh di belakang retina. Pernyataan (3) benar karena astigmatisme berasal dari kelengkungan kornea yang tidak rata. Pernyataan (4) salah karena presbiopi disebabkan melemahnya daya akomodasi akibat usia. Jadi yang benar (1) dan (3)."
+    },
+    {
+      "id": "07a-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang jenis-jenis teropong berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Teropong bintang menghasilkan bayangan akhir yang terbalik.",
+        "Lensa pembalik pada teropong bumi membalik bayangan tanpa mengubah ukurannya.",
+        "Lensa okuler teropong panggung berupa lensa cekung.",
+        "Dengan lensa objektif dan okuler yang jarak fokusnya sama, teropong panggung lebih panjang daripada teropong bintang."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar, itulah sebabnya teropong bintang dipakai untuk benda langit. Pernyataan (2) benar karena lensa pembalik membentuk bayangan di 2f_p dengan perbesaran 1. Pernyataan (3) benar, teropong panggung (Galileo) memakai okuler cekung. Pernyataan (4) salah karena panjang teropong panggung f_ob − |f_ok|, lebih pendek daripada teropong bintang f_ob + f_ok. Jadi yang benar (1), (2), dan (3)."
+    },
+    {
+      "id": "07a-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Lensa cekung tidak dapat dipakai sebagai lup.",
+      "alasan": "Untuk benda nyata, lensa cekung selalu membentuk bayangan maya, tegak, dan diperkecil.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar karena lup harus memperbesar bayangan benda. Alasan juga benar: berapa pun jarak benda nyata, lensa cekung hanya menghasilkan bayangan maya, tegak, dan diperkecil. Karena bayangannya selalu diperkecil, lensa cekung tidak bisa berfungsi sebagai lup, jadi alasan menjelaskan pernyataan."
+    },
+    {
+      "id": "07a-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Penderita miopi ditolong dengan kacamata berlensa cembung.",
+      "alasan": "Pada mata miopi, bayangan benda jauh jatuh di depan retina.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena miopi ditolong dengan lensa cekung (kuat lensa negatif). Alasan benar: bola mata miopi terlalu panjang atau lensanya terlalu kuat sehingga bayangan benda jauh jatuh di depan retina. Lensa cekung menyebarkan cahaya agar bayangan mundur tepat ke retina. Jadi pernyataan salah dan alasan benar."
+    },
+    {
+      "id": "07a-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah mikroskop memiliki lensa objektif berfokus 2 cm dan lensa okuler berfokus 5 cm. Preparat diletakkan 2,5 cm di depan objektif, dan pengamat bermata normal (titik dekat 25 cm) melihat dengan mata berakomodasi maksimum. Perbesaran total dan panjang tabung mikroskop adalah ....",
+      "opsi": [
+        "20 kali dan 15 cm",
+        "24 kali dan 15 cm",
+        "20 kali dan 14,2 cm",
+        "24 kali dan 14,2 cm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Objektif: 1/s' = 1/2 − 1/2,5 = 0,1, jadi s'_ob = 10 cm dan M_ob = 10/2,5 = 4. Okuler berakomodasi maksimum: M_ok = 25/5 + 1 = 6, dan s_ok = 1/(1/5 + 1/25) ≈ 4,17 cm. Jadi M = 4 × 6 = 24 kali dan d = 10 + 4,17 ≈ 14,2 cm. Jawaban 20 kali dan 15 cm adalah hasil untuk mata tidak berakomodasi."
+    },
+    {
+      "id": "07a-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang penderita miopi memiliki titik jauh 100 cm dan titik dekat 20 cm. Ia memakai kacamata yang tepat agar dapat melihat benda sangat jauh dengan jelas. Selama memakai kacamata itu, titik dekatnya menjadi ....",
+      "opsi": [
+        "20 cm",
+        "16,7 cm",
+        "25 cm",
+        "100 cm"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kacamata yang tepat P = −100/100 = −1 D, jadi f = −100 cm. Benda terdekat yang terlihat jelas adalah benda yang bayangan mayanya jatuh di titik dekat mata (s' = −20 cm): 1/s = 1/f − 1/s' = −1/100 + 1/20 = 4/100, jadi s = 25 cm. Jawaban 16,7 cm muncul jika tanda jarak fokus lensa cekung dibuat positif."
+    },
+    {
+      "id": "07a-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang penderita presbiopi memiliki titik dekat 100 cm dan titik jauh 200 cm. Ia memesan kacamata bifokal: bagian atas untuk melihat jauh dan bagian bawah untuk membaca pada jarak 25 cm. Kuat lensa bagian atas dan bagian bawah berturut-turut adalah ....",
+      "opsi": [
+        "+0,5 D dan −3 D",
+        "−2 D dan +1 D",
+        "−0,5 D dan +3 D",
+        "−0,5 D dan +1 D"
+      ],
+      "kunci": 2,
+      "pembahasan": "Bagian atas menolong titik jauh: P = −100/PR = −100/200 = −0,5 D (cekung). Bagian bawah menolong titik dekat: P = 4 − 100/PP = 4 − 1 = +3 D (cembung). Jawaban −2 D muncul jika PR dalam sentimeter dibagi 100, bukan 100 dibagi PR."
+    },
+    {
+      "id": "07a-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah teropong panggung (Galileo) memiliki perbesaran 10 kali dan panjang 45 cm saat dipakai dengan mata tidak berakomodasi. Jarak fokus lensa objektif dan lensa okulernya adalah ....",
+      "opsi": [
+        "objektif 50 cm dan okuler cekung −5 cm",
+        "objektif 40,9 cm dan okuler cekung −4,1 cm",
+        "objektif 50 cm dan okuler cembung 5 cm",
+        "objektif 45 cm dan okuler cekung −4,5 cm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada teropong panggung, M = f_ob/|f_ok| = 10 dan d = f_ob − |f_ok| = 45 cm. Substitusi f_ob = 10|f_ok| memberi 9|f_ok| = 45, sehingga |f_ok| = 5 cm dan f_ob = 50 cm, dengan okuler cekung. Jawaban 40,9 cm muncul jika panjang teropong dihitung f_ob + f_ok seperti teropong bintang."
+    },
+    {
+      "id": "07a-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah proyektor memakai lensa cembung berfokus 5 cm. Bayangan tajam gambar pada slide terbentuk di layar yang berjarak 255 cm dari lensa. Jika tinggi gambar pada slide 2 cm, tinggi bayangan pada layar adalah ....",
+      "opsi": [
+        "102 cm",
+        "100 cm",
+        "50 cm",
+        "200 cm"
+      ],
+      "kunci": 1,
+      "pembahasan": "Jarak slide: 1/s = 1/5 − 1/255 = 50/1.275, jadi s = 5,1 cm. Perbesaran M = s'/s = 255/5,1 = 50, sehingga tinggi bayangan 2 × 50 = 100 cm. Jawaban 102 cm muncul jika perbesaran keliru dihitung s'/f = 51."
+    },
+    {
+      "id": "07a-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang penderita hipermetropi memiliki titik dekat 50 cm. Ia ingin dapat membaca buku pada jarak 20 cm, bukan 25 cm. Kuat lensa kacamata yang ia perlukan adalah ....",
+      "opsi": [
+        "+2 D",
+        "−3 D",
+        "+7 D",
+        "+3 D"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kacamata harus membuat buku di s = 20 cm membentuk bayangan maya di s' = −50 cm. P = 100/20 − 100/50 = 5 − 2 = +3 D. Jawaban +2 D muncul jika memakai rumus cepat 4 − 100/PP, padahal rumus itu hanya berlaku untuk jarak baca 25 cm."
+    },
+    {
+      "id": "07a-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah lensa cembung membentuk bayangan nyata yang tingginya 3 kali tinggi benda. Jarak antara benda dan bayangannya 80 cm. Jarak fokus lensa tersebut adalah ....",
+      "opsi": [
+        "20 cm",
+        "15 cm",
+        "60 cm",
+        "26,7 cm"
+      ],
+      "kunci": 1,
+      "pembahasan": "Bayangan nyata diperbesar 3 kali berarti s' = 3s, dan s + s' = 80 cm, jadi s = 20 cm dan s' = 60 cm. 1/f = 1/20 + 1/60 = 4/60, sehingga f = 15 cm. Jawaban 20 cm adalah jarak benda, bukan jarak fokus."
+    },
+    {
+      "id": "07a-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah mikroskop memiliki lensa objektif berfokus 0,5 cm dan lensa okuler berfokus 5 cm. Pengamat bermata normal (titik dekat 25 cm) melihat tanpa berakomodasi dan memperoleh perbesaran total 40 kali. Panjang tabung mikroskop tersebut adalah ....",
+      "opsi": [
+        "9,5 cm",
+        "9,0 cm",
+        "8,7 cm",
+        "4,5 cm"
+      ],
+      "kunci": 0,
+      "pembahasan": "M_ok = 25/5 = 5, jadi M_ob = 40/5 = 8. Dari M_ob = (s' − f)/f, s'_ob = f(M_ob + 1) = 0,5 × 9 = 4,5 cm. Tanpa akomodasi, d = s'_ob + f_ok = 4,5 + 5 = 9,5 cm. Jawaban 8,7 cm adalah panjang tabung untuk mata berakomodasi maksimum, sedangkan 4,5 cm hanya jarak bayangan objektif."
+    },
+    {
+      "id": "07a-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah kamera berlensa cembung dengan jarak fokus 10 cm mula-mula difokuskan pada pemandangan yang sangat jauh. Kamera itu kemudian dipakai memotret bunga yang berjarak 110 cm dari lensa. Agar bayangan bunga tajam di sensor, lensa harus digeser ....",
+      "opsi": [
+        "1 cm mendekati sensor",
+        "11 cm menjauhi sensor",
+        "1 cm menjauhi sensor",
+        "0,9 cm mendekati sensor"
+      ],
+      "kunci": 2,
+      "pembahasan": "Untuk benda sangat jauh, bayangan terbentuk di titik fokus, 10 cm dari lensa. Untuk bunga, 1/s' = 1/10 − 1/110 = 10/110, jadi s' = 11 cm. Jarak lensa ke sensor harus bertambah 1 cm, artinya lensa digeser menjauhi sensor. Jawaban mendekati sensor keliru karena benda yang lebih dekat menghasilkan bayangan yang lebih jauh dari lensa."
+    },
+    {
+      "id": "07a-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah benda diletakkan 10 cm di depan cermin cekung dan terbentuk bayangan maya yang diperbesar 3 kali. Jari-jari kelengkungan cermin tersebut adalah ....",
+      "opsi": [
+        "15 cm",
+        "7,5 cm",
+        "60 cm",
+        "30 cm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Bayangan maya diperbesar 3 kali berarti s' = −30 cm. 1/f = 1/10 − 1/30 = 2/30, jadi f = 15 cm dan R = 2f = 30 cm. Jawaban 15 cm adalah jarak fokus, sedangkan 7,5 cm muncul jika s' diberi tanda positif (bayangan nyata)."
+    },
+    {
+      "id": "07a-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Sebuah mikroskop memiliki lensa objektif berfokus 1 cm dan lensa okuler berfokus 5 cm. Preparat diletakkan 1,25 cm di depan objektif, dan pengamat bermata normal (titik dekat 25 cm) melihat tanpa berakomodasi. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Bayangan yang dibentuk lensa objektif bersifat maya.",
+        "Perbesaran total mikroskop 20 kali.",
+        "Jika pengamat beralih ke akomodasi maksimum, perbesaran totalnya tetap 20 kali.",
+        "Panjang tabung mikroskop 10 cm."
+      ],
+      "kunci": 2,
+      "pembahasan": "Objektif: 1/s' = 1 − 1/1,25 = 0,2, jadi s'_ob = 5 cm (positif). Pernyataan (1) salah karena bayangan objektif nyata dan terbalik. Pernyataan (2) benar: M_ob = 5/1,25 = 4 dan M_ok = 25/5 = 5, jadi M = 20 kali. Pernyataan (3) salah karena saat akomodasi maksimum M_ok = 6 sehingga M = 24 kali. Pernyataan (4) benar: d = 5 + 5 = 10 cm. Jadi yang benar (2) dan (4)."
+    },
+    {
+      "id": "07a-41",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Pasien X menderita miopi dengan titik jauh 50 cm. Pasien Y menderita hipermetropi dengan titik dekat 50 cm. Pernyataan yang benar tentang kacamata mereka adalah ....",
+      "pernyataan": [
+        "Pasien X memerlukan kacamata −2 D.",
+        "Pasien Y memerlukan kacamata +2 D untuk membaca pada jarak 25 cm.",
+        "Kacamata pasien Y membuat tulisan yang berjarak 25 cm membentuk bayangan maya 50 cm di depan lensa.",
+        "Kacamata pasien X berupa lensa cekung dengan jarak fokus 50 cm."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: P = −100/50 = −2 D. Pernyataan (2) benar: P = 4 − 100/50 = +2 D. Pernyataan (3) benar karena tugas kacamata baca adalah memindahkan bayangan tulisan ke titik dekat mata: 1/s' = 1/50 − 1/25 = −1/50, jadi s' = −50 cm. Pernyataan (4) benar karena f = 100/(−2) = −50 cm, lensa cekung. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "07a-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Teropong bintang tidak cocok dipakai untuk mengamati kapal di laut.",
+      "alasan": "Jarak fokus lensa objektif teropong bintang jauh lebih besar daripada jarak fokus okulernya.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena teropong bintang menghasilkan bayangan akhir terbalik, sehingga kurang nyaman untuk benda di Bumi. Alasan juga benar, karena perbesaran f_ob/f_ok yang besar memerlukan f_ob jauh lebih besar dari f_ok. Namun ketidakcocokan itu disebabkan bayangan terbalik, bukan perbandingan jarak fokusnya. Jadi keduanya benar tetapi tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "07a-43",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Pada mikroskop, jarak fokus lensa objektif dibuat lebih besar daripada jarak fokus lensa okuler.",
+      "alasan": "Lensa objektif mikroskop harus membentuk bayangan maya agar dapat diperbesar lagi oleh lensa okuler.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena syarat mikroskop adalah f_ob < f_ok; objektif berfokus sangat pendek agar perbesarannya besar. Alasan juga salah karena objektif membentuk bayangan nyata, terbalik, diperbesar yang kemudian menjadi benda bagi okuler. Jadi pernyataan dan alasan keduanya salah."
+    },
+    {
+      "id": "07a-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah teropong bumi memiliki lensa objektif berfokus 50 cm, lensa pembalik berfokus 2,5 cm, dan lensa okuler berfokus 5 cm. Teropong dipakai oleh pengamat bermata normal (titik dekat 25 cm) dengan mata berakomodasi maksimum. Perbesaran dan panjang teropong adalah ....",
+      "opsi": [
+        "10 kali dan 65 cm",
+        "12 kali dan 65 cm",
+        "10 kali dan 64,2 cm",
+        "12 kali dan 64,2 cm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Agar bayangan akhir di titik dekat, s_ok = 1/(1/5 + 1/25) = 25/6 ≈ 4,17 cm. Perbesaran M = f_ob/s_ok = 50/4,17 = 12 kali. Panjang d = f_ob + 4f_p + s_ok = 50 + 10 + 4,17 ≈ 64,2 cm. Jawaban 10 kali dan 65 cm adalah hasil untuk mata tidak berakomodasi."
+    },
+    {
+      "id": "07a-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Mata dapat dimodelkan sebagai satu lensa cembung dengan jarak lensa ke retina tetap 2,0 cm. Kuat lensa mata orang bermata normal saat membaca tulisan pada jarak 25 cm adalah ....",
+      "opsi": [
+        "50 D",
+        "4 D",
+        "54 D",
+        "46 D"
+      ],
+      "kunci": 2,
+      "pembahasan": "Bayangan harus jatuh di retina, jadi s' = 0,02 m. Saat membaca pada s = 0,25 m: P = 1/s + 1/s' = 1/0,25 + 1/0,02 = 4 + 50 = 54 D. Jawaban 50 D adalah kuat lensa saat melihat benda sangat jauh, sedangkan 4 D hanya besar tambahan akomodasinya."
+    },
+    {
+      "id": "07a-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah benda dan layar dipasang tetap berjarak 90 cm. Sebuah lensa cembung digeser-geser di antara keduanya, dan ternyata bayangan tajam diperoleh pada dua posisi lensa yang berjarak 30 cm satu sama lain. Jarak fokus lensa tersebut adalah ....",
+      "opsi": [
+        "20 cm",
+        "22,5 cm",
+        "30 cm",
+        "15 cm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kedua posisi lensa simetris: jarak benda dan jarak bayangan saling bertukar. Jadi s + s' = 90 cm dan s − s' = 30 cm, sehingga s = 60 cm dan s' = 30 cm. 1/f = 1/60 + 1/30 = 3/60, jadi f = 20 cm. Jawaban 22,5 cm (90/4) hanya berlaku jika kedua posisi berimpit, yaitu benda di 2F."
+    },
+    {
+      "id": "07a-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah benda mula-mula berada 30 cm di depan lensa cembung berfokus 10 cm, kemudian digeser sehingga berada 15 cm di depan lensa. Akibat pergeseran itu, bayangan bergeser dan tingginya berubah menjadi ....",
+      "opsi": [
+        "15 cm mendekati lensa; 4 kali tinggi semula",
+        "15 cm menjauhi lensa; 4 kali tinggi semula",
+        "15 cm menjauhi lensa; 2 kali tinggi semula",
+        "15 cm mendekati lensa; ¼ kali tinggi semula"
+      ],
+      "kunci": 1,
+      "pembahasan": "Saat s = 30 cm: s' = 1/(1/10 − 1/30) = 15 cm, M = 0,5. Saat s = 15 cm: s' = 1/(1/10 − 1/15) = 30 cm, M = 2. Bayangan bergeser dari 15 cm ke 30 cm (menjauhi lensa sejauh 15 cm), dan tingginya menjadi 2/0,5 = 4 kali semula. Jawaban 2 kali hanya melihat perbesaran akhir tanpa membandingkannya dengan keadaan awal."
+    },
+    {
+      "id": "07a-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang kakek memiliki titik dekat 50 cm dan titik jauh tak terhingga. Tanpa kacamata, ia mengamati perangko dengan lup berkekuatan 20 D sambil berakomodasi maksimum. Perbesaran sudut yang ia peroleh adalah ....",
+      "opsi": [
+        "6 kali",
+        "10 kali",
+        "11 kali",
+        "5 kali"
+      ],
+      "kunci": 2,
+      "pembahasan": "Perbesaran lup dibandingkan dengan sudut pandang benda yang diletakkan di titik dekat orang itu sendiri. f = 100/20 = 5 cm, jadi untuk akomodasi maksimum M = PP/f + 1 = 50/5 + 1 = 11 kali. Jawaban 6 kali muncul jika PP mata normal 25 cm dipakai, padahal titik dekat kakek 50 cm."
+    },
+    {
+      "id": "07a-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Sebuah teropong bintang memiliki lensa objektif berfokus 90 cm dan lensa okuler berfokus 10 cm. Pengamat bermata normal memiliki titik dekat 25 cm. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Saat mata tidak berakomodasi, panjang teropong 80 cm.",
+        "Saat mata berakomodasi maksimum, perbesarannya 9 kali.",
+        "Bayangan akhir yang dilihat pengamat tegak.",
+        "Untuk beralih dari tidak berakomodasi ke berakomodasi maksimum, okuler harus digeser mendekati objektif sekitar 2,9 cm."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah: d = 90 + 10 = 100 cm. Pernyataan (2) salah: s_ok = 1/(1/10 + 1/25) = 50/7 ≈ 7,14 cm, jadi M = 90/7,14 ≈ 12,6 kali; 9 kali adalah nilai tanpa akomodasi. Pernyataan (3) salah karena bayangan teropong bintang terbalik. Pernyataan (4) benar: jarak okuler dari bayangan objektif berkurang dari 10 cm menjadi 7,14 cm, jadi okuler digeser mendekati objektif sekitar 2,9 cm. Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "07a-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Penderita miopi yang melepas kacamatanya umumnya dapat membaca tulisan kecil pada jarak yang lebih dekat daripada orang bermata normal.",
+      "alasan": "Lensa mata penderita miopi kurang cembung sehingga cahaya kurang dibiaskan.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: mata miopi membiaskan cahaya terlalu kuat, sehingga titik dekatnya biasanya kurang dari 25 cm dan benda sangat dekat masih dapat difokuskan. Alasan salah karena miopi disebabkan bola mata terlalu panjang atau lensa mata terlalu kuat membiaskan, bukan kurang cembung. Jadi pernyataan benar dan alasan salah."
+    }
+  ]
+}

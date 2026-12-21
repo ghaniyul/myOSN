@@ -1,0 +1,670 @@
+{
+  "id": "16e",
+  "judul": "Mutasi",
+  "soal": [
+    {
+      "id": "16e-01",
+      "level": "OSK",
+      "teks": "Akibat sering terpapar sinar ultraviolet, sel-sel kulit lengan seorang petani mengalami mutasi. Pernyataan yang benar tentang mutasi ini adalah ...",
+      "opsi": [
+        "mutasi ini tidak diwariskan ke anaknya karena terjadi pada sel tubuh (somatik)",
+        "mutasi ini pasti diwariskan ke semua anaknya",
+        "mutasi ini hanya diwariskan ke anak laki-lakinya",
+        "mutasi ini akan diwariskan jika petani tersebut terus bekerja di bawah sinar matahari"
+      ],
+      "kunci": 0,
+      "pembahasan": "Mutasi pada sel tubuh (somatik) hanya diturunkan ke sel-sel hasil pembelahan sel itu, misalnya sel kulit di sekitarnya, dan dapat memicu kanker kulit. Hanya mutasi pada sel kelamin atau sel induknya (mutasi germinal) yang dapat diwariskan ke keturunan. Lamanya paparan tidak membuat mutasi somatik menjadi diwariskan."
+    },
+    {
+      "id": "16e-02",
+      "level": "OSK",
+      "teks": "Pernyataan yang benar tentang terjadinya mutasi pada makhluk hidup adalah ...",
+      "opsi": [
+        "Mutasi terjadi karena makhluk hidup membutuhkan sifat baru untuk bertahan",
+        "Semua mutasi merugikan dan menyebabkan cacat",
+        "Mutasi terjadi secara acak, kemudian lingkungan menyeleksi mutan yang mampu bertahan",
+        "Mutasi hanya terjadi jika ada mutagen buatan manusia"
+      ],
+      "kunci": 2,
+      "pembahasan": "Mutasi terjadi secara acak, tidak diarahkan oleh kebutuhan makhluk hidup. Kebanyakan mutasi netral, sebagian kecil merugikan, dan sebagian kecil menguntungkan; lingkunganlah yang menyeleksi. Mutasi juga terjadi spontan, misalnya karena kesalahan replikasi DNA atau radiasi kosmis, tanpa campur tangan manusia."
+    },
+    {
+      "id": "16e-03",
+      "level": "OSK",
+      "teks": "Pada penderita anemia sel sabit, satu kodon pada gen β-globin berubah dari GAG menjadi GTG sehingga asam amino glutamat diganti valin. Jenis mutasi ini adalah ...",
+      "opsi": [
+        "insersi basa yang menyebabkan pergeseran kerangka baca",
+        "substitusi basa yang menghasilkan mutasi salah arti (missense)",
+        "delesi basa yang menghasilkan kodon stop",
+        "substitusi basa yang menghasilkan mutasi diam (silent)"
+      ],
+      "kunci": 1,
+      "pembahasan": "Satu basa A diganti T tanpa menambah atau mengurangi jumlah basa, sehingga termasuk substitusi. Karena kodon baru mengode asam amino yang berbeda (Glu menjadi Val), mutasi ini disebut salah arti. Mutasi diam terjadi bila asam aminonya tetap sama, sedangkan pergeseran kerangka baca terjadi akibat insersi atau delesi."
+    },
+    {
+      "id": "16e-04",
+      "level": "OSK",
+      "teks": "Dua mutasi terjadi pada gen yang sama. Mutasi 1 berupa delesi satu basa di dekat awal gen, sedangkan mutasi 2 berupa substitusi basa ketiga pada salah satu kodon di tengah gen. Mutasi yang biasanya lebih merusak protein dan alasannya adalah ...",
+      "opsi": [
+        "mutasi 2, karena substitusi selalu mengubah asam amino",
+        "mutasi 1, karena delesi selalu menghilangkan seluruh gen",
+        "mutasi 2, karena basa ketiga pada setiap kodon paling menentukan jenis asam amino yang dipasang",
+        "mutasi 1, karena menggeser kerangka baca sehingga hampir semua kodon setelahnya berubah"
+      ],
+      "kunci": 3,
+      "pembahasan": "mRNA dibaca tiga basa sekaligus tanpa tanda baca. Delesi satu basa di awal gen menggeser kerangka baca, sehingga hampir semua kodon setelahnya berubah dan sering muncul kodon stop lebih awal. Substitusi basa ketiga sering tidak mengubah asam amino (mutasi diam) karena satu asam amino dapat dikode beberapa kodon."
+    },
+    {
+      "id": "16e-05",
+      "level": "OSK",
+      "teks": "Susunan gen pada suatu kromosom normal adalah A B C • D E F G (• = sentromer). Setelah mutasi, susunannya menjadi A B C • F E D G. Jenis mutasi kromosom ini adalah ...",
+      "opsi": [
+        "delesi",
+        "duplikasi",
+        "translokasi",
+        "inversi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Segmen D E F terputus, berputar 180°, lalu tersambung kembali sehingga urutannya menjadi F E D. Jumlah gen tetap dan tidak ada gen dari kromosom lain, sehingga mutasi ini adalah inversi. Delesi berarti kehilangan segmen, duplikasi berarti penggandaan segmen, dan translokasi berarti perpindahan segmen ke kromosom lain."
+    },
+    {
+      "id": "16e-06",
+      "level": "OSK",
+      "teks": "Mutagen dapat berupa faktor fisik, kimia, atau biologis. Berikut yang termasuk mutagen kimia adalah ...",
+      "opsi": [
+        "sinar gamma",
+        "kolkisin",
+        "sinar ultraviolet",
+        "virus hepatitis B"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kolkisin adalah senyawa kimia dari tumbuhan Colchicum autumnale yang menghambat pembentukan benang spindel sehingga menyebabkan poliploidi. Sinar gamma dan sinar ultraviolet termasuk mutagen fisik (radiasi), sedangkan virus termasuk mutagen biologis."
+    },
+    {
+      "id": "16e-07",
+      "level": "OSP",
+      "teks": "Potongan mRNA normal: 5'-AUG UUA GAA UGG AAA-3'. Akibat mutasi, nukleotida ke-12 (G) berubah menjadi A. Gunakan potongan tabel kodon berikut:\nAUG = Met, UUA = Leu, GAA = Glu, UGG = Trp, AAA = Lys, UGA = stop\nAkibat mutasi tersebut adalah ...",
+      "opsi": [
+        "mutasi salah arti (missense): Trp diganti asam amino lain dan sisanya tetap",
+        "mutasi diam (silent): urutan asam amino tidak berubah",
+        "mutasi tanpa arti (nonsense): polipeptida terhenti setelah Glu sehingga hanya terdiri atas 3 asam amino",
+        "pergeseran kerangka baca: semua kodon setelah nukleotida ke-12 berubah sehingga asam amino sesudahnya ikut berubah"
+      ],
+      "kunci": 2,
+      "pembahasan": "Nukleotida ke-12 adalah basa terakhir kodon keempat (UGG). Perubahan G menjadi A mengubahnya menjadi UGA, yaitu kodon stop. Akibatnya translasi berhenti dan polipeptida hanya berisi Met-Leu-Glu. Ini substitusi, bukan insersi atau delesi, sehingga kerangka baca tidak bergeser."
+    },
+    {
+      "id": "16e-08",
+      "level": "OSP",
+      "teks": "Pada suatu gen terjadi delesi tiga basa berurutan yang tepat membentuk satu kodon di bagian tengah gen. Akibat yang paling mungkin pada protein yang dihasilkan adalah ...",
+      "opsi": [
+        "protein kehilangan satu asam amino, tetapi urutan asam amino sesudahnya tidak berubah",
+        "semua asam amino setelah titik delesi berubah karena kerangka baca bergeser",
+        "protein kehilangan tiga asam amino berurutan",
+        "protein tidak berubah sama sekali karena delesi terjadi di tengah gen"
+      ],
+      "kunci": 0,
+      "pembahasan": "Satu kodon terdiri atas tiga basa, sehingga delesi tiga basa yang tepat satu kodon hanya menghilangkan satu asam amino. Karena jumlah basa yang hilang kelipatan tiga, kerangka baca sesudahnya tidak bergeser. Delesi satu atau dua basa barulah menyebabkan pergeseran kerangka baca."
+    },
+    {
+      "id": "16e-09",
+      "level": "OSP",
+      "teks": "Pada meiosis seorang ibu terjadi gagal berpisah kromosom X sehingga terbentuk ovum tanpa kromosom seks (22A). Jika ovum ini dibuahi sperma normal yang membawa kromosom X, zigot yang terbentuk adalah ...",
+      "opsi": [
+        "47,XXY; sindrom Klinefelter",
+        "45,X; sindrom Turner",
+        "45,X; sindrom Klinefelter",
+        "46,XX; perempuan normal"
+      ],
+      "kunci": 1,
+      "pembahasan": "Ovum 22A digabung sperma 22A + X menghasilkan zigot 44A + X, yaitu 45 kromosom dengan satu kromosom X (45,X). Kelainan ini disebut sindrom Turner: berjenis kelamin perempuan, bertubuh pendek, dan umumnya tidak subur. Sindrom Klinefelter (47,XXY) terjadi bila laki-laki memiliki kelebihan kromosom X."
+    },
+    {
+      "id": "16e-10",
+      "level": "OSP",
+      "teks": "Semangka normal memiliki 2n = 22. Semangka tanpa biji diperoleh dari persilangan semangka tetraploid dengan semangka diploid. Jumlah kromosom sel daun semangka tanpa biji dan alasan buahnya tidak berbiji adalah ...",
+      "opsi": [
+        "44; jumlah kromosom yang berlipat ganda menghambat pembentukan bunga sehingga bakal biji tidak terbentuk",
+        "33; kolkisin yang tersisa di dalam buah merusak bakal biji",
+        "22; gen pembentuk biji dihapus oleh kolkisin",
+        "33; kromosom tidak dapat berpasangan secara seimbang saat meiosis sehingga gametnya tidak normal"
+      ],
+      "kunci": 3,
+      "pembahasan": "Semangka tetraploid (4n = 44) menghasilkan gamet 2n = 22, sedangkan semangka diploid menghasilkan gamet n = 11. Peleburannya menghasilkan triploid 3n = 33. Pada meiosis, tiga set kromosom tidak dapat dibagi rata menjadi pasangan, sehingga gamet tidak normal dan biji tidak terbentuk. Kolkisin hanya dipakai untuk membuat induk tetraploid."
+    },
+    {
+      "id": "16e-11",
+      "level": "OSP",
+      "teks": "Gambar menunjukkan susunan gen pada dua kromosom normal dan tiga hasil mutasi. Jenis mutasi pada mutan 1, mutan 2, dan mutan 3 berturut-turut adalah ...",
+      "opsi": [
+        "delesi, duplikasi, translokasi",
+        "delesi, inversi, translokasi",
+        "duplikasi, delesi, inversi",
+        "inversi, duplikasi, delesi"
+      ],
+      "kunci": 0,
+      "pembahasan": "Mutan 1 kehilangan segmen E dan F, sehingga terjadi delesi. Mutan 2 memiliki segmen E dan F dua kali, sehingga terjadi duplikasi. Pada mutan 3, segmen F G H berpindah ke kromosom M N O P, sedangkan segmen Q R berpindah ke kromosom A B C D E; pertukaran segmen antara dua kromosom yang bukan homolog ini disebut translokasi resiprok.",
+      "gambar": {
+        "file": "16e-11.png",
+        "alt": "Susunan gen kromosom normal ABC•DEFGH dan MNO•PQR; mutan 1 ABC•DGH; mutan 2 ABC•DEFEFGH; mutan 3 terdiri atas kromosom ABC•DEQR dan MNO•PFGH"
+      }
+    },
+    {
+      "id": "16e-12",
+      "level": "OSP",
+      "teks": "Pada sebuah kodon mRNA terjadi perubahan GAA menjadi GAG; keduanya mengode asam amino glutamat. Mutasi ini tergolong ...",
+      "opsi": [
+        "transversi yang menghasilkan mutasi diam (silent)",
+        "transisi yang menghasilkan mutasi salah arti (missense)",
+        "transisi yang menghasilkan mutasi diam (silent)",
+        "transversi yang menghasilkan mutasi tanpa arti (nonsense)"
+      ],
+      "kunci": 2,
+      "pembahasan": "A dan G sama-sama basa purin, sehingga penggantian A menjadi G disebut transisi. Transversi adalah penggantian purin dengan pirimidin atau sebaliknya. Karena kodon baru tetap mengode glutamat, urutan asam amino tidak berubah dan mutasinya disebut mutasi diam."
+    },
+    {
+      "id": "16e-13",
+      "level": "OSN",
+      "teks": "Sebuah kultur berisi 10⁹ sel bakteri yang ditumbuhkan tanpa antibiotik. Frekuensi sel mutan yang tahan terhadap antibiotik X dalam kultur tersebut adalah 1 dalam 10⁷ sel. Seluruh kultur lalu disebar pada medium yang mengandung antibiotik X. Perkiraan jumlah koloni yang tumbuh dan penjelasan yang tepat adalah ...",
+      "opsi": [
+        "sekitar 100 koloni; antibiotik dalam medium memicu sebagian bakteri bermutasi menjadi tahan agar dapat bertahan hidup",
+        "sekitar 10 koloni; hanya sel mutan yang sedang membelah yang dapat tumbuh",
+        "sekitar 100 koloni; mutasi tahan antibiotik sudah terjadi secara acak sebelum bakteri terpapar antibiotik",
+        "sekitar 1.000 koloni; setiap sel mutan membentuk 10 koloni"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jumlah sel tahan = 10⁹ × 1/10⁷ = 10² = 100 sel, dan setiap sel membentuk satu koloni. Sel-sel tahan ini sudah ada di dalam kultur sebelum antibiotik diberikan, karena mutasi terjadi acak dan tidak diarahkan oleh kebutuhan. Antibiotik hanya menyeleksi: sel yang peka mati, sedangkan mutan yang sudah ada bertahan. Inilah dasar munculnya bakteri kebal akibat penggunaan antibiotik yang tidak tepat."
+    },
+    {
+      "id": "16e-14",
+      "level": "OSN",
+      "teks": "Alel HbS penyebab anemia sel sabit bersifat merugikan: orang bergenotipe HbS/HbS menderita anemia berat. Namun di beberapa daerah Afrika yang banyak kasus malaria, frekuensi alel HbS jauh lebih tinggi daripada di daerah tanpa malaria. Data rumah sakit di daerah itu menunjukkan orang heterozigot (HbA/HbS) lebih jarang menderita malaria berat daripada orang HbA/HbA. Penjelasan yang paling tepat adalah ...",
+      "opsi": [
+        "orang heterozigot lebih tahan malaria sehingga lebih banyak yang bertahan hidup dan mewariskan alel HbS",
+        "parasit malaria menyebabkan mutasi HbA menjadi HbS pada penduduk daerah tersebut",
+        "orang HbS/HbS paling tahan malaria sehingga alel HbS terus meningkat sampai menggantikan HbA",
+        "alel HbS bersifat dominan di daerah malaria dan resesif di daerah lain"
+      ],
+      "kunci": 0,
+      "pembahasan": "Orang HbS/HbS menderita anemia berat, sedangkan orang HbA/HbA lebih rentan terhadap malaria berat. Orang heterozigot mendapat keuntungan: gejala anemianya ringan atau tidak ada dan lebih tahan malaria, sehingga lebih banyak yang bertahan sampai usia reproduksi. Seleksi alam ini mempertahankan alel HbS pada frekuensi tinggi. Mutasi tidak dipicu oleh parasit, melainkan terjadi acak lalu diseleksi lingkungan."
+    },
+    {
+      "id": "16e-15",
+      "level": "OSN",
+      "teks": "Potongan mRNA normal: 5'-AUG GCA UGG AAA CUU UAA-3' yang menghasilkan Met-Ala-Trp-Lys-Leu. Pada suatu mutan, polipeptidanya diawali Met-Ala-Gly-Asn-Phe. Gunakan potongan tabel kodon berikut:\nAUG = Met, GCA = Ala, UGG = Trp, AAA = Lys, CUU = Leu, GGA = Gly, GGG = Gly, AAC = Asn, UUU = Phe, GUG = Val, GAA = Glu, ACU = Thr, UAA = stop, UGA = stop\nMutasi yang paling mungkin terjadi adalah ...",
+      "opsi": [
+        "substitusi U ke-7 menjadi G",
+        "substitusi G ke-9 menjadi A",
+        "insersi G di antara nukleotida ke-6 dan ke-7",
+        "delesi U pada nukleotida ke-7"
+      ],
+      "kunci": 3,
+      "pembahasan": "Delesi U ke-7 menggeser kerangka baca sehingga mRNA dibaca AUG GCA GGA AAC UUU A..., yaitu Met-Ala-Gly-Asn-Phe, sesuai data. Substitusi U ke-7 menjadi G hanya mengubah Trp menjadi Gly (Met-Ala-Gly-Lys-Leu), substitusi G ke-9 menjadi A menghasilkan kodon stop UGA, dan insersi G menghasilkan Met-Ala-Val-Glu-Thr. Perubahan asam amino yang berlanjut setelah titik mutasi adalah ciri pergeseran kerangka baca."
+    },
+    {
+      "id": "16e-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Istilah mutasi diperkenalkan oleh Hugo de Vries pada 1901 setelah ia mengamati tumbuhan ....",
+      "opsi": [
+        "Oenothera lamarckiana",
+        "Pisum sativum",
+        "Colchicum autumnale",
+        "Zea mays"
+      ],
+      "kunci": 0,
+      "pembahasan": "Hugo de Vries mengamati bunga Oenothera lamarckiana yang sesekali memunculkan tanaman dengan sifat baru yang diwariskan, lalu menyebut perubahan itu mutasi. Pisum sativum (kacang ercis) adalah tanaman percobaan Mendel, Colchicum autumnale adalah sumber kolkisin, dan Zea mays (jagung) adalah tanaman tempat Barbara McClintock menemukan transposon."
+    },
+    {
+      "id": "16e-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Substitusi basa sitosin (C) menjadi timin (T) pada DNA tergolong ....",
+      "opsi": [
+        "transversi, karena pirimidin diganti purin",
+        "transisi, karena purin diganti pirimidin",
+        "transisi, karena pirimidin diganti pirimidin",
+        "transversi, karena purin diganti purin"
+      ],
+      "kunci": 2,
+      "pembahasan": "Sitosin dan timin sama-sama basa pirimidin, sehingga penggantian C menjadi T disebut transisi. Transversi adalah penggantian purin (A, G) dengan pirimidin (C, T) atau sebaliknya. Pengecoh lain salah menggolongkan C atau T sebagai purin."
+    },
+    {
+      "id": "16e-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Suatu tanaman memiliki 2n = 24. Jumlah kromosom pada sel tubuh tanaman tersebut yang mengalami trisomi adalah ....",
+      "opsi": [
+        "25",
+        "36",
+        "23",
+        "26"
+      ],
+      "kunci": 0,
+      "pembahasan": "Trisomi adalah aneuploidi dengan satu kromosom tambahan (2n + 1), sehingga jumlahnya 24 + 1 = 25. Angka 36 adalah triploid (3n), yaitu penambahan satu set kromosom, bukan satu kromosom. Angka 23 adalah monosomi (2n − 1), dan 26 adalah tetrasomi (2n + 2)."
+    },
+    {
+      "id": "16e-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sinar ultraviolet dapat menyebabkan mutasi pada sel kulit. Cara kerja utama sinar UV sebagai mutagen adalah ....",
+      "opsi": [
+        "menghambat pembentukan benang spindel saat sel membelah",
+        "membuat dua timin bersebelahan saling berikatan menjadi dimer",
+        "menyisip di antara pasangan basa sehingga kerangka bergeser",
+        "menyamar sebagai basa timin sehingga terjadi salah pasang"
+      ],
+      "kunci": 1,
+      "pembahasan": "Sinar UV membuat dua timin yang bersebelahan pada satu untai saling berikatan membentuk dimer timin, sehingga replikasi terganggu. Penghambatan benang spindel adalah cara kerja kolkisin, penyisipan di antara basa adalah cara kerja akridin, dan penyamaran sebagai basa adalah cara kerja analog basa seperti 5-bromourasil."
+    },
+    {
+      "id": "16e-20",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang jenis-jenis mutasi berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Mutasi spontan dapat terjadi akibat kesalahan replikasi DNA.",
+        "Mutasi pada sel kulit lengan dapat diwariskan ke anak.",
+        "Mutasi germinal terjadi pada sel kelamin atau sel induknya.",
+        "Semua mutasi menurunkan kemampuan makhluk hidup untuk bertahan."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar: kesalahan replikasi DNA dan radiasi kosmis menyebabkan mutasi tanpa campur tangan manusia. Pernyataan (2) salah karena sel kulit adalah sel somatik, sehingga mutasinya tidak diwariskan. Pernyataan (3) benar, dan hanya mutasi germinal yang dapat diwariskan. Pernyataan (4) salah karena kebanyakan mutasi netral dan sebagian kecil justru menguntungkan."
+    },
+    {
+      "id": "16e-21",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang aberasi struktur kromosom berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Sindrom cri du chat disebabkan duplikasi lengan pendek kromosom 5.",
+        "Kromosom Philadelphia terbentuk melalui translokasi antara kromosom 9 dan kromosom 22.",
+        "Inversi selalu menimbulkan gejala pada pemiliknya karena ada gen yang hilang.",
+        "Mata bar pada Drosophila berkaitan dengan duplikasi segmen kromosom."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena sindrom cri du chat disebabkan delesi lengan pendek kromosom 5. Pernyataan (2) benar; translokasi ini ditemukan pada leukemia mieloid kronis. Pernyataan (3) salah karena inversi tidak menghilangkan gen dan pemiliknya sering sehat. Pernyataan (4) benar; mata bar adalah contoh klasik duplikasi."
+    },
+    {
+      "id": "16e-22",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Benih padi yang diradiasi sinar gamma dalam pemuliaan mutasi menjadi radioaktif sehingga berbahaya untuk ditanam dan dikonsumsi.",
+      "alasan": "Radiasi sinar gamma dapat mengubah DNA di dalam sel benih.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah: benih yang diradiasi tidak menjadi radioaktif, dan varietas hasil pemuliaan mutasi seperti padi Atomita dan Sidenuk aman dikonsumsi. Alasan benar karena sinar gamma berenergi tinggi dan dapat mengubah atau mematahkan DNA. Perubahan DNA itulah yang kemudian diseleksi untuk mencari mutan unggul."
+    },
+    {
+      "id": "16e-23",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Kolkisin dapat dipakai untuk menghasilkan tanaman poliploid.",
+      "alasan": "Kolkisin menghambat pembentukan benang spindel sehingga kromosom yang sudah mengganda tidak terbagi ke dua sel anak.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: kolkisin dipakai, misalnya, untuk membuat semangka tetraploid. Alasan juga benar dan menjelaskan pernyataan: tanpa benang spindel, kromosom hasil replikasi tetap berada dalam satu sel sehingga jumlah set kromosomnya berlipat."
+    },
+    {
+      "id": "16e-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Harimau putih bukan hewan albino. Bukti yang mendukung pernyataan ini adalah ....",
+      "opsi": [
+        "seluruh tubuhnya putih polos dan matanya merah muda",
+        "warnanya kembali jingga bila hidup di alam liar",
+        "anaknya selalu jingga walaupun kedua induknya putih",
+        "garis tubuhnya tetap hitam dan matanya berwarna biru"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada albino, pigmen melanin tidak terbentuk sama sekali sehingga tidak ada garis gelap dan mata tampak merah muda. Harimau putih masih membentuk pigmen hitam pada garisnya; warna putihnya berasal dari mutasi resesif pada gen pigmen SLC45A2. Mutasi ini diwariskan, sehingga dua induk putih (homozigot resesif) menghasilkan anak putih, dan warnanya tidak berubah karena lingkungan."
+    },
+    {
+      "id": "16e-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kariotipe manusia 48,XXXX tergolong mutasi jumlah kromosom jenis ....",
+      "opsi": [
+        "tetrasomi",
+        "tetraploidi",
+        "trisomi",
+        "trisomi ganda"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kariotipe 48,XXXX memiliki empat kromosom X, yaitu dua kromosom tambahan dari satu jenis kromosom (2n + 2), sehingga disebut tetrasomi. Tetraploidi berarti seluruh set kromosom menjadi empat (4n = 92 pada manusia). Trisomi ganda (2n + 1 + 1) berarti ada dua jenis kromosom berbeda yang masing-masing berlebih satu, misalnya 48,XXY,+21."
+    },
+    {
+      "id": "16e-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebagian kecil kasus sindrom Down tidak disebabkan gagal berpisah biasa, melainkan oleh ....",
+      "opsi": [
+        "inversi perisentris pada kromosom nomor 21",
+        "delesi lengan pendek pada kromosom nomor 5",
+        "translokasi Robertson kromosom 21 ke kromosom 14",
+        "duplikasi kromosom X pada sel telur ibu"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada translokasi Robertson, kromosom 21 menyatu di sentromernya dengan kromosom akrosentrik lain, misalnya kromosom 14. Anak dapat menerima kromosom gabungan itu ditambah dua kromosom 21 biasa, sehingga materi kromosom 21-nya tiga salinan. Inversi tidak menambah materi, delesi kromosom 5 menyebabkan sindrom cri du chat, dan kromosom X tidak terkait sindrom Down."
+    },
+    {
+      "id": "16e-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Hibrid lobak (2n = 18) dan kubis (2n = 18) yang diperoleh Karpechenko bersifat mandul. Penyebabnya adalah ....",
+      "opsi": [
+        "jumlah kromosom hibrid menjadi 36 sehingga berlebih",
+        "hibrid tidak mampu melakukan pembelahan mitosis",
+        "kolkisin dalam sel hibrid merusak bakal bijinya",
+        "kromosom lobak dan kubis tidak berpasangan saat meiosis"
+      ],
+      "kunci": 3,
+      "pembahasan": "Hibrid menerima 9 kromosom lobak dan 9 kromosom kubis (n + n = 18). Kromosom kedua spesies tidak homolog, sehingga tidak dapat berpasangan saat meiosis dan gametnya tidak normal. Jumlah kromosom hibrid adalah 18, bukan 36; angka 36 baru tercapai setelah kromosomnya digandakan sehingga tanaman menjadi subur."
+    },
+    {
+      "id": "16e-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Setelah proses perbaikan, kesalahan replikasi DNA yang tersisa kira-kira 1 dalam 10⁹ basa. Genom diploid manusia berisi sekitar 6 × 10⁹ basa. Perkiraan jumlah mutasi baru setiap kali satu sel membelah adalah ....",
+      "opsi": [
+        "60",
+        "0,6",
+        "6",
+        "600"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jumlah mutasi = laju kesalahan × jumlah basa = (1/10⁹) × 6 × 10⁹ = 6 mutasi per pembelahan. Angka 60 mendekati jumlah mutasi baru per bayi, yang terkumpul dari banyak pembelahan sel di garis keturunan sel kelamin. Angka 0,6 dan 600 muncul karena salah menghitung pangkat sepuluh."
+    },
+    {
+      "id": "16e-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Berikut yang merupakan contoh mutasi yang menguntungkan bagi manusia adalah ....",
+      "opsi": [
+        "bakteri patogen yang bermutasi menjadi kebal antibiotik",
+        "mutasi gen pengatur pembelahan pada sel kulit",
+        "mutasi letal yang menyebabkan embrio mati",
+        "galur mikroba penghasil antibiotik yang lebih produktif"
+      ],
+      "kunci": 3,
+      "pembahasan": "Galur mikroba penghasil antibiotik yang lebih produktif diperoleh dari mutasi yang diseleksi, sehingga produksi obat meningkat. Bakteri patogen yang kebal antibiotik justru merugikan karena infeksinya sulit diobati. Mutasi gen pengatur pembelahan sel dapat memicu kanker, dan mutasi letal menyebabkan kematian embrio."
+    },
+    {
+      "id": "16e-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Potongan mRNA normal: 5'-AUG GGA CAU UUC AAA UGA-3' (Met-Gly-His-Phe-Lys). Pada mutan terjadi insersi satu basa A di antara nukleotida ke-6 dan ke-7. Gunakan potongan tabel kodon berikut:\nAUG = Met, GGA = Gly, CAU = His, UUC = Phe, AAA = Lys, ACA = Thr, UUU = Phe, CAA = Gln, UGA = stop\nUrutan asam amino awal pada mutan adalah ....",
+      "opsi": [
+        "Met-Gly-Thr-His-Phe-Lys",
+        "Met-Gly-Thr-Phe-Gln-Met",
+        "Met-Gly-His-Phe-Lys",
+        "Met-Gly-Lys-His-Phe"
+      ],
+      "kunci": 1,
+      "pembahasan": "Setelah insersi A, mRNA menjadi AUG GGA ACA UUU CAA AUG A..., sehingga dibaca Met-Gly-Thr-Phe-Gln-Met. Kodon sesudah titik insersi bergeser semua, sehingga kodon stop UGA yang semula ada tidak terbaca lagi pada kerangka yang sama. Pilihan Met-Gly-Thr-His-Phe-Lys keliru karena menganggap insersi satu basa hanya menambah satu asam amino, padahal satu kodon terdiri atas tiga basa."
+    },
+    {
+      "id": "16e-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Gandum roti bersifat heksaploid (6n = 42) dan berasal dari gabungan tiga spesies leluhur. Jumlah kromosom satu set (n) dan jumlah kromosom pada gamet gandum roti berturut-turut adalah ....",
+      "opsi": [
+        "7 dan 42",
+        "14 dan 21",
+        "21 dan 21",
+        "7 dan 21"
+      ],
+      "kunci": 3,
+      "pembahasan": "Satu set kromosom n = 42 ÷ 6 = 7. Gamet berisi separuh kromosom sel tubuh, yaitu 6n ÷ 2 = 3n = 21. Jawaban 21 dan 21 menyamakan n dengan jumlah kromosom gamet; pada organisme poliploid keduanya berbeda karena gametnya mengandung lebih dari satu set."
+    },
+    {
+      "id": "16e-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada pembentukan gamet, gagal berpisah terjadi pada meiosis II di salah satu dari dua sel hasil meiosis I. Susunan empat gamet yang terbentuk untuk kromosom tersebut adalah ....",
+      "opsi": [
+        "dua gamet n + 1 dan dua gamet n − 1",
+        "dua normal, satu n + 1, dan satu n − 1",
+        "tiga gamet normal dan satu gamet n + 1",
+        "keempat gamet bersifat n + 1"
+      ],
+      "kunci": 1,
+      "pembahasan": "Meiosis I berjalan normal sehingga kedua sel anak masing-masing berisi satu kromosom berkromatid dua. Sel yang meiosis II-nya normal menghasilkan dua gamet normal, sedangkan sel yang gagal berpisah menghasilkan satu gamet n + 1 dan satu gamet n − 1. Susunan dua n + 1 dan dua n − 1 adalah hasil gagal berpisah pada meiosis I."
+    },
+    {
+      "id": "16e-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seseorang yang heterozigot untuk suatu inversi kromosom tampak sehat, tetapi pasangannya sering mengalami keguguran. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "pindah silang di daerah inversi menghasilkan gamet yang segmennya hilang atau berlebih",
+        "inversi menghapus beberapa gen penting pada semua sel tubuh orang tersebut",
+        "inversi berubah menjadi translokasi setiap kali sel tubuh orang itu membelah",
+        "semua sel kelamin orang tersebut menjadi poliploid akibat adanya inversi"
+      ],
+      "kunci": 0,
+      "pembahasan": "Inversi tidak menghilangkan gen, sehingga pemiliknya biasanya sehat. Namun bila pindah silang terjadi di daerah inversi saat meiosis, sebagian kromatid yang terbentuk kehilangan atau kelebihan segmen. Zigot dari gamet seperti itu sering tidak berkembang normal sehingga terjadi keguguran. Inversi tidak berubah menjadi translokasi dan tidak menyebabkan poliploidi."
+    },
+    {
+      "id": "16e-34",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Suatu spesies tumbuhan memiliki 2n = 16. Perhatikan pernyataan tentang jumlah kromosom mutannya berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Mutan triploid memiliki 24 kromosom.",
+        "Mutan monosomi memiliki 15 kromosom.",
+        "Mutan trisomi ganda memiliki 18 kromosom.",
+        "Mutan tetrasomi memiliki 32 kromosom."
+      ],
+      "kunci": 0,
+      "pembahasan": "Satu set kromosom n = 8. Pernyataan (1) benar: 3n = 3 × 8 = 24. Pernyataan (2) benar: 2n − 1 = 15. Pernyataan (3) benar: 2n + 1 + 1 = 18. Pernyataan (4) salah karena tetrasomi adalah 2n + 2 = 18; angka 32 adalah tetraploid (4n)."
+    },
+    {
+      "id": "16e-35",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang mutagen berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Akridin menyebabkan substitusi basa karena menyamar sebagai basa timin.",
+        "Sinar X hanya mengubah basa dan tidak pernah mematahkan kromosom.",
+        "Transposon termasuk mutagen kimia karena berupa potongan DNA.",
+        "Benzopirena dalam asap rokok dan aflatoksin pada kacang berjamur termasuk mutagen kimia."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena akridin menyisip di antara basa dan memicu pergeseran kerangka baca; yang menyamar sebagai basa adalah 5-bromourasil. Pernyataan (2) salah karena sinar X berenergi tinggi dan dapat mematahkan DNA serta kromosom. Pernyataan (3) salah karena transposon tergolong mutagen biologi. Pernyataan (4) benar."
+    },
+    {
+      "id": "16e-36",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Substitusi pada basa ketiga suatu kodon lebih sering menghasilkan mutasi diam daripada substitusi pada basa pertama.",
+      "alasan": "Kode genetik bersifat tumpang tindih sehingga satu basa dibaca oleh tiga kodon sekaligus.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: banyak asam amino dikode beberapa kodon yang hanya berbeda pada basa ketiga, misalnya GAA dan GAG untuk glutamat. Alasan salah karena kode genetik tidak tumpang tindih; mRNA dibaca tiga basa demi tiga basa secara berurutan, dan setiap basa hanya menjadi bagian dari satu kodon."
+    },
+    {
+      "id": "16e-37",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Sindrom Turner (45,X) tergolong aneuploidi jenis monosomi.",
+      "alasan": "Orang dengan sindrom Turner tidak memiliki badan Barr di dalam inti selnya.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena sindrom Turner kekurangan satu kromosom seks (2n − 1). Alasan juga benar karena satu kromosom X menghasilkan 1 − 1 = 0 badan Barr. Namun alasan tidak menjelaskan pernyataan: penggolongan monosomi didasarkan pada hilangnya satu kromosom dari pasangan, bukan pada ada atau tidaknya badan Barr."
+    },
+    {
+      "id": "16e-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Orang dengan xeroderma pigmentosum sangat mudah terkena kanker kulit bila terpapar sinar matahari. Penyebab utamanya adalah ....",
+      "opsi": [
+        "enzim perbaikan DNA tidak berfungsi sehingga kerusakan akibat UV tidak ditambal",
+        "kulitnya sama sekali tidak dapat membentuk pigmen melanin seperti orang albino",
+        "sinar matahari menyebabkan poliploidi pada semua sel kulit orang tersebut",
+        "mutasi pada sel kulitnya diwariskan langsung dari sel kulit kedua orang tua"
+      ],
+      "kunci": 0,
+      "pembahasan": "Sel normal memiliki enzim perbaikan DNA yang menambal dimer timin akibat sinar UV. Pada xeroderma pigmentosum enzim itu tidak berfungsi, sehingga kerusakan menumpuk menjadi mutasi dan memicu kanker kulit. Kelainan ini bukan albinisme, dan mutasi somatik pada sel kulit orang tua tidak diwariskan."
+    },
+    {
+      "id": "16e-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Susunan segmen kromosom normal adalah A B • C D E F G (• = sentromer). Setelah mutasi, susunannya menjadi A D C • B E F G. Jenis mutasi kromosom ini adalah ....",
+      "opsi": [
+        "inversi parasentris",
+        "inversi perisentris",
+        "translokasi resiprok",
+        "duplikasi segmen"
+      ],
+      "kunci": 1,
+      "pembahasan": "Segmen B • C D terputus, berputar 180°, lalu tersambung kembali menjadi D C • B. Segmen yang terbalik mencakup sentromer, sehingga disebut inversi perisentris. Inversi parasentris tidak melibatkan sentromer. Tidak ada segmen dari kromosom lain dan tidak ada segmen yang berulang, sehingga bukan translokasi maupun duplikasi."
+    },
+    {
+      "id": "16e-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Duplikasi gen dianggap penting dalam evolusi, misalnya pada keluarga gen globin. Alasannya adalah ....",
+      "opsi": [
+        "duplikasi selalu menghasilkan protein yang dua kali lebih aktif daripada protein aslinya",
+        "duplikasi mencegah terjadinya mutasi lain pada gen yang telah tergandakan di kromosom",
+        "salinan tambahan dapat bermutasi dan memperoleh fungsi baru, sementara gen asli tetap bekerja",
+        "salinan gen tambahan langsung berpindah ke spesies lain melalui persilangan yang biasa"
+      ],
+      "kunci": 2,
+      "pembahasan": "Setelah duplikasi, satu salinan tetap menjalankan fungsi asli, sedangkan salinan lain bebas mengumpulkan mutasi. Sebagian mutasi itu dapat menghasilkan protein dengan fungsi baru, misalnya berbagai rantai globin pada tahap perkembangan yang berbeda. Duplikasi tidak mencegah mutasi dan tidak selalu menggandakan aktivitas protein."
+    },
+    {
+      "id": "16e-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Laju mutasi suatu gen adalah 1 dalam 100.000 gamet per generasi. Pada 2 juta bayi yang lahir, setiap bayi berasal dari 2 gamet. Perkiraan jumlah alel mutan baru gen tersebut pada bayi-bayi itu adalah ....",
+      "opsi": [
+        "40",
+        "20",
+        "200",
+        "4"
+      ],
+      "kunci": 0,
+      "pembahasan": "Jumlah gamet = 2 × 2.000.000 = 4.000.000. Jumlah alel mutan baru = 4.000.000 × 1/100.000 = 40. Jawaban 20 lupa bahwa setiap bayi berasal dari dua gamet, sedangkan 200 dan 4 muncul karena salah menghitung jumlah nol."
+    },
+    {
+      "id": "16e-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Susunan segmen kromosom normal adalah A B C • D E F G H. Mutan 1 bersusunan A B C • D G H, sedangkan mutan 2 bersusunan A B C • D E F. Jenis mutasi pada mutan 1 dan mutan 2 berturut-turut adalah ....",
+      "opsi": [
+        "delesi terminal dan delesi interkalar",
+        "delesi interkalar dan inversi parasentris",
+        "delesi interkalar dan delesi terminal",
+        "delesi terminal dan translokasi"
+      ],
+      "kunci": 2,
+      "pembahasan": "Mutan 1 kehilangan segmen E F di bagian tengah lengan, sehingga terjadi delesi interkalar. Mutan 2 kehilangan segmen G H di ujung kromosom, sehingga terjadi delesi terminal. Tidak ada segmen yang terbalik atau berpindah ke kromosom lain, sehingga bukan inversi maupun translokasi."
+    },
+    {
+      "id": "16e-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tanaman haploid hasil kultur serbuk sari dari tanaman 2n = 24 diberi kolkisin sehingga jumlah kromosomnya berlipat dua. Tanaman yang dihasilkan memiliki ....",
+      "opsi": [
+        "48 kromosom dan heterozigot untuk semua gennya",
+        "24 kromosom dan homozigot untuk semua gennya",
+        "12 kromosom dan homozigot untuk semua gennya",
+        "24 kromosom dan heterozigot untuk semua gennya"
+      ],
+      "kunci": 1,
+      "pembahasan": "Serbuk sari berisi n = 12 kromosom, dan kolkisin menggandakannya menjadi 24. Setiap kromosom digandakan dari salinan yang sama, sehingga kedua alel di setiap lokus identik dan tanaman homozigot untuk semua gen. Angka 48 muncul bila kolkisin dianggap menggandakan tanaman induk 2n, bukan tanaman haploid."
+    },
+    {
+      "id": "16e-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Untuk menguji asal mutasi tahan antibiotik, dilakukan dua percobaan.\nPercobaan 1: sepuluh kultur kecil bakteri ditumbuhkan terpisah tanpa antibiotik, lalu masing-masing disebar seluruhnya pada medium antibiotik. Jumlah koloni tahan: 0, 0, 1, 0, 35, 2, 0, 0, 107, 3.\nPercobaan 2: sepuluh sampel bervolume sama diambil dari satu kultur besar lalu disebar pada medium antibiotik. Jumlah koloni tahan: 14, 15, 13, 16, 14, 15, 13, 14, 16, 15.\nKesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "antibiotik memicu mutasi dengan peluang sama pada setiap sel sehingga hasil Percobaan 1 seharusnya seragam",
+        "kultur kecil pada Percobaan 1 tercemar bakteri lain sehingga datanya tidak dapat dipakai",
+        "antibiotik pada Percobaan 2 lebih encer sehingga jumlah koloni tahan selalu lebih seragam",
+        "mutasi tahan muncul acak pada waktu berbeda selama pertumbuhan, sebelum bakteri bertemu antibiotik"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jika antibiotik yang memicu mutasi, setiap sel berpeluang sama bermutasi setelah disebar, sehingga jumlah koloni pada Percobaan 1 akan seragam seperti Percobaan 2. Kenyataannya Percobaan 1 sangat bervariasi: mutasi yang muncul lebih awal pada suatu kultur menghasilkan banyak keturunan tahan (35 dan 107), sedangkan kultur lain tidak mengalaminya. Percobaan 2 seragam karena semua sampel berasal dari satu kultur yang sama, sehingga hanya berbeda karena pengambilan sampel."
+    },
+    {
+      "id": "16e-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Kodon mRNA UGG mengode triptofan, dan triptofan hanya dikode oleh kodon itu. Kodon stop adalah UAA, UAG, dan UGA. Dari sembilan kemungkinan substitusi satu basa pada kodon UGG, jumlah yang menghasilkan mutasi tanpa arti (nonsense) dan mutasi diam (silent) berturut-turut adalah ....",
+      "opsi": [
+        "1 dan 2",
+        "2 dan 1",
+        "3 dan 0",
+        "2 dan 0"
+      ],
+      "kunci": 3,
+      "pembahasan": "Substitusi basa kedua menghasilkan UAG, UCG, atau UUG; substitusi basa ketiga menghasilkan UGA, UGC, atau UGU; substitusi basa pertama menghasilkan AGG, CGG, atau GGG. Kodon stop yang terbentuk hanya UAG dan UGA, yaitu 2. Mutasi diam tidak mungkin terjadi karena triptofan hanya dikode UGG, sehingga setiap perubahan pasti mengganti atau menghentikan asam amino."
+    },
+    {
+      "id": "16e-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang perempuan sehat pembawa translokasi Robertson antara kromosom 14 dan 21 memiliki kariotipe dengan jumlah kromosom ....",
+      "opsi": [
+        "47, karena ia membawa satu kromosom 21 tambahan dari ibunya",
+        "45, karena kromosom 14 dan 21 menyatu tanpa kehilangan gen penting",
+        "45, karena ia kehilangan satu kromosom 21 beserta seluruh gennya",
+        "46, karena translokasi tidak pernah mengubah jumlah kromosom"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada translokasi Robertson, dua kromosom akrosentrik menyatu di sentromernya menjadi satu kromosom, sehingga jumlah kromosom pembawa menjadi 45. Bagian yang hilang hanyalah lengan pendek yang sangat kecil dan berisi gen yang juga terdapat pada kromosom lain, sehingga pembawa tetap sehat. Ia tidak kehilangan gen kromosom 21; materi itu ada pada kromosom gabungan, dan anaknya berisiko menerima kelebihan kromosom 21."
+    },
+    {
+      "id": "16e-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Spesies tumbuhan P (2n = 14) disilangkan dengan spesies Q (2n = 18) dan menghasilkan hibrid mandul. Hibrid itu lalu diberi kolkisin sehingga terbentuk tanaman alopoliploid yang subur. Jumlah kromosom sel tubuh dan gamet tanaman subur tersebut berturut-turut adalah ....",
+      "opsi": [
+        "16 dan 8",
+        "64 dan 32",
+        "32 dan 16",
+        "32 dan 8"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gamet P berisi 7 kromosom dan gamet Q berisi 9, sehingga hibrid berisi 7 + 9 = 16 kromosom yang tidak berpasangan. Kolkisin menggandakannya menjadi 32, sehingga setiap kromosom memiliki pasangan dan meiosis berjalan normal. Gametnya berisi separuh, yaitu 16. Jawaban 64 muncul bila jumlah kromosom kedua induk dijumlahkan dulu (14 + 18) lalu digandakan."
+    },
+    {
+      "id": "16e-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Lalat buah jantan diradiasi sinar X dengan dosis berbeda, lalu frekuensi mutasi letal terpaut X pada keturunannya dihitung.\nDosis 0 Gy: 0,1%\nDosis 10 Gy: 3,1%\nDosis 20 Gy: 6,1%\nDosis 30 Gy: 9,1%\nDosis 40 Gy: 12,1%\nPerkiraan frekuensi mutasi letal pada dosis 25 Gy adalah ....",
+      "opsi": [
+        "7,6%",
+        "7,5%",
+        "6,1%",
+        "9,1%"
+      ],
+      "kunci": 0,
+      "pembahasan": "Data menunjukkan hubungan linear: setiap kenaikan 10 Gy menambah frekuensi 3,0%, atau 0,3% per Gy, di atas mutasi spontan 0,1% pada dosis 0. Pada 25 Gy frekuensinya 0,1% + 0,3% × 25 = 0,1% + 7,5% = 7,6%. Jawaban 7,5% lupa menambahkan mutasi spontan yang tetap terjadi tanpa radiasi."
+    },
+    {
+      "id": "16e-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "mRNA normal: 5'-AUG GAA CUG AAA UGA-3' (Met-Glu-Leu-Lys). mRNA mutan: 5'-AUG GUA CUG AAA UGA-3'. Diketahui GUA mengode valin (Val). Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Mutasi tersebut adalah substitusi basa jenis transversi.",
+        "Pada untai cetakan DNA, perubahan yang terjadi adalah basa T menjadi A.",
+        "Mutasi tersebut tergolong mutasi salah arti (missense).",
+        "Polipeptida mutan memiliki jumlah asam amino yang sama dengan polipeptida normal."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: basa ke-5 mRNA berubah dari A (purin) menjadi U (pirimidin), sehingga terjadi transversi. Pernyataan (2) benar: A pada mRNA berpasangan dengan T pada untai cetakan, sedangkan U berpasangan dengan A, sehingga pada cetakan T berubah menjadi A. Pernyataan (3) benar karena Glu diganti Val. Pernyataan (4) benar karena tidak ada pergeseran kerangka baca maupun kodon stop baru, sehingga polipeptida tetap empat asam amino."
+    },
+    {
+      "id": "16e-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Raphanobrassica, hasil penggandaan kromosom hibrid lobak dan kubis, tergolong autopoliploid.",
+      "alasan": "Hibrid dua spesies bersifat mandul karena jumlah kromosomnya selalu ganjil.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena set kromosom Raphanobrassica berasal dari dua spesies berbeda, sehingga tergolong alopoliploid; autopoliploid berasal dari set kromosom spesies yang sama. Alasan juga salah: hibrid lobak dan kubis berkromosom 18 (genap) tetapi tetap mandul, karena kromosom kedua spesies tidak homolog sehingga tidak dapat berpasangan saat meiosis."
+    }
+  ]
+}

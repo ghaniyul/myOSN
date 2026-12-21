@@ -1,0 +1,674 @@
+{
+  "id": "12a",
+  "judul": "Sel",
+  "soal": [
+    {
+      "id": "12a-01",
+      "level": "OSK",
+      "teks": "Seorang siswa mengamati sel di bawah mikroskop. Sel tersebut memiliki dinding sel, inti yang diselubungi membran, dan vakuola sentral yang besar, tetapi tidak memiliki kloroplas. Sel yang paling mungkin diamati adalah ....",
+      "opsi": [
+        "sel darah merah manusia",
+        "sel bakteri Escherichia coli",
+        "sel palisade pada helai daun bayam",
+        "sel epidermis umbi bawang merah"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dinding sel dan vakuola sentral besar menunjukkan sel tumbuhan, sedangkan inti bermembran menunjukkan sel eukariot. Sel epidermis umbi bawang tidak terkena cahaya sehingga tidak memiliki kloroplas. Sel palisade justru kaya kloroplas, bakteri tidak memiliki inti bermembran, dan sel darah merah manusia tidak berdinding sel."
+    },
+    {
+      "id": "12a-02",
+      "level": "OSK",
+      "teks": "Sel kelenjar ludah menyekresikan enzim amilase dalam jumlah besar. Organel yang paling banyak terdapat pada sel tersebut adalah ....",
+      "opsi": [
+        "retikulum endoplasma halus dan lisosom",
+        "retikulum endoplasma kasar dan badan Golgi",
+        "vakuola kontraktil dan sentriol di dekat inti",
+        "kloroplas dan peroksisom"
+      ],
+      "kunci": 1,
+      "pembahasan": "Amilase adalah protein yang disekresikan, sehingga sel memerlukan banyak ribosom pada retikulum endoplasma kasar untuk menyintesisnya dan badan Golgi untuk mengemasnya ke dalam vesikel sekresi. Retikulum endoplasma halus berperan dalam sintesis lipid dan detoksifikasi, bukan sintesis protein sekresi."
+    },
+    {
+      "id": "12a-03",
+      "level": "OSK",
+      "teks": "Pada sebuah foto mikroskop, panjang sebuah sel terukur 30 mm. Foto tersebut dibuat dengan perbesaran 1.500 kali. Panjang sel yang sebenarnya adalah ....",
+      "opsi": [
+        "2 µm",
+        "200 µm",
+        "20 µm",
+        "45 µm"
+      ],
+      "kunci": 2,
+      "pembahasan": "Ukuran sebenarnya = ukuran pada foto ÷ perbesaran = 30 mm ÷ 1.500 = 0,02 mm. Karena 1 mm = 1.000 µm, panjang sel = 0,02 × 1.000 = 20 µm. Kesalahan umum adalah salah mengubah satuan sehingga diperoleh 2 µm atau 200 µm."
+    },
+    {
+      "id": "12a-04",
+      "level": "OSK",
+      "teks": "Struktur berikut yang dimiliki oleh sel prokariot maupun sel eukariot adalah ....",
+      "opsi": [
+        "ribosom",
+        "mitokondria",
+        "membran inti",
+        "retikulum endoplasma"
+      ],
+      "kunci": 0,
+      "pembahasan": "Semua sel memerlukan ribosom untuk menyintesis protein, sehingga ribosom dimiliki prokariot dan eukariot (ukurannya berbeda: 70S pada prokariot, 80S di sitoplasma eukariot). Mitokondria, membran inti, dan retikulum endoplasma adalah organel bermembran yang hanya dimiliki sel eukariot."
+    },
+    {
+      "id": "12a-05",
+      "level": "OSK",
+      "teks": "Potongan daun Rhoeo discolor direndam dalam larutan garam pekat selama 15 menit lalu diamati di bawah mikroskop. Keadaan sel yang paling mungkin terlihat adalah ....",
+      "opsi": [
+        "sel menggembung lalu pecah",
+        "dinding sel mengerut bersama membran sel hingga sel mengecil merata",
+        "sitoplasma dan membran sel mengerut menjauhi dinding sel",
+        "sel tidak berubah karena dinding sel tidak dapat dilalui air"
+      ],
+      "kunci": 2,
+      "pembahasan": "Larutan garam pekat bersifat hipertonik, sehingga air keluar dari vakuola dan sitoplasma secara osmosis. Membran sel ikut mengerut dan terlepas dari dinding sel yang kaku; peristiwa ini disebut plasmolisis. Sel tumbuhan tidak pecah, dan dinding sel bersifat permeabel terhadap air sehingga air tetap dapat keluar."
+    },
+    {
+      "id": "12a-06",
+      "level": "OSK",
+      "teks": "Dua sel dianggap berbentuk kubus dengan panjang rusuk 2 µm dan 4 µm. Perbandingan luas permukaan terhadap volume kedua sel berturut-turut dan kesimpulan yang tepat adalah ....",
+      "opsi": [
+        "3 µm⁻¹ dan 1,5 µm⁻¹; sel yang lebih kecil lebih efisien bertukar zat dengan lingkungannya",
+        "1,5 µm⁻¹ dan 3 µm⁻¹; sel yang lebih besar lebih efisien bertukar zat dengan lingkungannya",
+        "3 µm⁻¹ dan 1,5 µm⁻¹; sel yang lebih besar lebih efisien bertukar zat dengan lingkungannya",
+        "6 µm⁻¹ dan 6 µm⁻¹; ukuran sel tidak memengaruhi efisiensi pertukaran zat"
+      ],
+      "kunci": 0,
+      "pembahasan": "Luas permukaan kubus = 6s² dan volumenya s³, sehingga rasionya 6/s: untuk s = 2 µm diperoleh 3 µm⁻¹, untuk s = 4 µm diperoleh 1,5 µm⁻¹. Ketika sel membesar, volume naik lebih cepat daripada luas permukaan, sehingga setiap bagian volume dilayani permukaan yang lebih sempit. Karena itu sel kecil lebih efisien bertukar zat, dan inilah alasan sel umumnya berukuran kecil."
+    },
+    {
+      "id": "12a-07",
+      "level": "OSP",
+      "teks": "Potongan kentang yang sama ukurannya direndam dalam larutan sukrosa berbagai konsentrasi selama 24 jam, lalu perubahan massanya dicatat seperti grafik berikut. Konsentrasi larutan sukrosa yang setara (isotonik) dengan cairan sel kentang adalah sekitar ....",
+      "opsi": [
+        "0,0 M",
+        "0,28 M",
+        "0,20 M",
+        "0,60 M"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada larutan isotonik tidak terjadi perpindahan air neto sehingga massa tidak berubah. Garis grafik memotong sumbu nol di antara 0,2 M (+4%) dan 0,4 M (−6%). Dengan interpolasi, perubahan dari +4 ke −6 terjadi sepanjang 0,2 M, jadi titik nol berada pada 0,2 + 0,2 × 4/10 = 0,28 M. Pada 0,0 M massa justru naik paling banyak karena larutannya paling hipotonik.",
+      "gambar": {
+        "file": "12a-07.png",
+        "alt": "Grafik perubahan massa potongan kentang terhadap konsentrasi sukrosa 0 sampai 1,0 M dengan nilai +16, +4, −6, −13, −17, dan −19 persen"
+      }
+    },
+    {
+      "id": "12a-08",
+      "level": "OSP",
+      "teks": "Sel hewan diberi sianida yang menghentikan pembentukan ATP di mitokondria. Proses transpor yang paling cepat terganggu adalah ....",
+      "opsi": [
+        "difusi oksigen dari cairan di luar sel menuju mitokondria di dalam sel",
+        "osmosis air melalui membran sel dan protein saluran air (akuaporin)",
+        "masuknya glukosa melalui protein pembawa menuruni gradien konsentrasi",
+        "pemompaan ion Na⁺ keluar sel dan ion K⁺ masuk sel melawan gradien konsentrasi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pompa natrium-kalium adalah transpor aktif yang memerlukan ATP untuk memindahkan 3 Na⁺ keluar dan 2 K⁺ masuk melawan gradien konsentrasinya. Tanpa ATP, pompa berhenti. Difusi oksigen, osmosis, dan difusi terfasilitasi glukosa adalah transpor pasif yang berlangsung menuruni gradien tanpa ATP."
+    },
+    {
+      "id": "12a-09",
+      "level": "OSP",
+      "teks": "Dalam sebuah percobaan, sel pankreas diberi asam amino berlabel radioaktif selama beberapa menit, lalu letak radioaktivitas dilacak dari waktu ke waktu. Urutan tempat munculnya radioaktivitas yang benar adalah ....",
+      "opsi": [
+        "retikulum endoplasma kasar → badan Golgi → vesikel sekresi → luar sel",
+        "badan Golgi → retikulum endoplasma kasar → lisosom → luar sel",
+        "inti sel → retikulum endoplasma halus → badan Golgi → luar sel",
+        "retikulum endoplasma kasar → vesikel sekresi → badan Golgi → mitokondria"
+      ],
+      "kunci": 0,
+      "pembahasan": "Asam amino dirangkai menjadi protein oleh ribosom yang menempel pada retikulum endoplasma kasar. Protein lalu dikirim dengan vesikel ke badan Golgi untuk dimodifikasi dan dikemas, kemudian vesikel sekresi menyatu dengan membran dan melepaskan isinya ke luar sel (eksositosis). Inti sel tidak menyintesis protein, dan protein sekresi tidak menuju mitokondria."
+    },
+    {
+      "id": "12a-10",
+      "level": "OSP",
+      "teks": "Sel darah merah manusia dan sel daun Elodea masing-masing dimasukkan ke dalam akuades. Setelah beberapa menit, keadaan yang paling mungkin terjadi adalah ....",
+      "opsi": [
+        "kedua sel menggembung lalu pecah karena air terus masuk tanpa henti",
+        "sel darah merah mengerut, sedangkan sel Elodea mengalami plasmolisis",
+        "kedua sel tidak berubah karena akuades tidak mengandung zat terlarut yang dapat berdifusi ke dalam sel",
+        "sel darah merah pecah, sedangkan sel Elodea menjadi tegang (turgor) tetapi tidak pecah"
+      ],
+      "kunci": 3,
+      "pembahasan": "Akuades hipotonik terhadap kedua sel, sehingga air masuk secara osmosis. Sel darah merah tidak berdinding sel, maka sel menggembung hingga pecah (hemolisis). Sel Elodea memiliki dinding sel yang kaku; dinding menahan tekanan turgor sehingga sel menjadi tegang tetapi tidak pecah. Plasmolisis dan pengerutan terjadi pada larutan hipertonik."
+    },
+    {
+      "id": "12a-11",
+      "level": "OSP",
+      "teks": "Diameter bidang pandang mikroskop dengan lensa objektif 10× adalah 1,8 mm. Sederet sel epidermis yang tersusun memanjang tepat memenuhi diameter bidang pandang tersebut berjumlah 12 sel. Jika lensa objektif diganti 40× (lensa okuler sama), panjang satu sel dan jumlah sel yang memenuhi diameter bidang pandang baru adalah ....",
+      "opsi": [
+        "150 µm; 48 sel",
+        "150 µm; 3 sel",
+        "15 µm; 3 sel",
+        "600 µm; 12 sel"
+      ],
+      "kunci": 1,
+      "pembahasan": "Panjang satu sel = 1,8 mm ÷ 12 = 0,15 mm = 150 µm. Perbesaran objektif naik 4 kali, sehingga diameter bidang pandang menjadi 1,8 ÷ 4 = 0,45 mm, dan sel yang muat sepanjang diameter = 0,45 mm ÷ 0,15 mm = 3 sel. Ukuran sel yang sebenarnya tidak berubah; yang berkurang adalah luas daerah yang terlihat, jadi 48 sel adalah kekeliruan arah."
+    },
+    {
+      "id": "12a-12",
+      "level": "OSP",
+      "teks": "Sel hati orang yang sering minum alkohol dalam jumlah besar diketahui memiliki organel tertentu yang jumlahnya meningkat tajam untuk menetralkan racun. Organel tersebut adalah ....",
+      "opsi": [
+        "retikulum endoplasma kasar",
+        "badan Golgi",
+        "retikulum endoplasma halus",
+        "sentriol"
+      ],
+      "kunci": 2,
+      "pembahasan": "Retikulum endoplasma halus mengandung enzim yang mendetoksifikasi obat dan alkohol, sehingga jumlahnya bertambah pada sel hati yang sering terpapar zat tersebut. Retikulum endoplasma kasar terutama menyintesis protein, badan Golgi mengemas dan memodifikasi zat, sedangkan sentriol berperan dalam pembelahan sel hewan."
+    },
+    {
+      "id": "12a-13",
+      "level": "OSN",
+      "teks": "Sebuah sel tumbuhan memiliki potensial zat terlarut ψs = −0,9 MPa dan potensial tekanan ψp = +0,3 MPa. Sel itu dimasukkan ke dalam larutan sukrosa 0,3 M pada suhu 27 °C. Gunakan ψs larutan = −iCRT dengan i = 1, R = 0,00831 L·MPa/(mol·K), dan anggap ψp larutan = 0. Yang terjadi segera setelah sel dimasukkan adalah ....",
+      "opsi": [
+        "air masuk ke sel karena ψ sel (−0,6 MPa) lebih rendah daripada ψ larutan",
+        "tidak ada perpindahan air neto karena ψ sel sama besar dengan ψ larutan, yaitu sekitar −0,6 MPa",
+        "air masuk ke sel karena ψs sel (−0,9 MPa) lebih rendah daripada ψ larutan (sekitar −0,75 MPa)",
+        "air keluar dari sel karena ψ sel (−0,6 MPa) lebih tinggi daripada ψ larutan (sekitar −0,75 MPa)"
+      ],
+      "kunci": 3,
+      "pembahasan": "ψ sel = ψs + ψp = −0,9 + 0,3 = −0,6 MPa. ψ larutan = −1 × 0,3 × 0,00831 × 300 ≈ −0,75 MPa. Air bergerak dari ψ tinggi ke ψ rendah, yaitu dari sel (−0,6) ke larutan (−0,75), sehingga air keluar dari sel. Kesalahan umum adalah hanya membandingkan ψs sel dengan larutan dan melupakan tekanan turgor."
+    },
+    {
+      "id": "12a-14",
+      "level": "OSN",
+      "teks": "Grafik berikut menunjukkan laju masuknya zat X dan zat Y ke dalam sel pada berbagai konsentrasi di luar sel. Ketika sel diberi racun yang menghentikan pembentukan ATP, laju masuk kedua zat tidak berubah. Jenis transpor zat X dan zat Y berturut-turut adalah ....",
+      "opsi": [
+        "X transpor aktif, Y difusi sederhana",
+        "X difusi sederhana, Y difusi terfasilitasi",
+        "X difusi terfasilitasi, Y difusi sederhana",
+        "X transpor aktif, Y difusi terfasilitasi"
+      ],
+      "kunci": 2,
+      "pembahasan": "Laju zat X mendatar pada konsentrasi tinggi, artinya zat X memerlukan protein pembawa yang jumlahnya terbatas dan menjadi jenuh. Laju zat Y naik lurus sebanding konsentrasi, ciri difusi sederhana melalui lapisan lipid. Racun penghenti ATP tidak berpengaruh, sehingga keduanya transpor pasif dan zat X bukan transpor aktif walaupun grafiknya juga mendatar.",
+      "gambar": {
+        "file": "12a-14.png",
+        "alt": "Grafik laju masuk zat X yang melengkung lalu mendatar dan zat Y yang naik lurus terhadap konsentrasi zat di luar sel"
+      }
+    },
+    {
+      "id": "12a-15",
+      "level": "OSN",
+      "teks": "Tiga kubus agar berisi indikator dengan panjang rusuk 1 cm, 2 cm, dan 3 cm direndam dalam larutan NaOH. Indikator berubah warna di bagian agar yang dicapai NaOH. Setelah 10 menit, NaOH meresap sedalam 0,5 cm dari setiap permukaan kubus. Persentase volume kubus 3 cm yang telah berubah warna adalah sekitar ....",
+      "opsi": [
+        "33%",
+        "70%",
+        "50%",
+        "88%"
+      ],
+      "kunci": 1,
+      "pembahasan": "Bagian yang belum terkena NaOH pada kubus 3 cm adalah kubus di tengah dengan rusuk 3 − 2 × 0,5 = 2 cm, bervolume 8 cm³ dari total 27 cm³. Bagian yang berubah warna = (27 − 8) ÷ 27 × 100% ≈ 70%. Nilai 88% (87,5%) adalah hasil untuk kubus 2 cm. Percobaan ini menunjukkan bahwa makin besar sel, makin kecil bagian volume yang cepat dicapai zat dari luar."
+    },
+    {
+      "id": "12a-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada tahun 1665, Robert Hooke mengamati sayatan tipis gabus dengan mikroskop buatannya dan menamai ruang-ruang kecil yang ia lihat sebagai cells. Yang sebenarnya diamati Hooke adalah ....",
+      "opsi": [
+        "sel hidup lengkap dengan inti dan sitoplasmanya",
+        "dinding sel dari sel mati yang isinya sudah kosong",
+        "bakteri dan protozoa yang hidup di dalam gabus",
+        "kloroplas yang tersusun rapat di dalam sel gabus"
+      ],
+      "kunci": 1,
+      "pembahasan": "Gabus adalah jaringan tumbuhan yang sel-selnya sudah mati, sehingga yang tersisa hanya dinding sel yang membatasi ruang kosong. Hooke belum melihat inti maupun sitoplasma. Orang yang pertama mengamati sel hidup seperti bakteri dan protozoa adalah Leeuwenhoek, dan gabus tidak berkloroplas."
+    },
+    {
+      "id": "12a-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Salah satu isi teori sel menyatakan bahwa semua reaksi kimia kehidupan, seperti respirasi dan sintesis protein, berlangsung di dalam sel. Pernyataan ini menempatkan sel sebagai unit ....",
+      "opsi": [
+        "struktural kehidupan",
+        "hereditas kehidupan",
+        "reproduksi kehidupan",
+        "fungsional kehidupan"
+      ],
+      "kunci": 3,
+      "pembahasan": "Sel disebut unit fungsional karena seluruh metabolisme berlangsung di dalam sel. Unit struktural merujuk pada sel sebagai penyusun tubuh, unit hereditas merujuk pada DNA yang diwariskan ke sel anak, sedangkan unit reproduksi merujuk pada sel baru yang hanya berasal dari sel yang sudah ada."
+    },
+    {
+      "id": "12a-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang peneliti ingin memperoleh gambar tiga dimensi permukaan butir serbuk sari, termasuk ukiran dindingnya yang berukuran puluhan nanometer. Alat yang paling tepat digunakan adalah ....",
+      "opsi": [
+        "mikroskop elektron pemindai (SEM)",
+        "mikroskop elektron transmisi (TEM)",
+        "mikroskop cahaya perbesaran 1.500×",
+        "lup dengan perbesaran sepuluh kali"
+      ],
+      "kunci": 0,
+      "pembahasan": "SEM memakai berkas elektron yang dipantulkan permukaan benda sehingga menghasilkan gambar permukaan tiga dimensi dengan daya pisah sekitar 1 sampai 10 nm. TEM menembus sayatan tipis untuk melihat bagian dalam sel, bukan permukaan tiga dimensi. Mikroskop cahaya dan lup tidak mampu membedakan detail puluhan nanometer karena daya pisahnya terlalu besar."
+    },
+    {
+      "id": "12a-19",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang sel bakteri berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Bakteri memiliki inti sel yang dibungkus membran ganda.",
+        "Bakteri menghasilkan ATP di dalam mitokondria.",
+        "Ribosom bakteri berukuran 80S, sama dengan ribosom di sitoplasma sel hewan.",
+        "DNA bakteri umumnya berupa satu kromosom sirkuler yang terletak di daerah nukleoid."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena bakteri adalah prokariot yang tidak memiliki membran inti. Pernyataan (2) salah karena bakteri tidak memiliki organel bermembran seperti mitokondria. Pernyataan (3) salah karena ribosom bakteri berukuran 70S. Pernyataan (4) benar karena DNA bakteri berupa satu kromosom sirkuler di daerah nukleoid, sering ditambah plasmid."
+    },
+    {
+      "id": "12a-20",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Sel tumbuhan memiliki mitokondria.",
+      "alasan": "Sel tumbuhan memiliki dinding sel yang tersusun atas selulosa.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena sel tumbuhan juga melakukan respirasi sel siang dan malam di mitokondria, selain fotosintesis di kloroplas. Alasan juga benar, dinding sel tumbuhan memang tersusun atas selulosa. Namun adanya dinding sel tidak menjelaskan mengapa sel tumbuhan memiliki mitokondria, jadi keduanya tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "12a-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sel darah putih menelan bakteri dengan membungkusnya dalam kantong membran, lalu bakteri itu dicerna di dalam sel. Cara masuk bakteri dan organel yang mencernanya berturut-turut adalah ....",
+      "opsi": [
+        "pinositosis; lisosom",
+        "fagositosis; peroksisom",
+        "fagositosis; lisosom",
+        "eksositosis; badan Golgi"
+      ],
+      "kunci": 2,
+      "pembahasan": "Menelan partikel padat besar seperti bakteri dengan kantong membran disebut fagositosis, salah satu bentuk endositosis. Kantong berisi bakteri kemudian menyatu dengan lisosom yang berisi enzim pencerna. Pinositosis adalah endositosis cairan, peroksisom menguraikan H₂O₂, dan eksositosis adalah pengeluaran zat dari sel."
+    },
+    {
+      "id": "12a-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sayuran sawi yang layu menjadi segar kembali setelah direndam dalam air bersih selama beberapa waktu. Peristiwa yang terjadi adalah ....",
+      "opsi": [
+        "zat terlarut dari air rendaman masuk sehingga cairan sel bertambah pekat",
+        "air masuk ke sel karena cairan sel lebih pekat daripada air rendaman",
+        "air keluar dari sel karena cairan sel lebih encer daripada air rendaman",
+        "zat terlarut keluar dari sel sehingga dinding sel menjadi lebih keras"
+      ],
+      "kunci": 1,
+      "pembahasan": "Air bersih bersifat hipotonik terhadap cairan sel, sehingga air bergerak masuk ke sel secara osmosis. Sel menjadi tegang (turgid) dan daun kembali segar. Pada osmosis yang berpindah adalah air, bukan zat terlarut, dan air bergerak menuju larutan yang lebih pekat, bukan sebaliknya."
+    },
+    {
+      "id": "12a-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Setetes darah dicampur dengan larutan NaCl 3%, lalu diamati di bawah mikroskop. Sel darah merah akan tampak ....",
+      "opsi": [
+        "menggembung lalu pecah karena air masuk ke sel (hemolisis)",
+        "membrannya lepas dari dinding sel (plasmolisis)",
+        "tetap normal karena larutan itu isotonik dengan darah",
+        "mengerut berduri karena air keluar dari sel (krenasi)"
+      ],
+      "kunci": 3,
+      "pembahasan": "Larutan NaCl 3% jauh lebih pekat daripada cairan sel darah merah (isotonik sekitar 0,9%), sehingga bersifat hipertonik dan air keluar dari sel. Sel darah merah mengerut berduri, disebut krenasi. Hemolisis terjadi pada larutan hipotonik, sedangkan plasmolisis hanya terjadi pada sel berdinding seperti sel tumbuhan."
+    },
+    {
+      "id": "12a-24",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan ciri-ciri sel berikut. Ciri yang dimiliki sel tumbuhan tetapi tidak dimiliki sel hewan adalah ....",
+      "pernyataan": [
+        "Dinding sel yang tersusun atas selulosa.",
+        "Plastida seperti kloroplas dan leukoplas.",
+        "Plasmodesmata yang menembus dinding sel.",
+        "Sentriol yang berperan saat pembelahan sel."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena dinding sel selulosa hanya dimiliki sel tumbuhan. Pernyataan (2) benar karena plastida (kloroplas, kromoplas, leukoplas) tidak ada pada sel hewan. Pernyataan (3) benar karena plasmodesmata adalah saluran penghubung antarsel yang menembus dinding sel tumbuhan. Pernyataan (4) salah karena sentriol justru dimiliki sel hewan dan tidak ada pada tumbuhan tingkat tinggi."
+    },
+    {
+      "id": "12a-25",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Ribosom termasuk organel yang dibungkus membran ganda.",
+      "alasan": "Ribosom hanya terdapat pada sel eukariot.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena ribosom tidak bermembran; ribosom tersusun atas RNA ribosom dan protein. Alasan juga salah karena ribosom terdapat pada semua sel, termasuk bakteri (prokariot) yang memiliki ribosom 70S. Jadi pernyataan dan alasan keduanya salah."
+    },
+    {
+      "id": "12a-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Panjang sebuah bakteri Escherichia coli sekitar 2 µm. Jika bakteri-bakteri itu dijajarkan memanjang tanpa celah, jumlah bakteri yang diperlukan untuk mencapai panjang 1 mm adalah ....",
+      "opsi": [
+        "500 bakteri",
+        "50 bakteri",
+        "5.000 bakteri",
+        "2.000 bakteri"
+      ],
+      "kunci": 0,
+      "pembahasan": "1 mm = 1.000 µm, sehingga jumlah bakteri = 1.000 µm ÷ 2 µm = 500 bakteri. Jawaban 50 dan 5.000 muncul karena salah mengubah satuan, sedangkan 2.000 muncul jika 1.000 dikalikan 2, bukan dibagi 2."
+    },
+    {
+      "id": "12a-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Glukosa masuk ke sel otot melalui protein pembawa GLUT, bergerak dari konsentrasi tinggi ke konsentrasi rendah tanpa memakai ATP. Jenis transpor ini adalah ....",
+      "opsi": [
+        "difusi sederhana",
+        "transpor aktif primer",
+        "difusi terfasilitasi",
+        "endositosis bervesikel"
+      ],
+      "kunci": 2,
+      "pembahasan": "Glukosa bergerak menuruni gradien konsentrasi tanpa ATP, jadi transpor ini pasif. Karena memerlukan protein pembawa, jenisnya difusi terfasilitasi. Bantuan protein tidak membuatnya menjadi transpor aktif, dan difusi sederhana tidak memerlukan protein karena zat langsung menembus lapisan fosfolipid."
+    },
+    {
+      "id": "12a-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Teori endosimbiosis menyatakan bahwa mitokondria berasal dari bakteri yang dahulu hidup di dalam sel lain. Bukti yang mendukung teori ini adalah mitokondria ....",
+      "opsi": [
+        "dibungkus satu lapis membran seperti vesikel",
+        "memiliki DNA sirkuler dan ribosom 70S sendiri",
+        "dibentuk oleh badan Golgi di dalam setiap sel",
+        "hanya terdapat pada sel hewan, tidak pada tumbuhan"
+      ],
+      "kunci": 1,
+      "pembahasan": "Mitokondria memiliki DNA sirkuler dan ribosom 70S seperti bakteri, bermembran ganda, dan memperbanyak diri dengan membelah. Ciri-ciri ini mendukung asal-usulnya dari bakteri. Mitokondria bermembran ganda, bukan satu lapis, tidak dibentuk oleh badan Golgi, dan juga terdapat pada sel tumbuhan."
+    },
+    {
+      "id": "12a-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ribosom berdiameter sekitar 25 nm tidak dapat dibedakan dengan mikroskop cahaya, walaupun lensa okulernya diganti dengan yang lebih kuat. Penyebabnya adalah ....",
+      "opsi": [
+        "ribosom tidak dapat menyerap pewarna apa pun sehingga selalu tampak transparan",
+        "perbesaran mikroskop cahaya paling tinggi hanya sekitar seratus kali saja",
+        "ribosom hanya terdapat pada sel mati yang tidak dapat diamati dengan cahaya",
+        "daya pisah mikroskop cahaya sekitar 0,2 µm, jauh lebih besar daripada ukuran ribosom"
+      ],
+      "kunci": 3,
+      "pembahasan": "Daya pisah mikroskop cahaya sekitar 0,2 µm atau 200 nm, sehingga benda yang lebih kecil dari itu tidak terlihat terpisah. Menambah perbesaran tanpa memperbaiki daya pisah hanya menghasilkan gambar besar yang kabur. Perbesaran mikroskop cahaya dapat mencapai sekitar 1.000 sampai 1.500 kali, dan ribosom terdapat pada sel hidup."
+    },
+    {
+      "id": "12a-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dua sel memiliki volume yang sama, yaitu 64 µm³. Sel A berbentuk kubus dengan rusuk 4 µm, sedangkan sel B berbentuk balok pipih berukuran 8 µm × 8 µm × 1 µm. Rasio luas permukaan terhadap volume sel A dan sel B berturut-turut serta kesimpulannya adalah ....",
+      "opsi": [
+        "1,5 µm⁻¹ dan 2,5 µm⁻¹; sel B lebih cepat bertukar zat",
+        "1,5 µm⁻¹ dan 1,5 µm⁻¹; keduanya sama karena volumenya sama",
+        "2,5 µm⁻¹ dan 1,5 µm⁻¹; sel A lebih cepat bertukar zat",
+        "1,5 µm⁻¹ dan 2,0 µm⁻¹; sel B lebih cepat bertukar zat"
+      ],
+      "kunci": 0,
+      "pembahasan": "Luas permukaan sel A = 6 × 4² = 96 µm², rasionya 96 ÷ 64 = 1,5 µm⁻¹. Luas permukaan sel B = 2 × (8 × 8) + 4 × (8 × 1) = 128 + 32 = 160 µm², rasionya 160 ÷ 64 = 2,5 µm⁻¹. Bentuk pipih memperbesar luas permukaan tanpa menambah volume, seperti sel darah merah yang berbentuk cakram cekung. Nilai 2,0 µm⁻¹ muncul jika empat sisi tipis balok lupa dihitung."
+    },
+    {
+      "id": "12a-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Potongan kentang bermassa awal 5,00 g direndam dalam larutan sukrosa 0,6 M selama satu jam, dan massanya menjadi 4,40 g. Persentase perubahan massa dan sifat larutan terhadap cairan sel kentang adalah ....",
+      "opsi": [
+        "+12%; larutan hipotonik terhadap cairan sel kentang",
+        "−12%; larutan hipotonik terhadap cairan sel kentang",
+        "−12%; larutan hipertonik terhadap cairan sel kentang",
+        "−13,6%; larutan hipertonik terhadap cairan sel kentang"
+      ],
+      "kunci": 2,
+      "pembahasan": "Perubahan massa = (4,40 − 5,00) ÷ 5,00 × 100% = −12%. Massa berkurang karena air keluar dari sel kentang, artinya larutan di luar lebih pekat (hipertonik). Nilai −13,6% muncul jika selisih dibagi massa akhir, padahal persentase perubahan dihitung terhadap massa awal."
+    },
+    {
+      "id": "12a-32",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang membran plasma menurut model mozaik cair berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Molekul fosfolipid dapat bergeser ke samping sehingga membran bersifat cair.",
+        "Protein tertanam dalam lapisan ganda fosfolipid seperti kepingan mozaik.",
+        "Molekul kecil tak bermuatan seperti O₂ dan CO₂ dapat berdifusi langsung melewati lapisan fosfolipid.",
+        "Ion seperti Na⁺ memerlukan protein kanal atau pompa untuk melintasi membran."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena fosfolipid tidak terkunci di tempatnya sehingga membran bersifat cair. Pernyataan (2) benar karena protein tersebar di antara fosfolipid seperti kepingan mozaik. Pernyataan (3) benar karena O₂ dan CO₂ kecil dan tidak bermuatan sehingga dapat berdifusi sederhana. Pernyataan (4) benar karena ion bermuatan sulit menembus bagian tengah membran yang hidrofobik sehingga memerlukan protein kanal atau pompa."
+    },
+    {
+      "id": "12a-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dalam satu detik, pompa natrium-kalium pada sebuah sel memakai 150 molekul ATP. Jumlah ion Na⁺ yang dipompa keluar dan selisih muatan positif yang dipindahkan ke luar sel dalam waktu itu adalah ....",
+      "opsi": [
+        "300 ion; 150 muatan positif",
+        "450 ion; 150 muatan positif",
+        "450 ion; 750 muatan positif",
+        "150 ion; tidak ada selisih muatan"
+      ],
+      "kunci": 1,
+      "pembahasan": "Setiap ATP memompa 3 Na⁺ keluar dan 2 K⁺ masuk. Dengan 150 ATP, Na⁺ yang keluar = 3 × 150 = 450 ion dan K⁺ yang masuk = 2 × 150 = 300 ion. Selisih muatan positif yang keluar = 450 − 300 = 150. Nilai 750 muncul jika jumlah Na⁺ dan K⁺ dijumlahkan, padahal keduanya bergerak berlawanan arah."
+    },
+    {
+      "id": "12a-34",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Sel epitel usus halus memiliki banyak mikrovili pada permukaan yang menghadap rongga usus.",
+      "alasan": "Mikrovili memperluas permukaan sel tanpa banyak menambah volume sehingga penyerapan zat makanan menjadi lebih efisien.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar karena sel epitel usus halus bermikrovili. Alasan benar karena lipatan membran itu menambah luas permukaan untuk penyerapan tanpa memperbesar volume sel. Alasan menjelaskan mengapa sel penyerap seperti epitel usus memiliki mikrovili, jadi keduanya berhubungan sebab akibat."
+    },
+    {
+      "id": "12a-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Homogenat sel hati disentrifugasi bertahap dengan kecepatan yang makin tinggi. Endapan P1 diperoleh pada kecepatan rendah, P2 pada kecepatan sedang, P3 pada kecepatan tinggi, dan P4 pada kecepatan sangat tinggi. Makin besar dan berat suatu partikel, makin cepat partikel itu mengendap. Fraksi yang paling banyak menghasilkan ATP melalui respirasi sel adalah ....",
+      "opsi": [
+        "P1, yang banyak berisi nukleus",
+        "P3, yang banyak berisi pecahan RE",
+        "P4, yang banyak berisi ribosom bebas",
+        "P2, yang banyak berisi mitokondria"
+      ],
+      "kunci": 3,
+      "pembahasan": "Nukleus adalah partikel terbesar sehingga mengendap paling awal di P1. Mitokondria berukuran sedang dan mengendap di P2; organel inilah tempat respirasi sel yang menghasilkan sebagian besar ATP. Pecahan retikulum endoplasma dan ribosom lebih kecil sehingga baru mengendap pada kecepatan tinggi, dan keduanya tidak menghasilkan ATP melalui respirasi."
+    },
+    {
+      "id": "12a-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Antibiotik streptomisin menghambat sintesis protein bakteri dengan mengikat subunit kecil ribosom 70S, sehingga relatif aman bagi ribosom 80S di sitoplasma sel manusia. Namun, pada dosis tinggi antibiotik ini dapat mengganggu sintesis protein di organel sel manusia, yaitu ....",
+      "opsi": [
+        "mitokondria, karena ribosomnya 70S seperti bakteri",
+        "nukleus, karena DNA sel disimpan di dalamnya",
+        "badan Golgi, karena protein dimodifikasi di sana",
+        "RE kasar, karena ribosom yang menempel di sana 70S"
+      ],
+      "kunci": 0,
+      "pembahasan": "Menurut teori endosimbiosis, mitokondria berasal dari bakteri sehingga memiliki ribosom 70S sendiri. Karena itu antibiotik yang menyerang ribosom 70S dapat ikut mengganggu sintesis protein di mitokondria. Ribosom yang menempel pada RE kasar adalah ribosom 80S, nukleus tidak menyintesis protein, dan badan Golgi tidak memiliki ribosom."
+    },
+    {
+      "id": "12a-37",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang mikroskop berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Mikroskop elektron transmisi dapat memperlihatkan krista mitokondria dan ribosom.",
+        "Mikroskop elektron pemindai digunakan untuk melihat bagian dalam sel pada sayatan tipis.",
+        "Mikroskop cahaya dapat digunakan untuk mengamati sel yang masih hidup.",
+        "Mikroskop elektron menghasilkan gambar berwarna alami karena memakai berkas elektron."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena TEM memiliki daya pisah sangat kecil sehingga ribosom, krista, dan membran terlihat. Pernyataan (2) salah karena SEM memperlihatkan permukaan tiga dimensi, sedangkan bagian dalam sel pada sayatan tipis diamati dengan TEM. Pernyataan (3) benar karena mikroskop cahaya dapat mengamati sel hidup, misalnya Paramecium yang bergerak. Pernyataan (4) salah karena gambar mikroskop elektron hitam-putih; warna pada foto ditambahkan kemudian."
+    },
+    {
+      "id": "12a-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada perbesaran 400×, satu skala mikrometer okuler setara dengan 2,5 µm. Seekor Paramecium terukur sepanjang 80 skala. Panjang Paramecium dan nilai satu skala mikrometer okuler jika perbesaran diganti menjadi 100× berturut-turut adalah ....",
+      "opsi": [
+        "200 µm; 0,625 µm",
+        "32 µm; 10 µm",
+        "200 µm; 10 µm",
+        "20 µm; 2,5 µm"
+      ],
+      "kunci": 2,
+      "pembahasan": "Panjang Paramecium = 80 × 2,5 µm = 200 µm. Skala okuler tetap, tetapi pada perbesaran yang 4 kali lebih kecil, setiap skala mencakup bagian spesimen yang 4 kali lebih panjang: 2,5 × 4 = 10 µm. Nilai 0,625 µm muncul jika arah perubahannya terbalik, dan 32 µm muncul jika 80 dibagi 2,5."
+    },
+    {
+      "id": "12a-39",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Sel tumbuhan yang ditempatkan dalam larutan isotonik berada dalam keadaan lembek (flaksid).",
+      "alasan": "Dalam larutan isotonik, air hanya bergerak masuk ke dalam sel tanpa ada yang keluar.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena dalam larutan isotonik tidak ada air yang masuk secara neto, sehingga tekanan turgor rendah dan sel menjadi lembek. Alasan salah karena dalam larutan isotonik air tetap bergerak masuk dan keluar dengan jumlah yang seimbang. Jika air hanya masuk, sel justru akan menjadi tegang (turgid)."
+    },
+    {
+      "id": "12a-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang siswa memasukkan sebutir kristal kalium permanganat ke dalam gelas berisi air dengan suhu berbeda, lalu mencatat waktu sampai warna ungu merata.\n10 °C: 30 menit\n25 °C: 18 menit\n40 °C: 10 menit\nVariabel bebas dan kesimpulan yang tepat adalah ....",
+      "opsi": [
+        "waktu pemerataan; makin lama waktunya, makin banyak kristal yang larut dalam air",
+        "suhu air; makin tinggi suhu, partikel bergerak makin cepat sehingga difusi makin cepat",
+        "suhu air; makin tinggi suhu, difusi makin lambat karena air memuai dan merenggang",
+        "jumlah kristal; makin banyak kristal yang dipakai, warna makin cepat menjadi merata"
+      ],
+      "kunci": 1,
+      "pembahasan": "Variabel yang sengaja diubah adalah suhu air, sedangkan waktu pemerataan adalah variabel terikat. Data menunjukkan waktu makin singkat ketika suhu naik, karena partikel bergerak lebih cepat pada suhu tinggi sehingga difusi berlangsung lebih cepat. Jumlah kristal dibuat sama (sebutir) sehingga merupakan variabel kontrol."
+    },
+    {
+      "id": "12a-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Potongan hati segar dimasukkan ke dalam larutan H₂O₂ dan segera muncul banyak gelembung gas, sedangkan potongan hati yang sudah direbus tidak menghasilkan gelembung. Organel asal enzim yang bekerja dan gas yang dihasilkan berturut-turut adalah ....",
+      "opsi": [
+        "lisosom; karbon dioksida",
+        "mitokondria; karbon dioksida",
+        "peroksisom; hidrogen",
+        "peroksisom; oksigen"
+      ],
+      "kunci": 3,
+      "pembahasan": "Peroksisom mengandung enzim katalase yang menguraikan hidrogen peroksida menjadi air dan oksigen (2H₂O₂ → 2H₂O + O₂), sehingga gelembungnya adalah oksigen. Hati yang direbus tidak menghasilkan gelembung karena enzimnya rusak oleh panas. Lisosom mencerna bahan asing dan organel tua, sedangkan karbon dioksida dihasilkan mitokondria saat respirasi, bukan dari penguraian H₂O₂."
+    },
+    {
+      "id": "12a-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada suhu 27 °C, larutan sukrosa 0,2 M memiliki potensial zat terlarut (ψs) tertentu. Gunakan ψs = −iCRT dengan R = 0,00831 L·MPa/(mol·K), i sukrosa = 1, i glukosa = 1, dan i NaCl = 2. Larutan yang memiliki ψs sama dengan larutan sukrosa tersebut dan nilai ψs-nya adalah ....",
+      "opsi": [
+        "NaCl 0,1 M; sekitar −0,5 MPa",
+        "NaCl 0,2 M; sekitar −0,5 MPa",
+        "glukosa 0,1 M; sekitar −0,25 MPa",
+        "NaCl 0,1 M; sekitar −0,25 MPa"
+      ],
+      "kunci": 0,
+      "pembahasan": "ψs sukrosa 0,2 M = −1 × 0,2 × 0,00831 × 300 ≈ −0,5 MPa. NaCl terurai menjadi dua ion, sehingga NaCl 0,1 M menghasilkan ψs = −2 × 0,1 × 0,00831 × 300 ≈ −0,5 MPa, sama dengan sukrosa 0,2 M. NaCl 0,2 M justru sekitar −1,0 MPa, sedangkan glukosa 0,1 M memang sekitar −0,25 MPa tetapi tidak sama dengan sukrosa 0,2 M."
+    },
+    {
+      "id": "12a-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Konsentrasi ion K⁺ di dalam sel rambut akar 20 kali lebih tinggi daripada di larutan tanah. Penyerapan K⁺ berhenti ketika akar diberi racun pernapasan atau ketika tanah tergenang air sehingga akar kekurangan oksigen. Kesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "K⁺ diserap secara difusi terfasilitasi melalui protein kanal ion",
+        "K⁺ diserap secara osmosis bersama air yang masuk dari tanah",
+        "K⁺ diserap secara transpor aktif yang memerlukan ATP dari respirasi",
+        "K⁺ diserap secara difusi sederhana menembus lapisan fosfolipid"
+      ],
+      "kunci": 2,
+      "pembahasan": "K⁺ diserap dari tempat berkonsentrasi rendah (tanah) ke tempat berkonsentrasi tinggi (sel akar), yaitu melawan gradien. Penyerapan berhenti tanpa respirasi, artinya prosesnya memerlukan ATP, jadi ini transpor aktif melalui protein pompa. Difusi, baik sederhana maupun terfasilitasi, hanya menuruni gradien dan tidak memerlukan ATP, sedangkan osmosis adalah perpindahan air, bukan ion."
+    },
+    {
+      "id": "12a-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Potongan jaringan umbi direndam dalam larutan sukrosa berbagai konsentrasi pada suhu 27 °C, dan panjangnya tidak berubah pada larutan 0,3 M. Cairan sel jaringan tersebut diketahui memiliki ψs = −1,2 MPa. Gunakan ψs larutan = −iCRT dengan i = 1, R = 0,00831 L·MPa/(mol·K), dan ψp larutan = 0. Potensial tekanan (ψp) sel jaringan itu sekitar ....",
+      "opsi": [
+        "−0,45 MPa",
+        "+0,45 MPa",
+        "+1,95 MPa",
+        "+0,75 MPa"
+      ],
+      "kunci": 1,
+      "pembahasan": "Panjang tidak berubah berarti tidak ada perpindahan air neto, jadi ψ sel sama dengan ψ larutan. ψ larutan = −1 × 0,3 × 0,00831 × 300 ≈ −0,75 MPa. Dari ψ = ψs + ψp diperoleh −0,75 = −1,2 + ψp, sehingga ψp = +0,45 MPa. Nilai +1,95 MPa muncul jika kedua angka dijumlahkan, dan ψp sel hidup yang turgid tidak bernilai negatif."
+    },
+    {
+      "id": "12a-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Waktu yang diperlukan suatu zat untuk berdifusi sebanding dengan kuadrat jarak tempuhnya. Oksigen memerlukan sekitar 0,05 detik untuk berdifusi sejauh 10 µm di dalam sitoplasma. Waktu yang diperlukan oksigen untuk berdifusi sejauh 1 mm dan kesimpulan yang tepat adalah ....",
+      "opsi": [
+        "sekitar 5 detik; difusi tetap cukup cepat untuk melayani sel sebesar apa pun",
+        "sekitar 50 detik; sel berdiameter beberapa milimeter tetap cukup dilayani difusi",
+        "sekitar 50.000 detik; oksigen tidak mungkin berdifusi menembus sitoplasma sel",
+        "sekitar 500 detik; sel yang sangat besar akan kekurangan oksigen di bagian tengahnya"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jarak 1 mm = 1.000 µm, yaitu 100 kali jarak 10 µm. Karena waktu sebanding dengan kuadrat jarak, waktunya menjadi 100² = 10.000 kali, yaitu 10.000 × 0,05 = 500 detik atau lebih dari 8 menit. Waktu selama itu terlalu lambat untuk memenuhi kebutuhan oksigen, sehingga sel harus tetap kecil. Nilai 5 detik muncul jika waktu dianggap sebanding dengan jarak, bukan kuadratnya."
+    },
+    {
+      "id": "12a-46",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Sel darah merah dimasukkan ke dalam larutan NaCl dengan berbagai kadar, lalu diamati setelah 30 menit.\nNaCl 0,3%: semua sel mengalami hemolisis\nNaCl 0,5%: sekitar 50% sel mengalami hemolisis\nNaCl 0,9%: sel berbentuk normal\nNaCl 2%: sel mengerut berduri\nPernyataan yang benar berdasarkan data tersebut adalah ....",
+      "pernyataan": [
+        "Larutan NaCl 0,5% bersifat hipertonik terhadap sel darah merah.",
+        "Pada NaCl 0,9% tidak terjadi perpindahan air neto antara sel dan larutan.",
+        "Pada NaCl 2%, sel mengerut karena ion Na⁺ dan Cl⁻ masuk ke dalam sel lalu menarik air keluar.",
+        "Hemolisis yang hanya terjadi pada sebagian sel di NaCl 0,5% menunjukkan ketahanan membran sel darah merah beragam."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena larutan 0,5% menyebabkan hemolisis, artinya air masuk dan larutan bersifat hipotonik. Pernyataan (2) benar karena sel tetap normal pada larutan isotonik, sehingga air masuk dan keluar seimbang. Pernyataan (3) salah karena sel mengerut akibat air keluar menuju larutan yang lebih pekat, bukan karena ion masuk. Pernyataan (4) benar karena pada kadar yang sama hanya sebagian sel pecah, jadi sel-sel itu berbeda dalam ketahanan membrannya, misalnya sel tua lebih mudah pecah."
+    },
+    {
+      "id": "12a-47",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Sel berbentuk bola dengan jari-jari 20 µm memiliki rasio luas permukaan terhadap volume dua kali lebih besar daripada sel bola berjari-jari 10 µm.",
+      "alasan": "Rasio luas permukaan terhadap volume sebuah bola sama dengan 3 dibagi jari-jarinya.",
+      "kunci": 3,
+      "pembahasan": "Alasan benar: luas permukaan bola 4πr² dan volumenya (4/3)πr³, sehingga rasionya 3/r. Pernyataan salah karena untuk r = 20 µm rasionya 3/20 = 0,15 µm⁻¹, sedangkan untuk r = 10 µm rasionya 0,3 µm⁻¹. Jadi sel yang lebih besar justru memiliki rasio setengahnya, bukan dua kali lipat."
+    },
+    {
+      "id": "12a-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sel manusia dan sel tikus dilebur menjadi satu sel hibrid. Protein membran sel manusia diberi penanda berwarna merah, sedangkan protein membran sel tikus diberi penanda hijau. Sesaat setelah peleburan, warna merah dan hijau menempati separuh permukaan masing-masing. Setelah 40 menit pada suhu 37 °C kedua warna bercampur merata, tetapi pada suhu 15 °C warna hampir tidak bercampur. Kesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "protein membran dapat bergeser ke samping, dan kecairan membran menurun pada suhu rendah",
+        "protein membran terus disintesis ulang sehingga penanda lama cepat tergantikan pada suhu tinggi",
+        "protein membran berpindah melalui sitoplasma dari satu sisi sel ke sisi lain dengan bantuan ATP",
+        "membran bersifat kaku, dan pada suhu 37 °C penanda warna terlepas dari protein lalu menyebar"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pencampuran warna menunjukkan bahwa protein membran bergerak ke samping di dalam lapisan fosfolipid, sesuai model mozaik cair. Pada suhu rendah fosfolipid bergerak lebih lambat sehingga membran kurang cair dan protein hampir tidak berpindah. Protein baru tidak membawa penanda warna, sehingga sintesis ulang tidak menjelaskan pencampuran, dan protein membran tidak berpindah melalui sitoplasma."
+    },
+    {
+      "id": "12a-49",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Pada foto mikroskop elektron transmisi dengan perbesaran 25.000×, sebuah mitokondria terukur sepanjang 50 mm dan jarak antarkrista di dalamnya terukur sekitar 1 mm. Daya pisah mikroskop cahaya sekitar 0,2 µm. Pernyataan yang tepat adalah ....",
+      "opsi": [
+        "panjang mitokondria 20 µm; mitokondria beserta kristanya dapat dibedakan dengan mikroskop cahaya",
+        "panjang mitokondria 0,2 µm; mitokondria sama sekali tidak dapat terlihat dengan mikroskop cahaya",
+        "panjang mitokondria 2 µm; mitokondria tampak dengan mikroskop cahaya, tetapi kristanya tidak terbedakan",
+        "panjang mitokondria 2 µm; kristanya dapat dibedakan jika perbesaran mikroskop cahaya ditambah"
+      ],
+      "kunci": 2,
+      "pembahasan": "Panjang sebenarnya = 50 mm ÷ 25.000 = 0,002 mm = 2 µm, lebih besar dari daya pisah 0,2 µm sehingga mitokondria tampak sebagai butiran. Jarak antarkrista = 1 mm ÷ 25.000 = 0,00004 mm = 0,04 µm (40 nm), lebih kecil dari 0,2 µm, sehingga krista tidak dapat dibedakan. Menambah perbesaran tidak memperbaiki daya pisah, jadi krista tetap tidak terlihat."
+    },
+    {
+      "id": "12a-50",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Tabel berikut merangkum ciri empat jenis sel.\nSel W: dinding sel peptidoglikan, tanpa membran inti, ribosom 70S, memiliki klorofil tetapi tanpa kloroplas\nSel X: dinding sel kitin, memiliki inti, ribosom 80S, tanpa kloroplas\nSel Y: tanpa dinding sel, memiliki inti, ribosom 80S, memiliki sentriol\nSel Z: dinding sel selulosa, memiliki inti, ribosom 80S, memiliki kloroplas\nIdentitas sel W, X, Y, dan Z berturut-turut yang paling tepat adalah ....",
+      "opsi": [
+        "sel daun, sel ragi, sel hati, sianobakteri",
+        "sianobakteri, sel ragi, sel hati, sel daun",
+        "sianobakteri, sel hati, sel ragi, sel daun",
+        "sel ragi, sianobakteri, sel daun, sel hati"
+      ],
+      "kunci": 1,
+      "pembahasan": "Sel W tidak memiliki membran inti, berdinding peptidoglikan, dan ribosomnya 70S, jadi prokariot; klorofil tanpa kloroplas cocok dengan sianobakteri yang klorofilnya terdapat pada membran di sitoplasma. Sel X berdinding kitin, ciri jamur seperti ragi. Sel Y tanpa dinding dan bersentriol adalah sel hewan, misalnya sel hati. Sel Z berdinding selulosa dan berkloroplas adalah sel daun. Klorofil saja tidak menunjukkan sel tumbuhan, karena sel tumbuhan selalu menyimpan klorofil di dalam kloroplas."
+    }
+  ]
+}

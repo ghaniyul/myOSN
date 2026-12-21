@@ -1,0 +1,1160 @@
+<title>Lab Pesawat Sederhana</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  /* Satu tampilan terang yang ceria, seragam dengan Lab Pengukuran, Lab Vektor, dan Lab Hukum Newton */
+  :root{
+    color-scheme:light;
+    --bg:#fff8ec; --card:#ffffff; --ink:#2b2d42; --muted:#6b6f85;
+    --coral:#ff6b6b; --teal:#20bfa9; --sun:#ffc93c; --grape:#7b61ff; --sky:#3fa7f5; --mint:#d9f7ef; --orange:#ff9f43; --pink:#e056a0;
+    --ok:#1fae6a; --bad:#e5484d; --line:#ece4d6; --soft:#f6f1ff;
+    --shadow:0 8px 0 rgba(43,45,66,.13), inset 0 -5px 0 rgba(43,45,66,.05), inset 0 4px 0 rgba(255,255,255,.85);
+    --hero:linear-gradient(135deg,#7be0c9 0%,#8fd0ff 50%,#c7b8ff 100%);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;background:var(--bg)}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Nunito,system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;
+    background-image:radial-gradient(#f2e3c6 1.2px,transparent 1.2px);background-size:22px 22px}
+  h1,h2,h3,.fred{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.2;text-wrap:balance}
+  h2{font-size:1.9rem;margin:.2rem 0 .6rem}
+  h3{font-size:1.25rem;margin:1.2rem 0 .5rem}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+
+  header.hero{background:var(--hero);color:var(--ink);padding:36px 0 48px;position:relative;overflow:hidden}
+  header.hero .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between;position:relative}
+  header.hero h1{font-size:clamp(1.9rem,4.5vw,3rem);margin:.2rem 0}
+  header.hero p{max-width:620px;font-size:1.08rem}
+  .tag{display:inline-block;background:rgba(255,255,255,.5);padding:4px 12px;border-radius:999px;font-weight:700;font-size:.85rem}
+  .hero-art{flex:0 0 250px;max-width:250px}
+  .hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.18) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.18) 1px,transparent 1px);background-size:28px 28px;pointer-events:none}
+  .floaty{animation:floaty 3.2s ease-in-out infinite}
+  @keyframes floaty{50%{transform:translateY(-8px)}}
+
+  nav.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(255,248,236,.94);backdrop-filter:blur(6px);border-bottom:2px solid var(--line)}
+  nav.tabs .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:thin}
+  .tab{flex:0 0 auto;min-height:44px;border:2px solid var(--ink);background:#fff;border-radius:14px;padding:7px 14px;font:600 .95rem "Baloo 2",sans-serif;cursor:pointer;color:var(--ink);display:flex;align-items:center;gap:8px;box-shadow:0 3px 0 var(--ink);transition:transform .1s}
+  .tab:hover{transform:translateY(-2px)}
+  .tab .num{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:.8rem}
+  .tab.active{background:var(--ink);color:#fff}
+  .tab.done .num::after{content:"✓"}
+  .tab.done .num span{display:none}
+
+  section.panel{display:none;padding:28px 0 60px;animation:pop .35s ease}
+  section.panel.show{display:block}
+  @keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+  .card{background:var(--card);border:3px solid var(--ink);border-radius:24px;padding:20px;box-shadow:var(--shadow);margin:16px 0;min-width:0}
+  .card>h3:first-child{margin-top:0}
+  .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+  .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .grid2>*,.grid3>*{min-width:0}
+  .lead{font-size:1.08rem;color:#3d4060;max-width:780px}
+  .pill{display:inline-block;padding:2px 10px;border-radius:999px;font-weight:800;font-size:.8rem}
+  .note{background:#fff3c4;border-left:6px solid var(--sun);border-radius:12px;padding:12px 16px;margin:12px 0}
+  .tip{background:var(--mint);border-left:6px solid var(--teal);border-radius:12px;padding:12px 16px;margin:12px 0}
+  .kd{background:#fff;border:2px dashed var(--ink);border-radius:16px;padding:10px 14px;margin:10px 0 0;font-size:.95rem}
+  .kd b{font-family:"Baloo 2",sans-serif}
+
+  table{border-collapse:collapse;width:100%;font-size:.97rem;font-variant-numeric:tabular-nums}
+  th,td{padding:8px 10px;border-bottom:1.5px dashed var(--line);text-align:left;vertical-align:top}
+  th{font-family:"Baloo 2",sans-serif;font-weight:600;background:var(--soft)}
+  .tbl-wrap{overflow-x:auto}
+
+  button.btn{min-height:44px;border:2px solid var(--ink);border-radius:12px;padding:8px 16px;font:600 1rem "Baloo 2",sans-serif;cursor:pointer;background:var(--sun);color:var(--ink);box-shadow:0 3px 0 var(--ink);transition:transform .08s}
+  button.btn:active{transform:translateY(3px);box-shadow:none}
+  button.btn.alt{background:#fff}
+  button.btn.teal{background:var(--teal);color:#fff}
+  button.btn.grape{background:var(--grape);color:#fff}
+  button.btn.on{background:var(--ink);color:#fff}
+  button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,[tabindex]:focus-visible,a:focus-visible{outline:3px solid var(--grape);outline-offset:2px}
+  input[type=range]{width:100%;height:44px;accent-color:var(--grape);margin:0}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+  .steps{font-size:1.02rem;background:#fafafa;border-radius:12px;padding:10px 14px;border:1.5px dashed var(--line);margin-top:10px;overflow-x:auto}
+  .feedback{font-weight:800;margin-top:8px;min-height:1.4em}
+  .feedback.ok{color:var(--ok)} .feedback.bad{color:var(--bad)}
+  .score{font-family:"Baloo 2",sans-serif;font-size:1.05rem;background:var(--ink);color:#fff;border-radius:999px;padding:4px 14px;display:inline-block}
+  .formula{font-family:"Baloo 2",sans-serif;background:var(--soft);border-radius:10px;padding:6px 12px;display:inline-block;margin:4px 0}
+  .fbox{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+  .fbox .formula{border:2px solid #e3dcff}
+  .big{font-size:1.25rem}
+
+  .sim svg{width:100%;height:auto;display:block;background:#fbfcff;border-radius:14px;border:2px solid var(--ink);touch-action:none;user-select:none}
+  svg.ill{width:100%;height:auto;display:block;background:#fbfcff;border-radius:14px;border:2px solid var(--ink)}
+  .slider-row{display:grid;grid-template-columns:150px 1fr 90px;gap:10px;align-items:center;margin:2px 0}
+  .slider-row b{font-family:"Baloo 2",sans-serif;text-align:right;font-size:.98rem}
+  .slider-row span{font-variant-numeric:tabular-nums;font-weight:700}
+  .readout{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:10px}
+  .readout div{background:var(--soft);border-radius:12px;padding:8px 12px}
+  .readout div b{font-family:"Baloo 2",sans-serif;font-size:1.2rem;display:block;font-variant-numeric:tabular-nums}
+  .modebar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+  .legend{display:flex;flex-wrap:wrap;gap:12px;font-size:.9rem;margin-top:6px}
+  .legend i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:4px;border:1.5px solid var(--ink)}
+  .hint-sm{font-size:.88rem;color:var(--muted);margin:6px 0 0}
+
+  /* contoh soal & miskonsepsi */
+  .ex{border:2px solid var(--ink);border-radius:18px;padding:14px 16px;margin:12px 0;background:#fffdf7}
+  .ex .ex-h{font:700 1.05rem "Baloo 2",sans-serif;color:var(--grape);margin-bottom:4px}
+  .ex p{margin:.3rem 0}
+  details.sol>summary{cursor:pointer;font:700 .98rem "Baloo 2",sans-serif;min-height:44px;display:flex;align-items:center;gap:6px;color:var(--ink);list-style:none}
+  details.sol>summary::before{content:"▸";transition:transform .2s;display:inline-block}
+  details[open].sol>summary::before{transform:rotate(90deg)}
+  details.sol>summary::-webkit-details-marker{display:none}
+  details.sol .steps{margin-top:2px}
+  .steps ol{margin:0;padding-left:22px}
+  .steps li{margin:2px 0}
+  .mis{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+  .mis>div{border:2px solid var(--ink);border-radius:16px;padding:12px 14px;background:#fff}
+  .mis .salah{color:var(--bad);font-weight:800;display:block}
+  .mis .salah::before{content:"✗ "}
+  .mis .benar{display:block;margin-top:4px}
+  .mis .benar::before{content:"✓ ";color:var(--ok);font-weight:800}
+
+  /* kartu kelompok & jenis tuas */
+  .grp{border:3px solid var(--ink);border-radius:20px;background:#fff;box-shadow:var(--shadow);padding:12px 14px;cursor:pointer;transition:transform .2s ease-out;display:flex;flex-direction:column;gap:4px}
+  .grp:hover{transform:translateY(-4px) rotate(-.5deg)}
+  .grp svg{width:100%;height:auto;background:#fbfcff;border-radius:12px;border:2px solid var(--line)}
+  .grp .nm{font:700 1.2rem "Baloo 2",sans-serif;line-height:1.1;margin-top:4px}
+  .grp .go{font-size:.85rem;color:var(--grape);font-weight:800}
+  .lvcard{border-top:10px solid var(--c)}
+  .lvcard .ord{font:800 1.05rem "Baloo 2",sans-serif;color:var(--c)}
+  .ptk{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;color:#fff;font:700 .85rem "Baloo 2",sans-serif;vertical-align:middle;border:2px solid var(--ink)}
+  .ptk.T{background:var(--teal)} .ptk.B{background:var(--coral)} .ptk.K{background:var(--grape)}
+
+  /* game */
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{border:2px solid var(--ink);border-radius:14px;padding:8px 10px;background:#fff;display:flex;flex-direction:column;gap:6px;align-items:flex-start;min-width:150px;flex:1 1 220px;max-width:100%}
+  .chip .nm{font-weight:800}
+  .chip .ch-btns{display:flex;gap:6px;flex-wrap:wrap}
+  .chip .ch-btns button{min-height:44px;font:700 .85rem Nunito,sans-serif;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);padding:4px 10px;cursor:pointer}
+  .chip .ch-btns button:hover{background:var(--soft)}
+  .chip .exp{font-size:.88rem}
+  .chip.right{background:#d8f8e6;border-color:var(--ok)}
+  .chip.wrong{background:#ffe1e1;border-color:var(--bad);animation:shake .35s}
+  @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+
+  .q{margin:14px 0;padding:16px;border:2px solid var(--ink);border-radius:16px;background:#fff}
+  .q .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:8px}
+  .q .opts button{min-height:44px;text-align:left;border:2px solid var(--ink);border-radius:12px;background:#fff;color:var(--ink);padding:8px 12px;font:600 1rem Nunito,sans-serif;cursor:pointer}
+  .q .opts button:hover:not(:disabled){background:var(--soft)}
+  .q .opts button:disabled{cursor:default}
+  .q .opts button.ok{background:#d8f8e6;border-color:var(--ok)}
+  .q .opts button.no{background:#ffe1e1;border-color:var(--bad)}
+  .q .why{display:none;margin-top:8px;font-size:.95rem;background:var(--mint);border-radius:10px;padding:8px 12px;overflow-x:auto}
+  .q.answered .why{display:block}
+  .bigscore{font-family:"Baloo 2",sans-serif;font-size:2.4rem;text-align:center}
+  .review{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+
+  .buddy{display:flex;gap:12px;align-items:flex-start;margin:16px 0}
+  .buddy svg{flex:0 0 62px;width:62px;height:76px}
+  .buddy .bub{position:relative;background:#fff;border:3px solid var(--ink);border-radius:18px;padding:10px 14px;box-shadow:0 4px 0 rgba(43,45,66,.12);flex:1;color:var(--ink);min-width:0}
+  .buddy .bub::before{content:"";position:absolute;left:-12px;top:22px;border:9px solid transparent;border-right-color:var(--ink)}
+  .buddy .bub b:first-child{font-family:"Baloo 2",sans-serif;color:#7b61ff}
+  .pnav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:28px}
+  #confetti{position:fixed;inset:0;pointer-events:none;z-index:50;width:100%;height:100%}
+
+  footer{text-align:center;color:var(--muted);padding:20px 16px 40px;font-size:.9rem}
+  sup,sub{font-size:.65em}
+  @media (max-width:640px){ body{font-size:16px} .card{padding:14px} h2{font-size:1.55rem} .hero-art{display:none} .slider-row{grid-template-columns:96px 1fr 70px;gap:6px} .ex{padding:12px} }
+  @media (prefers-reduced-motion:reduce){ section.panel,.floaty,.chip.wrong{animation:none} html{scroll-behavior:auto} .grp,.tab{transition:none} }
+</style>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<header class="hero">
+  <div class="hero-grid"></div>
+  <div class="wrap">
+    <div>
+      <span class="tag">IPA SMP · Persiapan OSN · Gerak dan Gaya</span>
+      <h1>Lab Pesawat Sederhana</h1>
+      <p>Bagaimana satu orang bisa mengangkat batu besar dengan sebatang linggis? Kenapa jalan ke puncak gunung dibuat berkelok? Kenapa lenganmu justru bekerja "rugi gaya"? Di lab ini kamu menggeser titik tumpu, menarik tali katrol, memiringkan papan, memutar roda gigi, dan melihat tubuhmu sendiri sebagai kumpulan tuas.</p>
+      <div class="buddy" style="max-width:640px"><svg class="kiko" aria-hidden="true"></svg><div class="bub"><b>Halo, aku Kiko si katrol!</b> Rahasia semua pesawat sederhana cuma satu: usaha tidak bisa dihemat. Kalau gayanya diperkecil, jaraknya pasti diperpanjang. Pegang prinsip ini dan semua rumus di bab ini jadi mudah.</div></div>
+    </div>
+    <svg class="hero-art" viewBox="0 0 250 190" aria-hidden="true">
+      <text x="125" y="34" text-anchor="middle" font-family="Baloo 2, Nunito, sans-serif" font-size="26" font-weight="800" fill="#2b2d42">w·l<tspan font-size="16" dy="4">b</tspan><tspan dy="-4"> = F·l</tspan><tspan font-size="16" dy="4">k</tspan></text>
+      <rect x="0" y="166" width="250" height="12" fill="#2b2d42" opacity=".8"/>
+      <polygon points="80,132 62,166 98,166" fill="#20bfa9" stroke="#2b2d42" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="14" y="125" width="226" height="10" rx="5" fill="#c8875a" stroke="#2b2d42" stroke-width="3"/>
+      <rect x="18" y="83" width="48" height="42" rx="6" fill="#ff6b6b" stroke="#2b2d42" stroke-width="3"/>
+      <text x="42" y="110" text-anchor="middle" font-family="Baloo 2, Nunito, sans-serif" font-size="15" font-weight="800" fill="#fff">600 N</text>
+      <g class="floaty">
+        <line x1="222" y1="62" x2="222" y2="108" stroke="#7b61ff" stroke-width="6" stroke-linecap="round"/>
+        <polygon points="222,122 212,104 232,104" fill="#7b61ff"/>
+        <text x="200" y="76" text-anchor="end" font-family="Baloo 2, Nunito, sans-serif" font-size="17" font-weight="800" fill="#2b2d42">200 N</text>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Bagian materi">
+  <div class="wrap" id="tabbar"></div>
+</nav>
+
+<main class="wrap">
+
+<!-- 1. KONSEP & KM -->
+<section class="panel" id="konsep">
+  <h2>Pesawat Sederhana dan Keuntungan Mekanis</h2>
+  <p class="lead"><b>Pesawat sederhana</b> adalah alat dengan susunan sederhana yang memudahkan kita melakukan usaha. Caranya ada tiga: <b>memperkecil gaya</b> yang diperlukan, <b>mengubah arah gaya</b> supaya lebih nyaman, atau <b>memperbesar jarak dan kecepatan</b> gerak benda.</p>
+  <div class="kd"><b>Silabus OSN IPA SMP No. 4 · Gerak dan Gaya.</b> Pesawat sederhana: tuas, katrol, bidang miring, roda berporos, keuntungan mekanis, serta penerapannya pada sistem gerak manusia. Di seluruh bab ini dipakai g = 10 m/s² dan gesekan diabaikan, kecuali disebutkan lain.</div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Usaha tidak bisa dihemat</h3>
+      <div class="fbox"><span class="formula big">W = F × s</span></div>
+      <p style="margin-top:0">Usaha adalah gaya dikali jarak perpindahan. Pesawat sederhana hanya <b>menukar</b> gaya dengan jarak. Contoh: memindahkan peti 600 N ke bak truk setinggi 1 m.</p>
+      <div class="tbl-wrap"><table>
+        <tr><th>Cara</th><th>Gaya</th><th>Jarak</th><th>Usaha</th></tr>
+        <tr><td>Diangkat langsung</td><td>600 N</td><td>1 m</td><td>600 J</td></tr>
+        <tr><td>Didorong lewat papan 3 m</td><td>200 N</td><td>3 m</td><td>600 J</td></tr>
+        <tr><td>Lewat papan 6 m</td><td>100 N</td><td>6 m</td><td>600 J</td></tr>
+      </table></div>
+      <p style="margin-bottom:0">Gayanya makin kecil, tetapi jarak tempuhnya makin panjang. Hasil kalinya tetap 600 J.</p>
+    </div>
+    <div class="card">
+      <h3>Keuntungan mekanis (KM)</h3>
+      <p style="margin-top:0">KM menyatakan berapa kali pesawat sederhana melipatgandakan gaya kita.</p>
+      <div class="fbox"><span class="formula big">KM = w / F = beban / kuasa</span></div>
+      <p>Karena usaha sama (w × s<sub>beban</sub> = F × s<sub>kuasa</sub>), KM juga bisa dihitung dari jarak:</p>
+      <div class="fbox"><span class="formula">KM = s<sub>kuasa</sub> / s<sub>beban</sub></span></div>
+      <ul style="margin-bottom:0">
+        <li><b>KM &gt; 1</b>: gaya kuasa lebih kecil dari beban (menghemat gaya).</li>
+        <li><b>KM = 1</b>: gaya sama besar, hanya arah gaya yang berubah.</li>
+        <li><b>KM &lt; 1</b>: gaya kuasa lebih besar, tetapi beban bergerak lebih jauh dan lebih cepat.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="note"><b>Untuk OSN: KM nyata dan efisiensi.</b> Di dunia nyata ada gesekan, jadi gaya yang dibutuhkan lebih besar dari perhitungan ideal. Efisiensi = (usaha keluaran / usaha masukan) × 100% = (KM nyata / KM ideal) × 100%. Efisiensi selalu kurang dari 100%.</div>
+
+  <div class="card">
+    <h3>Empat kelompok pesawat sederhana</h3>
+    <p style="margin-top:0">Klik kartu untuk langsung membuka bagiannya.</p>
+    <div class="grid3" id="grpGrid">
+      <div class="grp" data-go="tuas" tabindex="0" role="button">
+        <svg viewBox="0 0 200 100" aria-hidden="true"><rect x="10" y="88" width="180" height="6" fill="#2b2d42" opacity=".7"/><polygon points="80,62 66,88 94,88" fill="#20bfa9" stroke="#2b2d42" stroke-width="2.5"/><rect x="14" y="55" width="172" height="8" rx="4" fill="#c8875a" stroke="#2b2d42" stroke-width="2.5"/><rect x="18" y="25" width="36" height="30" rx="5" fill="#ff6b6b" stroke="#2b2d42" stroke-width="2.5"/><line x1="170" y1="14" x2="170" y2="40" stroke="#7b61ff" stroke-width="5" stroke-linecap="round"/><polygon points="170,52 162,38 178,38" fill="#7b61ff"/></svg>
+        <span class="nm">Tuas (pengungkit)</span>
+        <span>KM = l<sub>k</sub> / l<sub>b</sub></span>
+        <span style="font-size:.9rem;color:var(--muted)">gunting, linggis, gerobak, pinset</span>
+        <span class="go">Buka bagian Tuas →</span>
+      </div>
+      <div class="grp" data-go="katrol" tabindex="0" role="button">
+        <svg viewBox="0 0 200 100" aria-hidden="true"><rect x="40" y="2" width="120" height="8" fill="#c9cede" stroke="#2b2d42" stroke-width="2"/><line x1="100" y1="10" x2="100" y2="30" stroke="#2b2d42" stroke-width="3"/><circle cx="100" cy="30" r="18" fill="#fff" stroke="#2b2d42" stroke-width="3"/><circle cx="100" cy="30" r="3.5" fill="#2b2d42"/><path d="M82,62 L82,30 A18,18 0 0 1 118,30 L118,80" fill="none" stroke="#8a5a2b" stroke-width="3"/><rect x="66" y="62" width="32" height="28" rx="4" fill="#ff6b6b" stroke="#2b2d42" stroke-width="2.5"/><line x1="134" y1="64" x2="134" y2="84" stroke="#7b61ff" stroke-width="5" stroke-linecap="round"/><polygon points="134,96 126,82 142,82" fill="#7b61ff"/></svg>
+        <span class="nm">Katrol</span>
+        <span>KM = jumlah tali penopang beban</span>
+        <span style="font-size:.9rem;color:var(--muted)">timba sumur, tiang bendera, derek</span>
+        <span class="go">Buka bagian Katrol →</span>
+      </div>
+      <div class="grp" data-go="miring" tabindex="0" role="button">
+        <svg viewBox="0 0 200 100" aria-hidden="true"><polygon points="14,90 170,90 170,30" fill="#ffe3a3" stroke="#2b2d42" stroke-width="2.5" stroke-linejoin="round"/><rect x="170" y="30" width="20" height="60" fill="#d9dcea" stroke="#2b2d42" stroke-width="2"/><g transform="translate(92,60) rotate(-21)"><rect x="-16" y="-26" width="32" height="26" rx="4" fill="#ff6b6b" stroke="#2b2d42" stroke-width="2.5"/></g><text x="96" y="86" font-family="Baloo 2, sans-serif" font-size="13" font-weight="700" fill="#2b2d42">s</text><text x="176" y="64" font-family="Baloo 2, sans-serif" font-size="13" font-weight="700" fill="#2b2d42">h</text></svg>
+        <span class="nm">Bidang miring</span>
+        <span>KM = s / h</span>
+        <span style="font-size:.9rem;color:var(--muted)">tangga, jalan berkelok, sekrup, kapak</span>
+        <span class="go">Buka bagian Bidang Miring →</span>
+      </div>
+      <div class="grp" data-go="roda" tabindex="0" role="button">
+        <svg viewBox="0 0 200 100" aria-hidden="true"><circle cx="90" cy="48" r="38" fill="none" stroke="#2b2d42" stroke-width="4"/><line x1="90" y1="10" x2="90" y2="86" stroke="#2b2d42" stroke-width="2"/><line x1="52" y1="48" x2="128" y2="48" stroke="#2b2d42" stroke-width="2"/><circle cx="90" cy="48" r="10" fill="#ffc93c" stroke="#2b2d42" stroke-width="3"/><line x1="100" y1="48" x2="100" y2="76" stroke="#8a5a2b" stroke-width="3"/><rect x="90" y="76" width="22" height="18" rx="3" fill="#ff6b6b" stroke="#2b2d42" stroke-width="2"/><line x1="52" y1="40" x2="52" y2="72" stroke="#7b61ff" stroke-width="5" stroke-linecap="round"/><polygon points="52,84 44,70 60,70" fill="#7b61ff"/><text x="150" y="40" font-family="Baloo 2, sans-serif" font-size="14" font-weight="700" fill="#2b2d42">R : r</text></svg>
+        <span class="nm">Roda berporos</span>
+        <span>KM = R / r</span>
+        <span style="font-size:.9rem;color:var(--muted)">setir, obeng, gagang pintu, roda gigi</span>
+        <span class="go">Buka bagian Roda →</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" id="grpGame"></div>
+
+  <div class="card">
+    <h3>Miskonsepsi</h3>
+    <div class="mis">
+      <div><span class="salah">Pesawat sederhana mengurangi usaha.</span><span class="benar">Usaha tetap sama (dalam kenyataan malah sedikit bertambah karena gesekan). Yang berkurang adalah gaya, dibayar dengan jarak yang lebih panjang.</span></div>
+      <div><span class="salah">KM pesawat sederhana selalu lebih dari 1.</span><span class="benar">Katrol tetap punya KM = 1 dan tuas jenis 3 punya KM &lt; 1. Keduanya tetap berguna: mengubah arah gaya, atau memperbesar jarak dan kecepatan.</span></div>
+      <div><span class="salah">Makin besar KM, makin cepat pekerjaan selesai.</span><span class="benar">KM besar berarti gaya kecil tetapi jarak tempuh kuasa panjang, sehingga pekerjaan biasanya justru lebih lama.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. TUAS -->
+<section class="panel" id="tuas">
+  <h2>Tuas (Pengungkit)</h2>
+  <p class="lead"><b>Tuas</b> adalah batang kaku yang dapat berputar pada satu titik. Ada tiga titik penting: <span class="ptk T">T</span> titik tumpu, <span class="ptk B">B</span> titik beban, dan <span class="ptk K">K</span> titik kuasa (tempat gaya kita bekerja). Jarak T ke B disebut <b>lengan beban (l<sub>b</sub>)</b>, jarak T ke K disebut <b>lengan kuasa (l<sub>k</sub>)</b>.</p>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Syarat seimbang</h3>
+      <div class="fbox"><span class="formula big">w × l<sub>b</sub> = F × l<sub>k</sub></span><span class="formula big">KM = w / F = l<sub>k</sub> / l<sub>b</sub></span></div>
+      <p style="margin-bottom:0">w = berat beban (N), F = gaya kuasa (N). Lengan kuasa yang lebih panjang dari lengan beban membuat gaya kuasa lebih kecil. Itulah sebabnya membuka mur lebih mudah dengan kunci bergagang panjang.</p>
+    </div>
+    <div class="card">
+      <div class="buddy" style="margin:0"><svg class="kiko" aria-hidden="true"></svg><div class="bub"><b>Cara cepat dari Kiko:</b> lihat titik mana yang berada <b>di tengah</b>.<br>T di tengah → jenis 1.<br>B di tengah → jenis 2.<br>K di tengah → jenis 3.<br>Urutannya mudah diingat: <b>T-B-K = 1-2-3</b>.</div></div>
+    </div>
+  </div>
+
+  <div class="grid3">
+    <div class="card lvcard" style="--c:#20bfa9">
+      <h3>Tuas jenis 1</h3>
+      <svg class="ill lvicon" data-t="1" viewBox="0 0 260 120" aria-label="Skema tuas jenis 1"></svg>
+      <p class="ord">Urutan: B - T - K (titik tumpu di tengah)</p>
+      <p style="margin:0">KM bisa lebih dari, sama dengan, atau kurang dari 1, tergantung letak titik tumpu. Arah gaya kuasa berlawanan dengan arah gerak beban.</p>
+      <p style="margin-bottom:0"><b>Contoh:</b> jungkat-jungkit, gunting, tang, linggis, palu cakar saat mencabut paku, timbangan dacin.</p>
+    </div>
+    <div class="card lvcard" style="--c:#ff6b6b">
+      <h3>Tuas jenis 2</h3>
+      <svg class="ill lvicon" data-t="2" viewBox="0 0 260 120" aria-label="Skema tuas jenis 2"></svg>
+      <p class="ord">Urutan: T - B - K (beban di tengah)</p>
+      <p style="margin:0">Lengan kuasa selalu lebih panjang dari lengan beban, jadi KM selalu &gt; 1. Selalu menghemat gaya.</p>
+      <p style="margin-bottom:0"><b>Contoh:</b> gerobak dorong beroda satu, pembuka tutup botol, pemecah kemiri, alat pemotong kertas.</p>
+    </div>
+    <div class="card lvcard" style="--c:#7b61ff">
+      <h3>Tuas jenis 3</h3>
+      <svg class="ill lvicon" data-t="3" viewBox="0 0 260 120" aria-label="Skema tuas jenis 3"></svg>
+      <p class="ord">Urutan: T - K - B (kuasa di tengah)</p>
+      <p style="margin:0">Lengan kuasa lebih pendek dari lengan beban, jadi KM &lt; 1. Tidak menghemat gaya, tetapi ujung beban bergerak lebih jauh dan lebih cepat.</p>
+      <p style="margin-bottom:0"><b>Contoh:</b> pinset, penjepit roti, joran pancing, sekop saat menyendok pasir, lengan bawah manusia.</p>
+    </div>
+  </div>
+
+  <div class="card sim">
+    <h3>Simulasi: geser titiknya, lihat gaya kuasanya</h3>
+    <div class="modebar">
+      <button class="btn grape" data-lv="1">Tuas jenis 1</button>
+      <button class="btn alt" data-lv="2">Tuas jenis 2</button>
+      <button class="btn alt" data-lv="3">Tuas jenis 3</button>
+    </div>
+    <svg id="lvSvg" viewBox="0 0 640 260" style="cursor:ew-resize" aria-label="Simulasi tuas"></svg>
+    <p class="hint-sm">Seret langsung di gambar atau pakai slider. Panjang batang 2 m, massa batang diabaikan.</p>
+    <div class="slider-row"><b id="lvPLab">Titik tumpu</b><input type="range" id="lvP" min="0.2" max="1.8" step="0.05" value="0.4" aria-label="Posisi titik yang dapat digeser"><span id="lvPv"></span></div>
+    <div class="slider-row"><b>Massa beban</b><input type="range" id="lvM" min="5" max="100" step="5" value="60" aria-label="Massa beban"><span id="lvMv"></span></div>
+    <div class="readout"><div>Lengan beban l<sub>b</sub><b id="lvLb"></b></div><div>Lengan kuasa l<sub>k</sub><b id="lvLk"></b></div><div>Gaya kuasa F<b id="lvF"></b></div><div>Keuntungan mekanis<b id="lvKM"></b></div></div>
+    <div class="steps" id="lvSteps"></div>
+  </div>
+
+  <div class="card" id="lvGame"></div>
+
+  <div class="card">
+    <h3>Contoh soal tuas</h3>
+    <div class="ex"><div class="ex-h">Contoh 1 · Linggis mengungkit batu</div>
+      <p>Sebuah linggis panjangnya 1,5 m dipakai mengungkit batu seberat 600 N. Titik tumpu diletakkan 30 cm dari ujung linggis yang menyentuh batu. Berapa gaya minimal yang harus diberikan di ujung lainnya, dan berapa keuntungan mekanisnya?</p>
+      <details class="sol"><summary>Lihat penyelesaian bertahap</summary><div class="steps"><ol>
+        <li><b>Data:</b> w = 600 N, l<sub>b</sub> = 30 cm = 0,3 m, l<sub>k</sub> = 1,5 − 0,3 = 1,2 m.</li>
+        <li><b>Jenis tuas:</b> titik tumpu di antara batu dan tangan, jadi tuas jenis 1.</li>
+        <li><b>Syarat seimbang:</b> w × l<sub>b</sub> = F × l<sub>k</sub> → 600 × 0,3 = F × 1,2.</li>
+        <li><b>Hitung:</b> F = 180 / 1,2 = <b>150 N</b>.</li>
+        <li><b>KM</b> = l<sub>k</sub> / l<sub>b</sub> = 1,2 / 0,3 = <b>4</b>. Cek: w / F = 600 / 150 = 4. Cocok.</li>
+      </ol></div></details>
+    </div>
+    <div class="ex"><div class="ex-h">Contoh 2 · Jungkat-jungkit seimbang</div>
+      <p>Andi (40 kg) duduk 1,5 m dari titik tumpu jungkat-jungkit. Budi (60 kg) duduk di sisi lain. Pada jarak berapa dari titik tumpu Budi harus duduk agar jungkat-jungkit seimbang mendatar?</p>
+      <details class="sol"><summary>Lihat penyelesaian bertahap</summary><div class="steps"><ol>
+        <li><b>Berat:</b> w<sub>Andi</sub> = 40 × 10 = 400 N, w<sub>Budi</sub> = 60 × 10 = 600 N.</li>
+        <li><b>Syarat seimbang:</b> 400 × 1,5 = 600 × x.</li>
+        <li><b>Hitung:</b> x = 600 / 600 = <b>1 m</b>.</li>
+        <li><b>Makna:</b> yang lebih berat harus duduk lebih dekat ke titik tumpu. Perhatikan, g sebenarnya bisa dicoret karena ada di kedua ruas: 40 × 1,5 = 60 × x.</li>
+      </ol></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- 3. KATROL -->
+<section class="panel" id="katrol">
+  <h2>Katrol</h2>
+  <p class="lead"><b>Katrol</b> adalah roda beralur yang dilalui tali atau rantai. Katrol sebenarnya tuas yang bisa berputar terus: porosnya menjadi titik tumpu. Kunci menghitung KM katrol adalah <b>menghitung jumlah tali yang menopang beban</b>.</p>
+
+  <div class="grid3">
+    <div class="card lvcard" style="--c:#20bfa9">
+      <h3>Katrol tetap</h3>
+      <div class="fbox"><span class="formula">KM = 1 · F = w</span></div>
+      <p style="margin-bottom:0">Poros katrol dipasang tetap di atas. Gaya tidak berkurang, tetapi <b>arah gaya berubah</b>: kita menarik ke bawah untuk mengangkat beban ke atas, sehingga bisa memanfaatkan berat badan sendiri. Contoh: katrol tiang bendera, timba sumur.</p>
+    </div>
+    <div class="card lvcard" style="--c:#ff9f43">
+      <h3>Katrol bebas</h3>
+      <div class="fbox"><span class="formula">KM = 2 · F = w / 2</span></div>
+      <p style="margin-bottom:0">Katrol ikut bergerak bersama beban dan ditopang dua utas tali. Gaya kuasa hanya setengah berat beban, tetapi tali harus ditarik dua kali lebih panjang dari kenaikan beban. Contoh: alat pengangkat peti kemas di pelabuhan.</p>
+    </div>
+    <div class="card lvcard" style="--c:#7b61ff">
+      <h3>Takal (katrol majemuk)</h3>
+      <div class="fbox"><span class="formula">KM = n · F = w / n</span></div>
+      <p style="margin-bottom:0">Gabungan beberapa katrol tetap dan katrol bebas. n = jumlah utas tali yang menopang katrol bebas (beban). Jika tali ditarik sejauh s, beban naik s / n. Contoh: derek mobil, crane bangunan.</p>
+    </div>
+  </div>
+
+  <div class="card sim">
+    <h3>Simulasi: tarik talinya</h3>
+    <div class="modebar">
+      <button class="btn grape" data-kt="tetap">Katrol tetap</button>
+      <button class="btn alt" data-kt="bebas">Katrol bebas</button>
+      <button class="btn alt" data-kt="takal">Takal 4 tali</button>
+    </div>
+    <div class="grid2">
+      <svg id="ktSvg" viewBox="0 0 360 320" aria-label="Simulasi katrol"></svg>
+      <div>
+        <div class="slider-row"><b>Massa beban</b><input type="range" id="ktM" min="10" max="200" step="10" value="80" aria-label="Massa beban"><span id="ktMv"></span></div>
+        <div class="slider-row"><b>Angkat beban</b><input type="range" id="ktH" min="0" max="1" step="0.05" value="0" aria-label="Tinggi kenaikan beban"><span id="ktHv"></span></div>
+        <div class="readout"><div>Gaya tarik F<b id="ktF"></b></div><div>KM<b id="ktKM"></b></div><div>Tali ditarik<b id="ktS"></b></div><div>Usaha<b id="ktW"></b></div></div>
+        <div class="legend"><span><i style="background:#9be7da"></i>tali yang menopang beban (dihitung)</span></div>
+        <div class="steps" id="ktSteps"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="note"><b>Cara menghitung tali penopang:</b> potong gambar secara khayal tepat di atas katrol bebas, lalu hitung berapa utas tali yang terpotong dan menahan katrol bebas itu. Tali yang ujungnya dipegang tangan ikut dihitung hanya jika arahnya ke atas dan menempel langsung pada katrol bebas.</div>
+  <div class="tip"><b>Untuk OSN:</b> jika massa katrol bebas tidak diabaikan, beratnya ikut diangkat. Untuk katrol bebas: F = (w<sub>beban</sub> + w<sub>katrol</sub>) / 2.</div>
+
+  <div class="card">
+    <h3>Contoh soal katrol</h3>
+    <div class="ex"><div class="ex-h">Contoh 3 · Katrol bebas dan takal</div>
+      <p>(a) Beban 50 kg diangkat dengan sebuah katrol bebas. Berapa gaya tariknya?<br>(b) Sebuah takal dengan 4 utas tali penopang dipakai mengangkat mesin seberat 1.200 N. Berapa gaya tariknya? Jika tali ditarik sejauh 8 m, berapa meter mesin terangkat?</p>
+      <details class="sol"><summary>Lihat penyelesaian bertahap</summary><div class="steps"><ol>
+        <li><b>(a) Berat beban:</b> w = 50 × 10 = 500 N.</li>
+        <li>Katrol bebas ditopang 2 tali, KM = 2, jadi F = 500 / 2 = <b>250 N</b>.</li>
+        <li><b>(b)</b> Takal dengan n = 4: F = w / n = 1.200 / 4 = <b>300 N</b>.</li>
+        <li>Usaha sama: F × s<sub>tali</sub> = w × h → 300 × 8 = 1.200 × h.</li>
+        <li>h = 2.400 / 1.200 = <b>2 m</b>. Cara cepat: h = s / n = 8 / 4 = 2 m.</li>
+      </ol></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- 4. BIDANG MIRING -->
+<section class="panel" id="miring">
+  <h2>Bidang Miring</h2>
+  <p class="lead"><b>Bidang miring</b> adalah permukaan landai yang menghubungkan tempat rendah dan tempat tinggi. Daripada mengangkat beban lurus ke atas setinggi h, kita mendorongnya sepanjang lintasan miring s yang lebih panjang dengan gaya yang lebih kecil.</p>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Rumus bidang miring</h3>
+      <p style="margin-top:0">Pada bidang miring licin, usaha mendorong sama dengan usaha mengangkat:</p>
+      <div class="fbox"><span class="formula big">F × s = w × h</span></div>
+      <div class="fbox"><span class="formula big">KM = w / F = s / h</span></div>
+      <p style="margin-bottom:0">s = panjang bidang miring, h = tinggi. Makin landai (s makin panjang untuk h yang sama), makin kecil gaya yang diperlukan.</p>
+    </div>
+    <div class="card">
+      <h3>Bidang miring di sekitar kita</h3>
+      <ul style="margin:0">
+        <li><b>Tangga</b> dan jalur landai untuk kursi roda: naik sedikit demi sedikit, bukan langsung setinggi lantai atas.</li>
+        <li><b>Jalan berkelok di pegunungan</b>: jalannya jauh lebih panjang, tetapi tanjakannya landai sehingga kendaraan kuat menanjak.</li>
+        <li><b>Sekrup</b>: ulirnya adalah bidang miring yang dililitkan pada batang.</li>
+        <li><b>Baji</b> seperti kapak, pisau, dan paku: dua bidang miring yang menyatu untuk membelah benda.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Jalan berkelok</h3>
+      <svg class="ill" viewBox="0 0 280 180" aria-label="Gunung dengan jalan lurus dan jalan berkelok">
+        <polygon points="20,168 140,26 260,168" fill="#a8e6b8" stroke="#2b2d42" stroke-width="3" stroke-linejoin="round"/>
+        <polygon points="118,52 140,26 162,52 150,48 140,56 128,48" fill="#fff" stroke="#2b2d42" stroke-width="2" stroke-linejoin="round"/>
+        <line x1="140" y1="166" x2="140" y2="36" stroke="#e5484d" stroke-width="3" stroke-dasharray="7 6"/>
+        <polyline points="60,166 200,150 90,126 185,104 112,84 168,64 140,40" fill="none" stroke="#2b2d42" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="60,166 200,150 90,126 185,104 112,84 168,64 140,40" fill="none" stroke="#ffc93c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+        <text x="14" y="22" font-family="Baloo 2, sans-serif" font-size="12" font-weight="700" fill="#e5484d">lurus: curam</text>
+        <text x="274" y="60" text-anchor="end" font-family="Baloo 2, sans-serif" font-size="12" font-weight="700" fill="#2b2d42">berkelok: landai</text>
+      </svg>
+      <p style="margin-bottom:0">Ketinggian puncak (h) sama, tetapi jalan berkelok jauh lebih panjang (s besar), sehingga KM = s / h besar dan mesin kendaraan tidak perlu bekerja terlalu berat setiap saat.</p>
+    </div>
+    <div class="card">
+      <h3>Sekrup = bidang miring yang digulung</h3>
+      <svg class="ill" viewBox="0 0 280 180" aria-label="Segitiga kertas yang digulung menjadi ulir sekrup">
+        <polygon points="20,150 120,150 120,40" fill="#fff3c4" stroke="#2b2d42" stroke-width="3" stroke-linejoin="round"/>
+        <line x1="20" y1="150" x2="120" y2="40" stroke="#ff9f43" stroke-width="5" stroke-linecap="round"/>
+        <text x="70" y="170" text-anchor="middle" font-family="Baloo 2, sans-serif" font-size="13" font-weight="700" fill="#2b2d42">bidang miring</text>
+        <line x1="134" y1="96" x2="160" y2="96" stroke="#2b2d42" stroke-width="3" stroke-linecap="round"/><polygon points="170,96 158,89 158,103" fill="#2b2d42"/>
+        <text x="132" y="86" font-family="Baloo 2, sans-serif" font-size="11" font-weight="700" fill="#6b6f85">digulung</text>
+        <rect x="196" y="24" width="56" height="14" rx="4" fill="#b8bdd0" stroke="#2b2d42" stroke-width="2.5"/>
+        <rect x="210" y="38" width="28" height="112" fill="#d9dcea" stroke="#2b2d42" stroke-width="2.5"/>
+        <polygon points="210,150 224,170 238,150" fill="#d9dcea" stroke="#2b2d42" stroke-width="2.5" stroke-linejoin="round"/>
+        <g stroke="#ff9f43" stroke-width="4" stroke-linecap="round"><line x1="210" y1="56" x2="238" y2="44"/><line x1="210" y1="76" x2="238" y2="64"/><line x1="210" y1="96" x2="238" y2="84"/><line x1="210" y1="116" x2="238" y2="104"/><line x1="210" y1="136" x2="238" y2="124"/></g>
+      </svg>
+      <p style="margin-bottom:0">Satu putaran sekrup hanya memajukannya sejauh jarak antar-ulir. Makin rapat ulirnya, makin landai "bidang miringnya", sehingga sekrup makin mudah diputar masuk.</p>
+    </div>
+  </div>
+
+  <div class="card sim">
+    <h3>Simulasi: atur tinggi dan panjang papan</h3>
+    <svg id="rmSvg" viewBox="0 0 600 280" aria-label="Simulasi bidang miring"></svg>
+    <div class="slider-row"><b>Tinggi h</b><input type="range" id="rmH" min="0.5" max="3" step="0.1" value="1.2" aria-label="Tinggi bidang miring"><span id="rmHv"></span></div>
+    <div class="slider-row"><b>Panjang papan s</b><input type="range" id="rmS" min="1" max="10" step="0.1" value="3.6" aria-label="Panjang bidang miring"><span id="rmSv"></span></div>
+    <div class="slider-row"><b>Massa peti</b><input type="range" id="rmM" min="10" max="150" step="5" value="90" aria-label="Massa peti"><span id="rmMv"></span></div>
+    <div class="readout"><div>Gaya dorong F<b id="rmF"></b></div><div>KM = s / h<b id="rmKM"></b></div><div>Sudut kemiringan<b id="rmA"></b></div><div>Usaha<b id="rmW"></b></div></div>
+    <div class="steps" id="rmSteps"></div>
+  </div>
+
+  <div class="card">
+    <h3>Contoh soal bidang miring</h3>
+    <div class="ex"><div class="ex-h">Contoh 4 · Mendorong peti ke bak truk</div>
+      <p>Peti seberat 900 N akan dinaikkan ke bak truk setinggi 1,2 m menggunakan papan sepanjang 3,6 m.<br>(a) Berapa gaya dorong minimal jika papan licin?<br>(b) Ternyata karena ada gesekan, gaya yang diperlukan 400 N. Berapa efisiensi papan itu?</p>
+      <details class="sol"><summary>Lihat penyelesaian bertahap</summary><div class="steps"><ol>
+        <li><b>Data:</b> w = 900 N, h = 1,2 m, s = 3,6 m.</li>
+        <li><b>(a)</b> F × s = w × h → F × 3,6 = 900 × 1,2 = 1.080.</li>
+        <li>F = 1.080 / 3,6 = <b>300 N</b>. KM ideal = s / h = 3,6 / 1,2 = 3.</li>
+        <li><b>(b)</b> KM nyata = w / F<sub>nyata</sub> = 900 / 400 = 2,25.</li>
+        <li>Efisiensi = KM nyata / KM ideal × 100% = 2,25 / 3 × 100% = <b>75%</b>.</li>
+        <li><b>Cek dengan usaha:</b> usaha keluaran w × h = 1.080 J, usaha masukan F × s = 400 × 3,6 = 1.440 J, dan 1.080 / 1.440 = 75%. Sisanya (360 J) berubah menjadi panas karena gesekan.</li>
+      </ol></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- 5. RODA BERPOROS & RODA GIGI -->
+<section class="panel" id="roda">
+  <h2>Roda Berporos dan Roda Gigi</h2>
+  <p class="lead"><b>Roda berporos</b> adalah roda besar yang dipasang menyatu dengan poros kecil sehingga keduanya berputar bersama. Gaya kecil pada roda besar (jari-jari R) menghasilkan gaya besar pada poros (jari-jari r). Ini sebenarnya tuas jenis 1 yang bisa berputar penuh.</p>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Rumus roda berporos</h3>
+      <div class="fbox"><span class="formula big">F × R = w × r</span><span class="formula big">KM = R / r</span></div>
+      <p style="margin-top:0">R = jari-jari roda (tempat kuasa), r = jari-jari poros (tempat beban).</p>
+      <p style="margin-bottom:0"><b>Contoh:</b> setir mobil, obeng (gagang tebal memutar batang tipis), gagang pintu, kerekan sumur dengan engkol, roda sepeda, keran air.</p>
+      <div class="tip" style="margin-bottom:0">Obeng bergagang tebal lebih mudah memutar sekrup daripada obeng bergagang kurus, karena R-nya lebih besar.</div>
+    </div>
+    <div class="card sim">
+      <h3>Kerekan sumur</h3>
+      <svg id="raSvg" viewBox="0 0 320 220" aria-label="Simulasi roda berporos"></svg>
+      <div class="slider-row"><b>Jari-jari roda R</b><input type="range" id="raR" min="15" max="50" step="1" value="30" aria-label="Jari-jari roda"><span id="raRv"></span></div>
+      <div class="slider-row"><b>Jari-jari poros r</b><input type="range" id="raPr" min="3" max="12" step="1" value="6" aria-label="Jari-jari poros"><span id="raPrv"></span></div>
+      <div class="readout"><div>Berat ember<b>200 N</b></div><div>Gaya putar F<b id="raF"></b></div><div>KM<b id="raKM"></b></div></div>
+    </div>
+  </div>
+
+  <div class="card sim">
+    <h3>Roda gigi</h3>
+    <p style="margin-top:0">Dua roda gigi yang bersinggungan selalu berputar <b>berlawanan arah</b>. Gigi yang lewat di titik sentuh per detik sama banyak, jadi roda yang giginya lebih sedikit berputar lebih cepat.</p>
+    <div class="fbox"><span class="formula big">n<sub>A</sub> × N<sub>A</sub> = n<sub>B</sub> × N<sub>B</sub></span><span class="formula">N = jumlah gigi, n = jumlah putaran</span></div>
+    <svg id="grSvg" viewBox="0 0 560 240" aria-label="Animasi roda gigi"></svg>
+    <div class="slider-row"><b>Gigi roda A (penggerak)</b><input type="range" id="grA" min="8" max="40" step="1" value="30" aria-label="Jumlah gigi roda A"><span id="grAv"></span></div>
+    <div class="slider-row"><b>Gigi roda B</b><input type="range" id="grB" min="8" max="40" step="1" value="10" aria-label="Jumlah gigi roda B"><span id="grBv"></span></div>
+    <div class="row"><button class="btn teal" id="grPlay">Jalankan</button><button class="btn alt" id="grReset">Ulang hitungan</button></div>
+    <div class="readout"><div>A berputar 1 kali, B berputar<b id="grRatio"></b></div><div>Putaran A<b id="grNa"></b></div><div>Putaran B<b id="grNb"></b></div></div>
+    <div class="steps" id="grSteps"></div>
+  </div>
+  <div class="note"><b>Roda gigi pada sepeda:</b> gir depan (yang dikayuh) dihubungkan rantai ke gir belakang. Gir belakang kecil membuat roda berputar cepat (enak di jalan datar, tetapi berat dikayuh). Saat menanjak, pilih gir belakang yang besar: kayuhan ringan, tetapi laju lebih lambat.</div>
+
+  <div class="card">
+    <h3>Contoh soal roda berporos dan roda gigi</h3>
+    <div class="ex"><div class="ex-h">Contoh 5 · Kerekan sumur</div>
+      <p>Engkol kerekan sumur berjari-jari 30 cm, sedangkan poros tempat tali tergulung berjari-jari 6 cm. Ember berisi air beratnya 100 N. Berapa gaya minimal untuk memutar engkol dan berapa KM-nya?</p>
+      <details class="sol"><summary>Lihat penyelesaian bertahap</summary><div class="steps"><ol>
+        <li><b>Data:</b> R = 30 cm, r = 6 cm, w = 100 N.</li>
+        <li>F × R = w × r → F × 30 = 100 × 6.</li>
+        <li>F = 600 / 30 = <b>20 N</b>. (Satuan cm boleh dipakai karena ada di kedua ruas.)</li>
+        <li>KM = R / r = 30 / 6 = <b>5</b>.</li>
+      </ol></div></details>
+    </div>
+    <div class="ex"><div class="ex-h">Contoh 6 · Gir sepeda</div>
+      <p>Gir depan sepeda memiliki 44 gigi dan gir belakang 22 gigi. Keliling roda belakang 2 m. Berapa jarak yang ditempuh sepeda untuk satu kali kayuhan penuh?</p>
+      <details class="sol"><summary>Lihat penyelesaian bertahap</summary><div class="steps"><ol>
+        <li>Rantai memindahkan gigi yang sama banyak: n<sub>depan</sub> × 44 = n<sub>belakang</sub> × 22.</li>
+        <li>Satu kayuhan (n<sub>depan</sub> = 1): n<sub>belakang</sub> = 44 / 22 = 2 putaran.</li>
+        <li>Gir belakang menyatu dengan roda belakang, jadi roda berputar 2 kali.</li>
+        <li>Jarak = 2 × 2 m = <b>4 m</b>. (Pada rantai, kedua gir berputar <b>searah</b>; yang berlawanan arah hanya roda gigi yang bersinggungan langsung.)</li>
+      </ol></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- 6. TUAS DI TUBUH -->
+<section class="panel" id="tubuh">
+  <h2>Sendi dan Otot: Tubuh sebagai Sistem Tuas</h2>
+  <p class="lead">Rangka kita bergerak dengan prinsip tuas. <b>Tulang</b> berperan sebagai batang, <b>sendi</b> sebagai titik tumpu, <b>otot</b> yang berkontraksi memberi gaya kuasa, dan berat bagian tubuh atau benda yang diangkat menjadi beban. Ketiga jenis tuas ada di tubuh kita.</p>
+  <div class="legend"><span><span class="ptk T">T</span> titik tumpu (sendi)</span><span><span class="ptk B">B</span> beban</span><span><span class="ptk K">K</span> kuasa (tarikan otot)</span></div>
+
+  <div class="grid3">
+    <div class="card lvcard" style="--c:#20bfa9">
+      <h3>Kepala mengangguk: jenis 1</h3>
+      <svg class="ill" viewBox="0 0 240 200" aria-label="Kepala mengangguk sebagai tuas jenis 1">
+        <rect x="108" y="124" width="26" height="70" rx="6" fill="#f1e6d0" stroke="#2b2d42" stroke-width="2.5"/>
+        <g stroke="#2b2d42" stroke-width="1.5"><line x1="108" y1="140" x2="134" y2="140"/><line x1="108" y1="156" x2="134" y2="156"/><line x1="108" y1="172" x2="134" y2="172"/></g>
+        <circle cx="120" cy="76" r="50" fill="#ffd9b3" stroke="#2b2d42" stroke-width="3"/>
+        <path d="M168,70 Q182,80 168,90" fill="#ffd9b3" stroke="#2b2d42" stroke-width="2.5"/>
+        <circle cx="150" cy="64" r="4" fill="#2b2d42"/>
+        <path d="M142,100 Q152,106 160,100" fill="none" stroke="#2b2d42" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M72,60 Q70,24 120,26 Q90,34 80,64 Z" fill="#5b4636"/>
+        <path d="M80,108 Q84,140 104,166" fill="none" stroke="#e98a9a" stroke-width="9" stroke-linecap="round" opacity=".85"/>
+        <circle cx="121" cy="124" r="11" fill="#20bfa9" stroke="#2b2d42" stroke-width="2.5"/><text x="121" y="129" text-anchor="middle" font-family="Baloo 2, sans-serif" font-size="13" font-weight="800" fill="#fff">T</text>
+        <line x1="148" y1="112" x2="148" y2="160" stroke="#ff6b6b" stroke-width="5" stroke-linecap="round"/><polygon points="148,174 140,158 156,158" fill="#ff6b6b"/>
+        <text x="158" y="160" font-family="Baloo 2, sans-serif" font-size="15" font-weight="800" fill="#ff6b6b">B</text>
+        <line x1="60" y1="112" x2="60" y2="160" stroke="#7b61ff" stroke-width="5" stroke-linecap="round"/><polygon points="60,174 52,158 68,158" fill="#7b61ff"/>
+        <text x="40" y="160" font-family="Baloo 2, sans-serif" font-size="15" font-weight="800" fill="#7b61ff">K</text>
+      </svg>
+      <p class="ord">Urutan: K - T - B</p>
+      <p style="margin-bottom:0">Sendi antara tengkorak dan ruas tulang leher pertama (atlas) menjadi titik tumpu. Berat wajah di depan sendi adalah beban, otot tengkuk di belakang sendi menarik ke bawah sebagai kuasa. Saat otot tengkuk mengendur, kepala mengangguk ke depan.</p>
+    </div>
+    <div class="card lvcard" style="--c:#ff6b6b">
+      <h3>Berjinjit: jenis 2</h3>
+      <svg class="ill" viewBox="0 0 240 200" aria-label="Kaki berjinjit sebagai tuas jenis 2">
+        <rect x="10" y="176" width="220" height="8" fill="#2b2d42" opacity=".7"/>
+        <path d="M92,14 L126,14 L124,120 L96,124 Z" fill="#ffd9b3" stroke="#2b2d42" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M94,40 Q80,78 92,112" fill="none" stroke="#e98a9a" stroke-width="10" stroke-linecap="round" opacity=".85"/>
+        <path d="M96,124 Q78,128 80,146 Q92,154 120,154 L196,176 L214,176 Q212,164 196,160 L128,120 Z" fill="#ffd9b3" stroke="#2b2d42" stroke-width="3" stroke-linejoin="round"/>
+        <line x1="88" y1="112" x2="84" y2="142" stroke="#c46" stroke-width="3"/>
+        <circle cx="204" cy="176" r="11" fill="#20bfa9" stroke="#2b2d42" stroke-width="2.5"/><text x="204" y="181" text-anchor="middle" font-family="Baloo 2, sans-serif" font-size="13" font-weight="800" fill="#fff">T</text>
+        <line x1="120" y1="64" x2="120" y2="122" stroke="#ff6b6b" stroke-width="5" stroke-linecap="round"/><polygon points="120,136 112,120 128,120" fill="#ff6b6b"/>
+        <text x="132" y="96" font-family="Baloo 2, sans-serif" font-size="15" font-weight="800" fill="#ff6b6b">B</text>
+        <line x1="70" y1="150" x2="70" y2="86" stroke="#7b61ff" stroke-width="5" stroke-linecap="round"/><polygon points="70,72 62,88 78,88" fill="#7b61ff"/>
+        <text x="48" y="100" font-family="Baloo 2, sans-serif" font-size="15" font-weight="800" fill="#7b61ff">K</text>
+      </svg>
+      <p class="ord">Urutan: T - B - K</p>
+      <p style="margin-bottom:0">Ujung telapak kaki (pangkal jari) yang menempel di lantai menjadi titik tumpu. Berat badan disalurkan lewat tulang kering ke pergelangan kaki sebagai beban. Otot betis menarik tumit ke atas lewat tendon Achilles sebagai kuasa. Beban ada di tengah, jadi KM &gt; 1.</p>
+    </div>
+    <div class="card lvcard" style="--c:#7b61ff">
+      <h3>Lengan mengangkat beban: jenis 3</h3>
+      <svg class="ill" viewBox="0 0 240 200" aria-label="Lengan bawah mengangkat beban sebagai tuas jenis 3">
+        <path d="M40,14 L74,14 L74,128 L40,128 Z" fill="#ffd9b3" stroke="#2b2d42" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M74,36 Q98,70 82,118" fill="#e98a9a" stroke="#2b2d42" stroke-width="2" opacity=".9"/>
+        <path d="M40,116 L196,116 Q206,118 206,128 Q206,140 196,140 L48,140 Q36,138 40,116 Z" fill="#ffd9b3" stroke="#2b2d42" stroke-width="3" stroke-linejoin="round"/>
+        <circle cx="210" cy="104" r="16" fill="#ffc93c" stroke="#2b2d42" stroke-width="3"/>
+        <circle cx="54" cy="128" r="11" fill="#20bfa9" stroke="#2b2d42" stroke-width="2.5"/><text x="54" y="133" text-anchor="middle" font-family="Baloo 2, sans-serif" font-size="13" font-weight="800" fill="#fff">T</text>
+        <line x1="88" y1="116" x2="88" y2="62" stroke="#7b61ff" stroke-width="5" stroke-linecap="round"/><polygon points="88,48 80,64 96,64" fill="#7b61ff"/>
+        <text x="98" y="62" font-family="Baloo 2, sans-serif" font-size="15" font-weight="800" fill="#7b61ff">K</text>
+        <line x1="210" y1="140" x2="210" y2="172" stroke="#ff6b6b" stroke-width="5" stroke-linecap="round"/><polygon points="210,186 202,170 218,170" fill="#ff6b6b"/>
+        <text x="188" y="178" font-family="Baloo 2, sans-serif" font-size="15" font-weight="800" fill="#ff6b6b">B</text>
+      </svg>
+      <p class="ord">Urutan: T - K - B</p>
+      <p style="margin-bottom:0">Siku menjadi titik tumpu. Otot bisep menempel pada tulang pengumpil hanya beberapa sentimeter dari siku dan menarik ke atas sebagai kuasa. Benda di telapak tangan, jauh dari siku, adalah beban. Kuasa di tengah, jadi KM &lt; 1.</p>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Mengapa tubuh banyak memakai tuas jenis 3?</h3>
+      <p style="margin-top:0">Tuas jenis 3 memang "rugi gaya": otot bisep harus menarik jauh lebih kuat daripada berat benda di tangan. Imbalannya, otot cukup memendek sedikit untuk menggerakkan tangan sangat jauh dan cepat.</p>
+      <p style="margin-bottom:0">Jika bisep menempel 4 cm dari siku dan tangan berjarak 32 cm, otot yang memendek 1 cm menggerakkan tangan 8 cm. Inilah yang membuat kita bisa melempar bola dengan cepat atau mengayunkan raket. Otot memang kuat, tetapi tidak bisa memendek banyak, sehingga tuas jenis 3 memperbesar jangkauan geraknya.</p>
+    </div>
+    <div class="card">
+      <h3>Hubungan dengan sistem gerak</h3>
+      <ul style="margin:0">
+        <li><b>Otot bekerja berpasangan (antagonis).</b> Bisep menekuk lengan, trisep meluruskannya. Otot hanya bisa menarik, tidak bisa mendorong.</li>
+        <li><b>Otot menempel pada tulang lewat tendon.</b> Letak tendon menentukan panjang lengan kuasa.</li>
+        <li><b>Sendi engsel</b> (siku, lutut) hanya bergerak satu arah, seperti engsel pintu. Sendi peluru (bahu, pangkal paha) bisa bergerak ke segala arah.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Contoh soal tuas di tubuh</h3>
+    <div class="ex"><div class="ex-h">Contoh 7 · Gaya otot bisep</div>
+      <p>Seorang siswa memegang bola seberat 30 N di telapak tangannya dengan lengan bawah mendatar. Jarak siku ke titik tempel otot bisep 4 cm, dan jarak siku ke bola 32 cm. Berat lengan bawah diabaikan. Berapa gaya yang harus dikerjakan otot bisep? Berapa KM sistem ini?</p>
+      <details class="sol"><summary>Lihat penyelesaian bertahap</summary><div class="steps"><ol>
+        <li><b>Jenis tuas:</b> T (siku) - K (bisep) - B (bola), tuas jenis 3.</li>
+        <li><b>Data:</b> w = 30 N, l<sub>b</sub> = 32 cm, l<sub>k</sub> = 4 cm.</li>
+        <li>w × l<sub>b</sub> = F × l<sub>k</sub> → 30 × 32 = F × 4.</li>
+        <li>F = 960 / 4 = <b>240 N</b>, delapan kali berat bola.</li>
+        <li>KM = l<sub>k</sub> / l<sub>b</sub> = 4 / 32 = <b>0,125</b> (kurang dari 1). Sebagai gantinya, tangan bergerak 8 kali lebih jauh daripada pemendekan otot.</li>
+      </ol></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- 7. KUIS -->
+<section class="panel" id="kuis">
+  <h2>Kuis Akhir</h2>
+  <p class="lead">Delapan soal untuk mengecek pemahamanmu. Pembahasan muncul begitu kamu memilih jawaban. Setelah semua terjawab, kamu akan mendapat skor dan saran bagian yang perlu dibaca ulang. <span class="score" id="quizLive" aria-live="polite"></span></p>
+  <div id="quizBox"></div>
+  <div class="card" id="quizResult" style="display:none">
+    <div class="bigscore" id="quizScore"></div>
+    <p style="text-align:center" id="quizMsg"></p>
+    <div class="review" id="quizReview"></div>
+    <div style="text-align:center;margin-top:12px"><button class="btn grape" id="quizRetry">Ulangi kuis</button></div>
+  </div>
+</section>
+
+</main>
+<footer>
+  Semua ilustrasi, grafik, dan simulasi dibuat sendiri tanpa gambar dari internet.<br>
+  Media pembelajaran interaktif · Pesawat Sederhana · IPA SMP Persiapan OSN
+</footer>
+
+<script>
+/* ---------- util ---------- */
+const $ = id => document.getElementById(id);
+const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+function fm(x, d = 2){
+  let v = Math.round(x * 10 ** d) / 10 ** d;
+  if (Math.abs(v) < 1e-12) v = 0;
+  let [a, b] = String(v).split('.');
+  a = a.replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  return b ? a + ',' + b : a;
+}
+const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
+const r1 = v => Math.round(v * 10) / 10;
+const INK = '#2b2d42', C = {coral:'#ff6b6b', teal:'#20bfa9', sun:'#ffc93c', grape:'#7b61ff', sky:'#3fa7f5', orange:'#ff9f43', pink:'#e056a0', muted:'#6b6f85', rope:'#8a5a2b', wood:'#c8875a'};
+const FONT = 'Baloo 2, Nunito, sans-serif';
+const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+/* panah SVG sebagai string */
+function arr(x1, y1, x2, y2, col, w = 4, head = 12){
+  const L = Math.hypot(x2 - x1, y2 - y1); if (L < 2) return '';
+  const a = Math.atan2(y2 - y1, x2 - x1);
+  const bx = r1(x2 - Math.cos(a) * head * .8), by = r1(y2 - Math.sin(a) * head * .8);
+  const p1 = [r1(x2 - head * Math.cos(a - .45)), r1(y2 - head * Math.sin(a - .45))], p2 = [r1(x2 - head * Math.cos(a + .45)), r1(y2 - head * Math.sin(a + .45))];
+  return `<line x1="${r1(x1)}" y1="${r1(y1)}" x2="${bx}" y2="${by}" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/><polygon points="${r1(x2)},${r1(y2)} ${p1} ${p2}" fill="${col}"/>`;
+}
+function txt(s, x, y, col = INK, size = 14, anchor = 'middle', weight = 700, extra = ''){
+  return `<text x="${r1(x)}" y="${r1(y)}" text-anchor="${anchor}" font-family="${FONT}" font-size="${size}" font-weight="${weight}" fill="${col}" ${extra}>${s}</text>`;
+}
+/* lingkaran label T/B/K */
+function dot(x, y, k){
+  const col = {T: C.teal, B: C.coral, K: C.grape}[k];
+  return `<circle cx="${r1(x)}" cy="${r1(y)}" r="11" fill="${col}" stroke="${INK}" stroke-width="2.5"/>${txt(k, x, y + 5, '#fff', 13, 'middle', 800)}`;
+}
+
+/* ---------- tabs ---------- */
+const SECTIONS = [
+  ['konsep','Konsep & KM','#ff6b6b'],
+  ['tuas','Tuas','#ff9f43'],
+  ['katrol','Katrol','#20bfa9'],
+  ['miring','Bidang Miring','#3fa7f5'],
+  ['roda','Roda Berporos & Gigi','#7b61ff'],
+  ['tubuh','Tuas di Tubuh','#e056a0'],
+  ['kuis','Kuis','#2b2d42']
+];
+const TAB_KEY = 'ipa-smp-pesawat-sederhana-tab';
+function show(id, scroll){
+  document.querySelectorAll('section.panel').forEach(s => s.classList.toggle('show', s.id === id));
+  document.querySelectorAll('.tab').forEach(t => {
+    t.classList.toggle('active', t.dataset.id === id);
+    if (t.dataset.id === id) { t.classList.add('done'); t.scrollIntoView({block:'nearest', inline:'center'}); }
+  });
+  if (scroll) window.scrollTo({top: document.querySelector('nav.tabs').offsetTop, behavior: REDUCED ? 'auto' : 'smooth'});
+  try { localStorage.setItem(TAB_KEY, id); } catch(e){}
+  document.dispatchEvent(new CustomEvent('tabshow', {detail: id}));
+}
+SECTIONS.forEach(([id, name, color], i) => {
+  const b = document.createElement('button');
+  b.className = 'tab'; b.dataset.id = id;
+  b.innerHTML = `<span class="num" style="background:${color}"><span>${i+1}</span></span>${name}`;
+  b.onclick = () => show(id, true);
+  $('tabbar').appendChild(b);
+  /* tombol sebelumnya / berikutnya di bawah tiap bagian */
+  const nav = document.createElement('div'); nav.className = 'pnav';
+  const prev = SECTIONS[i - 1], next = SECTIONS[i + 1];
+  nav.innerHTML = (prev ? `<button class="btn alt" data-go="${prev[0]}">← ${prev[1]}</button>` : '<span></span>') +
+                  (next ? `<button class="btn grape" data-go="${next[0]}">Lanjut: ${next[1]} →</button>` : '');
+  $(id).appendChild(nav);
+});
+document.querySelectorAll('[data-go]').forEach(el => {
+  const go = () => show(el.dataset.go, true);
+  el.addEventListener('click', go);
+  if (el.classList.contains('grp')) el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+});
+
+/* ---------- game pilih kategori ---------- */
+function chipGame(host, title, intro, choices, items){
+  const el = $(host); let right = 0, done = 0;
+  el.innerHTML = `<h3>${title}</h3><p style="margin-top:0">${intro} <span class="score"></span></p><div class="chips"></div><div class="row"><button class="btn alt">Ulangi</button></div>`;
+  const sc = el.querySelector('.score'), box = el.querySelector('.chips'), lab = Object.fromEntries(choices);
+  function build(){
+    right = 0; done = 0; sc.textContent = `0 / ${items.length}`;
+    box.innerHTML = shuffle(items).map(([n, k, e]) => `<div class="chip" data-k="${k}" data-e="${e ? encodeURIComponent(e) : ''}"><span class="nm">${n}</span><span class="ch-btns">${choices.map(([ck, cl]) => `<button data-a="${ck}">${cl}</button>`).join('')}</span></div>`).join('');
+    box.querySelectorAll('.chip').forEach(ch => ch.querySelectorAll('button').forEach(b => b.onclick = () => {
+      if (ch.dataset.done) return;
+      ch.dataset.done = 1; done++;
+      const ok = b.dataset.a === ch.dataset.k; if (ok) right++;
+      ch.classList.add(ok ? 'right' : 'wrong');
+      ch.querySelector('.ch-btns').innerHTML = `<span class="exp"><b>${lab[ch.dataset.k]}</b>${ch.dataset.e ? '. ' + decodeURIComponent(ch.dataset.e) : ''}</span>`;
+      sc.textContent = `${right} / ${items.length}`;
+      if (done === items.length && right >= items.length - 1) confetti();
+    }));
+  }
+  el.querySelector('.row .btn').onclick = build; build();
+}
+
+chipGame('grpGame', 'Game: termasuk kelompok mana?', 'Pilih kelompok pesawat sederhana untuk tiap alat.',
+  [['tuas','Tuas'],['katrol','Katrol'],['miring','Bidang miring'],['roda','Roda berporos']],
+  [
+    ['Gunting', 'tuas', 'Titik tumpunya di paku engsel, di antara pegangan dan mata gunting'],
+    ['Tiang bendera', 'katrol', 'Katrol tetap di puncak tiang mengubah arah tarikan'],
+    ['Sekrup', 'miring', 'Ulirnya adalah bidang miring yang dililitkan'],
+    ['Setir mobil', 'roda', 'Roda besar (setir) menyatu dengan poros kecil'],
+    ['Jalan berkelok di gunung', 'miring', 'Lintasan dibuat panjang agar tanjakan landai'],
+    ['Obeng', 'roda', 'Gagang tebal adalah roda, batangnya poros'],
+    ['Crane pengangkat di proyek', 'katrol', 'Memakai takal dengan banyak tali penopang'],
+    ['Pembuka tutup botol', 'tuas', 'Tuas jenis 2'],
+    ['Kapak dan pisau', 'miring', 'Baji: dua bidang miring yang menyatu'],
+    ['Gagang pintu', 'roda', 'Gagang panjang memutar poros kunci yang kecil']
+  ]);
+
+/* ---------- ikon skema 3 jenis tuas ---------- */
+function leverIcon(t){
+  const xs = {1: {B:40, T:130, K:220}, 2: {T:40, B:130, K:220}, 3: {T:40, K:130, B:220}}[t];
+  let s = `<rect x="10" y="110" width="240" height="6" fill="${INK}" opacity=".6"/>`;
+  s += `<polygon points="${xs.T},72 ${xs.T - 16},110 ${xs.T + 16},110" fill="${C.teal}" stroke="${INK}" stroke-width="2.5" stroke-linejoin="round"/>`;
+  s += `<rect x="18" y="62" width="224" height="10" rx="5" fill="${C.wood}" stroke="${INK}" stroke-width="2.5"/>`;
+  s += `<rect x="${xs.B - 20}" y="30" width="40" height="32" rx="5" fill="${C.coral}" stroke="${INK}" stroke-width="2.5"/>${txt('B', xs.B, 52, '#fff', 15, 'middle', 800)}`;
+  s += t === 1 ? arr(xs.K, 14, xs.K, 60, C.grape, 5) : arr(xs.K, 60, xs.K, 12, C.grape, 5);
+  s += txt('K', xs.K + 16, 36, C.grape, 15, 'start', 800);
+  s += txt('T', xs.T, 104, '#fff', 13, 'middle', 800);
+  return s;
+}
+document.querySelectorAll('svg.lvicon').forEach(el => el.innerHTML = leverIcon(+el.dataset.t));
+
+/* ---------- simulasi tuas ---------- */
+const LV = {mode: 1};
+const LX = v => 60 + v * 260;             /* 0..2 m → 60..580 px */
+const lvLabels = {1: 'Titik tumpu dari beban', 2: 'Beban dari titik tumpu', 3: 'Kuasa dari titik tumpu'};
+function drawLever(){
+  const p = +$('lvP').value, m = +$('lvM').value, w = m * 10, L = 2;
+  let xT, xB, xK;
+  if (LV.mode === 1) { xB = 0; xT = p; xK = L; }
+  else if (LV.mode === 2) { xT = 0; xB = p; xK = L; }
+  else { xT = 0; xK = p; xB = L; }
+  const lb = Math.abs(xB - xT), lk = Math.abs(xK - xT), F = w * lb / lk, KM = lk / lb;
+  const T = LX(xT), B = LX(xB), K = LX(xK);
+  let s = `<rect x="0" y="200" width="640" height="60" fill="#f1ecdf"/><line x1="0" y1="200" x2="640" y2="200" stroke="${INK}" stroke-width="3"/>`;
+  s += `<polygon points="${T},146 ${T - 24},200 ${T + 24},200" fill="${C.teal}" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>${txt('T', T, 192, '#fff', 15, 'middle', 800)}`;
+  s += `<rect x="30" y="134" width="580" height="12" rx="6" fill="${C.wood}" stroke="${INK}" stroke-width="3"/>`;
+  s += `<rect x="${B - 28}" y="88" width="56" height="46" rx="6" fill="${C.coral}" stroke="${INK}" stroke-width="3"/>${txt(m + ' kg', B, 117, '#fff', 15, 'middle', 800)}`;
+  s += txt('B: w = ' + fm(w, 0) + ' N', clamp(B, 70, 570), 78, C.coral, 15);
+  const len = clamp(60 * F / w, 14, 105);
+  if (LV.mode === 1) s += arr(K, 134 - len, K, 134, C.grape, 6, 14);
+  else s += arr(K, 134, K, 134 - len, C.grape, 6, 14);
+  const fy = 134 - len - 8;
+  s += txt('K: F = ' + fm(F, 1) + ' N', clamp(K, 70, 570), Math.max(16, fy), C.grape, 15);
+  /* garis ukur lengan */
+  const dim = (xa, xb, y, col, label) => {
+    const a = Math.min(xa, xb), b = Math.max(xa, xb);
+    return `<line x1="${a}" y1="${y}" x2="${b}" y2="${y}" stroke="${col}" stroke-width="3"/><line x1="${a}" y1="${y - 7}" x2="${a}" y2="${y + 7}" stroke="${col}" stroke-width="3"/><line x1="${b}" y1="${y - 7}" x2="${b}" y2="${y + 7}" stroke="${col}" stroke-width="3"/>` +
+      (b - a > 130 ? `<rect x="${(a + b) / 2 - 52}" y="${y - 10}" width="104" height="20" rx="8" fill="#f1ecdf"/>` + txt(label, (a + b) / 2, y + 5, col, 14)
+                   : (b < 480 ? txt(label, b + 10, y + 5, col, 14, 'start') : txt(label, a - 10, y + 5, col, 14, 'end')));
+  };
+  s += dim(T, B, 222, C.coral, 'lb = ' + fm(lb) + ' m');
+  s += dim(T, K, 246, C.grape, 'lk = ' + fm(lk) + ' m');
+  $('lvSvg').innerHTML = s;
+  $('lvPLab').textContent = lvLabels[LV.mode];
+  $('lvPv').textContent = fm(p) + ' m';
+  $('lvMv').textContent = m + ' kg';
+  $('lvLb').textContent = fm(lb) + ' m';
+  $('lvLk').textContent = fm(lk) + ' m';
+  $('lvF').textContent = fm(F, 1) + ' N';
+  $('lvKM').textContent = fm(KM);
+  const verdict = KM > 1.001 ? 'Gaya kuasa lebih kecil dari berat beban, jadi tuas ini <b>menghemat gaya</b>.' :
+    KM < 0.999 ? 'Gaya kuasa lebih besar dari berat beban. Tuas ini tidak menghemat gaya, tetapi ujung beban bergerak lebih jauh dan lebih cepat daripada ujung kuasa.' :
+    'Lengan kuasa sama dengan lengan beban, jadi gaya kuasa sama dengan berat beban.';
+  $('lvSteps').innerHTML = `w × l<sub>b</sub> = F × l<sub>k</sub> → ${fm(w, 0)} × ${fm(lb)} = F × ${fm(lk)} → F = <b>${fm(F, 1)} N</b><br>KM = l<sub>k</sub> / l<sub>b</sub> = ${fm(lk)} / ${fm(lb)} = <b>${fm(KM)}</b>. ${verdict}`;
+}
+document.querySelectorAll('[data-lv]').forEach(b => b.onclick = () => {
+  LV.mode = +b.dataset.lv;
+  document.querySelectorAll('[data-lv]').forEach(x => x.className = 'btn ' + (x === b ? 'grape' : 'alt'));
+  $('lvP').value = LV.mode === 1 ? 0.4 : LV.mode === 2 ? 0.5 : 0.4;
+  drawLever();
+});
+['lvP','lvM'].forEach(id => $(id).addEventListener('input', drawLever));
+(function(){
+  const sv = $('lvSvg'); let drag = false;
+  const setFrom = e => {
+    const b = sv.getBoundingClientRect(), x = (e.clientX - b.left) * 640 / b.width;
+    const v = clamp(Math.round((x - 60) / 260 / 0.05) * 0.05, 0.2, 1.8);
+    $('lvP').value = v.toFixed(2); drawLever();
+  };
+  sv.addEventListener('pointerdown', e => { drag = true; sv.setPointerCapture(e.pointerId); setFrom(e); });
+  sv.addEventListener('pointermove', e => { if (drag) setFrom(e); });
+  ['pointerup','pointercancel'].forEach(t => sv.addEventListener(t, () => drag = false));
+})();
+drawLever();
+
+chipGame('lvGame', 'Game: tuas jenis berapa?', 'Tentukan jenis tuas tiap alat. Ingat, lihat titik yang ada di tengah.',
+  [['1','Jenis 1'],['2','Jenis 2'],['3','Jenis 3']],
+  [
+    ['Gunting', '1', 'T (engsel) di tengah, antara pegangan (K) dan kertas (B)'],
+    ['Tang', '1', 'T di engsel, di tengah'],
+    ['Jungkat-jungkit', '1', 'T di tengah'],
+    ['Palu cakar saat mencabut paku', '1', 'T pada kepala palu yang menempel di kayu, di antara paku dan gagang'],
+    ['Pembuka tutup botol', '2', 'T di ujung atas tutup, B (tepi tutup) di tengah, K di gagang'],
+    ['Gerobak dorong beroda satu', '2', 'T di roda, B (muatan) di tengah, K di pegangan'],
+    ['Pemecah kemiri', '2', 'T di engsel ujung, kemiri (B) di tengah, K di pegangan'],
+    ['Alat pemotong kertas', '2', 'T di engsel ujung, kertas di tengah, K di pegangan'],
+    ['Pinset', '3', 'T di pangkal, jari (K) di tengah, benda dijepit (B) di ujung'],
+    ['Joran pancing', '3', 'T di tangan belakang, K di tangan depan, B (ikan) di ujung'],
+    ['Penjepit roti', '3', 'T di pangkal, K di tengah, roti di ujung'],
+    ['Sekop saat menyendok pasir', '3', 'T di tangan pada ujung gagang, K di tangan yang mengangkat, B di daun sekop']
+  ]);
+
+/* ---------- simulasi katrol ---------- */
+const KT = {mode: 'tetap'};
+function pulley(cx, cy, r){ return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#fff" stroke="${INK}" stroke-width="3"/><circle cx="${cx}" cy="${cy}" r="${r - 7}" fill="none" stroke="#c9cede" stroke-width="2"/><circle cx="${cx}" cy="${cy}" r="4" fill="${INK}"/>`; }
+function crate(cx, top, w, h, label){ return `<rect x="${cx - w / 2}" y="${top}" width="${w}" height="${h}" rx="6" fill="${C.coral}" stroke="${INK}" stroke-width="3"/>${txt(label, cx, top + h / 2 + 5, '#fff', 14, 'middle', 800)}`; }
+function hand(x, y){ return `<rect x="${x - 12}" y="${y - 9}" width="24" height="18" rx="7" fill="#ffd9b3" stroke="${INK}" stroke-width="2.5"/>`; }
+function support(x, y1, y2, k){ return `<line x1="${x}" y1="${y1}" x2="${x}" y2="${y2}" stroke="#9be7da" stroke-width="10" stroke-linecap="round"/>`; }
+function badge(x, y, k){ return `<circle cx="${x}" cy="${y}" r="9" fill="${C.teal}" stroke="${INK}" stroke-width="2"/>${txt(k, x, y + 4.5, '#fff', 12, 'middle', 800)}`; }
+function drawKatrol(){
+  const n = {tetap: 1, bebas: 2, takal: 4}[KT.mode];
+  const m = +$('ktM').value, h = +$('ktH').value, w = m * 10, F = w / n, s = n * h;
+  let g = `<rect x="30" y="0" width="300" height="16" fill="#c9cede" stroke="${INK}" stroke-width="2"/>`;
+  for (let x = 40; x < 330; x += 16) g += `<line x1="${x}" y1="16" x2="${x + 10}" y2="2" stroke="${INK}" stroke-width="1.2" opacity=".5"/>`;
+  const lab = m + ' kg';
+  if (KT.mode === 'tetap') {
+    const d = h * 60, top = 230 - d, hy = 170 + d;
+    g += `<line x1="180" y1="16" x2="180" y2="70" stroke="${INK}" stroke-width="4"/>`;
+    g += support(154, 72, top);
+    g += pulley(180, 70, 26);
+    g += `<path d="M154,${top} L154,70 A26,26 0 0 1 206,70 L206,${hy}" fill="none" stroke="${C.rope}" stroke-width="3"/>`;
+    g += `<line x1="154" y1="${top}" x2="154" y2="${top + 8}" stroke="${INK}" stroke-width="3"/>` + crate(154, top + 8, 60, 46, lab);
+    g += badge(140, (72 + top) / 2, 1);
+    g += hand(206, hy) + arr(232, hy - 18, 232, hy + 26, C.grape, 5) + txt('F', 246, hy + 10, C.grape, 15, 'start', 800);
+  } else if (KT.mode === 'bebas') {
+    const d = h * 50, py = 190 - d, hy = 140 - 2 * d;
+    g += support(150, 18, py) + support(206, hy + 10, py);
+    g += pulley(178, py, 28);
+    g += `<path d="M150,16 L150,${py} A28,28 0 0 0 206,${py} L206,${hy}" fill="none" stroke="${C.rope}" stroke-width="3"/>`;
+    g += `<line x1="178" y1="${py}" x2="178" y2="${py + 44}" stroke="${INK}" stroke-width="3"/>` + crate(178, py + 44, 60, 46, lab);
+    g += badge(136, (16 + py) / 2, 1) + badge(220, (hy + py) / 2, 2);
+    g += hand(206, hy) + arr(240, hy + 22, 240, hy - 22, C.grape, 5) + txt('F', 254, hy + 6, C.grape, 15, 'start', 800);
+  } else {
+    const d = h * 30, py = 180 - d, hy = 150 + 4 * d;
+    g += `<line x1="170" y1="16" x2="170" y2="60" stroke="${INK}" stroke-width="4"/><line x1="250" y1="16" x2="250" y2="60" stroke="${INK}" stroke-width="4"/>`;
+    [110, 150, 190, 230].forEach(x => g += support(x, x === 110 ? 18 : 62, py));
+    g += pulley(170, 60, 20) + pulley(250, 60, 20);
+    g += `<line x1="130" y1="${py}" x2="210" y2="${py}" stroke="${INK}" stroke-width="6" stroke-linecap="round"/>`;
+    g += pulley(130, py, 20) + pulley(210, py, 20);
+    g += `<path d="M110,16 L110,${py} A20,20 0 0 0 150,${py} L150,60 A20,20 0 0 1 190,60 L190,${py} A20,20 0 0 0 230,${py} L230,60 A20,20 0 0 1 270,60 L270,${hy}" fill="none" stroke="${C.rope}" stroke-width="3"/>`;
+    g += `<line x1="170" y1="${py}" x2="170" y2="${py + 30}" stroke="${INK}" stroke-width="3"/>` + crate(170, py + 30, 64, 46, lab);
+    [110, 150, 190, 230].forEach((x, i) => g += badge(x, 112 - d / 2, i + 1));
+    g += hand(270, hy) + arr(296, hy - 18, 296, hy + 26, C.grape, 5) + txt('F', 310, hy + 10, C.grape, 15, 'start', 800);
+  }
+  g += txt(`n = ${n} tali penopang`, 18, 312, INK, 14, 'start');
+  $('ktSvg').innerHTML = g;
+  $('ktMv').textContent = m + ' kg';
+  $('ktHv').textContent = fm(h) + ' m';
+  $('ktF').textContent = fm(F, 1) + ' N';
+  $('ktKM').textContent = n;
+  $('ktS').textContent = fm(s) + ' m';
+  $('ktW').textContent = fm(w * h, 0) + ' J';
+  const info = {
+    tetap: 'Katrol tetap hanya mengubah arah gaya: ditarik ke bawah, beban naik ke atas.',
+    bebas: 'Beban ditopang dua utas tali, masing-masing menahan setengah berat beban.',
+    takal: 'Empat utas tali menopang katrol bebas, jadi gaya tarik hanya seperempat berat beban.'
+  }[KT.mode];
+  $('ktSteps').innerHTML = `w = ${m} × 10 = ${fm(w, 0)} N → F = w / n = ${fm(w, 0)} / ${n} = <b>${fm(F, 1)} N</b><br>Beban naik ${fm(h)} m, tali ditarik n × h = <b>${fm(s)} m</b>.<br>Usaha tangan F × s = ${fm(F * s, 0)} J sama dengan usaha mengangkat w × h = ${fm(w * h, 0)} J.<br>${info}`;
+}
+document.querySelectorAll('[data-kt]').forEach(b => b.onclick = () => {
+  KT.mode = b.dataset.kt;
+  document.querySelectorAll('[data-kt]').forEach(x => x.className = 'btn ' + (x === b ? 'grape' : 'alt'));
+  drawKatrol();
+});
+['ktM','ktH'].forEach(id => $(id).addEventListener('input', drawKatrol));
+drawKatrol();
+
+/* ---------- simulasi bidang miring ---------- */
+function drawRamp(){
+  const h = +$('rmH').value;
+  const sMin = Math.ceil((h + 0.3) * 10) / 10;
+  $('rmS').min = sMin;
+  if (+$('rmS').value < sMin) $('rmS').value = sMin;
+  const s = +$('rmS').value, m = +$('rmM').value, w = m * 10;
+  /* skala menyesuaikan agar bidang miring selalu mengisi gambar; perbandingan s : h tetap benar */
+  const base = Math.sqrt(s * s - h * h), x0 = Math.atan2(h, base) > 0.7 ? 160 : 50, k = Math.min((480 - x0) / base, 200 / h), y0 = 250;
+  const x1 = x0 + base * k, y1 = y0 - h * k, th = Math.atan2(h, base), thd = th * 180 / Math.PI, Lp = s * k;
+  const F = w * h / s, KM = s / h;
+  const ux = Math.cos(th), uy = -Math.sin(th), nx = -Math.sin(th), ny = -Math.cos(th);
+  let g = `<rect x="0" y="${y0}" width="600" height="30" fill="#f1ecdf"/><line x1="0" y1="${y0}" x2="600" y2="${y0}" stroke="${INK}" stroke-width="3"/>`;
+  g += `<rect x="${r1(x1)}" y="${r1(y1)}" width="${r1(590 - x1)}" height="${r1(y0 - y1)}" fill="#d9dcea" stroke="${INK}" stroke-width="2.5"/>`;
+  g += `<polygon points="${x0},${y0} ${r1(x1)},${y0} ${r1(x1)},${r1(y1)}" fill="#ffe3a3" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>`;
+  /* sudut */
+  g += `<path d="M${x0 + 34},${y0} A34,34 0 0 0 ${r1(x0 + 34 * ux)},${r1(y0 + 34 * uy)}" fill="none" stroke="${INK}" stroke-width="2"/>`;
+  g += txt('θ', x0 + 46 * Math.cos(th / 2), y0 - 46 * Math.sin(th / 2) + 5, INK, 14);
+  /* label s sejajar bidang, di bagian bawah lintasan */
+  const sx0 = x0 + ux * Lp * 0.2 + nx * 14, sy0 = y0 + uy * Lp * 0.2 + ny * 14;
+  g += `<g transform="translate(${r1(sx0)},${r1(sy0)}) rotate(${r1(-thd)})">${txt('s = ' + fm(s, 1) + ' m', 0, 0, INK, 14)}</g>`;
+  /* peti di tengah lintasan */
+  const bx = x0 + ux * Lp * 0.5, by = y0 + uy * Lp * 0.5;
+  g += `<g transform="translate(${r1(bx)},${r1(by)}) rotate(${r1(-thd)})"><rect x="-24" y="-40" width="48" height="40" rx="5" fill="${C.coral}" stroke="${INK}" stroke-width="3"/>${txt(m + ' kg', 0, -15, '#fff', 13, 'middle', 800)}</g>`;
+  const cx = bx + nx * 20, cy = by + ny * 20;
+  /* gaya dorong F sejajar bidang */
+  const len = clamp(90 * F / w, 18, Math.max(18, Math.min(110, Lp * 0.5 - 34)));
+  const fx = bx + ux * 28 + nx * 20, fy = by + uy * 28 + ny * 20;
+  g += arr(fx, fy, fx + ux * len, fy + uy * len, C.grape, 5);
+  const steep = thd > 40;
+  g += steep ? txt('F = ' + fm(F, 1) + ' N', fx + ux * len * 0.5 + nx * 14 - 6, fy + uy * len * 0.5 + ny * 14, C.grape, 14, 'end')
+             : txt('F = ' + fm(F, 1) + ' N', fx + ux * len * 0.5 + nx * 34, fy + uy * len * 0.5 + ny * 34, C.grape, 14, 'middle');
+  /* berat */
+  const wy = Math.min(cy + 46, 274);
+  g += arr(cx, cy, cx, wy, C.coral, 4);
+  g += txt('w = ' + fm(w, 0) + ' N', steep ? cx - 8 : cx + 8, Math.min(cy + 40, 268), C.coral, 13, steep ? 'end' : 'start');
+  /* tinggi h */
+  g += arr(x1 + 16, (y0 + y1) / 2, x1 + 16, y1 + 2, INK, 2, 8) + arr(x1 + 16, (y0 + y1) / 2, x1 + 16, y0 - 2, INK, 2, 8);
+  g += txt('h = ' + fm(h, 1) + ' m', x1 + 24, (y0 + y1) / 2 + 5, INK, 14, 'start');
+  $('rmSvg').innerHTML = g;
+  $('rmHv').textContent = fm(h, 1) + ' m';
+  $('rmSv').textContent = fm(s, 1) + ' m';
+  $('rmMv').textContent = m + ' kg';
+  $('rmF').textContent = fm(F, 1) + ' N';
+  $('rmKM').textContent = fm(KM);
+  $('rmA').textContent = fm(thd, 1) + '°';
+  $('rmW').textContent = fm(w * h, 0) + ' J';
+  $('rmSteps').innerHTML = `F × s = w × h → F = ${fm(w, 0)} × ${fm(h, 1)} / ${fm(s, 1)} = <b>${fm(F, 1)} N</b><br>KM = s / h = ${fm(s, 1)} / ${fm(h, 1)} = <b>${fm(KM)}</b>. ${KM >= 3 ? 'Papan cukup landai, gaya dorong jauh lebih kecil dari berat peti.' : KM < 1.5 ? 'Papan sangat curam, gaya dorong hampir sebesar berat peti.' : 'Coba perpanjang papan untuk memperkecil gaya dorong.'}`;
+}
+['rmH','rmS','rmM'].forEach(id => $(id).addEventListener('input', drawRamp));
+drawRamp();
+
+/* ---------- roda berporos ---------- */
+function drawAxle(){
+  const R = +$('raR').value, r = +$('raPr').value, w = 200, F = w * r / R, k = 1.6;
+  const cx = 120, cy = 100, Rp = R * k, rp = r * k;
+  let g = `<rect x="0" y="196" width="320" height="24" fill="#cfe7ff"/><line x1="0" y1="196" x2="320" y2="196" stroke="${INK}" stroke-width="2"/>`;
+  g += `<circle cx="${cx}" cy="${cy}" r="${Rp}" fill="none" stroke="${INK}" stroke-width="5"/>`;
+  for (let i = 0; i < 4; i++) { const a = i * Math.PI / 4; g += `<line x1="${r1(cx - Rp * Math.cos(a))}" y1="${r1(cy - Rp * Math.sin(a))}" x2="${r1(cx + Rp * Math.cos(a))}" y2="${r1(cy + Rp * Math.sin(a))}" stroke="${INK}" stroke-width="2" opacity=".55"/>`; }
+  g += `<circle cx="${cx}" cy="${cy}" r="${rp}" fill="${C.sun}" stroke="${INK}" stroke-width="3"/>`;
+  g += `<line x1="${r1(cx + rp)}" y1="${cy}" x2="${r1(cx + rp)}" y2="160" stroke="${C.rope}" stroke-width="3"/>`;
+  g += `<path d="M${r1(cx + rp - 16)},160 L${r1(cx + rp + 16)},160 L${r1(cx + rp + 12)},190 L${r1(cx + rp - 12)},190 Z" fill="${C.coral}" stroke="${INK}" stroke-width="2.5"/>`;
+  g += txt('200 N', cx + rp + 22, 182, C.coral, 13, 'start');
+  g += arr(cx - Rp, cy - 6, cx - Rp, cy + 46, C.grape, 5);
+  g += txt('F', cx - Rp - 10, cy + 40, C.grape, 15, 'end', 800);
+  g += `<line x1="${cx}" y1="${cy}" x2="${r1(cx - Rp * .7071)}" y2="${r1(cy - Rp * .7071)}" stroke="${C.grape}" stroke-width="3" stroke-dasharray="5 4"/>`;
+  g += txt('R', cx - Rp * .45 - 8, cy - Rp * .45 - 4, C.grape, 15, 'end', 800);
+  g += txt('r', cx + rp / 2, cy - rp - 4, INK, 14, 'middle', 800);
+  g += txt(`KM = R / r = ${R} / ${r}`, 312, 30, INK, 14, 'end');
+  g += txt(`= ${fm(R / r)}`, 312, 50, INK, 16, 'end', 800);
+  $('raSvg').innerHTML = g;
+  $('raRv').textContent = R + ' cm'; $('raPrv').textContent = r + ' cm';
+  $('raF').textContent = fm(F, 1) + ' N';
+  $('raKM').textContent = fm(R / r);
+}
+['raR','raPr'].forEach(id => $(id).addEventListener('input', drawAxle));
+drawAxle();
+
+/* ---------- roda gigi ---------- */
+const GR = {a: 0, revA: 0, run: null};
+function gearPath(N, rp){
+  const ro = rp + 5, rr = rp - 5, pa = 2 * Math.PI / N;
+  let d = '';
+  for (let i = 0; i < N; i++) {
+    const a = i * pa;
+    const pts = [[rr, a - pa * .5], [rr, a - pa * .26], [ro, a - pa * .14], [ro, a + pa * .14], [rr, a + pa * .26]];
+    pts.forEach(([r, t], j) => d += (i === 0 && j === 0 ? 'M' : 'L') + r1(r * Math.cos(t)) + ',' + r1(r * Math.sin(t)));
+  }
+  return d + 'Z';
+}
+function gearSVG(N, rp, col){
+  let g = `<path d="${gearPath(N, rp)}" fill="${col}" stroke="${INK}" stroke-width="2.5" stroke-linejoin="round"/>`;
+  g += `<circle r="${r1(rp * .55)}" fill="#fff" stroke="${INK}" stroke-width="2" opacity=".9"/>`;
+  for (let i = 0; i < 3; i++) { const t = i * 2 * Math.PI / 3; g += `<line x1="0" y1="0" x2="${r1(rp * .55 * Math.cos(t))}" y2="${r1(rp * .55 * Math.sin(t))}" stroke="${INK}" stroke-width="3"/>`; }
+  g += `<circle r="6" fill="${INK}"/><circle cx="${r1(rp * .75)}" cy="0" r="5" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
+  return g;
+}
+function drawGears(){
+  const NA = +$('grA').value, NB = +$('grB').value, m = 4, rA = NA * m / 2, rB = NB * m / 2;
+  const ax = (560 - 2 * rA - 2 * rB) / 2 + rA, bx = ax + rA + rB, cy = 120;
+  const aDeg = GR.a, bDeg = 180 + 180 / NB - GR.a * NA / NB;
+  let g = `<g transform="translate(${r1(ax)},${cy}) rotate(${r1(aDeg)})">${gearSVG(NA, rA, C.sun)}</g>`;
+  g += `<g transform="translate(${r1(bx)},${cy}) rotate(${r1(bDeg)})">${gearSVG(NB, rB, C.sky)}</g>`;
+  g += txt('A · ' + NA + ' gigi', ax, 234, INK, 14) + txt('B · ' + NB + ' gigi', bx, 234, INK, 14);
+  $('grSvg').innerHTML = g;
+  const ratio = NA / NB;
+  $('grAv').textContent = NA; $('grBv').textContent = NB;
+  $('grRatio').textContent = fm(ratio) + ' kali';
+  $('grNa').textContent = fm(GR.revA, 1);
+  $('grNb').textContent = fm(GR.revA * ratio, 1);
+  $('grSteps').innerHTML = `n<sub>A</sub> × N<sub>A</sub> = n<sub>B</sub> × N<sub>B</sub> → 1 × ${NA} = n<sub>B</sub> × ${NB} → n<sub>B</sub> = <b>${fm(ratio)} putaran</b>, berlawanan arah dengan A.<br>` +
+    (ratio > 1 ? 'B lebih kecil, jadi berputar lebih cepat tetapi momen gayanya (kekuatan memutarnya) lebih kecil.' : ratio < 1 ? 'B lebih besar, jadi berputar lebih lambat tetapi lebih kuat memutar. Susunan ini dipakai untuk menghemat gaya.' : 'Jumlah gigi sama, jadi kecepatan putarnya sama, hanya arahnya berlawanan.');
+}
+function grStop(){ if (GR.run) { cancelAnimationFrame(GR.run); GR.run = null; } $('grPlay').textContent = 'Jalankan'; }
+$('grPlay').onclick = () => {
+  if (GR.run) { grStop(); return; }
+  $('grPlay').textContent = 'Jeda';
+  let last = 0;
+  const step = t => {
+    const dt = last ? Math.min((t - last) / 1000, .05) : 0; last = t;
+    GR.a += 40 * dt; GR.revA += 40 * dt / 360;
+    drawGears();
+    GR.run = requestAnimationFrame(step);
+  };
+  GR.run = requestAnimationFrame(step);
+};
+$('grReset').onclick = () => { GR.a = 0; GR.revA = 0; drawGears(); };
+['grA','grB'].forEach(id => $(id).addEventListener('input', () => { GR.a = 0; GR.revA = 0; drawGears(); }));
+document.addEventListener('tabshow', e => { if (e.detail !== 'roda') grStop(); });
+drawGears();
+
+/* ---------- kuis ---------- */
+const QUIZ = [
+  ['Pesawat sederhana membantu pekerjaan manusia. Besaran yang <b>tidak</b> dapat diperkecil oleh pesawat sederhana adalah...', ['besar gaya','usaha','arah gaya yang nyaman','kecepatan gerak'], 1,
+    'Pesawat sederhana hanya menukar gaya dengan jarak. Usaha W = F × s tetap sama, bahkan dalam kenyataan sedikit lebih besar karena gesekan.', 'konsep'],
+  ['Pinset termasuk tuas jenis...', ['1','2','3','bukan tuas'], 2,
+    'Titik tumpu di pangkal pinset, jari menekan di tengah (kuasa), benda dijepit di ujung (beban). Urutan T-K-B, kuasa di tengah: jenis 3.', 'tuas'],
+  ['Beban 600 N diletakkan 0,5 m dari titik tumpu tuas. Kuasa bekerja 1,5 m dari titik tumpu di sisi lain. Gaya kuasa minimal adalah...', ['100 N','200 N','300 N','1.800 N'], 1,
+    'w × l<sub>b</sub> = F × l<sub>k</sub> → 600 × 0,5 = F × 1,5 → F = 300 / 1,5 = 200 N. KM = 1,5 / 0,5 = 3.', 'tuas'],
+  ['Takal dengan 6 utas tali penopang dipakai mengangkat mesin 1.800 N. Jika tali ditarik sejauh 3 m, gaya tarik dan kenaikan mesin adalah...', ['300 N dan 0,5 m','300 N dan 18 m','600 N dan 1 m','1.800 N dan 3 m'], 0,
+    'F = w / n = 1.800 / 6 = 300 N. Beban naik s / n = 3 / 6 = 0,5 m. Cek usaha: 300 × 3 = 1.800 × 0,5 = 900 J.', 'katrol'],
+  ['Ember berisi air bermassa 12 kg ditimba dengan sebuah katrol tetap (g = 10 m/s²). Gaya tarik minimal dan keuntungan memakai katrol ini adalah...', ['60 N, menghemat gaya','120 N, mengubah arah gaya','120 N, menghemat gaya','240 N, mengubah arah gaya'], 1,
+    'Katrol tetap punya KM = 1, jadi F = w = 12 × 10 = 120 N. Keuntungannya hanya mengubah arah gaya: kita menarik ke bawah sambil memanfaatkan berat badan.', 'katrol'],
+  ['Peti seberat 1.000 N didorong melalui papan licin sepanjang 5 m ke atas panggung setinggi 1 m. Gaya dorong minimalnya adalah...', ['100 N','200 N','500 N','5.000 N'], 1,
+    'F × s = w × h → F × 5 = 1.000 × 1 → F = 200 N. KM = s / h = 5.', 'miring'],
+  ['Saat lengan bawah mengangkat beban, siku menjadi titik tumpu dan otot bisep menarik di antara siku dan telapak tangan. Pernyataan yang benar adalah...', ['tuas jenis 1, menghemat gaya','tuas jenis 2, menghemat gaya','tuas jenis 3, gaya otot lebih besar dari beban tetapi tangan bergerak lebih jauh dan cepat','tuas jenis 3, gaya otot lebih kecil dari beban'], 2,
+    'Urutan T (siku) - K (bisep) - B (tangan): jenis 3 dengan KM &lt; 1. Otot harus menarik lebih kuat dari beban, tetapi pemendekan otot yang sedikit menghasilkan gerak tangan yang jauh dan cepat.', 'tubuh'],
+  ['Roda gigi A (40 gigi) memutar roda gigi B (10 gigi) yang bersinggungan langsung. Saat A berputar 1 kali, B berputar...', ['¼ kali, searah A','4 kali, searah A','4 kali, berlawanan arah A','10 kali, berlawanan arah A'], 2,
+    'n<sub>A</sub> × N<sub>A</sub> = n<sub>B</sub> × N<sub>B</sub> → 1 × 40 = n<sub>B</sub> × 10 → n<sub>B</sub> = 4. Roda gigi yang bersinggungan langsung selalu berputar berlawanan arah.', 'roda']
+];
+const TABNAME = Object.fromEntries(SECTIONS.map(s => [s[0], s[1]]));
+function buildQuiz(quiz){
+  let answered = 0, right = 0; const wrongTabs = new Set();
+  $('quizResult').style.display = 'none';
+  $('quizBox').innerHTML = quiz.map((q, i) => `
+    <div class="q" data-i="${i}">
+      <div><span class="pill" style="background:var(--grape);color:#fff">Soal ${i+1}</span> <b>${q[0]}</b></div>
+      <div class="opts">${q[1].map((o, j) => `<button data-j="${j}">${'ABCDE'[j]}. ${o}</button>`).join('')}</div>
+      <div class="why">${q[3]}</div>
+    </div>`).join('');
+  document.querySelectorAll('#quizBox .q').forEach(box => {
+    const q = quiz[box.dataset.i];
+    box.querySelectorAll('button').forEach(b => b.onclick = () => {
+      if (box.classList.contains('answered')) return;
+      box.classList.add('answered'); answered++;
+      const j = +b.dataset.j;
+      if (j === q[2]) right++; else { b.classList.add('no'); wrongTabs.add(q[4]); }
+      box.querySelectorAll('button')[q[2]].classList.add('ok');
+      box.querySelectorAll('button').forEach(x => x.disabled = true);
+      $('quizLive').textContent = `Terjawab ${answered} dari ${quiz.length}`;
+      if (answered === quiz.length) {
+        const pct = Math.round(right / quiz.length * 100);
+        $('quizResult').style.display = 'block';
+        $('quizScore').textContent = `Skor: ${pct}`;
+        $('quizMsg').textContent = `${right} dari ${quiz.length} soal benar. ` + (pct >= 90 ? 'Luar biasa, konsep pesawat sederhana sudah kamu kuasai. Siap untuk soal OSN!' :
+          pct >= 70 ? 'Bagus sekali. Baca lagi pembahasan soal yang salah.' :
+          pct >= 50 ? 'Lumayan. Coba lagi simulasinya, lalu ulangi kuis.' :
+          'Tidak apa-apa. Pelajari lagi tiap bagian pelan-pelan, lalu coba kuis sekali lagi.') +
+          (wrongTabs.size ? ' Bagian yang sebaiknya dibaca ulang:' : '');
+        $('quizReview').innerHTML = [...wrongTabs].map(t => `<button class="btn alt" data-rev="${t}">${TABNAME[t]}</button>`).join('');
+        $('quizReview').querySelectorAll('[data-rev]').forEach(b => b.onclick = () => show(b.dataset.rev, true));
+        $('quizResult').scrollIntoView({behavior: REDUCED ? 'auto' : 'smooth', block:'center'});
+        if (pct >= 75) confetti();
+      }
+    });
+  });
+  $('quizLive').textContent = `Terjawab 0 dari ${quiz.length}`;
+  $('quizRetry').onclick = () => { buildQuiz(quiz); window.scrollTo({top: $('kuis').offsetTop - 70, behavior: REDUCED ? 'auto' : 'smooth'}); };
+}
+buildQuiz(QUIZ);
+
+/* ---------- confetti ---------- */
+function confetti(){
+  if (REDUCED) return;
+  const c = $('confetti'), ctx = c.getContext('2d');
+  c.width = innerWidth; c.height = innerHeight;
+  const cols = ['#ff6b6b','#ffc93c','#20bfa9','#7b61ff','#3fa7f5','#e056a0'];
+  const ps = Array.from({length: 160}, () => ({x: Math.random()*c.width, y: -20 - Math.random()*c.height*0.5, vx: (Math.random()-.5)*3, vy: 2 + Math.random()*3, r: 4 + Math.random()*5, a: Math.random()*6, col: cols[Math.floor(Math.random()*cols.length)]}));
+  let f = 0;
+  (function step(){
+    ctx.clearRect(0, 0, c.width, c.height);
+    ps.forEach(p => { p.x += p.vx; p.y += p.vy; p.a += .1; ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.a); ctx.fillStyle = p.col; ctx.fillRect(-p.r/2, -p.r/2, p.r, p.r*1.6); ctx.restore(); });
+    if (++f < 200) requestAnimationFrame(step); else ctx.clearRect(0, 0, c.width, c.height);
+  })();
+}
+
+/* ---------- maskot Kiko si katrol ---------- */
+const KIKO = `<line x1="31" y1="2" x2="31" y2="14" stroke="#2b2d42" stroke-width="3"/>
+  <path d="M7,40 L7,74 M55,40 L55,74" stroke="#8a5a2b" stroke-width="3" fill="none"/>
+  <circle cx="31" cy="40" r="25" fill="#ffc93c" stroke="#2b2d42" stroke-width="3"/>
+  <circle cx="31" cy="40" r="18" fill="#ffe08a" stroke="#2b2d42" stroke-width="2"/>
+  <path d="M14,26 Q20,18 28,17" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="24" cy="37" r="3.2" fill="#2b2d42"/><circle cx="38" cy="37" r="3.2" fill="#2b2d42"/><circle cx="25" cy="36" r="1" fill="#fff"/><circle cx="39" cy="36" r="1" fill="#fff"/>
+  <path d="M24,45 Q31,51 38,45" fill="none" stroke="#2b2d42" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="18.5" cy="44" r="3" fill="#ff6b6b" opacity=".5"/><circle cx="43.5" cy="44" r="3" fill="#ff6b6b" opacity=".5"/>`;
+document.querySelectorAll('svg.kiko').forEach(el => { el.setAttribute('viewBox', '0 0 62 76'); el.innerHTML = KIKO; });
+
+/* ---------- mulai ---------- */
+let start = SECTIONS[0][0];
+try { const s = localStorage.getItem(TAB_KEY); if (s && $(s)) start = s; } catch(e){}
+show(start, false);
+window.scrollTo(0, 0);
+</script>

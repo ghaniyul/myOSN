@@ -1,0 +1,670 @@
+{
+  "id": "15h",
+  "judul": "Sistem Reproduksi",
+  "soal": [
+    {
+      "id": "15h-01",
+      "level": "OSK",
+      "teks": "Urutan yang benar dari empat bagian berikut, sesuai jalan yang dilalui sperma sejak dibentuk sampai keluar dari tubuh, adalah ...",
+      "opsi": [
+        "epididimis → tubulus seminiferus → vas deferens → uretra",
+        "tubulus seminiferus → vas deferens → epididimis → uretra",
+        "tubulus seminiferus → epididimis → uretra → vas deferens",
+        "tubulus seminiferus → epididimis → vas deferens → uretra"
+      ],
+      "kunci": 3,
+      "pembahasan": "Sperma dibuat di tubulus seminiferus di dalam testis, lalu dimatangkan dan disimpan di epididimis. Saat ejakulasi, sperma dialirkan melalui vas deferens dan duktus ejakulatorius ke uretra. Anggapan bahwa sperma dibuat di epididimis adalah miskonsepsi yang sering muncul."
+    },
+    {
+      "id": "15h-02",
+      "level": "OSK",
+      "teks": "Kedua tuba Fallopi seorang wanita tersumbat, padahal ovulasinya normal dan rahimnya sehat. Mengapa ia sulit hamil secara alami?",
+      "opsi": [
+        "Ovarium tidak lagi menghasilkan hormon estrogen dan progesteron",
+        "Sperma dan oosit tidak dapat bertemu, padahal pembuahan normal terjadi di tuba Fallopi",
+        "Endometrium tidak dapat menebal karena tidak mendapat aliran darah",
+        "Oosit tidak dapat dibentuk karena ovarium kekurangan rangsangan hormon"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pembuahan umumnya terjadi di ampula, bagian tuba Fallopi yang paling lebar. Jika tuba tersumbat, oosit yang diovulasikan tidak dapat bertemu sperma. Ovarium dan rahim tetap bekerja normal, sehingga produksi hormon dan penebalan endometrium tidak terganggu. Kasus seperti ini dapat dibantu dengan bayi tabung, yaitu pembuahan di luar tubuh."
+    },
+    {
+      "id": "15h-03",
+      "level": "OSK",
+      "teks": "Sebanyak 50 spermatosit primer dan 50 oosit primer masing-masing menyelesaikan meiosis secara sempurna. Jumlah sperma dan ovum yang dihasilkan berturut-turut adalah ...",
+      "opsi": [
+        "200 dan 50",
+        "200 dan 200",
+        "100 dan 50",
+        "50 dan 50"
+      ],
+      "kunci": 0,
+      "pembahasan": "Satu spermatosit primer menghasilkan 4 spermatid yang berkembang menjadi 4 sperma, sehingga 50 × 4 = 200 sperma. Pada oogenesis, pembagian sitoplasma tidak rata: satu oosit primer hanya menghasilkan 1 ovum, sedangkan sisanya menjadi badan polar yang akhirnya mati. Jadi 50 oosit primer menghasilkan 50 ovum."
+    },
+    {
+      "id": "15h-04",
+      "level": "OSK",
+      "teks": "Pada pria, LH (disebut juga ICSH) dihasilkan hipofisis anterior. Jika sekresi LH seorang pria sangat rendah, proses yang paling langsung terganggu adalah ...",
+      "opsi": [
+        "pembentukan fruktosa oleh vesikula seminalis",
+        "pelepasan GnRH oleh hipotalamus",
+        "pembentukan testosteron oleh sel Leydig",
+        "pengeluaran lendir oleh kelenjar Cowper"
+      ],
+      "kunci": 2,
+      "pembahasan": "LH merangsang sel Leydig (sel interstisial) di testis untuk membuat testosteron. Jika LH rendah, kadar testosteron turun sehingga spermatogenesis dan ciri kelamin sekunder ikut terganggu. GnRH dibuat hipotalamus dan justru berada sebelum LH dalam rantai komando hormon, sedangkan fruktosa dan lendir dibuat kelenjar tambahan, bukan dirangsang langsung oleh LH."
+    },
+    {
+      "id": "15h-05",
+      "level": "OSK",
+      "teks": "Pada sebagian bayi laki-laki, testis tidak turun ke skrotum dan tetap berada di rongga perut. Jika tidak ditangani, ia berisiko mandul. Alasan utamanya adalah ...",
+      "opsi": [
+        "testis di rongga perut tidak mendapat aliran darah sama sekali",
+        "sperma yang dibentuk di rongga perut tidak memiliki saluran untuk menuju epididimis dan vas deferens",
+        "spermatogenesis memerlukan suhu sekitar 2 sampai 3 °C lebih rendah daripada suhu rongga tubuh",
+        "hormon testosteron hanya dapat dibuat oleh kulit skrotum"
+      ],
+      "kunci": 2,
+      "pembahasan": "Skrotum menjaga testis berada sekitar 2 sampai 3 °C di bawah suhu tubuh, suhu yang diperlukan agar spermatogenesis berjalan baik. Testis di rongga perut terlalu hangat sehingga pembentukan sperma terganggu. Testis tetap mendapat darah, dan testosteron dibuat sel Leydig di dalam testis, bukan oleh skrotum."
+    },
+    {
+      "id": "15h-06",
+      "level": "OSK",
+      "teks": "Siklus menstruasi Rina teratur, yaitu 32 hari. Fase luteal (dari ovulasi sampai menstruasi berikutnya) relatif tetap, sekitar 14 hari, seperti pada siklus 28 hari yang ovulasinya sekitar hari ke-14. Jika hari pertama menstruasi dihitung sebagai hari ke-1, ovulasi Rina kira-kira terjadi pada ...",
+      "opsi": [
+        "hari ke-18",
+        "hari ke-14",
+        "hari ke-16",
+        "hari ke-20"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada siklus 28 hari, ovulasi sekitar hari ke-14, yaitu 28 − 14. Dengan cara yang sama, pada siklus 32 hari ovulasi sekitar hari ke-32 − 14 = 18. Membagi dua panjang siklus (hari ke-16) atau selalu memakai hari ke-14 keliru, karena yang relatif tetap adalah fase luteal, bukan fase folikel."
+    },
+    {
+      "id": "15h-07",
+      "level": "OSP",
+      "teks": "Grafik menunjukkan perubahan kadar empat hormon selama satu siklus menstruasi 28 hari tanpa kehamilan. Hormon S dan kelenjar penghasilnya adalah ...",
+      "opsi": [
+        "estrogen, dihasilkan folikel yang sedang tumbuh",
+        "progesteron, dihasilkan korpus luteum",
+        "LH, dihasilkan hipofisis anterior",
+        "progesteron, dihasilkan hipofisis anterior"
+      ],
+      "kunci": 1,
+      "pembahasan": "Hormon S berasal dari ovarium dan memuncak sekitar hari ke-21, setelah ovulasi, lalu turun menjelang akhir siklus. Pola ini khas progesteron yang dibuat korpus luteum, yaitu sisa folikel setelah ovulasi. Hormon R yang memuncak sebelum ovulasi adalah estrogen dari folikel, sedangkan Q yang melonjak tajam sekitar hari ke-14 adalah LH dari hipofisis.",
+      "gambar": {
+        "file": "15h-07.png",
+        "alt": "Grafik kadar hormon P dan Q dari hipofisis anterior serta hormon R dan S dari ovarium selama siklus 28 hari"
+      }
+    },
+    {
+      "id": "15h-08",
+      "level": "OSP",
+      "teks": "Pil kontrasepsi kombinasi mengandung estrogen dan progesteron sintetis yang diminum setiap hari. Pil ini mencegah kehamilan terutama karena ...",
+      "opsi": [
+        "estrogen dan progesteron membunuh sperma di dalam vagina",
+        "kedua hormon itu memicu lonjakan LH sehingga ovulasi terjadi lebih awal dan oosit cepat mati",
+        "kedua hormon itu meluruhkan endometrium setiap hari",
+        "kadar estrogen dan progesteron yang tinggi menekan pelepasan FSH dan LH sehingga tidak terjadi ovulasi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Estrogen dan progesteron bekerja dengan umpan balik negatif terhadap hipotalamus dan hipofisis, seperti yang terjadi secara alami pada fase luteal. Akibatnya FSH tidak menumbuhkan folikel dan lonjakan LH tidak terjadi, sehingga tidak ada ovulasi. Pil tidak membunuh sperma; karena itu pil juga tidak melindungi dari infeksi menular seksual."
+    },
+    {
+      "id": "15h-09",
+      "level": "OSP",
+      "teks": "Jika terjadi kehamilan, menstruasi berikutnya tidak datang. Hal ini terjadi karena ...",
+      "opsi": [
+        "hCG dari trofoblas embrio menjaga korpus luteum tetap membuat progesteron sehingga endometrium tidak luruh",
+        "LH dari hipofisis terus melonjak setelah ovulasi sehingga folikel-folikel baru terus matang dan menggantikan korpus luteum",
+        "FSH meningkat sehingga korpus luteum berubah kembali menjadi folikel",
+        "embrio menyerap seluruh estrogen ibu sehingga endometrium berhenti tumbuh"
+      ],
+      "kunci": 0,
+      "pembahasan": "Tanpa kehamilan, korpus luteum mengecil setelah sekitar dua minggu, progesteron turun, dan endometrium luruh menjadi menstruasi. Jika ada embrio, trofoblasnya membuat hCG yang mempertahankan korpus luteum, sehingga progesteron tetap tinggi dan endometrium tetap tebal. hCG inilah yang dideteksi alat uji kehamilan."
+    },
+    {
+      "id": "15h-10",
+      "level": "OSP",
+      "teks": "Perhatikan pernyataan tentang oogenesis pada manusia berikut.\n(1) Sel yang dilepaskan saat ovulasi adalah oosit sekunder.\n(2) Meiosis II baru selesai setelah sperma masuk ke dalam oosit.\n(3) Badan polar pertama bersifat diploid (2n).\n(4) Oosit primer sudah terbentuk sejak masih janin.\nPernyataan yang benar adalah ...",
+      "opsi": [
+        "(1), (2), dan (3)",
+        "(2), (3), dan (4)",
+        "(1), (2), dan (4)",
+        "(1) dan (3)"
+      ],
+      "kunci": 2,
+      "pembahasan": "Oosit primer terbentuk sejak masa janin dan berhenti di profase I sampai pubertas. Menjelang ovulasi, meiosis I selesai menghasilkan oosit sekunder dan badan polar pertama yang keduanya haploid, lalu oosit sekunder diovulasikan dalam keadaan berhenti di metafase II. Meiosis II baru tuntas setelah sperma masuk. Jadi pernyataan (3) salah karena badan polar pertama haploid."
+    },
+    {
+      "id": "15h-11",
+      "level": "OSP",
+      "teks": "Sepasang anak kembar terdiri atas satu laki-laki dan satu perempuan. Kesimpulan yang tepat mengenai asal kembar ini adalah ...",
+      "opsi": [
+        "Kembar monozigot, karena keduanya lahir pada waktu yang sama",
+        "Kembar monozigot, karena satu zigot dapat membelah menjadi embrio XX dan embrio XY",
+        "Kembar dizigot, karena berasal dari satu ovum yang dibuahi dua sperma",
+        "Kembar dizigot, karena berasal dari dua ovum yang dibuahi dua sperma berbeda"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kembar monozigot berasal dari satu zigot yang membelah, sehingga gen dan kromosom kelaminnya sama dan jenis kelaminnya pun sama. Kembar laki-laki dan perempuan memiliki kromosom kelamin berbeda (XY dan XX), jadi berasal dari dua ovum yang masing-masing dibuahi sperma yang berbeda. Satu ovum yang dibuahi dua sperma tidak menghasilkan kembar normal."
+    },
+    {
+      "id": "15h-12",
+      "level": "OSP",
+      "teks": "Seorang pria menjalani vasektomi, yaitu pemotongan dan pengikatan kedua vas deferens. Beberapa bulan kemudian, yang terjadi pada semennya adalah ...",
+      "opsi": [
+        "semen tidak keluar sama sekali karena salurannya terputus",
+        "volumenya hampir tidak berubah, tetapi tidak mengandung sperma",
+        "volumenya berkurang sekitar 70% karena cairan vesikula seminalis tertahan",
+        "semen tetap mengandung sperma, tetapi spermanya tidak dapat bergerak"
+      ],
+      "kunci": 1,
+      "pembahasan": "Sperma dan cairan dari testis hanya menyumbang sekitar 2 sampai 5% volume semen. Sebagian besar volume berasal dari vesikula seminalis (sekitar 60 sampai 70%) dan prostat, yang salurannya bergabung setelah bagian vas deferens yang dipotong. Karena itu semen tetap keluar dengan volume hampir sama, hanya tanpa sperma."
+    },
+    {
+      "id": "15h-13",
+      "level": "OSN",
+      "teks": "Tikus betina dewasa dibagi menjadi tiga kelompok:\nA: tidak diberi perlakuan\nB: kedua ovariumnya diangkat\nC: kedua ovariumnya diangkat, lalu disuntik estrogen dan progesteron setiap hari\nDua minggu kemudian kadar FSH dalam darah diukur. Hasil yang paling mungkin adalah ...",
+      "opsi": [
+        "FSH kelompok B paling rendah karena FSH dibuat oleh ovarium yang sudah diangkat",
+        "FSH kelompok B paling tinggi karena tidak ada lagi umpan balik negatif dari hormon ovarium, sedangkan suntikan hormon pada C menekan FSH kembali",
+        "FSH kelompok C paling tinggi karena estrogen dan progesteron dosis tinggi yang disuntikkan setiap hari merangsang hipofisis anterior membuat lebih banyak FSH",
+        "FSH ketiga kelompok sama karena FSH hanya diatur GnRH dan tidak dipengaruhi ovarium"
+      ],
+      "kunci": 1,
+      "pembahasan": "FSH dibuat hipofisis anterior, bukan ovarium. Estrogen, progesteron, dan inhibin dari ovarium menekan pelepasan GnRH dan FSH (umpan balik negatif). Tanpa ovarium, penekanan ini hilang sehingga FSH melonjak, seperti yang terjadi pada wanita setelah menopause. Pemberian estrogen dan progesteron dari luar mengembalikan umpan balik negatif sehingga FSH kelompok C turun."
+    },
+    {
+      "id": "15h-14",
+      "level": "OSN",
+      "teks": "Kandungan DNA sebuah spermatid dinyatakan sebagai x. Dalam suatu sediaan jaringan testis terdapat 10 spermatosit primer yang DNA-nya sudah bereplikasi, 20 spermatosit sekunder, dan 40 spermatid. Jumlah total DNA di dalam ketujuh puluh sel tersebut adalah ...",
+      "opsi": [
+        "100x",
+        "80x",
+        "160x",
+        "120x"
+      ],
+      "kunci": 3,
+      "pembahasan": "Spermatid haploid dengan kromosom berkromatid tunggal memiliki DNA x. Spermatosit sekunder juga haploid, tetapi setiap kromosomnya masih terdiri atas dua kromatid, sehingga DNA-nya 2x. Spermatosit primer diploid yang sudah bereplikasi memiliki DNA 4x. Totalnya 10 × 4x + 20 × 2x + 40 × x = 40x + 40x + 40x = 120x."
+    },
+    {
+      "id": "15h-15",
+      "level": "OSN",
+      "teks": "Pada program bayi tabung, wanita disuntik FSH selama beberapa hari agar banyak folikel tumbuh. Setelah folikel cukup besar, dokter menyuntikkan hCG sekitar 36 jam sebelum oosit diambil dari ovarium. Suntikan hCG pada tahap ini meniru peran hormon ...",
+      "opsi": [
+        "FSH, karena FSH menumbuhkan folikel-folikel baru",
+        "progesteron, karena progesteron mematangkan endometrium",
+        "LH, karena lonjakan LH memicu pematangan akhir oosit dan ovulasi",
+        "estrogen, karena estrogen menghambat pelepasan FSH"
+      ],
+      "kunci": 2,
+      "pembahasan": "hCG memiliki struktur dan kerja yang mirip LH; secara alami hCG mempertahankan korpus luteum seperti yang dilakukan LH. Dalam siklus normal, lonjakan LH menjelang ovulasi memicu pematangan akhir oosit dan pecahnya folikel. Karena itu hCG disuntikkan sebagai pengganti lonjakan LH, lalu oosit diambil sesaat sebelum ovulasi terjadi. FSH sudah diberikan sebelumnya untuk menumbuhkan folikel."
+    },
+    {
+      "id": "15h-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Cairan semen yang mengandung fruktosa sebagai bahan bakar sperma dan menyumbang sekitar 60 sampai 70% volume semen dihasilkan oleh ....",
+      "opsi": [
+        "kelenjar prostat",
+        "kelenjar Cowper",
+        "vesikula seminalis",
+        "epididimis"
+      ],
+      "kunci": 2,
+      "pembahasan": "Vesikula seminalis menyumbang sekitar 60 sampai 70% volume semen dan cairannya berisi fruktosa sebagai sumber energi sperma. Kelenjar prostat menyumbang sekitar 20 sampai 30% berupa cairan encer seperti susu berisi asam sitrat. Kelenjar Cowper hanya mengeluarkan sedikit lendir, dan epididimis adalah tempat pematangan sperma."
+    },
+    {
+      "id": "15h-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sperma yang baru dibentuk di testis belum mampu bergerak dan membuahi. Sperma dimatangkan dan disimpan sampai siap di ....",
+      "opsi": [
+        "epididimis",
+        "tubulus seminiferus",
+        "vesikula seminalis",
+        "kelenjar prostat"
+      ],
+      "kunci": 0,
+      "pembahasan": "Epididimis adalah tempat sperma dimatangkan selama sekitar 2 minggu dan disimpan sampai mampu bergerak dan membuahi. Tubulus seminiferus adalah tempat sperma dibuat, bukan dimatangkan. Vesikula seminalis dan prostat adalah kelenjar penghasil cairan semen."
+    },
+    {
+      "id": "15h-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sel di dalam tubulus seminiferus yang dirangsang FSH untuk mendukung spermatogenesis dan juga menghasilkan inhibin adalah ....",
+      "opsi": [
+        "sel Leydig",
+        "spermatogonium",
+        "sel granulosa",
+        "sel Sertoli"
+      ],
+      "kunci": 3,
+      "pembahasan": "FSH merangsang sel Sertoli untuk mendukung spermatogenesis, dan sel Sertoli juga menghasilkan inhibin yang menghambat pelepasan FSH. Sel Leydig dirangsang LH untuk membuat testosteron. Spermatogonium adalah sel induk sperma, sedangkan sel granulosa terdapat pada folikel ovarium."
+    },
+    {
+      "id": "15h-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Saat pubertas, suara Dodi menjadi lebih berat, jakunnya membesar, dan mulai tumbuh rambut di wajahnya. Hormon yang terutama menyebabkan perubahan ini adalah ....",
+      "opsi": [
+        "estrogen",
+        "testosteron",
+        "progesteron",
+        "prolaktin"
+      ],
+      "kunci": 1,
+      "pembahasan": "Testosteron dari sel Leydig menyebabkan ciri kelamin sekunder pria, seperti suara berat, jakun dan otot membesar, serta rambut di wajah. Estrogen dan progesteron adalah hormon kelamin utama pada wanita. Prolaktin merangsang kelenjar susu membuat ASI."
+    },
+    {
+      "id": "15h-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Tahap perubahan spermatid menjadi sperma yang memiliki kepala dan ekor disebut ....",
+      "opsi": [
+        "meiosis kedua",
+        "spermiogenesis",
+        "pembelahan mitosis",
+        "ovulasi"
+      ],
+      "kunci": 1,
+      "pembahasan": "Spermiogenesis adalah perubahan bentuk spermatid menjadi sperma berekor, dan tahap ini tidak ada pada oogenesis. Meiosis kedua justru menghasilkan spermatid dari spermatosit sekunder. Mitosis terjadi pada spermatogonium, sedangkan ovulasi adalah pelepasan oosit dari ovarium."
+    },
+    {
+      "id": "15h-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Jumlah kromosom dalam satu sel sperma manusia yang normal adalah ....",
+      "opsi": [
+        "46 kromosom (diploid)",
+        "23 pasang kromosom",
+        "92 kromosom (tetraploid)",
+        "23 kromosom (haploid)"
+      ],
+      "kunci": 3,
+      "pembahasan": "Sperma dibentuk lewat meiosis sehingga haploid (n = 23), yaitu 22 autosom dan satu kromosom X atau Y. Sel tubuh manusia diploid dengan 46 kromosom, yang sama dengan 23 pasang. Jadi \"23 pasang kromosom\" adalah jebakan karena jumlahnya 46."
+    },
+    {
+      "id": "15h-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Lapisan fungsional endometrium luruh dan keluar sebagai darah menstruasi karena ....",
+      "opsi": [
+        "kadar progesteron turun ketika korpus luteum menyusut",
+        "kadar progesteron melonjak tinggi dari korpus luteum",
+        "kadar LH melonjak sehingga folikel de Graaf pecah",
+        "kadar estrogen naik tajam dari folikel yang tumbuh"
+      ],
+      "kunci": 0,
+      "pembahasan": "Jika tidak terjadi kehamilan, korpus luteum menyusut sehingga kadar progesteron turun; pembuluh endometrium menyempit dan lapisannya luruh. Jadi bukan progesteron yang menyebabkan menstruasi, melainkan turunnya progesteron. Lonjakan LH memicu ovulasi, dan kenaikan estrogen justru menebalkan endometrium."
+    },
+    {
+      "id": "15h-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sistem saraf, kulit, dan lensa mata janin berkembang dari lapisan benih ....",
+      "opsi": [
+        "mesoderm",
+        "endoderm",
+        "ektoderm",
+        "trofoblas"
+      ],
+      "kunci": 2,
+      "pembahasan": "Ektoderm membentuk kulit, rambut, sistem saraf, lensa mata, dan email gigi. Mesoderm membentuk otot, tulang, jantung, pembuluh darah, dan ginjal, sedangkan endoderm membentuk lapisan saluran pencernaan dan pernapasan. Trofoblas adalah lapisan luar blastosis yang kelak menjadi korion dan bagian janin dari plasenta."
+    },
+    {
+      "id": "15h-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Selaput ekstraembrio yang berisi cairan ketuban untuk meredam benturan bagi janin adalah ....",
+      "opsi": [
+        "amnion",
+        "korion",
+        "alantois",
+        "kantong kuning telur"
+      ],
+      "kunci": 0,
+      "pembahasan": "Amnion membungkus janin dan berisi cairan ketuban yang meredam benturan. Korion ikut membentuk plasenta, alantois ikut membentuk pembuluh tali pusat, dan kantong kuning telur menjadi tempat pembentukan sel darah pertama. Jadi hanya amnion yang berisi cairan ketuban."
+    },
+    {
+      "id": "15h-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ketika bayi mengisap puting, ASI mengalir keluar karena sel otot di sekitar kelenjar susu berkontraksi. Hormon yang menyebabkan kontraksi tersebut adalah ....",
+      "opsi": [
+        "prolaktin",
+        "progesteron",
+        "oksitosin",
+        "estrogen"
+      ],
+      "kunci": 2,
+      "pembahasan": "Oksitosin dibuat hipotalamus dan dilepas hipofisis posterior, lalu membuat sel otot di sekitar kelenjar susu berkontraksi sehingga ASI mengalir keluar. Prolaktin dari hipofisis anterior berperan membuat ASI, bukan mengeluarkannya. Estrogen dan progesteron justru menahan produksi ASI selama hamil."
+    },
+    {
+      "id": "15h-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang semen berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Sekali ejakulasi mengeluarkan sekitar 2 sampai 5 mL semen.",
+        "Sperma menyumbang sebagian besar volume semen.",
+        "Kelenjar prostat menghasilkan cairan encer seperti susu yang berisi asam sitrat.",
+        "Uretra pria hanya dilewati urin, sedangkan semen keluar melalui saluran lain."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar sesuai volume semen sekali ejakulasi. Pernyataan (2) salah karena sperma hanya menyumbang sekitar 2 sampai 5% volume; sisanya cairan kelenjar. Pernyataan (3) benar. Pernyataan (4) salah karena uretra pria adalah saluran bersama untuk urin dan semen; saat ejakulasi otot di leher kandung kemih menutup. Jadi yang benar (1) dan (3)."
+    },
+    {
+      "id": "15h-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang infeksi menular seksual berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Sifilis disebabkan oleh virus herpes simpleks.",
+        "Gonore disebabkan oleh bakteri Neisseria gonorrhoeae.",
+        "Kanker serviks dicegah dengan minum antibiotik secara rutin.",
+        "Kanker serviks berkaitan dengan infeksi menetap HPV tipe risiko tinggi."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena sifilis disebabkan bakteri spiral Treponema pallidum; virus herpes simpleks menyebabkan herpes genitalis. Pernyataan (2) benar. Pernyataan (3) salah karena kanker serviks berkaitan dengan virus, dan antibiotik tidak bekerja pada virus; pencegahannya dengan vaksin HPV dan skrining. Pernyataan (4) benar, terutama HPV tipe 16 dan 18. Jadi yang benar (2) dan (4)."
+    },
+    {
+      "id": "15h-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Kondom dapat mengurangi risiko penularan infeksi menular seksual.",
+      "alasan": "Kondom menjadi penghalang sehingga cairan kelamin tidak berpindah antarpasangan.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: dari semua alat kontrasepsi, hanya kondom yang mengurangi risiko IMS. Alasan benar: kondom adalah kontrasepsi penghalang yang mencegah cairan kelamin, tempat kuman IMS berada, berpindah. Fungsi penghalang inilah yang menjelaskan berkurangnya risiko IMS, jadi keduanya berhubungan sebab akibat."
+    },
+    {
+      "id": "15h-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Darah ibu mengalir masuk ke tubuh janin melalui tali pusat.",
+      "alasan": "Pertukaran zat antara ibu dan janin terjadi melalui dinding tipis vili korion di plasenta.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena tali pusat membawa darah janin sendiri, dan darah ibu tidak bercampur dengan darah janin. Alasan benar: zat seperti oksigen dan glukosa berpindah menembus dinding tipis vili korion di plasenta. Karena itu golongan darah ibu dan janin bisa berbeda."
+    },
+    {
+      "id": "15h-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Hari pertama haid terakhir (HPHT) seorang ibu adalah 10 Agustus 2026. Menurut rumus Naegele (HPHT + 7 hari − 3 bulan + 1 tahun), hari perkiraan lahirnya adalah ....",
+      "opsi": [
+        "10 Mei 2027",
+        "17 Mei 2027",
+        "17 November 2026",
+        "3 Mei 2027"
+      ],
+      "kunci": 1,
+      "pembahasan": "HPHT 10 Agustus 2026 ditambah 7 hari menjadi 17 Agustus, dikurangi 3 bulan menjadi 17 Mei, dan ditambah 1 tahun menjadi 17 Mei 2027. Hasil ini sama dengan HPHT + 280 hari. Tanggal 10 Mei 2027 muncul jika 7 hari lupa ditambahkan, dan 17 November 2026 muncul jika 3 bulan ditambahkan tanpa menambah tahun."
+    },
+    {
+      "id": "15h-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Biasanya estrogen menekan pelepasan LH. Namun, menjelang ovulasi kadar estrogen yang tinggi bertahan sekitar dua hari. Akibatnya adalah ....",
+      "opsi": [
+        "umpan balik negatif makin kuat sehingga LH turun dan ovulasi tertunda",
+        "progesteron langsung melonjak sehingga endometrium segera luruh",
+        "FSH berhenti dilepas sehingga folikel de Graaf menyusut kembali",
+        "umpan balik berubah menjadi positif sehingga LH melonjak dan memicu ovulasi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kadar estrogen tinggi yang bertahan sekitar dua hari membalik efeknya menjadi umpan balik positif, sehingga hipofisis anterior melepaskan lonjakan LH yang memicu ovulasi. Pada saat itu FSH juga ikut naik, bukan berhenti. Progesteron baru tinggi pada fase luteal setelah korpus luteum terbentuk."
+    },
+    {
+      "id": "15h-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang wanita mengalami menstruasi pertama pada usia 13 tahun dan menopause pada usia 51 tahun. Anggap siklusnya selalu 28 hari (13 siklus per tahun), setiap siklus mengovulasikan satu oosit, dan ia tidak pernah hamil. Jumlah oosit yang diovulasikan seumur hidup dan persentasenya terhadap 400.000 oosit primer saat pubertas adalah ....",
+      "opsi": [
+        "456 oosit; sekitar 0,11%",
+        "494 oosit; sekitar 12%",
+        "988 oosit; sekitar 0,25%",
+        "494 oosit; sekitar 0,12%"
+      ],
+      "kunci": 3,
+      "pembahasan": "Masa subur berlangsung 51 − 13 = 38 tahun, jadi jumlah ovulasi = 38 × 13 = 494 oosit. Persentasenya 494 ÷ 400.000 × 100% ≈ 0,12%, sehingga sebagian besar oosit primer tidak pernah diovulasikan. Angka 456 muncul jika dipakai 12 siklus per tahun, 12% adalah salah meletakkan koma, dan 988 menganggap dua oosit per siklus."
+    },
+    {
+      "id": "15h-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Hasil pemeriksaan semen seorang pria: volume 3 mL dengan jumlah total sperma 30 juta. Batas normal konsentrasi sperma adalah lebih dari 15 juta per mL. Konsentrasi sperma pria tersebut dan kesimpulannya adalah ....",
+      "opsi": [
+        "90 juta per mL; jauh di atas normal sehingga kesuburannya tinggi",
+        "10 juta per mL; di bawah normal sehingga dapat menurunkan kesuburan",
+        "10 juta per mL; masih normal karena jumlah totalnya 30 juta sperma",
+        "30 juta per mL; masih normal karena lebih dari 15 juta per mL"
+      ],
+      "kunci": 1,
+      "pembahasan": "Konsentrasi = 30 juta ÷ 3 mL = 10 juta per mL, lebih rendah daripada batas normal 15 juta per mL. Jumlah sperma yang rendah adalah salah satu penyebab kemandulan pada pria. Angka 90 juta muncul jika jumlah dikalikan dengan volume, dan 30 juta per mL muncul jika jumlah total dianggap sebagai konsentrasi."
+    },
+    {
+      "id": "15h-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Cara AKDR (spiral) tembaga dan tubektomi mencegah kehamilan berturut-turut adalah ....",
+      "opsi": [
+        "ion tembaga menekan FSH dan LH; tuba Fallopi dipotong dan diikat",
+        "ion tembaga meracuni sperma; ovarium diangkat sehingga tidak ada oosit",
+        "ion tembaga meracuni sperma; tuba Fallopi dipotong dan diikat",
+        "ion tembaga meluruhkan endometrium; vas deferens dipotong dan diikat"
+      ],
+      "kunci": 2,
+      "pembahasan": "AKDR tembaga melepaskan ion tembaga yang bersifat racun bagi sperma sehingga pembuahan gagal. Tubektomi adalah sterilisasi wanita dengan memotong dan mengikat tuba Fallopi, sehingga sperma dan oosit tidak dapat bertemu; ovarium tidak diangkat. Penekanan FSH dan LH adalah cara kerja kontrasepsi hormonal, dan pemotongan vas deferens adalah vasektomi pada pria."
+    },
+    {
+      "id": "15h-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada hari ke-5 setelah pembuahan, embrio manusia yang berkembang normal berupa ....",
+      "opsi": [
+        "blastosis yang sudah sampai di rongga rahim dan bersiap menempel",
+        "zigot satu sel yang masih berada di ampula tuba Fallopi",
+        "janin berukuran 1,5 cm yang jantungnya sudah berdenyut",
+        "blastosis yang menempel pada dinding ovarium dan menetap di sana"
+      ],
+      "kunci": 0,
+      "pembahasan": "Embrio terus membelah sambil bergerak di tuba Fallopi dan mencapai rahim sekitar 4 sampai 5 hari setelah pembuahan, dalam bentuk blastosis yang siap menempel. Zigot satu sel hanya ada sesaat setelah pembuahan. Ukuran sekitar 1,5 cm baru dicapai pada minggu ke-8, dan embrio normal tidak menempel di ovarium."
+    },
+    {
+      "id": "15h-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kelompok zat berikut yang semuanya dapat berpindah dari darah ibu ke janin melalui plasenta adalah ....",
+      "opsi": [
+        "oksigen, glukosa, sel darah merah ibu, dan IgG",
+        "glukosa, asam amino, urea, dan karbon dioksida",
+        "oksigen, antibodi IgG, nikotin, dan virus rubela",
+        "antibodi IgM, sel darah putih ibu, dan glukosa"
+      ],
+      "kunci": 2,
+      "pembahasan": "Oksigen dan IgG dari ibu menembus plasenta, dan sayangnya nikotin serta virus rubela juga dapat menembusnya. Sel darah ibu tidak masuk ke janin karena darah ibu dan janin tidak bercampur. Urea dan karbon dioksida berpindah ke arah sebaliknya, dari janin ke ibu, dan IgM tidak menembus plasenta karena hanya IgG yang dapat."
+    },
+    {
+      "id": "15h-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang ibu hamil terinfeksi virus rubela. Risiko janinnya mengalami cacat bawaan paling tinggi bila infeksi terjadi pada ....",
+      "opsi": [
+        "trimester ketiga ketika paru-paru janin matang",
+        "dua minggu terakhir sebelum persalinan",
+        "masa nifas setelah plasenta dilahirkan",
+        "minggu ke-3 sampai ke-8 setelah pembuahan"
+      ],
+      "kunci": 3,
+      "pembahasan": "Minggu ke-3 sampai ke-8 setelah pembuahan adalah masa organogenesis, ketika bakal organ dibentuk, sehingga gangguan seperti rubela paling mudah menimbulkan cacat bawaan. Pada trimester ketiga, organ sudah terbentuk dan tinggal mematang. Setelah persalinan, virus tidak lagi menembus plasenta ke janin."
+    },
+    {
+      "id": "15h-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada oogenesis, pembagian sitoplasma tidak rata sehingga terbentuk satu ovum besar dan badan polar yang kecil. Keuntungan pola ini adalah ....",
+      "opsi": [
+        "ovum menerima hampir seluruh cadangan makanan sebagai bekal zigot",
+        "badan polar dapat dibuahi sperma lain sebagai sel telur cadangan",
+        "ovum menjadi diploid sehingga tidak perlu dibuahi oleh sperma",
+        "jumlah ovum yang dihasilkan menjadi empat kali lebih banyak"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dengan pembagian tidak rata, hampir semua sitoplasma masuk ke oosit sehingga zigot punya bekal makanan untuk beberapa hari pertama sebelum menempel di rahim. Badan polar hanya membuang separuh kromosom dan kemudian hancur, bukan sel telur cadangan. Ovum tetap haploid, dan satu oosit primer hanya menghasilkan satu ovum."
+    },
+    {
+      "id": "15h-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Saat persalinan, tekanan kepala bayi pada serviks memicu pelepasan oksitosin. Oksitosin memperkuat kontraksi rahim sehingga tekanan pada serviks makin besar dan oksitosin makin banyak dilepas. Mekanisme ini dan saat berhentinya adalah ....",
+      "opsi": [
+        "umpan balik negatif; berhenti ketika kadar oksitosin dalam darah mencapai puncak",
+        "umpan balik positif; berhenti setelah bayi lahir dan tekanan pada serviks hilang",
+        "umpan balik positif; berhenti ketika prolaktin mulai dilepas hipofisis anterior",
+        "umpan balik negatif; berhenti setelah plasenta lahir dan progesteron meningkat"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada umpan balik positif, hasil suatu proses justru memperkuat pemicunya, seperti kontraksi rahim yang menambah tekanan pada serviks dan melepas lebih banyak oksitosin. Siklus ini berhenti setelah bayi lahir karena tekanan pada serviks hilang. Umpan balik negatif justru meredam pemicunya, dan setelah plasenta lahir progesteron turun, bukan naik."
+    },
+    {
+      "id": "15h-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang gametogenesis berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Spermatogenesis dimulai saat pubertas, sedangkan oogenesis sudah dimulai sejak masa janin.",
+        "Satu spermatosit primer menghasilkan empat sperma fungsional.",
+        "Oosit primer berhenti di profase I sejak sebelum lahir sampai dilanjutkan pembelahannya menjelang ovulasi.",
+        "Tahap spermiogenesis juga terjadi pada oogenesis untuk membentuk ovum berekor."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar: oogonium membelah dan menjadi oosit primer pada masa janin, sedangkan spermatogenesis baru dimulai saat pubertas. Pernyataan (2) benar karena pembagian sitoplasma pada spermatogenesis rata. Pernyataan (3) benar; karena itu oogenesis bisa berlangsung puluhan tahun. Pernyataan (4) salah karena tahap perubahan bentuk hanya ada pada spermatogenesis, dan ovum tidak berekor. Jadi (1), (2), dan (3) benar."
+    },
+    {
+      "id": "15h-41",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang hormon kehamilan dan laktasi berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "hCG dibuat oleh trofoblas sejak embrio berimplantasi.",
+        "Alat uji kehamilan bekerja dengan mendeteksi hCG.",
+        "Sejak sekitar minggu ke-10 sampai ke-12, plasenta mengambil alih produksi progesteron dari korpus luteum.",
+        "Selama hamil, estrogen dan progesteron menumbuhkan kelenjar susu tetapi menahan produksi ASI."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: trofoblas mulai membuat hCG sejak implantasi. Pernyataan (2) benar karena hCG adalah hormon yang dideteksi alat uji kehamilan. Pernyataan (3) benar; sejak itu plasenta membuat estrogen dan progesteron. Pernyataan (4) benar, dan ASI baru keluar setelah plasenta lahir karena kadar kedua hormon itu turun. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "15h-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Pil KB tidak melindungi pemakainya dari infeksi menular seksual.",
+      "alasan": "Pil KB bekerja dengan membunuh sperma di dalam vagina.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: pil KB tidak menghalangi perpindahan cairan kelamin sehingga tidak mencegah IMS. Alasan salah karena pil KB bekerja dengan menekan FSH dan LH sehingga ovulasi tidak terjadi, serta mengentalkan lendir serviks; pil tidak membunuh sperma. Karena alasannya salah, hubungan sebab akibat tidak perlu dinilai."
+    },
+    {
+      "id": "15h-43",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Kebutuhan zat besi remaja putri lebih tinggi daripada remaja putra.",
+      "alasan": "Estrogen menyebabkan payudara tumbuh dan pinggul melebar.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: setiap menstruasi tubuh kehilangan darah beserta sel darah merah, sehingga remaja putri membutuhkan lebih banyak zat besi dan ada program tablet tambah darah. Alasan juga benar karena estrogen memunculkan ciri kelamin sekunder wanita. Namun ciri kelamin sekunder itu tidak menjelaskan kebutuhan zat besi, jadi keduanya tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "15h-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Siklus menstruasi Lia teratur 26 hari. Fase luteal relatif tetap sekitar 14 hari. Anggap sperma dapat hidup paling lama 5 hari di saluran reproduksi wanita dan oosit hidup sekitar 1 hari setelah ovulasi. Rentang hari siklus ketika hubungan suami istri paling mungkin menghasilkan kehamilan (masa subur) adalah ....",
+      "opsi": [
+        "hari ke-9 sampai ke-15",
+        "hari ke-7 sampai ke-13",
+        "hari ke-12 sampai ke-17",
+        "hari ke-10 sampai ke-14"
+      ],
+      "kunci": 1,
+      "pembahasan": "Ovulasi terjadi 14 hari sebelum menstruasi berikutnya, yaitu hari ke-26 − 14 = 12. Sperma yang masuk sampai 5 hari sebelum ovulasi masih dapat hidup ketika oosit dilepas, jadi masa subur dimulai hari ke-7, dan berakhir sekitar 1 hari setelah ovulasi, yaitu hari ke-13. Rentang hari ke-9 sampai ke-15 muncul jika ovulasi dianggap selalu hari ke-14."
+    },
+    {
+      "id": "15h-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang binaragawan menyuntikkan testosteron dosis tinggi dalam waktu lama. Pemeriksaan menunjukkan testisnya mengecil dan jumlah spermanya sangat rendah. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "testosteron tinggi menekan GnRH, FSH, dan LH sehingga spermatogenesis di testis menurun",
+        "testosteron tinggi langsung membunuh spermatogonium sehingga testis kehilangan sel induk",
+        "testosteron tinggi merangsang LH berlebihan sehingga sel Leydig rusak karena kelelahan",
+        "testosteron tinggi menyumbat vas deferens sehingga sperma tertahan dan diserap kembali"
+      ],
+      "kunci": 0,
+      "pembahasan": "Testosteron dari luar memberi umpan balik negatif kepada hipotalamus dan hipofisis, sehingga GnRH, FSH, dan LH turun. Tanpa FSH, sel Sertoli kurang mendukung spermatogenesis. Tanpa LH, sel Leydig berhenti membuat testosteron di dalam testis, padahal kadar testosteron setempat ini diperlukan untuk spermatogenesis, sehingga testis mengecil dan sperma sedikit. Testosteron tidak merangsang LH berlebihan dan tidak menyumbat saluran."
+    },
+    {
+      "id": "15h-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang wanita melakukan uji kehamilan dengan alat pendeteksi hCG di urin. Satu hari setelah pembuahan hasilnya negatif, tetapi 14 hari setelah pembuahan hasilnya positif. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "hCG dibuat ovarium sesaat setelah ovulasi, lalu kadarnya terus naik tanpa bergantung pada kehamilan",
+        "hCG dibuat hipofisis anterior setelah menstruasi berhenti, sehingga baru terdeteksi pada hari ke-14",
+        "hCG langsung dibuat zigot sejak pembuahan, tetapi kadarnya baru dapat terukur setelah dua minggu",
+        "hCG baru dibuat trofoblas setelah embrio menempel di rahim sekitar seminggu sesudah pembuahan"
+      ],
+      "kunci": 3,
+      "pembahasan": "hCG dibuat oleh trofoblas, lapisan luar blastosis, sejak implantasi. Embrio baru mencapai rahim sekitar 4 sampai 5 hari setelah pembuahan dan menempel beberapa hari kemudian, sehingga sehari setelah pembuahan belum ada hCG. Dua minggu setelah pembuahan, kadar hCG sudah cukup tinggi untuk terdeteksi; hCG tidak dibuat oleh ovarium atau hipofisis."
+    },
+    {
+      "id": "15h-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Kelenjar hipofisis tikus betina dewasa diangkat. Beberapa minggu kemudian, ovariumnya tidak menunjukkan folikel yang tumbuh dan endometriumnya tipis. Tikus kemudian disuntik FSH dan LH, dan folikel kembali tumbuh. Kesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "endometrium menebal karena langsung dirangsang FSH, tanpa memerlukan hormon dari ovarium",
+        "ovarium membuat FSH dan LH sendiri, tetapi hanya bila hipofisis masih ada",
+        "pertumbuhan folikel dan penebalan endometrium bergantung pada hormon hipofisis yang mengatur ovarium",
+        "pengangkatan hipofisis merusak ovarium secara permanen sehingga ovarium tidak dapat pulih lagi"
+      ],
+      "kunci": 2,
+      "pembahasan": "Tanpa hipofisis tidak ada FSH dan LH, sehingga folikel tidak tumbuh dan tidak membuat estrogen; akibatnya endometrium tidak menebal. Suntikan FSH dan LH memulihkan pertumbuhan folikel, membuktikan ovarium masih berfungsi dan hanya kekurangan perintah dari hipofisis. Endometrium dirangsang estrogen dan progesteron dari ovarium, bukan langsung oleh FSH."
+    },
+    {
+      "id": "15h-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang ibu menyusui mengalami kerusakan hipofisis posterior, sedangkan hipofisis anteriornya normal. Kelenjar susunya tetap membuat ASI, tetapi ASI sulit keluar saat bayi mengisap. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "oksitosin tidak dilepas sehingga sel otot di sekitar kelenjar susu tidak berkontraksi",
+        "prolaktin tidak dilepas sehingga kelenjar susu tidak lagi membuat ASI sama sekali",
+        "progesteron meningkat lagi sehingga produksi ASI tertahan seperti selama hamil",
+        "estrogen tidak dilepas sehingga kelenjar susu berhenti tumbuh dan ASI terhenti"
+      ],
+      "kunci": 0,
+      "pembahasan": "Oksitosin dibuat hipotalamus dan dilepas lewat hipofisis posterior; tanpa pelepasannya, sel otot di sekitar kelenjar susu tidak berkontraksi sehingga ASI sulit mengalir keluar. Prolaktin berasal dari hipofisis anterior yang normal, sehingga ASI tetap dibuat. Estrogen dan progesteron dibuat gonad atau plasenta, bukan hipofisis posterior."
+    },
+    {
+      "id": "15h-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Seorang wanita sulit hamil. Dari riwayatnya, ia pernah terinfeksi klamidia yang tidak diobati, dan ia juga menderita nyeri haid berat. Perhatikan pernyataan berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Klamidia disebabkan virus sehingga tidak dapat diobati dengan antibiotik.",
+        "Endometriosis adalah infeksi bakteri pada lapisan endometrium di dalam rahim.",
+        "Jika ia juga terinfeksi herpes genitalis, virusnya dapat dihilangkan tuntas dengan obat antivirus.",
+        "Peradangan akibat klamidia dapat menyumbat tuba Fallopi sehingga menyebabkan kemandulan."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena klamidia disebabkan bakteri Chlamydia trachomatis dan diobati dengan antibiotik. Pernyataan (2) salah karena endometriosis bukan infeksi, melainkan jaringan mirip endometrium yang tumbuh di luar rahim. Pernyataan (3) salah karena obat antivirus hanya meredakan herpes; virusnya menetap di sel saraf. Pernyataan (4) benar, dan klamidia sering tanpa gejala sehingga sering terlambat diobati. Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "15h-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Pada fase luteal, kadar FSH dan LH tinggi sehingga folikel-folikel baru terus tumbuh di ovarium.",
+      "alasan": "Progesteron dan estrogen pada fase luteal memberikan umpan balik positif kepada hipofisis anterior.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena pada fase luteal FSH dan LH ditekan sehingga folikel baru tidak tumbuh. Alasan juga salah: progesteron dan estrogen pada fase luteal memberikan umpan balik negatif, bukan positif. Umpan balik positif hanya terjadi menjelang ovulasi ketika estrogen tinggi memicu lonjakan LH."
+    }
+  ]
+}

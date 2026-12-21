@@ -1,0 +1,674 @@
+{
+  "id": "01a",
+  "judul": "Besaran, Satuan, dan Pengukuran",
+  "soal": [
+    {
+      "id": "01a-01",
+      "level": "OSK",
+      "teks": "Seorang siswa menuliskan empat kelompok besaran. Kelompok yang seluruh anggotanya merupakan besaran turunan adalah ....",
+      "opsi": [
+        "panjang, luas, dan volume",
+        "gaya, tekanan, dan massa jenis",
+        "massa, berat, dan percepatan",
+        "suhu, kalor, dan daya"
+      ],
+      "kunci": 1,
+      "pembahasan": "Gaya (kg·m/s²), tekanan (kg/(m·s²)), dan massa jenis (kg/m³) semuanya diturunkan dari besaran pokok. Kelompok lain memuat besaran pokok: panjang, massa, dan suhu termasuk tujuh besaran pokok SI. Berat memang besaran turunan, tetapi massa tidak."
+    },
+    {
+      "id": "01a-02",
+      "level": "OSK",
+      "teks": "Sebuah tangki berisi minyak sebanyak 2,5 m³. Massa jenis minyak 0,8 g/cm³. Massa minyak di dalam tangki adalah ....",
+      "opsi": [
+        "200 kg",
+        "20.000 kg",
+        "3.125 kg",
+        "2.000 kg"
+      ],
+      "kunci": 3,
+      "pembahasan": "Ubah dulu massa jenis ke SI: 0,8 g/cm³ = 800 kg/m³ (kalikan 1.000). Massa = ρ × V = 800 × 2,5 = 2.000 kg. Hasil 3.125 kg muncul jika volume dibagi massa jenis, padahal massa adalah hasil kali keduanya."
+    },
+    {
+      "id": "01a-03",
+      "level": "OSK",
+      "teks": "Daya didefinisikan sebagai usaha per satuan waktu, sedangkan usaha adalah gaya dikali perpindahan. Dimensi daya adalah ....",
+      "opsi": [
+        "[M][L]²[T]⁻³",
+        "[M][L]²[T]⁻²",
+        "[M][L][T]⁻³",
+        "[M][L]⁻¹[T]⁻²"
+      ],
+      "kunci": 0,
+      "pembahasan": "Gaya = massa × percepatan berdimensi [M][L][T]⁻². Usaha = gaya × perpindahan berdimensi [M][L]²[T]⁻². Daya = usaha ÷ waktu sehingga dimensinya [M][L]²[T]⁻³. Bentuk [M][L]²[T]⁻² adalah dimensi usaha atau energi, belum dibagi waktu."
+    },
+    {
+      "id": "01a-04",
+      "level": "OSK",
+      "teks": "Panjang sebuah buku terukur 12,5 cm dan lebarnya 4,3 cm. Menurut aturan angka penting, luas permukaan buku itu ditulis ....",
+      "opsi": [
+        "53,75 cm²",
+        "53,8 cm²",
+        "54 cm²",
+        "50 cm²"
+      ],
+      "kunci": 2,
+      "pembahasan": "Hasil kali 12,5 × 4,3 = 53,75. Pada perkalian, hasil mengikuti jumlah angka penting paling sedikit. Bilangan 4,3 hanya memiliki 2 angka penting, sehingga 53,75 dibulatkan menjadi 54 cm². Jawaban 53,8 cm² memakai 3 angka penting dan 53,75 cm² memakai 4 angka penting, lebih banyak daripada yang dijamin oleh data."
+    },
+    {
+      "id": "01a-05",
+      "level": "OSK",
+      "teks": "Gambar menunjukkan skala utama dan skala nonius sebuah jangka sorong ketika digunakan mengukur diameter sebuah tabung kecil. Skala nonius terdiri atas 10 bagian. Hasil pengukurannya adalah ....",
+      "opsi": [
+        "2,47 cm",
+        "2,30 cm",
+        "2,37 cm",
+        "3,07 cm"
+      ],
+      "kunci": 2,
+      "pembahasan": "Angka nol nonius berada sedikit di kanan garis 2,3 cm, sehingga skala utama terbaca 2,3 cm. Garis nonius ke-7 tepat berimpit dengan satu garis skala utama, sehingga skala nonius menyumbang 7 × 0,01 cm = 0,07 cm. Hasilnya 2,3 + 0,07 = 2,37 cm. Garis skala utama yang berimpit (3 cm) bukan hasil pengukuran, jadi 3,07 cm keliru.",
+      "gambar": {
+        "file": "01a-05.png",
+        "alt": "Skala utama (cm) dan skala nonius 10 bagian pada jangka sorong saat mengukur diameter tabung"
+      }
+    },
+    {
+      "id": "01a-06",
+      "level": "OSK",
+      "teks": "Sebuah pensil diukur sekali dengan mistar yang skala terkecilnya 1 mm. Ujung pensil tepat berada pada angka 15 cm. Cara melaporkan hasil pengukuran yang benar adalah ....",
+      "opsi": [
+        "(15,00 ± 0,05) cm",
+        "(15,0 ± 0,1) cm",
+        "(15 ± 0,5) cm",
+        "(15,00 ± 0,01) cm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Untuk pengukuran tunggal, ketidakpastian diambil setengah skala terkecil: ½ × 1 mm = 0,5 mm = 0,05 cm. Nilai terukur ditulis sampai tempat desimal yang sama dengan ketidakpastiannya, yaitu 15,00 cm. Penulisan (15 ± 0,5) cm salah karena 0,5 cm adalah setengah dari 1 cm, bukan dari 1 mm."
+    },
+    {
+      "id": "01a-07",
+      "level": "OSP",
+      "teks": "Sebuah mikrometer sekrup memiliki kesalahan nol: ketika kedua rahangnya dirapatkan tanpa benda, mikrometer menunjukkan +0,03 mm. Saat mengukur tebal sebuah koin, skala utama memperlihatkan garis 5 mm dan satu garis setengah milimeter sesudahnya, sedangkan garis ke-28 skala putar berimpit dengan garis mendatar skala utama. Tebal koin sebenarnya adalah ....",
+      "opsi": [
+        "5,81 mm",
+        "5,78 mm",
+        "5,25 mm",
+        "5,75 mm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pembacaan alat = 5,5 mm + 28 × 0,01 mm = 5,78 mm. Karena alat sudah menunjukkan +0,03 mm sebelum ada benda, hasil harus dikurangi kesalahan nol: 5,78 − 0,03 = 5,75 mm. Menambahkan kesalahan nol (5,81 mm) justru menggandakan kesalahan, sedangkan 5,25 mm muncul jika garis setengah milimeter terlewat."
+    },
+    {
+      "id": "01a-08",
+      "level": "OSP",
+      "teks": "Cepat rambat gelombang v pada seutas tali hanya bergantung pada tegangan tali F (dalam newton) dan massa tali per satuan panjang μ (dalam kg/m). Dengan analisis dimensi, persamaan yang mungkin untuk v adalah ....",
+      "opsi": [
+        "v = k√(Fμ)",
+        "v = k√(F/μ)",
+        "v = kF/μ",
+        "v = k√(μ/F)"
+      ],
+      "kunci": 1,
+      "pembahasan": "Misalkan v = kFᵃμᵇ. Dimensi F = [M][L][T]⁻², μ = [M][L]⁻¹, v = [L][T]⁻¹. Kesetaraan [M]: a + b = 0; [T]: −2a = −1 sehingga a = ½ dan b = −½. Jadi v ∝ √(F/μ). Bentuk F/μ tanpa akar berdimensi [L]²[T]⁻², yaitu kuadrat kecepatan."
+    },
+    {
+      "id": "01a-09",
+      "level": "OSP",
+      "teks": "Untuk menentukan massa jenis sebuah batu, siswa menimbang batu dan memperoleh 25,4 g. Batu lalu dicelupkan ke gelas ukur sehingga permukaan air naik dari 20,0 mL menjadi 29,5 mL. Massa jenis batu yang dilaporkan sesuai aturan angka penting adalah ....",
+      "opsi": [
+        "2,7 g/cm³",
+        "2,67 g/cm³",
+        "2,674 g/cm³",
+        "0,37 g/cm³"
+      ],
+      "kunci": 0,
+      "pembahasan": "Volume batu = 29,5 − 20,0 = 9,5 mL = 9,5 cm³. Pengurangan menghasilkan 9,5 yang hanya memiliki 2 angka penting. Massa jenis = 25,4 ÷ 9,5 = 2,67... yang dibulatkan menjadi 2 angka penting: 2,7 g/cm³. Jawaban 2,67 g/cm³ lupa bahwa volume hasil selisih kehilangan satu angka penting."
+    },
+    {
+      "id": "01a-10",
+      "level": "OSP",
+      "teks": "Empat kali pengukuran percepatan gravitasi oleh tiga siswa (nilai sebenarnya 9,8 m/s²):\nSiswa P: 9,2; 9,3; 9,2; 9,3\nSiswa Q: 9,5; 10,1; 9,6; 10,0\nSiswa R: 9,8; 9,7; 9,8; 9,8\n(semua dalam m/s²)\nPernyataan yang benar adalah ....",
+      "opsi": [
+        "Data Q lebih presisi daripada data R",
+        "Data Q akurat dan presisi karena rata-ratanya 9,8 m/s²",
+        "Data P presisi tetapi tidak akurat",
+        "Data R akurat tetapi tidak presisi"
+      ],
+      "kunci": 2,
+      "pembahasan": "Presisi dilihat dari seberapa dekat data satu sama lain, akurasi dari seberapa dekat rata-rata ke nilai sebenarnya. Data P sangat rapat (selisih 0,1) tetapi rata-ratanya 9,25 m/s², jauh dari 9,8 m/s², jadi presisi tetapi tidak akurat. Data Q rata-ratanya tepat 9,8 m/s² tetapi sebarannya lebar (9,5 sampai 10,1), sehingga tidak presisi. Data R rapat dan dekat 9,8 m/s², jadi akurat sekaligus presisi."
+    },
+    {
+      "id": "01a-11",
+      "level": "OSP",
+      "teks": "Volume darah seorang dewasa sekitar 5 L. Hasil hitung darah menunjukkan 5 × 10⁶ sel darah merah setiap mm³ darah. Jumlah sel darah merah di seluruh tubuh orang itu sekitar ....",
+      "opsi": [
+        "2,5 × 10¹⁰ sel",
+        "2,5 × 10¹³ sel",
+        "2,5 × 10¹⁶ sel",
+        "1 × 10¹² sel"
+      ],
+      "kunci": 1,
+      "pembahasan": "1 L = 1 dm³ = (100 mm)³ = 10⁶ mm³, sehingga 5 L = 5 × 10⁶ mm³. Jumlah sel = 5 × 10⁶ mm³ × 5 × 10⁶ sel/mm³ = 2,5 × 10¹³ sel. Jawaban 2,5 × 10¹⁰ muncul jika 1 L dianggap 10³ mm³, padahal 10³ adalah konversi L ke cm³ (mL)."
+    },
+    {
+      "id": "01a-12",
+      "level": "OSP",
+      "teks": "Sisi sebuah ubin persegi diukur (4,0 ± 0,1) cm. Luas ubin beserta ketidakpastiannya adalah ....",
+      "opsi": [
+        "(16,0 ± 0,4) cm²",
+        "(16,0 ± 0,2) cm²",
+        "(16,0 ± 0,01) cm²",
+        "(16,0 ± 0,8) cm²"
+      ],
+      "kunci": 3,
+      "pembahasan": "Ketidakpastian relatif sisi = 0,1/4,0 = 2,5%. Pada perkalian (A = s × s) ketidakpastian relatif dijumlahkan: 2,5% + 2,5% = 5%. Jadi ΔA = 5% × 16 = 0,8 cm². Jawaban 0,4 cm² hanya memakai satu kali ketidakpastian relatif, padahal sisi muncul dua kali."
+    },
+    {
+      "id": "01a-13",
+      "level": "OSN",
+      "teks": "Periode osilasi sebuah tetes cairan yang bergetar diduga hanya bergantung pada massa jenis cairan ρ, jari-jari tetes r, dan tegangan permukaan γ (satuan N/m). Jika jari-jari tetes dari cairan yang sama dibuat dua kali lebih besar, periode osilasinya menjadi ....",
+      "opsi": [
+        "2 kali semula",
+        "4 kali semula",
+        "√2 kali semula",
+        "2√2 kali semula"
+      ],
+      "kunci": 3,
+      "pembahasan": "Tulis T = kρᵃrᵇγᶜ. Dimensi γ = [M][T]⁻², ρ = [M][L]⁻³. Kesetaraan [T]: 1 = −2c sehingga c = −½; [M]: a + c = 0 sehingga a = ½; [L]: −3a + b = 0 sehingga b = 3/2. Jadi T ∝ √(ρr³/γ) dan menggandakan r membuat T menjadi 2^(3/2) = 2√2 kali. Jawaban 2 kali muncul jika periode dianggap sebanding lurus dengan r."
+    },
+    {
+      "id": "01a-14",
+      "level": "OSN",
+      "teks": "Seorang siswa ingin mengetahui tebal selembar kertas, tetapi hanya memiliki mistar dengan skala terkecil 1 mm. Ia menumpuk 100 lembar kertas yang sama dan mengukur tebal tumpukan tepat 1,00 cm. Tebal selembar kertas yang paling tepat dilaporkan adalah ....",
+      "opsi": [
+        "(0,100 ± 0,005) mm",
+        "(0,10 ± 0,05) mm",
+        "(0,1 ± 0,5) mm",
+        "(0,100 ± 0,0005) mm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Tebal tumpukan = (10,0 ± 0,5) mm karena ketidakpastian mistar setengah skala terkecil. Membagi dengan 100 membagi nilai dan ketidakpastiannya sekaligus: (0,100 ± 0,005) mm. Inilah keuntungan mengukur banyak lembar: ketidakpastian per lembar menjadi 100 kali lebih kecil. Jawaban (0,1 ± 0,5) mm memakai ketidakpastian mistar langsung untuk satu lembar."
+    },
+    {
+      "id": "01a-15",
+      "level": "OSN",
+      "teks": "Untuk menentukan g, seorang siswa mengayunkan bandul dengan berbagai panjang tali L dan mengukur periodenya T. Teori menyatakan T = 2π√(ℓ/g), dengan ℓ jarak titik gantung ke pusat beban. Grafik T² terhadap L hasil percobaannya ditunjukkan pada gambar. Nilai g dan penyebab garis tidak melalui titik asal adalah ....",
+      "opsi": [
+        "g ≈ 9,9 m/s²; panjang yang diukur lebih panjang daripada jarak titik gantung ke pusat beban",
+        "g ≈ 4,0 m/s²; panjang yang diukur lebih pendek daripada jarak titik gantung ke pusat beban",
+        "g ≈ 9,9 m/s²; panjang yang diukur lebih pendek daripada jarak titik gantung ke pusat beban",
+        "g ≈ 0,25 m/s²; panjang yang diukur lebih panjang daripada jarak titik gantung ke pusat beban"
+      ],
+      "kunci": 2,
+      "pembahasan": "Dari T² = (4π²/g)ℓ, kemiringan grafik = 4π²/g. Kemiringan = (4,2 − 0,2)/(1,0 − 0) = 4,0 s²/m, sehingga g = 4π²/4,0 ≈ 9,9 m/s². Garis memotong sumbu T² positif: saat L = 0, T² masih 0,2 s², artinya ℓ sebenarnya = L + 0,05 m. Siswa mengukur tali tanpa jari-jari beban, jadi L lebih pendek daripada ℓ. Nilai 4,0 m/s² adalah kemiringan itu sendiri, bukan g.",
+      "gambar": {
+        "file": "01a-15.png",
+        "alt": "Grafik garis lurus T² terhadap panjang tali terukur L, melalui titik (0; 0,2) dan (1,0; 4,2)"
+      }
+    },
+    {
+      "id": "01a-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah sepeda motor melaju dengan kelajuan tetap 72 km/jam. Dalam satuan SI, kelajuan itu sama dengan ....",
+      "opsi": [
+        "259,2 m/s",
+        "20 m/s",
+        "7,2 m/s",
+        "1,2 m/s"
+      ],
+      "kunci": 1,
+      "pembahasan": "1 km/jam = 1.000 m ÷ 3.600 s, sehingga 72 km/jam = 72.000 m ÷ 3.600 s = 20 m/s. Hasil 259,2 m/s muncul karena 72 dikalikan 3,6, padahal dari km/jam ke m/s harus dibagi 3,6. Hasil 1,2 m/s muncul jika jam dianggap 60 sekon."
+    },
+    {
+      "id": "01a-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pasangan besaran pokok dan satuannya dalam Sistem Internasional (SI) yang benar adalah ....",
+      "opsi": [
+        "suhu, derajat Celsius",
+        "massa, gram",
+        "waktu, jam",
+        "kuat arus listrik, ampere"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kuat arus listrik adalah salah satu dari tujuh besaran pokok dan satuan SI-nya ampere. Satuan SI suhu adalah kelvin, bukan derajat Celsius. Satuan SI massa adalah kilogram, bukan gram, dan satuan SI waktu adalah sekon, bukan jam."
+    },
+    {
+      "id": "01a-18",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang besaran dan satuan berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Satuan newton untuk gaya setara dengan kg·m/s².",
+        "Massa jenis termasuk besaran pokok karena merupakan sifat khas zat.",
+        "Satuan SI untuk jumlah zat adalah mol.",
+        "Satuan SI untuk suhu adalah derajat Celsius."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena F = m × a sehingga satuannya kg·m/s² yang diberi nama newton. Pernyataan (2) salah karena massa jenis disusun dari massa dan volume (kg/m³), jadi besaran turunan walaupun merupakan sifat khas zat. Pernyataan (3) benar, mol adalah satuan SI jumlah zat. Pernyataan (4) salah karena satuan SI suhu adalah kelvin."
+    },
+    {
+      "id": "01a-19",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Hasil pengukuran panjang meja yang hanya ditulis \"120\" tanpa satuan belum dapat dipahami dengan benar.",
+      "alasan": "Satuan adalah pembanding yang dipakai saat mengukur.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: angka 120 bisa berarti 120 cm, 120 mm, atau 120 inci, sehingga maknanya berbeda jauh. Alasan benar: satuan adalah besaran pembanding dalam pengukuran. Karena satuanlah yang menunjukkan pembanding apa yang dipakai, alasan menjelaskan mengapa angka tanpa satuan tidak bermakna, jadi keduanya berhubungan sebab akibat."
+    },
+    {
+      "id": "01a-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang siswa ingin mengukur diameter bagian dalam sebuah cincin (sekitar 2 cm) dengan ketelitian 0,1 mm. Alat ukur yang paling tepat adalah ....",
+      "opsi": [
+        "jangka sorong",
+        "mikrometer sekrup",
+        "mistar biasa",
+        "meteran gulung"
+      ],
+      "kunci": 0,
+      "pembahasan": "Jangka sorong punya rahang atas khusus untuk mengukur diameter dalam dan ketelitiannya 0,1 mm. Mikrometer sekrup memang lebih teliti (0,01 mm), tetapi hanya dapat menjepit benda dari luar sehingga tidak bisa mengukur diameter dalam. Mistar dan meteran gulung hanya teliti sampai 1 mm."
+    },
+    {
+      "id": "01a-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Hasil pengukuran massa sebuah cincin ditulis 0,05030 kg. Banyaknya angka penting pada hasil tersebut adalah ....",
+      "opsi": [
+        "6",
+        "3",
+        "4",
+        "5"
+      ],
+      "kunci": 2,
+      "pembahasan": "Dua angka nol di depan (0,0) tidak penting karena hanya menunjukkan letak koma. Angka 5, nol di antara 5 dan 3, angka 3, serta nol terakhir di belakang desimal semuanya penting, jadi ada 4 angka penting. Jawaban 3 muncul jika nol terakhir dianggap tidak penting, padahal nol di belakang pada bilangan desimal termasuk angka penting."
+    },
+    {
+      "id": "01a-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Saat mengukur diameter sebuah kelereng kecil dengan mikrometer sekrup, skala utama menunjukkan garis 7 mm dan garis setengah milimeter sesudahnya terlihat. Garis ke-12 skala putar berimpit dengan garis tengah. Diameter kelereng adalah ....",
+      "opsi": [
+        "7,62 mm",
+        "7,12 mm",
+        "7,512 mm",
+        "8,12 mm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Skala utama terbaca 7 mm + 0,5 mm = 7,5 mm. Skala putar menyumbang 12 × 0,01 mm = 0,12 mm, sehingga diameternya 7,5 + 0,12 = 7,62 mm. Jawaban 7,12 mm muncul karena garis setengah milimeter terlewat, dan 7,512 mm muncul jika ketelitian skala putar dianggap 0,001 mm."
+    },
+    {
+      "id": "01a-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah jangka sorong memiliki nonius 20 skala yang panjangnya 19 mm. Saat mengukur sebuah baut, angka nol nonius berada sedikit di kanan garis 31 mm skala utama dan garis nonius ke-9 tepat segaris dengan garis skala utama. Hasil pengukurannya adalah ....",
+      "opsi": [
+        "31,90 mm",
+        "31,09 mm",
+        "31,45 mm",
+        "31,18 mm"
+      ],
+      "kunci": 2,
+      "pembahasan": "Ketelitian nonius 20 skala adalah 1 mm ÷ 20 = 0,05 mm. Bacaan nonius = 9 × 0,05 mm = 0,45 mm, sehingga hasilnya 31 + 0,45 = 31,45 mm. Jawaban 31,90 mm memakai ketelitian 0,1 mm milik nonius 10 skala, sedangkan 31,09 mm memakai 0,01 mm."
+    },
+    {
+      "id": "01a-24",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Mikrometer sekrup lebih teliti daripada jangka sorong.",
+      "alasan": "Mikrometer sekrup dapat dipakai untuk mengukur diameter dalam sebuah pipa.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena ketelitian mikrometer sekrup 0,01 mm, sedangkan jangka sorong 0,1 mm atau 0,05 mm. Alasan salah karena mikrometer hanya menjepit benda di antara landasan dan poros, sehingga tidak bisa mengukur diameter dalam. Diameter dalam diukur dengan rahang atas jangka sorong."
+    },
+    {
+      "id": "01a-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Tekanan didefinisikan sebagai gaya dibagi luas bidang tekan. Dimensi tekanan adalah ....",
+      "opsi": [
+        "[M][L][T]⁻²",
+        "[M][L]⁻¹[T]⁻²",
+        "[M][L]⁻²[T]⁻²",
+        "[M][L]²[T]⁻²"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dimensi gaya [M][L][T]⁻² dan dimensi luas [L]². Tekanan = gaya ÷ luas, jadi dimensinya [M][L][T]⁻² ÷ [L]² = [M][L]⁻¹[T]⁻². Pilihan [M][L][T]⁻² adalah dimensi gaya yang belum dibagi luas, sedangkan [M][L]²[T]⁻² adalah dimensi usaha."
+    },
+    {
+      "id": "01a-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang siswa membaca skala mistar dengan posisi mata miring, tidak tegak lurus terhadap skala, pada setiap pengukurannya. Kesalahan ini termasuk ....",
+      "opsi": [
+        "kesalahan acak akibat getaran",
+        "kesalahan sistematis berupa paralaks",
+        "kesalahan nol karena alat rusak",
+        "keteledoran karena salah mencatat"
+      ],
+      "kunci": 1,
+      "pembahasan": "Paralaks terjadi ketika mata tidak tegak lurus terhadap skala, sehingga bacaan bergeser ke arah yang sama setiap kali. Karena bergeser secara konsisten, paralaks digolongkan sebagai kesalahan sistematis. Kesalahan acak berasal dari gangguan yang berubah-ubah seperti getaran, sedangkan kesalahan nol berasal dari alat yang tidak menunjuk nol saat belum dipakai."
+    },
+    {
+      "id": "01a-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang pengukuran tunggal dan pengukuran berulang berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Pengukuran tunggal dengan mistar berskala terkecil 1 mm memiliki ketidakpastian 0,5 mm.",
+        "Pada pengukuran berulang, nilai terbaik yang dilaporkan adalah rata-rata data.",
+        "Mengulang pengukuran dapat mengurangi pengaruh kesalahan acak.",
+        "Mengulang pengukuran dengan alat yang sama dapat menghilangkan kesalahan nol alat."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena ketidakpastian pengukuran tunggal adalah ½ × nst = ½ × 1 mm = 0,5 mm. Pernyataan (2) benar, nilai terbaik pengukuran berulang adalah rata-ratanya. Pernyataan (3) benar karena kesalahan acak kadang ke atas kadang ke bawah sehingga saling menutupi saat dirata-rata. Pernyataan (4) salah karena kesalahan nol muncul sama besar di setiap pengukuran, jadi harus dikoreksi, bukan diulang."
+    },
+    {
+      "id": "01a-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Diameter sebuah sel bakteri sekitar 2,5 µm (mikrometer). Dalam satuan meter, ukuran itu sama dengan ....",
+      "opsi": [
+        "2,5 × 10⁻³ m",
+        "2,5 × 10⁻⁹ m",
+        "2,5 × 10⁶ m",
+        "2,5 × 10⁻⁶ m"
+      ],
+      "kunci": 3,
+      "pembahasan": "Awalan mikro (µ) berarti 10⁻⁶, sehingga 2,5 µm = 2,5 × 10⁻⁶ m. Pilihan 10⁻³ m adalah awalan mili dan 10⁻⁹ m adalah awalan nano. Pilihan 10⁶ m keliru arah karena mengubah awalan kecil ke satuan besar harus dibagi, bukan dikali."
+    },
+    {
+      "id": "01a-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Tiga potong pita diukur dengan alat berbeda dan panjangnya 12,52 cm, 3,1 cm, dan 0,256 cm. Ketiganya disambung tanpa tumpang tindih. Menurut aturan angka penting, panjang total pita ditulis ....",
+      "opsi": [
+        "15,876 cm",
+        "15,88 cm",
+        "16 cm",
+        "15,9 cm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jumlah ketiganya 12,52 + 3,1 + 0,256 = 15,876 cm. Pada penjumlahan, hasil ditulis dengan angka di belakang koma sebanyak bilangan yang desimalnya paling sedikit, yaitu 3,1 (satu desimal), sehingga hasilnya 15,9 cm. Jawaban 16 cm keliru karena aturan angka penting paling sedikit hanya berlaku pada perkalian dan pembagian."
+    },
+    {
+      "id": "01a-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Ketika rahang sebuah jangka sorong (ketelitian 0,1 mm) dirapatkan, angka nol nonius sudah melewati angka nol skala utama dan garis nonius ke-3 berimpit dengan garis skala utama. Jangka sorong itu lalu dipakai mengukur sebuah balok dan terbaca 24,6 mm. Panjang balok sebenarnya adalah ....",
+      "opsi": [
+        "24,3 mm",
+        "24,9 mm",
+        "24,6 mm",
+        "24,0 mm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Nol nonius yang sudah melewati nol skala utama menunjukkan kesalahan nol positif sebesar 3 × 0,1 mm = +0,3 mm. Hasil sebenarnya = hasil baca − kesalahan nol = 24,6 − 0,3 = 24,3 mm. Jawaban 24,9 mm muncul karena kesalahan nol ditambahkan, padahal alat sudah menunjukkan lebih besar sejak awal."
+    },
+    {
+      "id": "01a-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Massa sebuah gelas kosong (52,4 ± 0,1) g. Setelah diisi air, massa gelas dan air menjadi (128,7 ± 0,1) g. Massa air beserta ketidakpastiannya adalah ....",
+      "opsi": [
+        "(76,3 ± 0,0) g",
+        "(76,3 ± 0,1) g",
+        "(76,3 ± 0,2) g",
+        "(76,3 ± 0,05) g"
+      ],
+      "kunci": 2,
+      "pembahasan": "Massa air = 128,7 − 52,4 = 76,3 g. Pada penjumlahan maupun pengurangan, ketidakpastian mutlaknya selalu dijumlahkan: 0,1 + 0,1 = 0,2 g. Jawaban ± 0,0 g muncul jika ketidakpastian ikut dikurangkan, padahal keraguan dari dua kali menimbang justru bertambah."
+    },
+    {
+      "id": "01a-32",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Besaran s menyatakan jarak, v dan v₀ kecepatan, a percepatan, dan t waktu. Perhatikan pernyataan tentang persamaan berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Persamaan v = at² konsisten secara dimensi.",
+        "Persamaan s = v₀t + ½at² konsisten secara dimensi.",
+        "Persamaan t = v/s konsisten secara dimensi.",
+        "Persamaan v² = v₀² + 2as konsisten secara dimensi."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena at² berdimensi [L][T]⁻²·[T]² = [L], bukan [L][T]⁻¹. Pernyataan (2) benar karena v₀t dan at² sama-sama berdimensi [L], dan ½ tidak berdimensi. Pernyataan (3) salah karena v/s berdimensi [T]⁻¹, bukan [T]. Pernyataan (4) benar karena v², v₀², dan as semuanya berdimensi [L]²[T]⁻²."
+    },
+    {
+      "id": "01a-33",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Setiap rumus yang konsisten secara dimensi pasti benar secara fisika.",
+      "alasan": "Konstanta tanpa satuan seperti ½ atau 2π tidak dapat ditentukan dengan analisis dimensi.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah: rumus s = vt + at² konsisten secara dimensi tetapi keliru, karena yang benar memakai faktor ½. Konsistensi dimensi adalah syarat perlu, bukan bukti kebenaran. Alasan benar karena angka tanpa satuan tidak punya dimensi sehingga tidak terlihat dalam analisis dimensi."
+    },
+    {
+      "id": "01a-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang pelari menempuh lintasan sepanjang 125,0 m dalam waktu 12,5 s. Kelajuan rata-rata pelari yang ditulis sesuai aturan angka penting adalah ....",
+      "opsi": [
+        "10 m/s",
+        "10,00 m/s",
+        "10,0 m/s",
+        "1 × 10¹ m/s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Hasil bagi 125,0 ÷ 12,5 = 10. Bilangan 125,0 memiliki 4 angka penting dan 12,5 memiliki 3 angka penting, sehingga hasil pembagian ditulis dengan 3 angka penting: 10,0 m/s. Penulisan 10,00 m/s memakai 4 angka penting, sedangkan 10 m/s hanya memiliki 2 angka penting."
+    },
+    {
+      "id": "01a-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Hasil pengukuran berulang periode sebuah bandul memberikan rata-rata 2,4615 s dengan ketidakpastian 0,0246 s. Penulisan hasil yang sesuai dengan aturan ketidakpastian relatif dan angka penting adalah ....",
+      "opsi": [
+        "(2,4615 ± 0,0246) s",
+        "(2,46 ± 0,02) s",
+        "(2,5 ± 0,0) s",
+        "(2,462 ± 0,025) s"
+      ],
+      "kunci": 1,
+      "pembahasan": "Ketidakpastian relatifnya 0,0246 ÷ 2,4615 × 100% ≈ 1%. Ketidakpastian relatif sekitar 1% sesuai dengan 3 angka penting, sehingga hasilnya ditulis (2,46 ± 0,02) s, dengan ketidakpastian dibulatkan pada tempat desimal yang sama. Menulis 2,4615 atau 2,462 memakai angka penting lebih banyak daripada yang dijamin ketelitian pengukurannya."
+    },
+    {
+      "id": "01a-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Massa sebuah benda diukur (50,0 ± 0,5) g dan volumenya (20,0 ± 0,4) cm³. Massa jenis benda beserta ketidakpastiannya adalah ....",
+      "opsi": [
+        "(2,50 ± 0,9) g/cm³",
+        "(2,50 ± 0,03) g/cm³",
+        "(2,50 ± 0,05) g/cm³",
+        "(2,50 ± 0,08) g/cm³"
+      ],
+      "kunci": 3,
+      "pembahasan": "Massa jenis = 50,0 ÷ 20,0 = 2,50 g/cm³. Pada pembagian, ketidakpastian relatif dijumlahkan: 0,5/50,0 + 0,4/20,0 = 1% + 2% = 3%, sehingga Δρ = 3% × 2,50 = 0,075 ≈ 0,08 g/cm³. Jawaban 0,9 menjumlahkan ketidakpastian mutlak massa dan volume yang satuannya berbeda, sedangkan 0,05 hanya memakai ketidakpastian volume."
+    },
+    {
+      "id": "01a-37",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Panjang sebuah balok yang sebenarnya 50,0 mm diukur empat kali dengan empat alat berbeda.\nAlat A: 49,1; 49,0; 49,1; 49,0\nAlat B: 50,0; 50,1; 49,9; 50,0\nAlat C: 48,5; 51,5; 49,0; 51,0\nAlat D: 51,9; 52,0; 52,1; 52,0\n(semua dalam mm)\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Hasil alat A presisi tetapi kurang akurat.",
+        "Rata-rata hasil alat C sama dengan nilai sebenarnya walaupun datanya tidak presisi.",
+        "Alat D kemungkinan memiliki kesalahan sistematis sekitar +2 mm.",
+        "Hasil alat B akurat dan presisi."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: data A sangat rapat (selisih 0,1 mm) tetapi rata-ratanya 49,05 mm, menyimpang dari 50,0 mm. Pernyataan (2) benar: rata-rata C = 200,0 ÷ 4 = 50,0 mm, tetapi sebarannya 3 mm. Pernyataan (3) benar: data D rapat di sekitar 52,0 mm, selalu sekitar 2 mm terlalu besar, ciri kesalahan sistematis seperti kesalahan nol. Pernyataan (4) benar: data B rapat dan rata-ratanya 50,0 mm. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "01a-38",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Ketidakpastian relatif luas sebuah persegi panjang sama dengan jumlah ketidakpastian relatif panjang dan lebarnya.",
+      "alasan": "Pada penjumlahan dua besaran, ketidakpastian mutlaknya dijumlahkan.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena luas = panjang × lebar, dan pada perkalian ketidakpastian relatifnya dijumlahkan. Alasan juga benar sebagai aturan untuk penjumlahan dan pengurangan. Namun luas dihitung dengan perkalian, bukan penjumlahan, jadi alasan tidak menjelaskan pernyataan. Keduanya benar tetapi tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "01a-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Gaya hambat udara F pada sebuah mobil diduga memenuhi F = kρᵃAᵇvᶜ, dengan ρ massa jenis udara, A luas penampang depan mobil, v kelajuan mobil, dan k konstanta tanpa satuan. Nilai a, b, dan c berturut-turut adalah ....",
+      "opsi": [
+        "1, 1, dan 2",
+        "1, 2, dan 1",
+        "2, 1, dan 1",
+        "1, 1, dan 1"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dimensi F = [M][L][T]⁻², ρ = [M][L]⁻³, A = [L]², dan v = [L][T]⁻¹. Kesetaraan [M] memberi a = 1, kesetaraan [T] memberi −c = −2 sehingga c = 2, dan kesetaraan [L] memberi −3a + 2b + c = 1 sehingga b = 1. Jadi F = kρAv². Jawaban 1, 1, dan 1 menghasilkan dimensi [M][T]⁻¹, bukan dimensi gaya."
+    },
+    {
+      "id": "01a-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Saat rahang sebuah mikrometer sekrup dirapatkan, garis nol skala putar belum mencapai garis tengah dan garis ke-47 skala putar yang berimpit dengan garis tengah. Mikrometer itu lalu dipakai mengukur tebal sebuah pelat dan terbaca 3,72 mm. Tebal pelat sebenarnya adalah ....",
+      "opsi": [
+        "3,72 mm",
+        "3,69 mm",
+        "4,19 mm",
+        "3,75 mm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Garis nol yang belum sampai berarti kesalahan nol negatif. Garis ke-47 berimpit, jadi kurangnya 50 − 47 = 3 skala, yaitu kesalahan nol −0,03 mm. Hasil sebenarnya = 3,72 − (−0,03) = 3,75 mm. Jawaban 3,69 mm muncul jika kesalahan nol dianggap positif, sedangkan 4,19 mm muncul jika angka 0,47 mm langsung ditambahkan."
+    },
+    {
+      "id": "01a-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah keran mengalirkan air sebanyak 30 liter setiap menit. Dalam satuan SI, debit air keran itu adalah ....",
+      "opsi": [
+        "5 × 10⁻⁴ m³/s",
+        "0,5 m³/s",
+        "1,8 m³/s",
+        "5 × 10⁻⁶ m³/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "30 L = 30 dm³ = 0,030 m³ dan 1 menit = 60 s. Debit = 0,030 m³ ÷ 60 s = 0,0005 m³/s = 5 × 10⁻⁴ m³/s. Jawaban 0,5 m³/s lupa mengubah liter ke m³, sedangkan 5 × 10⁻⁶ m³/s muncul jika 1 L dianggap 1 cm³."
+    },
+    {
+      "id": "01a-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Waktu tempuh sebuah troli diukur lima kali dan diperoleh 2,0 s; 2,2 s; 2,1 s; 2,3 s; dan 1,9 s. Dengan rumus simpangan baku rata-rata, hasil pengukuran ditulis ....",
+      "opsi": [
+        "(2,10 ± 0,05) s",
+        "(2,1 ± 0,4) s",
+        "(2,10 ± 0,07) s",
+        "(2,10 ± 0,16) s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Rata-rata = 10,5 ÷ 5 = 2,10 s. Σx² = 22,15 dan (Σx)² = 110,25, sehingga Δx = (1/5)√((5 × 22,15 − 110,25) ÷ 4) = (1/5)√0,125 ≈ 0,07 s. Nilai 0,16 adalah simpangan baku satu data yang belum dibagi √n, sedangkan 0,4 adalah selisih data terbesar dan terkecil."
+    },
+    {
+      "id": "01a-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang siswa menyelidiki pengaruh panjang tali L terhadap periode bandul T dengan massa beban dan sudut simpangan dibuat sama. Datanya:\nL = 0,25 m, T = 1,0 s\nL = 0,50 m, T = 1,4 s\nL = 1,00 m, T = 2,0 s\nKesimpulan yang sesuai dengan data adalah ....",
+      "opsi": [
+        "periode sebanding lurus dengan panjang tali",
+        "periode sebanding dengan akar panjang tali",
+        "periode sebanding dengan kuadrat panjang tali",
+        "periode tidak bergantung pada panjang tali"
+      ],
+      "kunci": 1,
+      "pembahasan": "Ketika L dijadikan 4 kali (0,25 m menjadi 1,00 m), T hanya menjadi 2 kali (1,0 s menjadi 2,0 s), dan saat L dijadikan 2 kali, T menjadi sekitar 1,4 = √2 kali. Pola ini menunjukkan T sebanding dengan √L. Jika sebanding lurus, L yang 4 kali seharusnya membuat T menjadi 4 kali."
+    },
+    {
+      "id": "01a-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Kelajuan gelombang di laut dalam diduga hanya bergantung pada percepatan gravitasi g, panjang gelombang λ, dan massa jenis air ρ. Hasil analisis dimensi yang benar adalah ....",
+      "opsi": [
+        "v ∝ √(gλ) dan tidak bergantung pada ρ",
+        "v ∝ √(gλρ)",
+        "v ∝ gλ/ρ",
+        "v ∝ √(g/λ) dan tidak bergantung pada ρ"
+      ],
+      "kunci": 0,
+      "pembahasan": "Tulis v = kgᵃλᵇρᶜ. Hanya ρ yang memuat dimensi massa, sedangkan v tidak, sehingga c = 0. Dari [T]: −1 = −2a, jadi a = ½. Dari [L]: 1 = a + b, jadi b = ½. Hasilnya v ∝ √(gλ) dan tidak bergantung pada ρ. Bentuk √(g/λ) berdimensi [T]⁻¹, yaitu frekuensi, bukan kecepatan."
+    },
+    {
+      "id": "01a-45",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Seorang siswa mengukur diameter sebuah kawat lima kali dengan mikrometer sekrup yang memiliki kesalahan nol +0,02 mm. Pembacaan alatnya 0,52; 0,53; 0,52; 0,51; dan 0,52 mm. Diameter itu lalu dipakai untuk menghitung luas penampang kawat. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Diameter rata-rata kawat yang sebenarnya 0,52 mm.",
+        "Mengulang pengukuran sebanyak mungkin akan menghapus pengaruh kesalahan nol.",
+        "Ketidakpastian relatif luas penampang sama dengan ketidakpastian relatif diameter.",
+        "Jika kesalahan nol tidak dikoreksi, luas penampang yang dihitung sekitar 8% terlalu besar."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah: rata-rata pembacaan 2,60 ÷ 5 = 0,52 mm, tetapi diameter sebenarnya 0,52 − 0,02 = 0,50 mm. Pernyataan (2) salah karena kesalahan nol muncul sama besar di setiap pembacaan, jadi tidak hilang dengan diulang. Pernyataan (3) salah karena luas ∝ d², sehingga ketidakpastian relatifnya dua kali ketidakpastian relatif diameter. Pernyataan (4) benar: (0,52/0,50)² = 1,0816, jadi luas terhitung sekitar 8% terlalu besar."
+    },
+    {
+      "id": "01a-46",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Jika panjang tali bandul diukur dengan ketidakpastian relatif 2% dan periodenya 1%, ketidakpastian relatif g yang dihitung dari g = 4π²L/T² adalah 3%.",
+      "alasan": "Konstanta 4π² pada rumus tersebut menambah ketidakpastian relatif hasil perhitungan.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: T muncul dengan pangkat 2, sehingga ketidakpastian relatif g = 2% + 2 × 1% = 4%, bukan 3%. Alasan juga salah karena konstanta seperti 4π² nilainya pasti dan tidak menambah ketidakpastian. Jadi pernyataan dan alasan keduanya salah."
+    },
+    {
+      "id": "01a-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Untuk menentukan g, seorang siswa memakai bandul dengan panjang L = (1,000 ± 0,002) m. Waktu 20 ayunan diukur (40,0 ± 0,2) s. Dengan g = 4π²L/T², hasil g beserta ketidakpastiannya adalah ....",
+      "opsi": [
+        "(9,87 ± 0,07) m/s²",
+        "(9,87 ± 0,02) m/s²",
+        "(9,87 ± 0,12) m/s²",
+        "(9,87 ± 0,05) m/s²"
+      ],
+      "kunci": 2,
+      "pembahasan": "Periode T = 40,0 ÷ 20 = (2,000 ± 0,010) s, sehingga ketidakpastian relatif T = 0,5%. g = 4π² × 1,000 ÷ 2,000² ≈ 9,87 m/s². Ketidakpastian relatif g = 0,2% + 2 × 0,5% = 1,2%, jadi Δg ≈ 0,012 × 9,87 ≈ 0,12 m/s². Jawaban ± 0,07 m/s² lupa mengalikan ketidakpastian relatif T dengan pangkatnya, sedangkan ± 0,02 m/s² hanya memperhitungkan panjang tali."
+    },
+    {
+      "id": "01a-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah jangka sorong buatan khusus memiliki nonius 25 skala yang panjang totalnya 24 mm. Saat mengukur sebuah benda, angka nol nonius berada sedikit di kanan garis 18 mm skala utama, dan garis nonius ke-12 segaris dengan garis skala utama. Hasil pengukurannya adalah ....",
+      "opsi": [
+        "18,12 mm",
+        "18,48 mm",
+        "19,20 mm",
+        "18,24 mm"
+      ],
+      "kunci": 1,
+      "pembahasan": "Setiap skala nonius panjangnya 24 ÷ 25 = 0,96 mm, jadi lebih pendek 0,04 mm daripada skala utama. Ketelitiannya 1 mm ÷ 25 = 0,04 mm, sehingga bacaan nonius 12 × 0,04 = 0,48 mm dan hasilnya 18,48 mm. Jawaban 19,20 mm memakai ketelitian 0,1 mm, dan 18,24 mm memakai ketelitian 0,02 mm milik nonius 50 skala."
+    },
+    {
+      "id": "01a-49",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Pada kemasan kertas tertulis 80 g/m², artinya setiap 1 m² kertas bermassa 80 g. Satu rim berisi 500 lembar kertas itu tebalnya 5,0 cm. Massa jenis kertas tersebut adalah ....",
+      "opsi": [
+        "80 kg/m³",
+        "8.000 kg/m³",
+        "0,8 kg/m³",
+        "800 kg/m³"
+      ],
+      "kunci": 3,
+      "pembahasan": "Tebal selembar kertas = 5,0 cm ÷ 500 = 0,010 cm = 1,0 × 10⁻⁴ m. Selembar kertas seluas 1 m² bervolume 1 × 10⁻⁴ m³ dan bermassa 0,080 kg, sehingga ρ = 0,080 ÷ 10⁻⁴ = 800 kg/m³. Jawaban 8.000 kg/m³ muncul jika tebal selembar dianggap 10⁻⁵ m, sedangkan 80 kg/m³ muncul jika tebal selembar dianggap 1 mm."
+    },
+    {
+      "id": "01a-50",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Posisi sebuah partikel memenuhi x = A sin(Bt) + Ct², dengan x dalam meter dan t dalam sekon. Argumen fungsi sinus harus tidak berdimensi. Dimensi dari besaran AB/C adalah ....",
+      "opsi": [
+        "[L][T]⁻¹",
+        "[T]⁻¹",
+        "[T]",
+        "[L]"
+      ],
+      "kunci": 2,
+      "pembahasan": "Karena sin(Bt) tidak berdimensi, A berdimensi [L]. Argumen Bt tidak berdimensi, jadi B berdimensi [T]⁻¹. Suku Ct² harus berdimensi [L], sehingga C berdimensi [L][T]⁻². Maka AB/C = [L][T]⁻¹ ÷ [L][T]⁻² = [T]. Jawaban [L][T]⁻¹ adalah dimensi AB saja sebelum dibagi C."
+    }
+  ]
+}

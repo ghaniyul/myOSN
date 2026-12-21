@@ -1,0 +1,674 @@
+{
+  "id": "02a",
+  "judul": "Zat dan Wujudnya, Atom, dan Campuran",
+  "soal": [
+    {
+      "id": "02a-01",
+      "level": "OSK",
+      "teks": "Sebuah suntikan tanpa jarum ditutup ujungnya. Jika berisi udara, penghisapnya mudah ditekan masuk, tetapi jika berisi air penuh, penghisapnya hampir tidak dapat digerakkan. Penjelasan yang paling tepat menurut teori partikel adalah ....",
+      "opsi": [
+        "jarak antarpartikel udara jauh lebih besar daripada ukuran partikelnya",
+        "partikel udara dapat mengecil ukurannya ketika ditekan oleh penghisap",
+        "partikel udara lebih ringan daripada partikel air sehingga mudah didorong",
+        "partikel udara diam di tempatnya sehingga mudah didorong oleh penghisap"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada gas, partikel-partikel berjauhan dan sebagian besar volume gas adalah ruang kosong, sehingga penekanan hanya memperkecil jarak antarpartikel. Pada zat cair, partikel sudah berdekatan sehingga hampir tidak dapat dimampatkan. Ukuran partikel tidak berubah saat ditekan, dan partikel gas justru bergerak sangat cepat."
+    },
+    {
+      "id": "02a-02",
+      "level": "OSK",
+      "teks": "Pasangan peristiwa, nama perubahan wujud, dan keterangan kalornya yang benar adalah ....",
+      "opsi": [
+        "embun di daun pada pagi hari: menguap, melepas kalor",
+        "es batu di gelas mencair: membeku, melepas kalor",
+        "kapur barus di lemari makin kecil: menyublim, menyerap kalor",
+        "kaca kamar mandi berembun: mengembun, menyerap kalor"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kapur barus berubah langsung dari padat menjadi gas (menyublim) dan proses ini memerlukan kalor. Embun di daun dan kaca berembun adalah peristiwa mengembun (gas menjadi cair) yang melepas kalor. Es mencair adalah melebur yang menyerap kalor, bukan membeku."
+    },
+    {
+      "id": "02a-03",
+      "level": "OSK",
+      "teks": "Sebuah benda bermassa 270 g dimasukkan ke gelas ukur yang berisi 50 mL air. Benda tenggelam seluruhnya dan permukaan air naik menjadi 150 mL. Massa jenis benda adalah ....",
+      "opsi": [
+        "1.800 kg/m³",
+        "2.700 kg/m³",
+        "5.400 kg/m³",
+        "270 kg/m³"
+      ],
+      "kunci": 1,
+      "pembahasan": "Volume benda sama dengan kenaikan air: 150 − 50 = 100 mL = 100 cm³. Massa jenis = 270 g ÷ 100 cm³ = 2,7 g/cm³ = 2.700 kg/m³ (nilai ini cocok dengan aluminium). Jawaban 1.800 kg/m³ muncul jika volume dibaca 150 mL, padahal angka itu adalah volume air ditambah benda."
+    },
+    {
+      "id": "02a-04",
+      "level": "OSK",
+      "teks": "Ion besi dituliskan dengan notasi ⁵⁶₂₆Fe³⁺. Jumlah proton, neutron, dan elektron dalam ion tersebut adalah ....",
+      "opsi": [
+        "26 proton, 30 neutron, 29 elektron",
+        "26 proton, 56 neutron, 23 elektron",
+        "30 proton, 26 neutron, 23 elektron",
+        "26 proton, 30 neutron, 23 elektron"
+      ],
+      "kunci": 3,
+      "pembahasan": "Nomor atom 26 menunjukkan jumlah proton. Neutron = nomor massa − nomor atom = 56 − 26 = 30. Muatan 3+ berarti atom kehilangan 3 elektron, sehingga elektronnya 26 − 3 = 23. Jawaban 29 elektron keliru karena ion positif terbentuk dengan melepas elektron, bukan menerima."
+    },
+    {
+      "id": "02a-05",
+      "level": "OSK",
+      "teks": "Unsur kalium memiliki nomor atom 19. Konfigurasi elektron menurut model Bohr dan letak unsur ini dalam tabel periodik adalah ....",
+      "opsi": [
+        "2, 8, 9; periode 3, golongan VIIIA",
+        "2, 8, 8, 1; periode 1, golongan IVA",
+        "2, 8, 1, 8; periode 4, golongan VIIIA",
+        "2, 8, 8, 1; periode 4, golongan IA"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada model Bohr untuk 20 unsur pertama, kulit terluar paling banyak berisi 8 elektron, sehingga 19 elektron kalium tersusun 2, 8, 8, lalu 1 elektron sisanya menempati kulit keempat. Jumlah kulit (4) menunjukkan periode dan elektron valensi (1) menunjukkan golongan IA. Konfigurasi 2, 8, 9 keliru karena kulit terluar tidak boleh berisi lebih dari 8 elektron."
+    },
+    {
+      "id": "02a-06",
+      "level": "OSK",
+      "teks": "Urutan zat yang berturut-turut merupakan unsur, senyawa, dan campuran homogen adalah ....",
+      "opsi": [
+        "oksigen, air, udara bersih",
+        "air raksa, udara bersih, air gula",
+        "emas, kuningan, air garam",
+        "nitrogen, garam dapur, campuran pasir dan air"
+      ],
+      "kunci": 0,
+      "pembahasan": "Oksigen tersusun dari satu jenis atom (unsur), air tersusun dari H dan O dengan perbandingan tetap (senyawa), dan udara bersih adalah campuran gas yang serba sama (homogen). Udara bukan senyawa, kuningan adalah paduan logam (campuran), dan pasir dengan air membentuk campuran heterogen."
+    },
+    {
+      "id": "02a-07",
+      "level": "OSP",
+      "teks": "Suatu zat padat dipanaskan dengan pemanas yang memberikan kalor dengan laju tetap. Grafik suhu terhadap waktu ditunjukkan pada gambar. Pernyataan yang benar berdasarkan grafik adalah ....",
+      "opsi": [
+        "suhu tetap pada menit ke-20 sampai ke-40 karena zat tidak menyerap kalor",
+        "kalor jenis zat cair lebih kecil daripada kalor jenis zat padat",
+        "titik lebur zat 80 °C dan kalor penguapannya lebih besar daripada kalor leburnya",
+        "zat mulai mendidih pada suhu 80 °C"
+      ],
+      "kunci": 2,
+      "pembahasan": "Mendatar pertama (80 °C) adalah peleburan selama 5 menit, mendatar kedua (218 °C) adalah pendidihan selama 20 menit. Karena laju kalor tetap, kalor penguapan 4 kali kalor lebur. Saat mendatar zat tetap menyerap kalor untuk mengubah wujud. Kenaikan suhu zat padat 20 °C/menit lebih cepat daripada zat cair 11,5 °C/menit, berarti kalor jenis zat cair justru lebih besar.",
+      "gambar": {
+        "file": "02a-07.png",
+        "alt": "Grafik suhu terhadap waktu: naik dari 20 °C, mendatar pada 80 °C dari menit 3 sampai 8, naik lagi, mendatar pada 218 °C dari menit 20 sampai 40, lalu naik"
+      }
+    },
+    {
+      "id": "02a-08",
+      "level": "OSP",
+      "teks": "Perhatikan pernyataan berikut.\n(1) Di puncak gunung yang tinggi, air mendidih pada suhu di bawah 100 °C.\n(2) Panci presto mempercepat memasak karena tekanan di dalamnya menaikkan titik didih air.\n(3) Air dalam panci terbuka yang sudah mendidih akan terus naik suhunya jika api dibesarkan.\n(4) Penguapan hanya dapat terjadi ketika zat cair mencapai titik didihnya.\nPernyataan yang benar adalah ....",
+      "opsi": [
+        "(1) dan (3)",
+        "(1) dan (2)",
+        "(2) dan (4)",
+        "(3) dan (4)"
+      ],
+      "kunci": 1,
+      "pembahasan": "Titik didih bergantung pada tekanan di atas permukaan zat cair. Tekanan udara di gunung lebih rendah sehingga air mendidih di bawah 100 °C, sedangkan tekanan tinggi di panci presto menaikkan titik didih. Api yang dibesarkan hanya mempercepat pendidihan, suhunya tetap. Penguapan terjadi pada semua suhu di permukaan zat cair, tidak menunggu titik didih."
+    },
+    {
+      "id": "02a-09",
+      "level": "OSP",
+      "teks": "Tembaga di alam terdiri atas isotop ⁶³Cu dan ⁶⁵Cu. Massa atom relatif tembaga 63,5. Persentase kelimpahan isotop ⁶³Cu adalah ....",
+      "opsi": [
+        "25%",
+        "50%",
+        "63,5%",
+        "75%"
+      ],
+      "kunci": 3,
+      "pembahasan": "Misalkan kelimpahan ⁶³Cu = x, maka ⁶⁵Cu = 1 − x. Rata-rata tertimbang: 63x + 65(1 − x) = 63,5, sehingga 65 − 2x = 63,5 dan x = 0,75. Ar 63,5 lebih dekat ke 63, jadi isotop ⁶³Cu memang harus lebih banyak. Jawaban 25% adalah kelimpahan ⁶⁵Cu."
+    },
+    {
+      "id": "02a-10",
+      "level": "OSP",
+      "teks": "Kelarutan KNO₃ dalam 100 g air adalah 110 g pada 60 °C dan 32 g pada 20 °C. Sebanyak 120 g KNO₃ dilarutkan sempurna dalam 150 g air pada 60 °C, lalu larutan didinginkan sampai 20 °C. Massa kristal KNO₃ yang mengendap adalah ....",
+      "opsi": [
+        "72 g",
+        "88 g",
+        "117 g",
+        "48 g"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada 20 °C, 150 g air hanya mampu melarutkan 1,5 × 32 = 48 g KNO₃. Kelebihannya mengkristal: 120 − 48 = 72 g. Jawaban 88 g (120 − 32) lupa bahwa air yang dipakai 150 g, bukan 100 g. Jawaban 117 g menganggap larutan awal jenuh (165 g), padahal yang dilarutkan hanya 120 g."
+    },
+    {
+      "id": "02a-11",
+      "level": "OSP",
+      "teks": "Campuran serbuk besi, pasir, dan garam dapur akan dipisahkan sehingga diperoleh ketiganya secara terpisah. Urutan langkah yang paling tepat adalah ....",
+      "opsi": [
+        "saring, tarik dengan magnet, uapkan, lalu larutkan dalam air",
+        "larutkan dalam air, uapkan, saring, lalu tarik dengan magnet",
+        "tarik dengan magnet, larutkan dalam air, saring, lalu uapkan filtrat",
+        "distilasi, saring, tarik dengan magnet, lalu kristalisasi"
+      ],
+      "kunci": 2,
+      "pembahasan": "Besi bersifat magnetik sehingga dipisahkan lebih dulu dengan magnet. Garam larut dalam air sedangkan pasir tidak, sehingga setelah dilarutkan, pasir tertahan pada kertas saring. Filtrat berupa air garam diuapkan untuk memperoleh garam. Menguapkan sebelum menyaring akan mencampur kembali garam dengan pasir."
+    },
+    {
+      "id": "02a-12",
+      "level": "OSP",
+      "teks": "Tiga campuran diuji di laboratorium.\nCampuran P: tidak menghamburkan berkas cahaya, tidak mengendap, lolos kertas saring.\nCampuran Q: menghamburkan berkas cahaya, tidak mengendap, lolos kertas saring.\nCampuran R: mengendap bila didiamkan dan tertahan kertas saring.\nContoh yang sesuai untuk P, Q, dan R berturut-turut adalah ....",
+      "opsi": [
+        "susu, larutan gula, campuran air dan pasir halus",
+        "larutan gula, campuran air dan pasir halus, susu",
+        "larutan gula, susu, campuran air dan pasir halus",
+        "campuran air dan pasir halus, susu, larutan gula"
+      ],
+      "kunci": 2,
+      "pembahasan": "P bersifat larutan sejati (partikel sangat kecil), misalnya larutan gula. Q menunjukkan efek Tyndall tetapi stabil dan lolos saringan, ciri koloid seperti susu. R mengendap dan tertahan saringan, ciri suspensi seperti air berisi pasir halus. Susu tidak termasuk larutan karena menghamburkan cahaya."
+    },
+    {
+      "id": "02a-13",
+      "level": "OSN",
+      "teks": "Sebuah mahkota bermassa 1.000 g diduga terbuat dari campuran emas (ρ = 19,3 g/cm³) dan perak (ρ = 10,5 g/cm³). Volume mahkota terukur 60 cm³. Jika volume campuran sama dengan jumlah volume kedua logam, massa emas dalam mahkota sekitar ....",
+      "opsi": [
+        "812 g",
+        "701 g",
+        "188 g",
+        "500 g"
+      ],
+      "kunci": 0,
+      "pembahasan": "Misalkan massa emas m, maka massa perak 1.000 − m. Jumlah volume: m/19,3 + (1.000 − m)/10,5 = 60. Penyelesaian memberi m ≈ 812 g dan perak ≈ 188 g. Nilai 701 g diperoleh dengan membandingkan massa jenis rata-rata (16,7 g/cm³) secara linear, padahal cara itu menghasilkan bagian volume emas, bukan bagian massanya."
+    },
+    {
+      "id": "02a-14",
+      "level": "OSN",
+      "teks": "Pewarna makanan X diuji dengan kromatografi kertas; hasilnya ditunjukkan pada gambar. Pada percobaan terpisah dengan pelarut yang sama, diperoleh nilai Rf beberapa pewarna murni: K = 0,25; L = 0,33; M = 0,70; N = 0,73. Pewarna X tersusun atas ....",
+      "opsi": [
+        "pewarna L dan pewarna N",
+        "pewarna K dan pewarna N",
+        "pewarna L dan pewarna M",
+        "pewarna K dan pewarna M"
+      ],
+      "kunci": 3,
+      "pembahasan": "Rf = jarak noda dari garis awal ÷ jarak batas pelarut dari garis awal. Garis awal di 1,0 cm dan batas pelarut di 9,0 cm, sehingga jarak pelarut 8,0 cm. Noda kuning berada 3,0 − 1,0 = 2,0 cm (Rf 0,25) dan noda ungu 6,6 − 1,0 = 5,6 cm (Rf 0,70), cocok dengan K dan M. Jika jarak diukur dari tepi bawah kertas, diperoleh 0,33 dan 0,73 yang keliru menunjuk L dan N.",
+      "gambar": {
+        "file": "02a-14.png",
+        "alt": "Kertas kromatografi di samping penggaris: garis awal pada 1 cm, batas pelarut pada 9 cm, noda kuning pada 3,0 cm dan noda ungu pada 6,6 cm"
+      }
+    },
+    {
+      "id": "02a-15",
+      "level": "OSN",
+      "teks": "Dalam percobaan Rutherford, partikel alfa ditembakkan ke lempeng emas tipis. Jika lempeng emas diganti lempeng aluminium dengan ketebalan sama (jumlah atom per satuan luas hampir sama, tetapi muatan inti aluminium jauh lebih kecil), prediksi yang paling tepat adalah ....",
+      "opsi": [
+        "partikel alfa yang dipantulkan kembali menjadi lebih banyak karena inti aluminium lebih ringan",
+        "partikel alfa yang dibelokkan dengan sudut besar menjadi lebih sedikit karena gaya tolak inti aluminium lebih lemah",
+        "pola hamburan tidak berubah karena hamburan hanya ditentukan oleh jumlah elektron dalam lempeng logam",
+        "partikel alfa akan tertarik oleh inti aluminium sehingga lintasannya berbelok mendekati inti tersebut"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pembelokan besar terjadi karena partikel alfa (positif) ditolak kuat oleh inti yang positif dan bermassa besar. Muatan inti aluminium (13+) jauh lebih kecil daripada emas (79+), sehingga gaya tolaknya lebih lemah dan pembelokan sudut besar berkurang. Elektron terlalu ringan untuk membelokkan partikel alfa secara berarti, dan inti positif tidak mungkin menarik partikel alfa."
+    },
+    {
+      "id": "02a-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Contoh materi yang berwujud plasma adalah ....",
+      "opsi": [
+        "nyala lampu neon",
+        "uap air di atas ketel",
+        "kabut di pagi hari",
+        "es kering"
+      ],
+      "kunci": 0,
+      "pembahasan": "Plasma terbentuk ketika gas dipanaskan atau dialiri listrik sampai elektron lepas dari atomnya, misalnya pada nyala lampu neon, petir, dan Matahari. Uap air yang tak tampak berwujud gas, sedangkan kabut adalah titik-titik air cair yang melayang di udara. Es kering adalah karbon dioksida padat."
+    },
+    {
+      "id": "02a-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah balok logam berukuran 4 cm × 5 cm × 10 cm bermassa 1.580 g. Diketahui massa jenis aluminium 2,7 g/cm³, besi 7,9 g/cm³, tembaga 8,9 g/cm³, dan emas 19,3 g/cm³. Balok itu kemungkinan besar terbuat dari ....",
+      "opsi": [
+        "aluminium",
+        "tembaga",
+        "besi",
+        "emas"
+      ],
+      "kunci": 2,
+      "pembahasan": "Volume balok = 4 × 5 × 10 = 200 cm³. Massa jenisnya 1.580 ÷ 200 = 7,9 g/cm³, sama dengan massa jenis besi. Tembaga (8,9 g/cm³) lebih rapat, sehingga balok tembaga seukuran itu bermassa 1.780 g."
+    },
+    {
+      "id": "02a-18",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan peristiwa berikut. Peristiwa yang merupakan perubahan kimia adalah ....",
+      "pernyataan": [
+        "Nasi yang dibiarkan semalaman menjadi basi.",
+        "Lilin yang dipanaskan meleleh.",
+        "Paku besi di tempat lembap berkarat.",
+        "Gula pasir larut dalam teh panas."
+      ],
+      "kunci": 1,
+      "pembahasan": "Peristiwa (1) adalah perubahan kimia karena bakteri mengubah zat dalam nasi menjadi zat baru yang berbau dan berasa asam. Peristiwa (2) hanya perubahan wujud padat ke cair, jadi perubahan fisika. Peristiwa (3) adalah perubahan kimia karena besi bereaksi dengan oksigen dan air membentuk karat. Peristiwa (4) adalah perubahan fisika karena gula tetap gula dan bisa diperoleh kembali dengan menguapkan airnya."
+    },
+    {
+      "id": "02a-19",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Es batu terapung di permukaan air.",
+      "alasan": "Massa jenis es lebih kecil daripada massa jenis air karena molekul air dalam es tersusun berongga.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar, es selalu terapung di air. Alasan juga benar: es bermassa jenis sekitar 0,92 g/cm³, lebih kecil dari air (1 g/cm³), karena susunan molekulnya berongga (anomali air). Benda terapung jika massa jenisnya lebih kecil daripada zat cair, jadi alasan menjelaskan pernyataan."
+    },
+    {
+      "id": "02a-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Atom X memiliki konfigurasi elektron 2 8 7. Untuk mencapai susunan elektron yang stabil, atom X cenderung membentuk ion ....",
+      "opsi": [
+        "X⁺",
+        "X⁷⁺",
+        "X²⁻",
+        "X⁻"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kulit terluar X berisi 7 elektron, sehingga lebih mudah menerima 1 elektron untuk mencapai 8 elektron (oktet) daripada melepas 7 elektron. Atom yang menerima 1 elektron menjadi ion bermuatan −1, yaitu X⁻. Jawaban X⁷⁺ memerlukan pelepasan 7 elektron yang jauh lebih sulit, dan X⁺ terbentuk dari unsur bervalensi 1 seperti natrium."
+    },
+    {
+      "id": "02a-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Banyaknya atom oksigen dalam 3Mg(NO₃)₂ adalah ....",
+      "opsi": [
+        "6",
+        "18",
+        "9",
+        "27"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dalam satu Mg(NO₃)₂, indeks 2 di luar kurung mengalikan isi kurung, sehingga terdapat 2 × 3 = 6 atom O. Koefisien 3 mengalikan seluruh rumus, jadi atom O = 3 × 6 = 18. Jawaban 6 lupa koefisien 3, sedangkan 27 adalah jumlah seluruh atom (3 × 9)."
+    },
+    {
+      "id": "02a-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Diketahui Ar Ca = 40, O = 16, dan H = 1. Massa molekul relatif (Mr) kalsium hidroksida, Ca(OH)₂, adalah ....",
+      "opsi": [
+        "57",
+        "58",
+        "74",
+        "148"
+      ],
+      "kunci": 2,
+      "pembahasan": "Ca(OH)₂ berisi 1 atom Ca, 2 atom O, dan 2 atom H. Mr = 40 + 2(16) + 2(1) = 40 + 32 + 2 = 74. Jawaban 57 lupa bahwa indeks 2 mengalikan O dan H di dalam kurung, sedangkan 58 hanya mengalikan atom H."
+    },
+    {
+      "id": "02a-23",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Gula yang dilarutkan dalam air mengalami perubahan kimia.",
+      "alasan": "Gula yang larut dapat diperoleh kembali dengan menguapkan airnya.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena pada pelarutan tidak terbentuk zat baru: air tetap terasa manis karena gula masih ada. Melarut termasuk perubahan fisika. Alasan benar, gula tertinggal sebagai padatan setelah airnya diuapkan."
+    },
+    {
+      "id": "02a-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang siswa ingin memperoleh air murni dari air laut. Cara pemisahan yang paling tepat adalah ....",
+      "opsi": [
+        "penyaringan",
+        "penguapan",
+        "sublimasi",
+        "distilasi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Distilasi menguapkan air lalu mengembunkan uapnya di kondensor, sehingga air murni tertampung sebagai distilat dan garam tertinggal di labu. Penguapan memang memisahkan garam, tetapi airnya hilang ke udara. Penyaringan tidak bisa memisahkan garam yang terlarut karena partikelnya lolos dari kertas saring."
+    },
+    {
+      "id": "02a-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Atom ¹⁴₆C dan ¹⁴₇N memiliki nomor massa yang sama tetapi nomor atom berbeda. Pasangan atom seperti ini disebut ....",
+      "opsi": [
+        "isotop",
+        "isobar",
+        "isoton",
+        "ion"
+      ],
+      "kunci": 1,
+      "pembahasan": "Isobar adalah atom-atom unsur berbeda yang nomor massanya sama, seperti ¹⁴C dan ¹⁴N. Isotop adalah atom unsur yang sama dengan nomor massa berbeda. Isoton adalah atom yang jumlah neutronnya sama, padahal ¹⁴C punya 8 neutron dan ¹⁴N punya 7 neutron."
+    },
+    {
+      "id": "02a-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang larutan, koloid, dan suspensi berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Air gula menunjukkan efek Tyndall saat disorot senter.",
+        "Susu menunjukkan efek Tyndall saat disorot senter.",
+        "Suspensi tidak memisah walaupun didiamkan lama.",
+        "Partikel suspensi berukuran lebih dari 100 nm."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena air gula adalah larutan sejati dengan partikel kurang dari 1 nm, sehingga tidak menghamburkan cahaya. Pernyataan (2) benar, susu adalah koloid (emulsi) yang menghamburkan cahaya. Pernyataan (3) salah karena suspensi mengendap jika didiamkan. Pernyataan (4) benar, partikel suspensi lebih besar dari 100 nm sehingga tertahan kertas saring."
+    },
+    {
+      "id": "02a-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebanyak 70 mL alkohol murni dicampur dengan air hingga volume larutan menjadi 250 mL. Kadar alkohol dalam larutan itu adalah ....",
+      "opsi": [
+        "28% volume",
+        "70% volume",
+        "38,9% volume",
+        "21,9% volume"
+      ],
+      "kunci": 0,
+      "pembahasan": "% volume = volume zat terlarut ÷ volume larutan × 100% = 70 ÷ 250 × 100% = 28%. Jawaban 38,9% muncul jika 70 mL dibagi volume air saja (180 mL), padahal pembaginya adalah volume larutan. Jawaban 70% hanya menyalin volume alkohol."
+    },
+    {
+      "id": "02a-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Upaya berikut yang TIDAK mempercepat penguapan air dari jemuran pakaian adalah ....",
+      "opsi": [
+        "menaikkan tekanan udara di sekitarnya",
+        "membentangkan pakaian lebar-lebar",
+        "menjemur di tempat yang berangin",
+        "menjemur di bawah terik matahari"
+      ],
+      "kunci": 0,
+      "pembahasan": "Penguapan dipercepat oleh suhu tinggi, permukaan yang luas, aliran udara, dan tekanan udara rendah. Menaikkan tekanan udara di atas cairan justru memperlambat penguapan. Membentangkan pakaian memperluas permukaan, angin membawa pergi uap air, dan terik matahari menaikkan suhu, sehingga ketiganya mempercepat penguapan."
+    },
+    {
+      "id": "02a-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pasangan nama unsur dan lambangnya yang benar adalah ....",
+      "opsi": [
+        "kalium, Ca",
+        "perak, Ag",
+        "timbal, Ti",
+        "natrium, N"
+      ],
+      "kunci": 1,
+      "pembahasan": "Lambang perak adalah Ag dari nama Latin argentum. Kalium berlambang K, sedangkan Ca adalah kalsium. Timbal berlambang Pb (plumbum), dan natrium berlambang Na, sedangkan N adalah nitrogen."
+    },
+    {
+      "id": "02a-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebanyak 200 mL larutan gula 15% akan diencerkan menjadi larutan gula 6%. Volume air yang harus ditambahkan adalah ....",
+      "opsi": [
+        "300 mL",
+        "500 mL",
+        "80 mL",
+        "120 mL"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada pengenceran, jumlah zat terlarut tetap: C₁V₁ = C₂V₂, sehingga 15% × 200 = 6% × V₂ dan V₂ = 500 mL. Air yang ditambahkan = 500 − 200 = 300 mL. Jawaban 500 mL adalah volume akhir larutan, bukan volume air tambahan."
+    },
+    {
+      "id": "02a-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Amonium nitrat, NH₄NO₃, dipakai sebagai pupuk. Dengan Ar N = 14, H = 1, dan O = 16, persentase massa nitrogen dalam amonium nitrat adalah ....",
+      "opsi": [
+        "17,5%",
+        "28%",
+        "46,7%",
+        "35%"
+      ],
+      "kunci": 3,
+      "pembahasan": "Mr NH₄NO₃ = 2(14) + 4(1) + 3(16) = 28 + 4 + 48 = 80. Rumus ini memuat 2 atom N, sehingga % N = 28 ÷ 80 × 100% = 35%. Jawaban 17,5% hanya menghitung satu atom N, sedangkan 46,7% adalah kadar nitrogen dalam urea."
+    },
+    {
+      "id": "02a-32",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Ion Z²⁺ memiliki 18 elektron dan 20 neutron. Pernyataan yang benar tentang unsur Z adalah ....",
+      "pernyataan": [
+        "Nomor atom Z adalah 20.",
+        "Nomor massa Z adalah 40.",
+        "Konfigurasi elektron atom Z yang netral adalah 2 8 8 2.",
+        "Unsur Z termasuk golongan halogen."
+      ],
+      "kunci": 0,
+      "pembahasan": "Ion Z²⁺ terbentuk karena atom Z melepas 2 elektron, jadi atom netralnya punya 18 + 2 = 20 elektron dan 20 proton; pernyataan (1) benar. Nomor massa = 20 + 20 = 40, jadi (2) benar. Konfigurasi 20 elektron menurut model Bohr adalah 2 8 8 2, jadi (3) benar. Pernyataan (4) salah karena elektron valensinya 2, sehingga Z (kalsium) termasuk golongan IIA alkali tanah, bukan halogen (VIIA)."
+    },
+    {
+      "id": "02a-33",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Kelarutan gas oksigen di dalam air berkurang ketika suhu air naik.",
+      "alasan": "Mengaduk larutan dapat menambah jumlah maksimum zat yang dapat larut.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: kelarutan gas turun jika suhu naik, itulah sebabnya ikan di air yang hangat dapat kekurangan oksigen. Alasan salah karena mengaduk hanya mempercepat pelarutan. Jumlah maksimum zat yang dapat larut ditentukan oleh jenis zat, suhu, dan tekanan, bukan oleh pengadukan."
+    },
+    {
+      "id": "02a-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebanyak 100 mL sirup (massa jenis 1,3 g/mL) dicampur dengan 400 mL air (massa jenis 1,0 g/mL). Jika volume campuran dianggap sama dengan jumlah kedua volume, massa jenis campuran adalah ....",
+      "opsi": [
+        "1,15 g/mL",
+        "2,30 g/mL",
+        "1,06 g/mL",
+        "1,30 g/mL"
+      ],
+      "kunci": 2,
+      "pembahasan": "Massa sirup = 1,3 × 100 = 130 g dan massa air = 1,0 × 400 = 400 g. Massa jenis campuran = (130 + 400) ÷ (100 + 400) = 530 ÷ 500 = 1,06 g/mL. Jawaban 1,15 g/mL adalah rata-rata biasa kedua massa jenis, yang hanya benar jika volume keduanya sama."
+    },
+    {
+      "id": "02a-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Data titik leleh dan titik didih empat zat pada tekanan 1 atm:\nZat P: titik leleh −95 °C, titik didih 56 °C\nZat Q: titik leleh 44 °C, titik didih 280 °C\nZat R: titik leleh −218 °C, titik didih −183 °C\nZat S: titik leleh 801 °C, titik didih 1.413 °C\nPada suhu 60 °C, zat yang berwujud cair adalah ....",
+      "opsi": [
+        "zat P saja",
+        "zat Q saja",
+        "zat P dan zat Q",
+        "zat Q dan zat S"
+      ],
+      "kunci": 1,
+      "pembahasan": "Zat berwujud cair jika suhunya di atas titik leleh dan di bawah titik didih. Pada 60 °C, zat Q (44 °C sampai 280 °C) berwujud cair. Zat P sudah melewati titik didihnya (56 °C) sehingga berwujud gas, zat R juga gas, dan zat S masih padat."
+    },
+    {
+      "id": "02a-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada kromatografi kertas, sebuah noda zat warna bergerak sejauh 3,6 cm dari garis awal dan nilai Rf-nya 0,45. Jarak yang ditempuh pelarut dari garis awal adalah ....",
+      "opsi": [
+        "1,6 cm",
+        "4,1 cm",
+        "8,0 cm",
+        "7,2 cm"
+      ],
+      "kunci": 2,
+      "pembahasan": "Rf = jarak noda ÷ jarak pelarut, sehingga jarak pelarut = 3,6 ÷ 0,45 = 8,0 cm. Jawaban 1,6 cm muncul karena 3,6 dikalikan 0,45, padahal jarak pelarut pasti lebih besar daripada jarak noda karena Rf selalu kurang dari 1."
+    },
+    {
+      "id": "02a-37",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang distilasi di laboratorium berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Ujung termometer dicelupkan ke dalam cairan di dasar labu distilasi.",
+        "Air pendingin dimasukkan dari lubang atas kondensor dan keluar dari lubang bawah.",
+        "Distilasi memisahkan komponen campuran berdasarkan perbedaan massa jenis.",
+        "Batu didih dimasukkan ke labu agar cairan mendidih dengan tenang."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena ujung termometer diletakkan sejajar mulut pipa samping untuk mengukur suhu uap yang keluar. Pernyataan (2) salah karena air pendingin masuk dari bawah dan keluar dari atas agar kondensor selalu penuh air. Pernyataan (3) salah karena distilasi memanfaatkan perbedaan titik didih. Pernyataan (4) benar, batu didih mencegah cairan meletup-letup."
+    },
+    {
+      "id": "02a-38",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Air termasuk senyawa.",
+      "alasan": "Air dapat berubah wujud menjadi es dan uap air.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena air tersusun dari unsur hidrogen dan oksigen yang terikat secara kimia dengan perbandingan tetap, dan dapat diuraikan dengan elektrolisis. Alasan juga benar, tetapi perubahan wujud tidak menunjukkan bahwa suatu zat senyawa; unsur seperti besi juga bisa mencair dan menguap. Jadi keduanya benar tetapi tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "02a-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Besi dan belerang bereaksi membentuk besi(II) sulfida, FeS, dengan perbandingan massa Fe : S = 7 : 4. Sebanyak 14 g serbuk besi dan 6 g serbuk belerang dipanaskan hingga reaksi selesai. Massa FeS yang terbentuk adalah ....",
+      "opsi": [
+        "20 g",
+        "16,5 g",
+        "11 g",
+        "22 g"
+      ],
+      "kunci": 1,
+      "pembahasan": "Untuk 14 g Fe diperlukan 8 g S, padahal belerang hanya 6 g, jadi belerang habis lebih dulu. 6 g S bereaksi dengan 6 × 7/4 = 10,5 g Fe, sehingga FeS = 10,5 + 6 = 16,5 g dan tersisa 3,5 g Fe. Jawaban 20 g menganggap semua zat bereaksi, padahal senyawa selalu terbentuk dengan perbandingan massa tetap (hukum Proust)."
+    },
+    {
+      "id": "02a-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kelarutan zat Y pada 40 °C adalah 64 g dalam 100 g air. Pada suhu itu, 30 g zat Y dilarutkan dalam 50 g air. Keadaan larutan yang terbentuk adalah ....",
+      "opsi": [
+        "tak jenuh, masih dapat melarutkan 2 g Y",
+        "tak jenuh, masih dapat melarutkan 34 g Y",
+        "jenuh, tidak dapat melarutkan Y lagi",
+        "lewat jenuh, sebagian Y akan mengendap"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dalam 50 g air, zat Y yang dapat larut paling banyak ½ × 64 = 32 g. Karena baru 30 g yang dilarutkan, larutan masih tak jenuh dan dapat melarutkan 32 − 30 = 2 g lagi. Jawaban 34 g memakai kelarutan untuk 100 g air, padahal airnya hanya 50 g."
+    },
+    {
+      "id": "02a-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebanyak 500 mL sampel air sungai mengandung 0,4 mg raksa. Dengan massa jenis air 1 kg/L, kadar raksa dalam sampel itu adalah ....",
+      "opsi": [
+        "0,2 ppm",
+        "800 ppm",
+        "0,0008 ppm",
+        "0,8 ppm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Untuk larutan encer dalam air, 1 ppm ≈ 1 mg/L. Kadar raksa = 0,4 mg ÷ 0,5 L = 0,8 mg/L = 0,8 ppm. Jawaban 0,2 ppm muncul karena 0,4 dikalikan 0,5, padahal massa zat harus dibagi volume larutan."
+    },
+    {
+      "id": "02a-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Urutan jari-jari atom unsur ₁₁Na, ₁₂Mg, ₁₇Cl, dan ₁₉K dari yang terkecil sampai terbesar adalah ....",
+      "opsi": [
+        "Cl, Mg, Na, K",
+        "K, Na, Mg, Cl",
+        "Na, Mg, Cl, K",
+        "Cl, Na, Mg, K"
+      ],
+      "kunci": 0,
+      "pembahasan": "Na, Mg, dan Cl berada di periode 3, dan dalam satu periode jari-jari atom makin kecil dari kiri ke kanan, sehingga Cl < Mg < Na. Kalium berada di periode 4 dengan kulit lebih banyak, sehingga jari-jarinya paling besar. Urutan Na, Mg, Cl, K keliru karena menganggap jari-jari bertambah seiring nomor atom dalam satu periode."
+    },
+    {
+      "id": "02a-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pasangan contoh koloid dan jenisnya yang benar adalah ....",
+      "opsi": [
+        "asap, aerosol cair",
+        "mayones, sol",
+        "batu apung, buih padat",
+        "agar-agar, emulsi"
+      ],
+      "kunci": 2,
+      "pembahasan": "Batu apung adalah gas yang terdispersi dalam padatan, yaitu buih padat. Asap adalah padatan dalam gas sehingga termasuk aerosol padat. Mayones adalah cairan dalam cairan (emulsi), sedangkan agar-agar adalah cairan dalam padatan (gel)."
+    },
+    {
+      "id": "02a-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Kristal biru tembaga(II) sulfat pentahidrat, CuSO₄·5H₂O, sebanyak 50 g dipanaskan sampai seluruh air kristalnya lepas dan tersisa serbuk putih CuSO₄. Dengan Ar Cu = 64, S = 32, O = 16, dan H = 1, massa serbuk putih yang tersisa adalah ....",
+      "opsi": [
+        "18 g",
+        "40 g",
+        "45 g",
+        "32 g"
+      ],
+      "kunci": 3,
+      "pembahasan": "Mr CuSO₄ = 64 + 32 + 4(16) = 160 dan Mr 5H₂O = 5 × 18 = 90, sehingga Mr hidrat = 250. Bagian CuSO₄ dalam hidrat = 160/250 = 64%, jadi massa yang tersisa 0,64 × 50 = 32 g. Jawaban 18 g adalah massa air yang lepas, bukan massa sisa padatan."
+    },
+    {
+      "id": "02a-45",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Tinta T diuji dengan kromatografi kertas memakai dua pelarut berbeda.\nPelarut air: noda biru Rf 0,80; noda merah Rf 0,30.\nPelarut alkohol: noda biru Rf 0,20; noda merah Rf 0,65; noda kuning Rf 0,90.\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Tinta T tersusun atas paling sedikit tiga zat warna.",
+        "Zat warna biru lebih mudah larut dalam air daripada dalam alkohol.",
+        "Nilai Rf suatu zat warna dapat berbeda jika pelarutnya diganti.",
+        "Jika pelarut air menempuh 10 cm, noda merah berjarak 3 cm dari garis awal."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena dengan alkohol tampak tiga noda; dengan air zat kuning mungkin tidak terpisah atau tidak bergerak. Pernyataan (2) benar karena Rf biru di air (0,80) jauh lebih besar daripada di alkohol (0,20), artinya biru lebih mudah terbawa air. Pernyataan (3) benar, data menunjukkan Rf biru dan merah berubah saat pelarut diganti. Pernyataan (4) benar: 0,30 × 10 cm = 3 cm. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "02a-46",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Massa jenis campuran 50 mL alkohol dan 50 mL air sama dengan rata-rata massa jenis alkohol dan massa jenis air.",
+      "alasan": "Volume campuran alkohol dan air lebih besar daripada jumlah volume keduanya karena partikelnya saling menjauh.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: rata-rata massa jenis hanya tepat jika volume campuran tepat 100 mL, padahal volumenya menyusut sehingga massa jenis campuran sedikit lebih besar daripada rata-rata. Alasan juga salah karena volume campuran justru lebih kecil dari 100 mL; molekul yang kecil mengisi celah di antara molekul lain. Jadi keduanya salah."
+    },
+    {
+      "id": "02a-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Magnesium di alam terdiri atas tiga isotop: ²⁴Mg (79%), ²⁵Mg (10%), dan ²⁶Mg (11%). Massa atom relatif rata-rata magnesium adalah ....",
+      "opsi": [
+        "24,00",
+        "24,32",
+        "25,00",
+        "24,68"
+      ],
+      "kunci": 1,
+      "pembahasan": "Ar adalah rata-rata tertimbang: (24 × 79 + 25 × 10 + 26 × 11) ÷ 100 = (1.896 + 250 + 286) ÷ 100 = 24,32. Nilai 25,00 adalah rata-rata biasa yang mengabaikan kelimpahan, sedangkan 24,00 hanya memakai isotop yang paling melimpah. Hasilnya dekat ke 24 karena isotop ²⁴Mg paling banyak."
+    },
+    {
+      "id": "02a-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Kelarutan dalam 100 g air: KNO₃ 32 g (20 °C) dan 169 g (80 °C); NaCl 36 g (20 °C) dan 38 g (80 °C). Campuran 90 g KNO₃ dan 10 g NaCl dilarutkan sempurna dalam 100 g air pada 80 °C, lalu larutan didinginkan sampai 20 °C. Kristal yang terbentuk adalah ....",
+      "opsi": [
+        "58 g KNO₃ murni",
+        "58 g KNO₃ bercampur 10 g NaCl",
+        "68 g campuran KNO₃ dan NaCl",
+        "137 g KNO₃ murni"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada 20 °C, 100 g air hanya dapat melarutkan 32 g KNO₃, sehingga 90 − 32 = 58 g KNO₃ mengkristal. NaCl sebanyak 10 g masih di bawah kelarutannya (36 g), jadi tetap larut dan tidak ikut mengkristal. Inilah prinsip pemurnian dengan kristalisasi. Jawaban 137 g (169 − 32) menganggap larutan awal jenuh, padahal KNO₃ yang dilarutkan hanya 90 g."
+    },
+    {
+      "id": "02a-49",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Ke dalam sebuah gelas dituangkan air (1,0 g/cm³), lalu minyak (0,8 g/cm³) yang membentuk lapisan di atasnya. Sebuah balok plastik bermassa jenis 0,9 g/cm³ dimasukkan perlahan. Keadaan balok setelah diam adalah ....",
+      "opsi": [
+        "terapung di permukaan minyak",
+        "tenggelam sampai dasar gelas",
+        "berada di batas minyak dan air",
+        "melayang di tengah lapisan minyak"
+      ],
+      "kunci": 2,
+      "pembahasan": "Massa jenis balok (0,9 g/cm³) lebih besar daripada minyak sehingga balok tenggelam dalam minyak. Namun massa jenisnya lebih kecil daripada air, sehingga balok terapung di air. Akibatnya balok diam di batas kedua lapisan dengan sebagian volume di minyak dan sebagian di air. Balok tidak terapung di permukaan minyak karena lebih rapat daripada minyak."
+    },
+    {
+      "id": "02a-50",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Data sifat tiga zat:\nZat K: titik leleh 801 °C, padatannya tidak menghantarkan listrik, lelehannya menghantarkan listrik.\nZat L: titik leleh −23 °C, tidak menghantarkan listrik baik padat maupun cair.\nZat M: titik leleh 1.538 °C, padatan dan lelehannya menghantarkan listrik.\nJenis zat K, L, dan M berturut-turut adalah ....",
+      "opsi": [
+        "K logam, L senyawa kovalen, M senyawa ion",
+        "K senyawa kovalen, L senyawa ion, M logam",
+        "K senyawa ion, L logam, M senyawa kovalen",
+        "K senyawa ion, L senyawa kovalen, M logam"
+      ],
+      "kunci": 3,
+      "pembahasan": "Senyawa ion bertitik leleh tinggi dan hanya menghantarkan listrik saat ionnya bebas bergerak (lelehan atau larutan), cocok dengan K. Senyawa kovalen seperti L umumnya bertitik leleh rendah dan tidak menghantarkan listrik. Logam menghantarkan listrik baik dalam wujud padat maupun cair, cocok dengan M. Logam tidak mungkin berupa K karena padatan logam selalu menghantarkan listrik."
+    }
+  ]
+}

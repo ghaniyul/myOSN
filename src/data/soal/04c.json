@@ -1,0 +1,674 @@
+{
+  "id": "04c",
+  "judul": "Gerak Melingkar",
+  "soal": [
+    {
+      "id": "04c-01",
+      "level": "OSK",
+      "teks": "Sebuah kipas angin berputar dengan kelajuan 600 rpm (rotasi per menit). Periode putaran kipas adalah ....",
+      "opsi": [
+        "10 s",
+        "0,01 s",
+        "0,1 s",
+        "1 s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Frekuensi = 600 putaran ÷ 60 s = 10 Hz. Periode adalah kebalikan frekuensi: T = 1 ÷ 10 = 0,1 s. Jawaban 10 s tertukar antara periode dan frekuensi."
+    },
+    {
+      "id": "04c-02",
+      "level": "OSK",
+      "teks": "Roda sepeda berjari-jari 30 cm berputar 2 kali setiap sekon tanpa slip. Kelajuan sepeda adalah ....",
+      "opsi": [
+        "0,6π m/s",
+        "0,3π m/s",
+        "1,2π m/s",
+        "120π m/s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kecepatan sudut ω = 2πf = 4π rad/s, sehingga v = ωR = 4π × 0,3 = 1,2π m/s (sekitar 3,8 m/s). Nilai 0,6π m/s muncul jika ω dianggap 2π rad/s, yaitu lupa mengalikan frekuensi. Nilai 120π m/s muncul karena jari-jari tidak diubah ke meter."
+    },
+    {
+      "id": "04c-03",
+      "level": "OSK",
+      "teks": "Sebuah batu diikat tali dan diputar dalam lingkaran mendatar di atas kepala. Tepat ketika batu berada di titik paling utara lintasannya, tali putus. Jika dilihat dari atas, sesaat setelah tali putus batu bergerak ....",
+      "opsi": [
+        "lurus menjauhi pusat lingkaran ke arah utara",
+        "melengkung mengikuti lingkaran semula",
+        "lurus menuju pusat lingkaran",
+        "lurus menyinggung lingkaran di titik itu"
+      ],
+      "kunci": 3,
+      "pembahasan": "Saat tali putus, gaya sentripetal hilang sehingga batu bergerak lurus sesuai hukum I Newton dengan kecepatan terakhirnya. Kecepatan pada gerak melingkar selalu menyinggung lingkaran, jadi batu terlempar searah garis singgung. Anggapan bahwa batu terlempar menjauhi pusat berasal dari miskonsepsi gaya sentrifugal."
+    },
+    {
+      "id": "04c-04",
+      "level": "OSK",
+      "teks": "Titik P berada 10 cm dari poros dan titik Q berada 20 cm dari poros pada sebuah piringan yang berputar dengan laju tetap. Pernyataan yang benar adalah ....",
+      "opsi": [
+        "Kecepatan linear titik P dan titik Q sama, dan kecepatan sudut Q dua kali kecepatan sudut P",
+        "Kecepatan sudut Q setengah kecepatan sudut P, dan kecepatan linear keduanya sama",
+        "Kecepatan sudut titik P dan titik Q sama, dan kecepatan linear Q dua kali kecepatan linear P",
+        "Kecepatan sudut dan kecepatan linear kedua titik sama"
+      ],
+      "kunci": 2,
+      "pembahasan": "Semua titik pada benda tegar yang berputar menyapu sudut yang sama dalam waktu yang sama, jadi ω-nya sama. Kecepatan linear v = ωR, sehingga titik Q yang jaraknya dua kali lipat bergerak dua kali lebih cepat. Kecepatan linear yang sama justru berlaku untuk roda-roda yang dihubungkan sabuk atau rantai."
+    },
+    {
+      "id": "04c-05",
+      "level": "OSK",
+      "teks": "Sebuah mobil melaju dengan kelajuan tetap 20 m/s di tikungan berbentuk busur lingkaran berjari-jari 50 m. Besar percepatan mobil adalah ....",
+      "opsi": [
+        "8 m/s²",
+        "0 m/s²",
+        "2,5 m/s²",
+        "0,4 m/s²"
+      ],
+      "kunci": 0,
+      "pembahasan": "Walaupun kelajuannya tetap, arah kecepatan berubah sehingga ada percepatan sentripetal: a = v² ÷ R = 400 ÷ 50 = 8 m/s². Jawaban 0 m/s² muncul dari anggapan bahwa laju tetap berarti tidak ada percepatan. Nilai 0,4 m/s² diperoleh dari v ÷ R tanpa mengkuadratkan v."
+    },
+    {
+      "id": "04c-06",
+      "level": "OSK",
+      "teks": "Pada sebuah sepeda, gir depan (yang dikayuh) memiliki 48 gigi dan gir belakang memiliki 16 gigi; keduanya dihubungkan rantai. Jika pedal dikayuh 1 putaran setiap sekon, roda belakang berputar ....",
+      "opsi": [
+        "1 putaran setiap sekon",
+        "⅓ putaran setiap sekon",
+        "16 putaran setiap sekon",
+        "3 putaran setiap sekon"
+      ],
+      "kunci": 3,
+      "pembahasan": "Rantai menggerakkan gigi-gigi kedua gir dengan laju yang sama. Satu putaran gir depan menarik 48 mata rantai, sehingga gir belakang berputar 48 ÷ 16 = 3 putaran. Roda belakang seporos dengan gir belakang, jadi ikut berputar 3 kali tiap sekon. Jawaban ⅓ tertukar perbandingannya."
+    },
+    {
+      "id": "04c-07",
+      "level": "OSP",
+      "teks": "Seorang anak mengayuh pedal sepeda 1 putaran setiap sekon. Gir depan memiliki 40 gigi, gir belakang 16 gigi, dan jari-jari roda belakang 35 cm. Jika roda tidak slip, kelajuan sepeda adalah ....",
+      "opsi": [
+        "1,75π m/s",
+        "0,7π m/s",
+        "0,28π m/s",
+        "3,5π m/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Gir belakang berputar 40 ÷ 16 = 2,5 kali tiap sekon, dan roda belakang seporos dengannya. Kelajuan sepeda = 2πfR = 2π × 2,5 × 0,35 = 1,75π m/s (sekitar 5,5 m/s). Nilai 0,7π m/s muncul jika roda dianggap berputar sama dengan pedal, sedangkan 0,28π m/s muncul dari perbandingan gigi yang terbalik."
+    },
+    {
+      "id": "04c-08",
+      "level": "OSP",
+      "teks": "Bola bermassa 0,2 kg diikat tali sepanjang 0,5 m dan diputar dalam lingkaran mendatar di atas meja licin dengan ujung tali lainnya dipasak di pusat. Bola berputar 2 kali setiap sekon. Tegangan tali adalah ....",
+      "opsi": [
+        "0,8π N atau sekitar 2,5 N",
+        "1,6π² N atau sekitar 16 N",
+        "0,4π² N atau sekitar 4 N",
+        "3,2π² N atau sekitar 32 N"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kecepatan sudut ω = 2πf = 4π rad/s. Tegangan tali berperan sebagai gaya sentripetal: T = mω²R = 0,2 × 16π² × 0,5 = 1,6π² N, sekitar 16 N. Nilai 0,4π² N muncul jika ω dianggap 2π rad/s, yaitu frekuensi tidak dimasukkan."
+    },
+    {
+      "id": "04c-09",
+      "level": "OSP",
+      "teks": "Sebuah mobil menikung di jalan datar berbentuk busur lingkaran berjari-jari 40 m. Koefisien gesek statis antara ban dan jalan 0,5 dan g = 10 m/s². Kelajuan maksimum mobil agar tidak tergelincir adalah ....",
+      "opsi": [
+        "20 m/s",
+        "10 m/s",
+        "10√2 m/s atau sekitar 14 m/s",
+        "200 m/s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Di jalan datar, gaya sentripetal hanya disediakan oleh gesekan statis, dengan nilai maksimum μs m g. Dari m v² ÷ R = μs m g diperoleh v = √(μs g R) = √(0,5 × 10 × 40) = √200 ≈ 14 m/s. Massa mobil tidak memengaruhi hasil karena muncul di kedua ruas. Nilai 200 m/s muncul karena lupa menarik akar."
+    },
+    {
+      "id": "04c-10",
+      "level": "OSP",
+      "teks": "Kereta luncur melewati lintasan lingkaran vertikal (loop) berjari-jari 10 m. Jika g = 10 m/s², kelajuan minimum kereta di titik tertinggi loop agar tetap menempel pada lintasan adalah ....",
+      "opsi": [
+        "0 m/s",
+        "10 m/s",
+        "√10 m/s",
+        "100 m/s"
+      ],
+      "kunci": 1,
+      "pembahasan": "Di titik tertinggi, gaya berat dan gaya normal sama-sama mengarah ke pusat: N + mg = m v² ÷ R. Kelajuan minimum terjadi ketika N tepat nol, sehingga v = √(gR) = √100 = 10 m/s. Jika kelajuan di puncak kurang dari 10 m/s, berat saja sudah melebihi gaya sentripetal yang dibutuhkan, sehingga kereta jatuh meninggalkan lintasan."
+    },
+    {
+      "id": "04c-11",
+      "level": "OSP",
+      "teks": "Roda A dihubungkan dengan roda B menggunakan sabuk, sedangkan roda C seporos dengan roda B, seperti pada gambar. Jika roda A berputar dengan kecepatan sudut 30 rad/s dan sabuk tidak slip, kelajuan linear titik di tepi roda C adalah ....",
+      "opsi": [
+        "3 m/s",
+        "15 m/s",
+        "1,8 m/s",
+        "5 m/s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Roda yang dihubungkan sabuk mempunyai kelajuan tepi sama: vA = 30 × 0,1 = 3 m/s = vB, sehingga ωB = 3 ÷ 0,3 = 10 rad/s. Roda C seporos dengan roda B, jadi ωC = 10 rad/s dan vC = 10 × 0,5 = 5 m/s. Nilai 3 m/s muncul jika roda C dianggap ikut memiliki kelajuan tepi yang sama dengan sabuk.",
+      "gambar": {
+        "file": "04c-11.png",
+        "alt": "Roda A berjari-jari 10 cm dihubungkan sabuk dengan roda B berjari-jari 30 cm; roda C berjari-jari 50 cm seporos dengan roda B"
+      }
+    },
+    {
+      "id": "04c-12",
+      "level": "OSP",
+      "teks": "Panjang jarum menit sebuah jam dinding 1,5 kali panjang jarum jamnya. Perbandingan kelajuan ujung jarum menit terhadap kelajuan ujung jarum jam adalah ....",
+      "opsi": [
+        "12 : 1",
+        "18 : 1",
+        "8 : 1",
+        "1,5 : 1"
+      ],
+      "kunci": 1,
+      "pembahasan": "Jarum menit berputar sekali dalam 1 jam, sedangkan jarum jam sekali dalam 12 jam, sehingga ω jarum menit 12 kali ω jarum jam. Karena v = ωR, perbandingan kelajuan ujungnya = 12 × 1,5 = 18. Jawaban 12 : 1 hanya membandingkan kecepatan sudut dan mengabaikan panjang jarum."
+    },
+    {
+      "id": "04c-13",
+      "level": "OSN",
+      "teks": "Bumi berotasi sekali dalam 24 jam dan jari-jarinya 6.400 km. Seseorang berdiri di kota yang terletak pada lintang 60° (cos 60° = 0,5; sin 60° ≈ 0,87). Akibat rotasi Bumi, kelajuan linear orang tersebut kira-kira ....",
+      "opsi": [
+        "1.680 km/jam",
+        "840 km/jam",
+        "1.460 km/jam",
+        "0 km/jam"
+      ],
+      "kunci": 1,
+      "pembahasan": "Orang di lintang 60° bergerak pada lingkaran yang sejajar ekuator dengan jari-jari R cos 60° = 3.200 km. Kelajuannya = 2π × 3.200 ÷ 24 ≈ 838 km/jam, sekitar 840 km/jam. Nilai 1.680 km/jam adalah kelajuan di ekuator, sedangkan 1.460 km/jam muncul jika memakai sin 60° yang keliru. Semua titik di Bumi kecuali kutub memiliki ω sama, tetapi jari-jari lintasannya berbeda."
+    },
+    {
+      "id": "04c-14",
+      "level": "OSN",
+      "teks": "Tabung mesin cuci berjari-jari 25 cm berputar 1.200 rpm saat memeras pakaian. Percepatan sentripetal pada dinding tabung kira-kira ... kali percepatan gravitasi. (Gunakan π² ≈ 10 dan g = 10 m/s²)",
+      "opsi": [
+        "40",
+        "4",
+        "4.000",
+        "400"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kecepatan sudut ω = 1.200 × 2π ÷ 60 = 40π rad/s. Percepatan sentripetal = ω²R = 1.600π² × 0,25 ≈ 4.000 m/s², atau sekitar 400 kali g. Percepatan sebesar ini perlu disediakan dinding tabung untuk pakaian, tetapi air dapat lolos melalui lubang dinding sehingga bergerak lurus menyinggung dan terpisah dari pakaian. Nilai 4.000 adalah percepatan dalam m/s² yang belum dibagi g."
+    },
+    {
+      "id": "04c-15",
+      "level": "OSN",
+      "teks": "Sebuah mobil bermassa 1.000 kg melintasi puncak bukit yang berbentuk busur lingkaran berjari-jari 40 m dengan kelajuan 10 m/s seperti pada gambar. Jika g = 10 m/s², gaya normal jalan pada mobil di puncak bukit, dan kelajuan minimum di puncak yang membuat mobil mulai kehilangan kontak dengan jalan, berturut-turut adalah ....",
+      "opsi": [
+        "7.500 N dan 20 m/s",
+        "12.500 N dan 20 m/s",
+        "7.500 N dan 40 m/s",
+        "10.000 N dan 20 m/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Di puncak, resultan gaya ke bawah (menuju pusat) adalah mg − N = m v² ÷ R, sehingga N = 1.000 × (10 − 100 ÷ 40) = 7.500 N. Mobil kehilangan kontak saat N = 0, yaitu v = √(gR) = √400 = 20 m/s. Nilai 12.500 N muncul jika gaya sentripetal ditambahkan pada berat, yang benar hanya di dasar lembah.",
+      "gambar": {
+        "file": "04c-15.png",
+        "alt": "Mobil di puncak bukit berbentuk busur lingkaran berjari-jari 40 m, bergerak mendatar 10 m/s"
+      }
+    },
+    {
+      "id": "04c-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah bianglala menyelesaikan 6 putaran dalam waktu 4 menit dengan laju tetap. Frekuensi dan periode putaran bianglala berturut-turut adalah ....",
+      "opsi": [
+        "40 Hz dan 0,025 s",
+        "1,5 Hz dan 0,67 s",
+        "0,025 Hz dan 40 s",
+        "0,25 Hz dan 4 s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Waktu 4 menit = 240 s, sehingga f = n ÷ t = 6 ÷ 240 = 0,025 Hz dan T = 1 ÷ f = 40 s. Pasangan 40 Hz dan 0,025 s tertukar antara frekuensi dan periode, sedangkan 1,5 Hz muncul jika menit tidak diubah ke sekon."
+    },
+    {
+      "id": "04c-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah roda berputar dengan laju tetap 120 rpm. Kecepatan sudut roda tersebut adalah ....",
+      "opsi": [
+        "4π rad/s",
+        "2π rad/s",
+        "240π rad/s",
+        "2 rad/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "120 rpm berarti 120 putaran tiap 60 s, jadi f = 2 Hz dan ω = 2πf = 4π rad/s. Nilai 240π rad/s muncul jika rpm langsung dikali 2π tanpa dibagi 60, sedangkan 2 rad/s adalah frekuensi yang lupa dikali 2π."
+    },
+    {
+      "id": "04c-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah titik di tepi roda berjari-jari 0,5 m berputar menempuh sudut 3 radian. Panjang busur yang ditempuh titik tersebut adalah ....",
+      "opsi": [
+        "6 m",
+        "0,17 m",
+        "9,4 m",
+        "1,5 m"
+      ],
+      "kunci": 3,
+      "pembahasan": "Panjang busur s = θ × R = 3 × 0,5 = 1,5 m, karena satu radian adalah sudut yang busurnya sama dengan jari-jari. Nilai 6 m muncul jika sudut dibagi jari-jari, sedangkan 9,4 m adalah panjang lintasan untuk 3 putaran penuh, bukan 3 radian."
+    },
+    {
+      "id": "04c-19",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Sebuah benda bergerak melingkar beraturan (GMB). Perhatikan pernyataan berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kelajuan linear benda tetap.",
+        "Percepatan sentripetal benda bernilai nol karena kelajuannya tetap.",
+        "Arah kecepatan linear benda selalu menyinggung lintasan.",
+        "Kecepatan sudut benda terus berubah."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena pada GMB besar kecepatan (kelajuan) tetap. Pernyataan (2) salah karena arah kecepatan berubah terus sehingga ada percepatan sentripetal v² ÷ R ke pusat. Pernyataan (3) benar karena kecepatan linear selalu menyinggung lingkaran. Pernyataan (4) salah karena pada GMB kecepatan sudut tetap dan percepatan sudutnya nol."
+    },
+    {
+      "id": "04c-20",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Benda yang bergerak melingkar beraturan mengalami percepatan walaupun kelajuannya tetap.",
+      "alasan": "Arah kecepatan benda yang bergerak melingkar beraturan selalu berubah.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: benda pada GMB memiliki percepatan sentripetal yang mengarah ke pusat. Alasan juga benar, dan justru alasan inilah penyebabnya: percepatan adalah perubahan kecepatan, dan kecepatan adalah vektor, sehingga perubahan arah saja sudah berarti ada percepatan. Jadi keduanya benar dan berhubungan sebab akibat."
+    },
+    {
+      "id": "04c-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Mobil P menikung dengan kelajuan v pada tikungan berjari-jari R. Mobil Q menikung dengan kelajuan 2v pada tikungan berjari-jari 2R. Percepatan sentripetal mobil Q dibandingkan mobil P adalah ....",
+      "opsi": [
+        "4 kali",
+        "2 kali",
+        "sama besar",
+        "8 kali"
+      ],
+      "kunci": 1,
+      "pembahasan": "Percepatan sentripetal a = v² ÷ R. Untuk mobil Q: (2v)² ÷ (2R) = 4v² ÷ 2R = 2 × v² ÷ R, jadi 2 kali mobil P. Jawaban 4 kali muncul jika perubahan jari-jari dilupakan, sedangkan sama besar muncul jika kelajuan tidak dikuadratkan."
+    },
+    {
+      "id": "04c-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Roda A berjari-jari 5 cm dihubungkan dengan roda B berjari-jari 15 cm menggunakan sabuk yang tidak slip. Roda A berputar dengan kecepatan sudut 30 rad/s. Kecepatan sudut roda B dan arah putarnya adalah ....",
+      "opsi": [
+        "90 rad/s, searah dengan roda A",
+        "10 rad/s, searah dengan roda A",
+        "10 rad/s, berlawanan dengan roda A",
+        "30 rad/s, searah dengan roda A"
+      ],
+      "kunci": 1,
+      "pembahasan": "Roda yang dihubungkan sabuk memiliki kelajuan tepi sama: ωA × RA = ωB × RB, sehingga ωB = 30 × 5 ÷ 15 = 10 rad/s. Roda yang dihubungkan sabuk berputar searah; yang berlawanan arah adalah roda yang bersinggungan langsung. Nilai 90 rad/s muncul jika perbandingan jari-jari dibalik."
+    },
+    {
+      "id": "04c-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dua roda seporos memiliki jari-jari 10 cm dan 40 cm. Kelajuan linear titik di tepi roda kecil 2 m/s. Kelajuan linear titik di tepi roda besar adalah ....",
+      "opsi": [
+        "0,5 m/s",
+        "2 m/s",
+        "20 m/s",
+        "8 m/s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Roda seporos memiliki kecepatan sudut sama: ω = v ÷ R = 2 ÷ 0,1 = 20 rad/s, sehingga v roda besar = 20 × 0,4 = 8 m/s. Nilai 2 m/s salah karena kelajuan tepi yang sama berlaku untuk roda yang dihubungkan sabuk, bukan seporos. Nilai 0,5 m/s muncul jika perbandingan jari-jari dibalik."
+    },
+    {
+      "id": "04c-24",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang hubungan roda-roda berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Dua roda seporos memiliki kelajuan linear tepi yang sama walaupun jari-jarinya berbeda.",
+        "Dua roda yang dihubungkan rantai berputar searah.",
+        "Dua roda yang bersinggungan memiliki kecepatan sudut yang sama.",
+        "Pada dua roda yang bersinggungan, roda yang lebih kecil memiliki kecepatan sudut lebih besar."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena roda seporos memiliki kecepatan sudut sama, sehingga roda yang lebih besar memiliki kelajuan tepi lebih besar (v = ωR). Pernyataan (2) benar, rantai membuat kedua roda berputar searah. Pernyataan (3) salah karena yang sama pada roda bersinggungan adalah kelajuan tepinya. Pernyataan (4) benar karena ωR sama, sehingga R kecil berarti ω besar."
+    },
+    {
+      "id": "04c-25",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Gir belakang sepeda dan roda belakangnya selalu memiliki periode putaran yang sama.",
+      "alasan": "Gir depan dan gir belakang sepeda yang dihubungkan rantai berputar searah.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena gir belakang seporos (menyatu) dengan roda belakang, sehingga kecepatan sudut dan periodenya sama. Alasan juga benar, rantai membuat gir depan dan gir belakang berputar searah. Namun alasan itu membahas hubungan gir depan dengan gir belakang, bukan alasan gir belakang dan roda belakang memiliki periode sama, sehingga keduanya tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "04c-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kecepatan sudut jarum detik sebuah jam dinding adalah ....",
+      "opsi": [
+        "π/30 rad/s",
+        "2π rad/s",
+        "π/1800 rad/s",
+        "60π rad/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Jarum detik berputar satu kali dalam 60 s, sehingga ω = 2π ÷ T = 2π ÷ 60 = π/30 rad/s. Nilai π/1800 rad/s adalah kecepatan sudut jarum menit (T = 3.600 s), sedangkan 2π rad/s berarti satu putaran tiap sekon."
+    },
+    {
+      "id": "04c-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah mobil mainan bermassa 0,5 kg bergerak melingkar di lantai dengan kelajuan tetap 2 m/s pada lintasan berjari-jari 1 m. Besar gaya sentripetal pada mobil mainan adalah ....",
+      "opsi": [
+        "1 N",
+        "4 N",
+        "2 N",
+        "5 N"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gaya sentripetal F = m v² ÷ R = 0,5 × 2² ÷ 1 = 2 N. Nilai 4 N adalah percepatan sentripetal v² ÷ R yang lupa dikali massa, 1 N muncul jika kelajuan tidak dikuadratkan, dan 5 N adalah berat mobil mainan yang tidak berperan sebagai gaya sentripetal di lantai mendatar."
+    },
+    {
+      "id": "04c-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kecepatan sudut sebuah mesin gerinda 10π rad/s. Laju putar mesin gerinda tersebut adalah ....",
+      "opsi": [
+        "5 rpm",
+        "600 rpm",
+        "31,4 rpm",
+        "300 rpm"
+      ],
+      "kunci": 3,
+      "pembahasan": "f = ω ÷ 2π = 10π ÷ 2π = 5 Hz, artinya 5 putaran tiap sekon atau 5 × 60 = 300 putaran tiap menit. Nilai 5 rpm lupa mengubah sekon ke menit, sedangkan 600 rpm muncul jika ω dibagi π saja, tanpa 2."
+    },
+    {
+      "id": "04c-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sepeda melaju di jalan datar dengan kelajuan 5 m/s dan rodanya menggelinding tanpa slip. Kelajuan titik paling atas roda terhadap tanah adalah ....",
+      "opsi": [
+        "5 m/s",
+        "10 m/s",
+        "0 m/s",
+        "2,5 m/s"
+      ],
+      "kunci": 1,
+      "pembahasan": "Titik paling atas roda memiliki kecepatan putar ωR = 5 m/s ke depan relatif terhadap poros, ditambah kecepatan poros 5 m/s ke depan, sehingga totalnya 10 m/s. Nilai 0 m/s adalah kelajuan titik yang sedang menyentuh tanah, sedangkan 5 m/s adalah kelajuan poros roda."
+    },
+    {
+      "id": "04c-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah kipas mulai berputar dari keadaan diam dengan percepatan sudut tetap dan mencapai kecepatan sudut 20 rad/s setelah 4 s. Sudut yang ditempuh kipas selama 4 s tersebut adalah ....",
+      "opsi": [
+        "80 rad",
+        "20 rad",
+        "40 rad",
+        "6,4 rad"
+      ],
+      "kunci": 2,
+      "pembahasan": "Percepatan sudut α = 20 ÷ 4 = 5 rad/s², sehingga θ = ½ α t² = ½ × 5 × 16 = 40 rad (sama dengan kecepatan sudut rata-rata 10 rad/s dikali 4 s). Nilai 80 rad muncul jika kecepatan akhir dianggap tetap sejak awal, sedangkan 6,4 adalah banyaknya putaran (40 ÷ 2π), bukan sudut dalam radian."
+    },
+    {
+      "id": "04c-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang pesepeda mengayuh pedal 60 kali per menit dengan gir depan 48 gigi. Jari-jari roda belakang 35 cm dan roda tidak slip. Agar sepeda melaju 6,6 m/s, banyak gigi gir belakang yang harus dipakai adalah .... (π = 22/7)",
+      "opsi": [
+        "16 gigi",
+        "12 gigi",
+        "24 gigi",
+        "144 gigi"
+      ],
+      "kunci": 0,
+      "pembahasan": "Keliling roda = 2 × 22/7 × 0,35 = 2,2 m, sehingga roda harus berputar 6,6 ÷ 2,2 = 3 putaran per sekon. Pedal berputar 1 kali per sekon, dan rantai memindahkan gigi yang sama banyak: 48 × 1 = N × 3, jadi N = 16 gigi. Nilai 144 muncul jika perbandingan gigi dibalik (48 × 3)."
+    },
+    {
+      "id": "04c-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Roda A berjari-jari 30 cm seporos dengan roda B berjari-jari 10 cm. Roda B bersinggungan dengan roda C berjari-jari 5 cm. Kelajuan linear titik di tepi roda A 3 m/s. Kecepatan sudut roda C adalah ....",
+      "opsi": [
+        "20 rad/s",
+        "60 rad/s",
+        "5 rad/s",
+        "10 rad/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "ωA = 3 ÷ 0,3 = 10 rad/s, dan roda B seporos sehingga ωB = 10 rad/s dan vB = 10 × 0,1 = 1 m/s. Roda C bersinggungan dengan B sehingga vC = 1 m/s dan ωC = 1 ÷ 0,05 = 20 rad/s. Nilai 60 rad/s muncul jika kelajuan tepi roda A langsung dipakai untuk roda C, padahal roda A tidak bersinggungan dengan roda C."
+    },
+    {
+      "id": "04c-33",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Tiga benda P, Q, dan S bergerak melingkar beraturan dengan data berikut.\nP: jari-jari 2 m, periode 2 s\nQ: jari-jari 1 m, periode 1 s\nS: jari-jari 4 m, periode 4 s\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Ketiga benda memiliki kelajuan linear yang sama.",
+        "Benda Q memiliki kecepatan sudut terbesar.",
+        "Percepatan sentripetal S seperempat percepatan sentripetal Q.",
+        "Percepatan sentripetal P dua kali percepatan sentripetal Q."
+      ],
+      "kunci": 0,
+      "pembahasan": "Kelajuan v = 2πR ÷ T: P = 2π, Q = 2π, S = 2π m/s, jadi (1) benar. Kecepatan sudut ω = 2π ÷ T: P = π, Q = 2π, S = π/2 rad/s, jadi (2) benar. Percepatan a = ωv: P = 2π², Q = 4π², S = π² m/s², sehingga aS = ¼ aQ dan (3) benar. Pernyataan (4) salah karena aP justru setengah aQ."
+    },
+    {
+      "id": "04c-34",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Pada tikungan datar, mobil yang massanya lebih besar memiliki kelajuan maksimum aman yang lebih kecil.",
+      "alasan": "Gaya gesek statis maksimum antara ban dan jalan tidak bergantung pada massa mobil.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah. Gaya sentripetal yang dibutuhkan m v² ÷ R disediakan oleh gesekan statis maksimum μs m g, sehingga massa tercoret dan v maks = √(μs g R) tidak bergantung massa. Alasan juga salah karena gaya gesek statis maksimum μs N = μs m g justru sebanding dengan massa. Jadi pernyataan dan alasan keduanya salah."
+    },
+    {
+      "id": "04c-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Mobil bermassa 800 kg melewati dasar jalan yang melengkung seperti lembah berbentuk busur lingkaran berjari-jari 20 m dengan kelajuan 10 m/s. Jika g = 10 m/s², gaya normal jalan pada mobil di titik terendah adalah ....",
+      "opsi": [
+        "8.000 N",
+        "4.000 N",
+        "12.000 N",
+        "8.400 N"
+      ],
+      "kunci": 2,
+      "pembahasan": "Di dasar lembah, pusat lingkaran berada di atas mobil, sehingga N − mg = m v² ÷ R. N = 8.000 + 800 × 100 ÷ 20 = 8.000 + 4.000 = 12.000 N. Nilai 4.000 N muncul jika gaya sentripetal dikurangkan dari berat (kasus puncak bukit), sedangkan 8.400 N muncul jika kelajuan tidak dikuadratkan."
+    },
+    {
+      "id": "04c-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Bola bermassa 0,5 kg diikat tali sepanjang 1 m dan diputar dalam lingkaran vertikal. Di titik terendah kelajuan bola 4 m/s. Jika g = 10 m/s², tegangan tali di titik terendah adalah ....",
+      "opsi": [
+        "8 N",
+        "13 N",
+        "3 N",
+        "5 N"
+      ],
+      "kunci": 1,
+      "pembahasan": "Di titik terendah, tegangan ke atas (ke pusat) dan berat ke bawah: T − mg = m v² ÷ R, sehingga T = 5 + 0,5 × 16 ÷ 1 = 13 N. Nilai 8 N hanya gaya sentripetalnya, sedangkan 3 N muncul jika berat dikurangkan seperti pada titik tertinggi."
+    },
+    {
+      "id": "04c-37",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Sebuah roda berjari-jari 0,2 m mulai berputar dari keadaan diam dengan percepatan sudut tetap 10 rad/s². Tinjau keadaan roda pada t = 2 s. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Sudut yang ditempuh roda selama 2 s adalah 40 rad.",
+        "Percepatan tangensial titik di tepi roda 20 m/s².",
+        "Percepatan sentripetal titik di tepi roda 4 m/s².",
+        "Kelajuan linear titik di tepi roda 4 m/s."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah: θ = ½ α t² = ½ × 10 × 4 = 20 rad. Pernyataan (2) salah: a t = αR = 10 × 0,2 = 2 m/s². Pada t = 2 s, ω = 10 × 2 = 20 rad/s, sehingga percepatan sentripetal ω²R = 400 × 0,2 = 80 m/s² dan (3) salah. Pernyataan (4) benar: v = ωR = 20 × 0,2 = 4 m/s."
+    },
+    {
+      "id": "04c-38",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Air dalam ember yang diayun dalam lingkaran vertikal tidak tumpah di titik tertinggi walaupun ember terbalik, asalkan kelajuannya cukup besar.",
+      "alasan": "Di titik tertinggi terdapat gaya sentrifugal ke arah luar yang mengimbangi berat air.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar. Jika kelajuan di puncak minimal √(gR), berat air (ditambah gaya dasar ember) tepat dipakai sebagai gaya sentripetal, sehingga air ikut bergerak melingkar bersama ember. Alasan salah karena dilihat dari tanah tidak ada gaya sentrifugal; resultan gaya pada air justru mengarah ke pusat (ke bawah) dan tidak seimbang."
+    },
+    {
+      "id": "04c-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pelari A dan pelari B berlari di lintasan berbentuk lingkaran dengan kelajuan tetap, berangkat bersamaan dari titik yang sama dan searah. Pelari A menyelesaikan satu putaran dalam 40 s, sedangkan pelari B dalam 60 s. Pelari A pertama kali menyusul pelari B setelah ....",
+      "opsi": [
+        "24 s",
+        "100 s",
+        "20 s",
+        "120 s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kecepatan sudut relatif A terhadap B adalah 2π/40 − 2π/60 = 2π/120 rad/s. A menyusul B saat unggul satu putaran penuh (2π), yaitu setelah 120 s. Nilai 24 s adalah waktu bertemu jika keduanya berlari berlawanan arah (kecepatan sudut dijumlahkan), sedangkan 20 s muncul jika periode dikurangkan langsung."
+    },
+    {
+      "id": "04c-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Mobil bermassa 1.200 kg menikung di jalan datar berbentuk busur lingkaran berjari-jari 50 m dengan kelajuan tetap 10 m/s. Koefisien gesek statis ban dengan jalan 0,5 dan g = 10 m/s². Besar gaya gesek statis yang bekerja pada ban mobil adalah ....",
+      "opsi": [
+        "6.000 N",
+        "12.000 N",
+        "2.400 N",
+        "240 N"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gaya gesek statis berperan sebagai gaya sentripetal, besarnya hanya sebesar yang dibutuhkan: f = m v² ÷ R = 1.200 × 100 ÷ 50 = 2.400 N. Nilai 6.000 N adalah gesekan statis maksimum μs m g, yang hanya batas atas; karena 2.400 N < 6.000 N mobil tidak tergelincir. Nilai 12.000 N adalah berat mobil."
+    },
+    {
+      "id": "04c-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah stasiun luar angkasa mengorbit Bumi pada lintasan hampir lingkaran berjari-jari 6.700 km (diukur dari pusat Bumi) dengan periode 90 menit. Kelajuan stasiun tersebut adalah ....",
+      "opsi": [
+        "sekitar 468 km/s",
+        "sekitar 3,9 km/s",
+        "sekitar 1,2 km/s",
+        "sekitar 7,8 km/s"
+      ],
+      "kunci": 3,
+      "pembahasan": "v = 2πR ÷ T = 2 × 3,14 × 6,7 × 10⁶ m ÷ 5.400 s ≈ 7.800 m/s = 7,8 km/s. Nilai 468 muncul jika 90 menit tidak diubah ke sekon (hasilnya km/menit), 3,9 km/s memakai πR alih-alih 2πR, dan 1,2 km/s lupa mengalikan 2π."
+    },
+    {
+      "id": "04c-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah titik pada piringan bergerak melingkar beraturan pada jari-jari 2 m. Posisi sudutnya dicatat sebagai berikut.\nt = 0 s: 0 rad\nt = 0,5 s: π/2 rad\nt = 1,0 s: π rad\nt = 1,5 s: 3π/2 rad\nKelajuan linear titik tersebut adalah ....",
+      "opsi": [
+        "2π m/s",
+        "π m/s",
+        "π/2 m/s",
+        "4π m/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Setiap 0,5 s sudut bertambah π/2 rad, jadi ω = (π/2) ÷ 0,5 = π rad/s dan periodenya 2 s. Kelajuan linear v = ωR = π × 2 = 2π m/s. Nilai π m/s adalah kecepatan sudutnya (lupa dikali jari-jari), sedangkan π/2 adalah pertambahan sudut tiap selang, bukan tiap sekon."
+    },
+    {
+      "id": "04c-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tikungan jalan raya dibuat miring dengan sudut 37° terhadap horizontal dan berjari-jari 30 m. Kelajuan mobil agar dapat menikung tanpa bantuan gaya gesek adalah .... (g = 10 m/s², tan 37° = 0,75, sin 37° = 0,6)",
+      "opsi": [
+        "13,4 m/s",
+        "15 m/s",
+        "20 m/s",
+        "17,3 m/s"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada tikungan miring licin, komponen gaya normal yang mendatar menjadi gaya sentripetal sehingga tan θ = v² ÷ (gR). v² = 10 × 30 × 0,75 = 225, jadi v = 15 m/s. Nilai 13,4 m/s muncul jika memakai sin 37°, sedangkan 20 m/s muncul jika gR dibagi tan θ."
+    },
+    {
+      "id": "04c-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sepeda melaju ke kanan dengan kelajuan 6 m/s di jalan datar dan rodanya menggelinding tanpa slip. Tinjau titik di tepi roda depan yang tepat sejajar (sama tinggi) dengan poros dan berada di sisi depan poros. Kelajuan titik tersebut terhadap tanah adalah ....",
+      "opsi": [
+        "6,0 m/s",
+        "8,5 m/s",
+        "12 m/s",
+        "0 m/s"
+      ],
+      "kunci": 1,
+      "pembahasan": "Gerak titik adalah gabungan gerak poros 6 m/s mendatar ke kanan dan gerak putar ωR = 6 m/s menyinggung lingkaran. Di titik setinggi poros, arah gerak putar tegak lurus terhadap arah gerak poros (vertikal), sehingga kelajuannya √(6² + 6²) = 6√2 ≈ 8,5 m/s. Nilai 12 m/s hanya berlaku untuk titik paling atas, sedangkan 0 m/s untuk titik yang menyentuh tanah."
+    },
+    {
+      "id": "04c-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Tepat pukul 03.00, jarum menit dan jarum jam sebuah jam dinding membentuk sudut 90°. Setelah itu, kedua jarum pertama kali membentuk garis lurus dengan arah berlawanan (sudut 180°) sekitar pukul ....",
+      "opsi": [
+        "03.49",
+        "03.45",
+        "03.16",
+        "03.32"
+      ],
+      "kunci": 0,
+      "pembahasan": "Jarum menit bergerak 6° per menit dan jarum jam 0,5° per menit, jadi jarum menit mendekat dengan laju relatif 5,5° per menit. Pukul 03.00 jarum menit tertinggal 90°; agar berada 180° di depan jarum jam, jarum menit harus menambah selisih 90° + 180° = 270°, yaitu 270 ÷ 5,5 ≈ 49,1 menit. Pukul 03.16 adalah saat kedua jarum berimpit, dan pukul 03.45 mengabaikan gerak jarum jam."
+    },
+    {
+      "id": "04c-46",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Seorang penumpang bermassa 50 kg duduk di kursi bianglala berjari-jari 10 m yang berputar beraturan dengan periode 20 s. Gunakan g = 10 m/s², π ≈ 3,14, dan π² ≈ 10. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kelajuan linear penumpang sekitar 3,1 m/s.",
+        "Percepatan sentripetal penumpang sekitar 1 m/s².",
+        "Di titik tertinggi, gaya normal kursi pada penumpang sekitar 450 N.",
+        "Selisih gaya normal kursi di titik terendah dan titik tertinggi sekitar 100 N."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: v = 2πR ÷ T = 2π × 10 ÷ 20 = π ≈ 3,1 m/s. Pernyataan (2) benar: a = v² ÷ R = π² ÷ 10 ≈ 1 m/s². Pernyataan (3) benar: di puncak mg − N = ma, jadi N = 50 × (10 − 1) = 450 N. Pernyataan (4) benar: di titik terendah N = 50 × (10 + 1) = 550 N, sehingga selisihnya 100 N. Semua pernyataan benar."
+    },
+    {
+      "id": "04c-47",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Dalam satu hari (24 jam), jarum menit dan jarum jam sebuah jam dinding berimpit tepat 24 kali.",
+      "alasan": "Jarum menit menyusul jarum jam setiap 12/11 jam.",
+      "kunci": 3,
+      "pembahasan": "Alasan benar: kecepatan sudut relatif kedua jarum adalah 360° per jam − 30° per jam = 330° per jam, sehingga jarum menit unggul satu putaran (360°) setiap 360 ÷ 330 = 12/11 jam (sekitar 65,5 menit). Pernyataan salah karena dalam 24 jam kedua jarum berimpit 24 ÷ (12/11) = 22 kali, bukan 24 kali."
+    },
+    {
+      "id": "04c-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Bola bermassa 0,5 kg diikat tali sepanjang 0,8 m dan diputar dalam lingkaran vertikal. Tali akan putus jika tegangannya melebihi 45 N. Jika g = 10 m/s², kelajuan maksimum bola di titik terendah agar tali tidak putus adalah ....",
+      "opsi": [
+        "8,5 m/s",
+        "8,9 m/s",
+        "64 m/s",
+        "8,0 m/s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Tegangan terbesar terjadi di titik terendah: T − mg = m v² ÷ R, sehingga 45 − 5 = 0,5 v² ÷ 0,8 dan v² = 64, jadi v = 8 m/s. Nilai 8,5 m/s muncul jika berat bola diabaikan (v² = 72), 8,9 m/s jika berat ditambahkan (v² = 80), dan 64 m/s lupa menarik akar."
+    },
+    {
+      "id": "04c-49",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Siswa memutar bola pada tali dalam lingkaran mendatar di atas meja licin dengan jari-jari 0,5 m dan mengukur tegangan tali dengan neraca pegas.\nKelajuan 1 m/s: tegangan 0,2 N\nKelajuan 2 m/s: tegangan 0,8 N\nKelajuan 3 m/s: tegangan 1,8 N\nJika bola yang sama diputar dengan jari-jari 0,25 m dan kelajuan 3 m/s, tegangan tali menjadi ....",
+      "opsi": [
+        "0,9 N",
+        "1,8 N",
+        "3,6 N",
+        "7,2 N"
+      ],
+      "kunci": 2,
+      "pembahasan": "Data menunjukkan T sebanding dengan v², sesuai T = m v² ÷ R, sehingga m = T R ÷ v² = 0,2 × 0,5 ÷ 1 = 0,1 kg (cocok untuk ketiga data). Untuk R = 0,25 m dan v = 3 m/s: T = 0,1 × 9 ÷ 0,25 = 3,6 N, dua kali semula karena jari-jari setengahnya. Nilai 0,9 N muncul jika T dianggap sebanding dengan R, dan 7,2 N jika T dianggap sebanding dengan 1/R²."
+    },
+    {
+      "id": "04c-50",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Bumi mengelilingi Matahari pada orbit yang hampir lingkaran berjari-jari 1,5 × 10¹¹ m dengan periode 1 tahun (sekitar 3,15 × 10⁷ s). Kelajuan dan percepatan sentripetal Bumi berturut-turut sekitar ....",
+      "opsi": [
+        "30 km/s dan 6 × 10⁻³ m/s²",
+        "30 km/s dan 6 m/s²",
+        "4,8 km/s dan 1,5 × 10⁻⁴ m/s²",
+        "30 km/s dan 2 × 10⁻⁷ m/s²"
+      ],
+      "kunci": 0,
+      "pembahasan": "v = 2πR ÷ T = 2 × 3,14 × 1,5 × 10¹¹ ÷ 3,15 × 10⁷ ≈ 3 × 10⁴ m/s = 30 km/s. Percepatan sentripetal a = v² ÷ R = 9 × 10⁸ ÷ 1,5 × 10¹¹ = 6 × 10⁻³ m/s². Nilai 6 m/s² muncul jika v dalam m/s dibagi R dalam km, 2 × 10⁻⁷ adalah kecepatan sudut (rad/s), dan 4,8 km/s lupa mengalikan 2π."
+    }
+  ]
+}

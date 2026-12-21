@@ -1,0 +1,678 @@
+{
+  "id": "11d",
+  "judul": "Bakteri (Archaebacteria dan Eubacteria)",
+  "soal": [
+    {
+      "id": "11d-01",
+      "level": "OSK",
+      "teks": "Hasil pengamatan sel X dengan mikroskop elektron: memiliki dinding sel, ribosom berukuran 70S, DNA melingkar mengumpul di sitoplasma tanpa dibungkus membran, dan tidak ada mitokondria.\nSel X kemungkinan besar adalah sel ...",
+      "opsi": [
+        "bakteri",
+        "khamir",
+        "daun tumbuhan",
+        "Amoeba"
+      ],
+      "kunci": 0,
+      "pembahasan": "DNA tanpa membran inti (nukleoid), ribosom 70S, dan tidak adanya organel bermembran adalah ciri prokariot seperti bakteri. Khamir, sel tumbuhan, dan Amoeba adalah eukariot yang memiliki inti sejati dan mitokondria. Dinding sel memang juga dimiliki khamir dan tumbuhan, sehingga ciri itu saja tidak cukup untuk membedakan."
+    },
+    {
+      "id": "11d-02",
+      "level": "OSK",
+      "teks": "Dalam kondisi ideal, Escherichia coli membelah setiap 20 menit. Satu sel E. coli dimasukkan ke medium yang cukup nutrisi.\nJumlah sel setelah 2 jam adalah ...",
+      "opsi": [
+        "12",
+        "32",
+        "64",
+        "128"
+      ],
+      "kunci": 2,
+      "pembahasan": "Dua jam sama dengan 120 menit, sehingga terjadi 120 ÷ 20 = 6 kali pembelahan. Jumlah sel = 1 × 2⁶ = 64. Angka 12 muncul jika jumlah sel dianggap bertambah 2 setiap pembelahan, sedangkan 32 dan 128 berasal dari salah menghitung banyaknya generasi."
+    },
+    {
+      "id": "11d-03",
+      "level": "OSK",
+      "teks": "Setelah pewarnaan Gram, bakteri P tampak ungu dan bakteri Q tampak merah muda.\nPernyataan yang benar adalah ...",
+      "opsi": [
+        "P memiliki lapisan peptidoglikan tebal, sedangkan Q memiliki peptidoglikan tipis dan membran luar",
+        "P memiliki membran luar berlipopolisakarida, sedangkan Q tidak",
+        "P tidak menyerap kristal violet, sedangkan Q menyerap safranin",
+        "Q memiliki peptidoglikan lebih tebal sehingga menahan safranin"
+      ],
+      "kunci": 0,
+      "pembahasan": "Bakteri Gram positif berwarna ungu karena peptidoglikannya tebal dan mengunci kompleks kristal violet-iodin saat dicuci alkohol. Bakteri Gram negatif berpeptidoglikan tipis dengan membran luar, sehingga pewarna ungu luntur dan sel mengambil warna safranin merah muda. Semua sel sebenarnya menyerap kristal violet pada awal pewarnaan."
+    },
+    {
+      "id": "11d-04",
+      "level": "OSK",
+      "teks": "Kotoran sapi dimasukkan ke tangki tertutup rapat tanpa udara. Setelah beberapa minggu terbentuk gas yang dapat dipakai untuk memasak.\nMikroorganisme yang berperan utama menghasilkan gas tersebut adalah ...",
+      "opsi": [
+        "Archaebacteria halofil yang memerlukan kadar garam tinggi",
+        "Archaebacteria metanogen yang hidup tanpa oksigen",
+        "Archaebacteria termoasidofil yang hidup di sumber air panas yang asam",
+        "Lactobacillus yang mengubah gula menjadi asam laktat"
+      ],
+      "kunci": 1,
+      "pembahasan": "Biogas terutama berupa metana yang dihasilkan Archaebacteria metanogen, yang mengubah CO₂ dan H₂ menjadi CH₄. Metanogen bersifat anaerob obligat, sehingga tangki harus tertutup rapat. Halofil dan termoasidofil hidup di habitat ekstrem lain, sedangkan Lactobacillus menghasilkan asam laktat, bukan metana."
+    },
+    {
+      "id": "11d-05",
+      "level": "OSK",
+      "teks": "Petani yang menanam kacang tanah biasanya memerlukan pupuk nitrogen jauh lebih sedikit daripada petani yang menanam jagung.\nPenyebabnya adalah ...",
+      "opsi": [
+        "Kacang tanah menyerap nitrogen langsung dari udara melalui daunnya",
+        "Rhizobium di bintil akar kacang tanah mengikat nitrogen bebas dari udara menjadi senyawa yang dapat dipakai tanaman",
+        "Rhizobium menguraikan daun yang gugur menjadi nitrogen di dalam bintil akar",
+        "Kacang tanah tidak memerlukan nitrogen untuk membentuk protein"
+      ],
+      "kunci": 1,
+      "pembahasan": "Rhizobium bersimbiosis mutualisme dengan akar kacang-kacangan di dalam bintil akar dan mengubah N₂ udara menjadi senyawa nitrogen yang dapat diserap tanaman. Tumbuhan tidak dapat memakai N₂ langsung dari udara, dan semua tumbuhan memerlukan nitrogen untuk menyusun protein."
+    },
+    {
+      "id": "11d-06",
+      "level": "OSK",
+      "teks": "Pabrik makanan kaleng mensterilkan produknya dengan uap bertekanan pada suhu 121 °C, tidak cukup hanya dengan merebus pada 100 °C.\nAlasan utamanya adalah ...",
+      "opsi": [
+        "Semua bakteri patogen mati pada 60 °C, tetapi kaleng harus dipanaskan agar tidak berkarat",
+        "Uap bertekanan berfungsi membuang udara agar makanan tidak dihinggapi lalat",
+        "Endospora merupakan alat perkembangbiakan sehingga bakteri bertambah banyak jika hanya direbus",
+        "Endospora bakteri seperti Clostridium botulinum tahan perebusan dan baru mati pada suhu sterilisasi uap bertekanan"
+      ],
+      "kunci": 3,
+      "pembahasan": "Endospora berdinding tebal, sangat sedikit airnya, dan tahan direbus, sehingga sterilisasi memerlukan uap bertekanan 121 °C. Jika endospora C. botulinum bertahan dalam kaleng, ia dapat tumbuh dan menghasilkan racun botulinum. Endospora adalah cara bertahan hidup, bukan cara berkembang biak, karena satu sel hanya membentuk satu endospora."
+    },
+    {
+      "id": "11d-07",
+      "level": "OSP",
+      "teks": "Grafik berikut menunjukkan pertumbuhan bakteri dalam medium cair tertutup tanpa penambahan nutrisi.\nPernyataan yang tepat tentang fase III adalah ...",
+      "opsi": [
+        "Jumlah sel tetap karena bakteri sedang menyesuaikan diri dan menyusun enzim baru",
+        "Jumlah sel tetap karena semua bakteri berhenti membelah dan tidak ada yang mati",
+        "Jumlah sel relatif tetap karena jumlah sel baru kira-kira sama dengan sel yang mati akibat nutrisi menipis dan zat sisa menumpuk",
+        "Bakteri membelah paling cepat sehingga jumlahnya berlipat dua setiap waktu generasi"
+      ],
+      "kunci": 2,
+      "pembahasan": "Fase III adalah fase stasioner, setelah fase eksponensial (II). Nutrisi menipis dan zat sisa menumpuk, sehingga laju pembentukan sel baru seimbang dengan laju kematian. Penyesuaian diri dan penyusunan enzim terjadi pada fase lag (I), sedangkan pembelahan tercepat terjadi pada fase II.",
+      "gambar": {
+        "file": "11d-07.png",
+        "alt": "Kurva pertumbuhan bakteri skala logaritma dibagi empat fase. Fase I (0 sampai 3 jam) hampir datar, fase II (3 sampai 9 jam) naik lurus tajam, fase III (9 sampai 16 jam) mendatar, fase IV (16 sampai 24 jam) menurun."
+      }
+    },
+    {
+      "id": "11d-08",
+      "level": "OSP",
+      "teks": "Empat jenis bakteri ditumbuhkan pada tabung medium tioglikolat. Bagian atas medium mengandung oksigen, sedangkan makin ke bawah oksigen makin sedikit. Hasilnya tampak pada gambar.\nClostridium tetani berbahaya pada luka tusuk yang dalam. Pola pertumbuhan yang sesuai dengan bakteri ini dan alasannya adalah ...",
+      "opsi": [
+        "Tabung 1, karena bakteri ini memerlukan oksigen dalam jumlah besar untuk tumbuh",
+        "Tabung 2, karena oksigen meracuni sel bakteri ini yang tidak memiliki enzim penetral radikal oksigen",
+        "Tabung 3, karena bakteri ini dapat tumbuh dengan atau tanpa oksigen tetapi lebih baik dengan oksigen",
+        "Tabung 4, karena pertumbuhan bakteri ini sama sekali tidak dipengaruhi oksigen"
+      ],
+      "kunci": 1,
+      "pembahasan": "Clostridium tetani adalah anaerob obligat, sehingga hanya tumbuh di dasar tabung yang miskin oksigen. Oksigen menjadi racun karena sel tidak memiliki katalase dan superoksida dismutase. Luka tusuk yang dalam dan tertutup menyediakan kondisi tanpa oksigen itu. Tabung 1 menunjukkan aerob obligat, tabung 3 anaerob fakultatif, dan tabung 4 aerotoleran.",
+      "gambar": {
+        "file": "11d-08.png",
+        "alt": "Empat tabung medium tioglikolat dengan bagian atas beroksigen berwarna merah muda. Tabung 1: koloni hanya di bagian atas. Tabung 2: koloni hanya di dasar. Tabung 3: koloni di seluruh tabung, paling rapat di atas. Tabung 4: koloni tersebar merata dari atas sampai bawah."
+      }
+    },
+    {
+      "id": "11d-09",
+      "level": "OSP",
+      "teks": "Bakteri X ditumbuhkan dalam gelap pada medium tanpa zat organik. Bakteri ini memperoleh energi dari reaksi pengubahan nitrit (NO₂⁻) menjadi nitrat (NO₃⁻), lalu memakai energi itu untuk menyusun gula dari CO₂.\nCara hidup dan contoh bakteri X yang tepat adalah ...",
+      "opsi": [
+        "fotoautotrof, misalnya Anabaena",
+        "kemoheterotrof, misalnya Bacillus subtilis",
+        "fotoheterotrof, misalnya Rhodobacter",
+        "kemoautotrof, misalnya Nitrobacter"
+      ],
+      "kunci": 3,
+      "pembahasan": "Energi dari oksidasi zat anorganik berarti kemo, dan sumber karbon dari CO₂ berarti autotrof, sehingga bakteri X kemoautotrof. Nitrobacter mengoksidasi nitrit menjadi nitrat dalam proses nitrifikasi. Anabaena dan Rhodobacter memakai cahaya, sedangkan Bacillus subtilis memerlukan senyawa organik."
+    },
+    {
+      "id": "11d-10",
+      "level": "OSP",
+      "teks": "Sulfolobus adalah Archaebacteria yang hidup di sumber air panas asam. Seorang siswa mencoba menghambat pertumbuhannya dengan penisilin, tetapi tidak berhasil.\nPenjelasan yang paling tepat adalah ...",
+      "opsi": [
+        "Penisilin rusak di air panas, sedangkan Sulfolobus memiliki peptidoglikan yang sama dengan Eubacteria",
+        "Sulfolobus adalah eukariot sehingga tidak terpengaruh antibiotik",
+        "Sulfolobus tidak memiliki ribosom sehingga antibiotik tidak menemukan sasarannya",
+        "Penisilin menghambat pembentukan peptidoglikan, sedangkan dinding sel Archaebacteria tidak mengandung peptidoglikan"
+      ],
+      "kunci": 3,
+      "pembahasan": "Sasaran penisilin adalah pembentukan peptidoglikan di dinding sel bakteri. Dinding Archaebacteria tersusun dari protein, polisakarida, atau pseudomurein tanpa peptidoglikan, sehingga penisilin tidak berpengaruh. Sulfolobus tetap prokariot dan tetap memiliki ribosom, dan pengecoh tentang peptidoglikan yang sama dengan Eubacteria bertentangan dengan ciri Archaebacteria."
+    },
+    {
+      "id": "11d-11",
+      "level": "OSP",
+      "teks": "Seorang siswa mewarnai preparat campuran Staphylococcus aureus (Gram positif) dan Escherichia coli (Gram negatif) dengan metode Gram, tetapi lupa melakukan langkah pencucian dengan alkohol.\nHasil yang akan teramati adalah ...",
+      "opsi": [
+        "kedua bakteri tampak merah muda",
+        "S. aureus tampak merah muda dan E. coli tampak ungu",
+        "E. coli tidak berwarna sama sekali",
+        "kedua bakteri tampak ungu"
+      ],
+      "kunci": 3,
+      "pembahasan": "Semua sel menyerap kristal violet dan iodin sehingga berwarna ungu. Alkohol adalah langkah yang melunturkan warna ungu dari bakteri Gram negatif. Tanpa alkohol, E. coli tetap ungu dan safranin tidak tampak karena tertutup warna ungu, sehingga kedua bakteri terlihat ungu dan pewarnaan gagal membedakannya."
+    },
+    {
+      "id": "11d-12",
+      "level": "OSP",
+      "teks": "Griffith menyuntikkan bakteri Streptococcus pneumoniae ke tikus. Galur S berkapsul dan mematikan, galur R tanpa kapsul dan tidak berbahaya.\n1. Galur S hidup: tikus mati.\n2. Galur R hidup: tikus hidup.\n3. Galur S yang dimatikan dengan pemanasan: tikus hidup.\n4. Campuran galur S yang dimatikan dan galur R hidup: tikus mati, dan dari darahnya ditemukan galur S hidup.\nProses yang menjelaskan hasil nomor 4 adalah ...",
+      "opsi": [
+        "transformasi, yaitu galur R mengambil DNA bebas dari galur S yang mati",
+        "transduksi, yaitu virus membawa gen kapsul dari galur S ke galur R",
+        "konjugasi, yaitu galur S yang mati memindahkan plasmid melalui pilus",
+        "galur S yang dimatikan hidup kembali setelah bercampur dengan galur R"
+      ],
+      "kunci": 0,
+      "pembahasan": "Galur S yang dipanaskan sudah mati, tetapi DNA-nya masih utuh dan terlepas ke lingkungan. Sebagian galur R mengambil DNA itu, memperoleh gen pembentuk kapsul, dan berubah menjadi galur S yang mematikan. Proses mengambil DNA bebas ini disebut transformasi. Konjugasi memerlukan sel donor yang hidup, dan dalam percobaan ini tidak ada virus."
+    },
+    {
+      "id": "11d-13",
+      "level": "OSN",
+      "teks": "Pada pukul 09.00, kultur bakteri pada fase eksponensial berisi 5 × 10⁵ sel/mL. Pada pukul 11.30, sampel kultur diencerkan 10⁻⁴, lalu 0,1 mL hasil pengenceran disebar pada cawan dan tumbuh 160 koloni. Anggap setiap koloni berasal dari satu sel.\nWaktu generasi bakteri tersebut adalah ...",
+      "opsi": [
+        "sekitar 90 menit",
+        "sekitar 4,7 menit",
+        "30 menit",
+        "15 menit"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jumlah sel pukul 11.30 = 160 ÷ 0,1 mL × 10⁴ = 1,6 × 10⁷ sel/mL. Perbandingannya dengan jumlah awal = 1,6 × 10⁷ ÷ 5 × 10⁵ = 32 = 2⁵, jadi terjadi 5 generasi dalam 150 menit. Waktu generasi = 150 ÷ 5 = 30 menit. Hasil sekitar 90 menit muncul jika volume 0,1 mL lupa diperhitungkan, dan 4,7 menit muncul jika waktu dibagi 32."
+    },
+    {
+      "id": "11d-14",
+      "level": "OSN",
+      "teks": "Uji cakram antibiotik dilakukan pada tiga mikroba. Mikroba Z diisolasi dari kolam garam yang sangat pekat, dan pengamatan dengan mikroskop elektron menunjukkan selnya tidak memiliki membran inti. Diameter zona hambat ditunjukkan pada grafik.\n(1) Penisilin kurang efektif pada E. coli karena membran luarnya melindungi lapisan peptidoglikan yang tipis.\n(2) Streptomisin efektif pada S. aureus dan E. coli karena keduanya memiliki ribosom 70S yang menjadi sasaran obat ini.\n(3) Mikroba Z kemungkinan termasuk Archaebacteria karena tidak terhambat oleh kedua antibiotik.\n(4) Mikroba Z pasti virus karena tidak terpengaruh antibiotik apa pun.\nPernyataan yang didukung data adalah ...",
+      "opsi": [
+        "(1) dan (4)",
+        "(1), (2), dan (3)",
+        "(2) dan (3)",
+        "(2), (3), dan (4)"
+      ],
+      "kunci": 1,
+      "pembahasan": "E. coli adalah Gram negatif yang membran luarnya menghalangi penisilin, sedangkan streptomisin menyerang ribosom 70S yang dimiliki kedua bakteri. Mikroba Z adalah prokariot (tanpa membran inti) dari kolam garam pekat yang tahan kedua antibiotik, sesuai dengan halofil Archaebacteria yang tidak berpeptidoglikan dan tidak dihambat streptomisin. Pernyataan (4) salah karena virus tidak memiliki sel dan tidak dapat tumbuh sendiri pada medium cawan, sehingga tidak mungkin diuji dengan cara ini.",
+      "gambar": {
+        "file": "11d-14.png",
+        "alt": "Diagram batang diameter zona hambat. Staphylococcus aureus: penisilin 26 mm, streptomisin 19 mm. Escherichia coli: penisilin 0 mm, streptomisin 17 mm. Mikroba Z: penisilin 0 mm, streptomisin 0 mm."
+      }
+    },
+    {
+      "id": "11d-15",
+      "level": "OSN",
+      "teks": "Galur P tahan tetrasiklin karena membawa plasmid pembawa gen tahan, tetapi peka streptomisin. Galur Q tahan streptomisin tetapi peka tetrasiklin.\nPercobaan 1: P dan Q dicampur dalam satu tabung, lalu disebar pada medium berisi tetrasiklin dan streptomisin. Muncul banyak koloni.\nPercobaan 2: P dan Q ditempatkan di dua sisi tabung U yang dipisahkan saringan. Saringan meloloskan cairan, DNA bebas, dan virus, tetapi tidak meloloskan sel. Setelah itu sel dari sisi Q disebar pada medium yang sama. Tidak muncul koloni.\nProses pemindahan gen yang paling sesuai dengan hasil kedua percobaan adalah ...",
+      "opsi": [
+        "konjugasi, karena pemindahan gen memerlukan kontak langsung antarsel",
+        "transformasi, karena DNA bebas dari galur P diambil oleh galur Q",
+        "transduksi, karena bakteriofag membawa gen dari galur P ke galur Q",
+        "mutasi spontan, karena galur Q berubah sendiri menjadi tahan tetrasiklin"
+      ],
+      "kunci": 0,
+      "pembahasan": "Koloni yang tahan kedua antibiotik hanya muncul jika sel bersentuhan langsung. Saringan meloloskan DNA bebas dan virus, sehingga jika pemindahan terjadi melalui transformasi atau transduksi, koloni tetap akan muncul pada percobaan 2. Mutasi spontan juga seharusnya muncul pada kedua percobaan. Jadi plasmid berpindah melalui konjugasi lewat pilus."
+    },
+    {
+      "id": "11d-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Struktur berikut yang pasti dimiliki oleh setiap sel bakteri adalah ....",
+      "opsi": [
+        "flagel",
+        "ribosom",
+        "kapsul",
+        "plasmid"
+      ],
+      "kunci": 1,
+      "pembahasan": "Semua bakteri memiliki membran plasma, sitoplasma, DNA nukleoid, dan ribosom 70S untuk menyusun protein. Flagel, kapsul, dan plasmid hanya dimiliki sebagian bakteri, sehingga disebut struktur tambahan."
+    },
+    {
+      "id": "11d-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Bakteri berbentuk bulat yang setelah membelah tetap menempel dan tersusun bergerombol seperti buah anggur, misalnya Staphylococcus aureus, disebut ....",
+      "opsi": [
+        "diplokokus",
+        "streptokokus",
+        "stafilokokus",
+        "monokokus"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kokus yang tersusun bergerombol tidak beraturan seperti buah anggur disebut stafilokokus, contohnya Staphylococcus aureus. Diplokokus tersusun berpasangan, streptokokus berderet seperti rantai, dan monokokus berupa sel tunggal."
+    },
+    {
+      "id": "11d-18",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang perbedaan sel bakteri dan sel eukariot berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Ribosom bakteri berukuran 70S, lebih kecil daripada ribosom 80S di sitoplasma sel eukariot.",
+        "DNA bakteri berbentuk linear dan terikat pada protein histon.",
+        "Bakteri tidak memiliki mitokondria sehingga respirasinya berlangsung di membran plasma.",
+        "Bakteri membelah dengan cara mitosis seperti sel tubuh manusia."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar, ribosom prokariot berukuran 70S. Pernyataan (2) salah karena DNA bakteri berbentuk lingkaran dan tidak terikat histon. Pernyataan (3) benar karena bakteri tidak memiliki organel bermembran, sehingga respirasi berlangsung di membran plasma. Pernyataan (4) salah karena bakteri berkembang biak dengan pembelahan biner, tanpa mitosis. Jadi (1) dan (3) benar."
+    },
+    {
+      "id": "11d-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Bakteri yang memiliki satu flagel pada salah satu ujung selnya disebut bakteri ....",
+      "opsi": [
+        "monotrik",
+        "lofotrik",
+        "amfitrik",
+        "peritrik"
+      ],
+      "kunci": 0,
+      "pembahasan": "Mono berarti satu, sehingga bakteri dengan satu flagel di satu ujung disebut monotrik. Lofotrik memiliki seberkas flagel di satu ujung, amfitrik memiliki flagel di kedua ujung, dan peritrik memiliki flagel di seluruh permukaan sel."
+    },
+    {
+      "id": "11d-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Nata de coco dibuat dengan memfermentasi air kelapa. Bakteri yang membentuk lapisan nata tersebut adalah ....",
+      "opsi": [
+        "Lactobacillus bulgaricus",
+        "Streptococcus thermophilus",
+        "Rhizobium leguminosarum",
+        "Acetobacter xylinum"
+      ],
+      "kunci": 3,
+      "pembahasan": "Acetobacter xylinum mengubah gula dalam air kelapa menjadi lapisan selulosa kenyal yang dikenal sebagai nata de coco. Lactobacillus bulgaricus dan Streptococcus thermophilus dipakai untuk membuat yoghurt, sedangkan Rhizobium mengikat nitrogen di bintil akar kacang-kacangan."
+    },
+    {
+      "id": "11d-21",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Pewarnaan Gram sering dipakai sebagai langkah pertama di laboratorium rumah sakit untuk memilih antibiotik awal.",
+      "alasan": "Bakteri Gram positif dan Gram negatif umumnya berbeda kepekaannya terhadap antibiotik seperti penisilin.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar karena hasil pewarnaan Gram cepat diperoleh dan membantu dokter memilih antibiotik sebelum uji lengkap selesai. Alasan juga benar: Gram positif umumnya lebih peka terhadap penisilin, sedangkan Gram negatif terlindung membran luar. Perbedaan kepekaan inilah yang membuat pewarnaan Gram berguna untuk memilih antibiotik, sehingga keduanya berhubungan sebab akibat."
+    },
+    {
+      "id": "11d-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kolam pembuatan garam yang airnya sangat pekat sering tampak berwarna merah muda. Mikroorganisme yang paling berperan menimbulkan warna tersebut adalah ....",
+      "opsi": [
+        "Archaebacteria metanogen",
+        "Archaebacteria halofil ekstrem",
+        "Cyanobacteria pengikat nitrogen",
+        "bakteri kemoautotrof pengoksidasi besi"
+      ],
+      "kunci": 1,
+      "pembahasan": "Halofil ekstrem seperti Halobacterium salinarum hidup di air yang kadar garamnya jauh di atas air laut. Membrannya mengandung bakteriorodopsin ungu dan karotenoid merah yang membuat kolam garam tampak merah muda. Metanogen hidup di lumpur tanpa oksigen, dan Cyanobacteria tidak tahan kadar garam setinggi itu."
+    },
+    {
+      "id": "11d-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ikan asin dapat disimpan lama tanpa membusuk. Penyebab utamanya adalah ....",
+      "opsi": [
+        "sel bakteri kehilangan air karena plasmolisis di lingkungan yang sangat asin",
+        "garam membunuh semua endospora bakteri seperti pada sterilisasi autoklaf",
+        "garam menambah nutrisi sehingga bakteri pengurai tidak lagi memakan ikan",
+        "garam menutup permukaan ikan sehingga oksigen tidak dapat masuk ke daging"
+      ],
+      "kunci": 0,
+      "pembahasan": "Lingkungan yang sangat asin lebih pekat daripada sitoplasma bakteri, sehingga air keluar dari sel dan sel mengalami plasmolisis. Bakteri pembusuk pun tidak dapat tumbuh. Garam tidak membunuh endospora seperti autoklaf 121 °C, dan banyak bakteri pembusuk tetap dapat tumbuh tanpa oksigen."
+    },
+    {
+      "id": "11d-24",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pasangan penyakit dan bakteri penyebabnya berikut. Pasangan yang benar adalah ....",
+      "pernyataan": [
+        "Tifus disebabkan oleh Vibrio cholerae.",
+        "Tetanus disebabkan oleh Clostridium tetani.",
+        "Tuberkulosis disebabkan oleh Salmonella typhi.",
+        "Sifilis disebabkan oleh Treponema pallidum."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pasangan (1) salah karena tifus disebabkan Salmonella typhi, sedangkan Vibrio cholerae menyebabkan kolera. Pasangan (2) benar. Pasangan (3) salah karena tuberkulosis disebabkan Mycobacterium tuberculosis. Pasangan (4) benar, Treponema pallidum adalah spiroket penyebab sifilis. Jadi (2) dan (4) benar."
+    },
+    {
+      "id": "11d-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Petani menyemprotkan biakan bakteri tertentu untuk membasmi ulat hama tanpa memakai insektisida kimia. Bakteri yang dipakai sebagai insektisida hayati tersebut adalah ....",
+      "opsi": [
+        "Agrobacterium tumefaciens",
+        "Xanthomonas oryzae",
+        "Bacillus thuringiensis",
+        "Streptomyces griseus"
+      ],
+      "kunci": 2,
+      "pembahasan": "Bacillus thuringiensis menghasilkan protein yang beracun bagi larva serangga sehingga dipakai sebagai insektisida hayati. Agrobacterium tumefaciens menyebabkan tumor puru mahkota, Xanthomonas oryzae menyebabkan penyakit kresek pada padi, dan Streptomyces griseus menghasilkan antibiotik streptomisin."
+    },
+    {
+      "id": "11d-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Antibiotik streptomisin dan tetrasiklin dihasilkan oleh bakteri dari genus ....",
+      "opsi": [
+        "Penicillium",
+        "Lactobacillus",
+        "Escherichia",
+        "Streptomyces"
+      ],
+      "kunci": 3,
+      "pembahasan": "Streptomyces griseus menghasilkan streptomisin dan S. aureofaciens menghasilkan tetrasiklin. Penicillium adalah jamur penghasil penisilin, bukan bakteri. Lactobacillus dan Escherichia tidak dikenal sebagai penghasil kedua antibiotik tersebut."
+    },
+    {
+      "id": "11d-27",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Cyanobacteria yang dulu disebut ganggang hijau-biru tergolong alga eukariot.",
+      "alasan": "Cyanobacteria berfotosintesis dengan klorofil a dan menghasilkan oksigen.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena Cyanobacteria adalah prokariot: tidak memiliki membran inti dan tidak memiliki kloroplas. Alasan benar karena Cyanobacteria berfotosintesis dengan klorofil a di membran tilakoid dan melepaskan oksigen. Jadi pernyataan salah dan alasan benar."
+    },
+    {
+      "id": "11d-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Satu sel bakteri membelah menjadi dua sel anak yang identik tanpa melalui mitosis. Cara reproduksi ini disebut ....",
+      "opsi": [
+        "pembelahan biner",
+        "konjugasi",
+        "transformasi",
+        "transduksi"
+      ],
+      "kunci": 0,
+      "pembahasan": "Bakteri berkembang biak secara aseksual dengan pembelahan biner: DNA disalin, lalu sel membelah menjadi dua. Konjugasi, transformasi, dan transduksi adalah cara memindahkan DNA antarsel yang tidak menambah jumlah sel."
+    },
+    {
+      "id": "11d-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Susu segar dipanaskan pada suhu 72 °C selama 15 detik sebelum dikemas. Tujuan proses ini adalah ....",
+      "opsi": [
+        "membunuh seluruh endospora bakteri dalam susu",
+        "mengubah laktosa susu menjadi asam laktat",
+        "membunuh sebagian besar bakteri patogen",
+        "mengentalkan protein susu agar lebih awet"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pemanasan 72 °C selama 15 detik adalah pasteurisasi, yang membunuh sebagian besar bakteri patogen tanpa banyak merusak rasa dan gizi susu. Endospora baru mati pada sterilisasi 121 °C, sedangkan pengubahan laktosa menjadi asam laktat adalah kerja bakteri asam laktat pada pembuatan yoghurt."
+    },
+    {
+      "id": "11d-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sampel air sumur diencerkan hingga 10⁻³, lalu 0,1 mL hasil pengenceran disebar pada cawan dan tumbuh 84 koloni. Anggap setiap koloni berasal dari satu sel. Jumlah bakteri dalam air sumur adalah ....",
+      "opsi": [
+        "8,4 × 10⁴ sel/mL",
+        "8,4 × 10⁵ sel/mL",
+        "8,4 × 10⁶ sel/mL",
+        "8,4 × 10³ sel/mL"
+      ],
+      "kunci": 1,
+      "pembahasan": "Jumlah sel per mL = jumlah koloni ÷ volume × faktor pengenceran = 84 ÷ 0,1 × 10³ = 8,4 × 10⁵ sel/mL. Jawaban 8,4 × 10⁴ muncul jika volume 0,1 mL tidak diperhitungkan, sedangkan 8,4 × 10⁶ muncul jika hasil dikalikan lagi dengan 10."
+    },
+    {
+      "id": "11d-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebanyak 10³ sel bakteri dimasukkan ke medium baru. Fase lag berlangsung 1 jam, lalu bakteri masuk fase log dengan waktu generasi 30 menit. Jumlah sel 3 jam setelah dimasukkan ke medium adalah ....",
+      "opsi": [
+        "6,4 × 10⁴ sel",
+        "8 × 10³ sel",
+        "3,2 × 10⁴ sel",
+        "1,6 × 10⁴ sel"
+      ],
+      "kunci": 3,
+      "pembahasan": "Selama fase lag jumlah sel hampir tetap, sehingga waktu pertumbuhan eksponensial hanya 3 − 1 = 2 jam = 120 menit, atau 120 ÷ 30 = 4 generasi. N = 10³ × 2⁴ = 1,6 × 10⁴ sel. Jawaban 6,4 × 10⁴ muncul jika fase lag diabaikan sehingga dihitung 6 generasi."
+    },
+    {
+      "id": "11d-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Membran sel Archaebacteria termofil tetap stabil di air yang hampir mendidih, sedangkan membran sebagian besar Eubacteria rusak pada suhu itu. Perbedaan yang paling menjelaskan hal ini adalah ....",
+      "opsi": [
+        "lipid membran Archaebacteria berikatan eter yang lebih sulit putus",
+        "Archaebacteria memiliki dinding peptidoglikan yang sangat tebal",
+        "Archaebacteria memiliki membran inti yang melindungi DNA-nya",
+        "lipid membran Archaebacteria berikatan ester dengan rantai lurus"
+      ],
+      "kunci": 0,
+      "pembahasan": "Lipid membran Archaebacteria berikatan eter dengan rantai bercabang, dan ikatan eter lebih sulit putus daripada ikatan ester pada Eubacteria. Archaebacteria tidak memiliki peptidoglikan maupun membran inti, dan ikatan ester berantai lurus justru ciri membran Eubacteria serta eukariot."
+    },
+    {
+      "id": "11d-33",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Bakteri X tampak merah muda setelah pewarnaan Gram yang dilakukan dengan benar. Pernyataan yang benar tentang bakteri X adalah ....",
+      "pernyataan": [
+        "Bakteri X memiliki membran luar yang mengandung lipopolisakarida.",
+        "Lapisan peptidoglikan bakteri X tipis.",
+        "Bakteri X dapat menghasilkan endotoksin yang memicu demam.",
+        "Dinding sel bakteri X mengandung asam teikoat."
+      ],
+      "kunci": 0,
+      "pembahasan": "Warna merah muda menandakan bakteri Gram negatif. Pernyataan (1) benar, Gram negatif memiliki membran luar berlipopolisakarida. Pernyataan (2) benar, peptidoglikannya tipis. Pernyataan (3) benar, LPS adalah endotoksin yang dapat memicu demam dan syok. Pernyataan (4) salah karena asam teikoat hanya dimiliki Gram positif. Jadi (1), (2), dan (3) benar."
+    },
+    {
+      "id": "11d-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Bakteri Rhodobacter tumbuh di tempat terang pada medium berisi senyawa organik, tetapi tidak tumbuh di tempat terang bila satu-satunya sumber karbon adalah CO₂. Bakteri ini juga tidak tumbuh di tempat gelap. Cara hidup Rhodobacter yang paling sesuai adalah ....",
+      "opsi": [
+        "fotoautotrof",
+        "kemoautotrof",
+        "fotoheterotrof",
+        "kemoheterotrof"
+      ],
+      "kunci": 2,
+      "pembahasan": "Rhodobacter memerlukan cahaya sebagai sumber energi, tetapi memerlukan senyawa organik sebagai sumber karbon, sehingga tergolong fotoheterotrof. Fotoautotrof dapat memakai CO₂ sebagai sumber karbon, sedangkan kemoautotrof dan kemoheterotrof tidak memerlukan cahaya dan seharusnya tetap tumbuh di tempat gelap."
+    },
+    {
+      "id": "11d-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Avery, MacLeod, dan McCarty mencampur galur R hidup dengan ekstrak galur S yang sudah mati. Ekstrak itu diberi perlakuan berbeda.\nEkstrak + enzim pengurai protein: galur R berubah menjadi galur S.\nEkstrak + enzim pengurai RNA: galur R berubah menjadi galur S.\nEkstrak + enzim pengurai DNA: galur R tetap galur R.\nZat yang menyebabkan perubahan galur R adalah ....",
+      "opsi": [
+        "protein",
+        "DNA",
+        "RNA",
+        "polisakarida kapsul"
+      ],
+      "kunci": 1,
+      "pembahasan": "Transformasi hanya gagal ketika DNA diuraikan, sedangkan penguraian protein dan RNA tidak menghentikannya. Jadi zat pembawa sifat yang diambil galur R adalah DNA. Polisakarida kapsul adalah hasil dari gen yang dipindahkan, bukan zat yang memindahkan sifat."
+    },
+    {
+      "id": "11d-36",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Penisilin umumnya lebih efektif terhadap bakteri Gram positif daripada terhadap bakteri Gram negatif.",
+      "alasan": "Bakteri Gram positif memiliki membran luar yang mengandung lipopolisakarida.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena penisilin menghambat pembentukan peptidoglikan, dan peptidoglikan tebal Gram positif mudah dicapai obat. Alasan salah karena membran luar berlipopolisakarida justru dimiliki Gram negatif, dan membran inilah yang melindungi Gram negatif dari penisilin. Jadi pernyataan benar dan alasan salah."
+    },
+    {
+      "id": "11d-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Gen tahan antibiotik dapat menyebar cepat di antara bakteri, bahkan antarspesies yang berbeda. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "antibiotik mengubah DNA semua bakteri sehingga seluruh sel menjadi tahan",
+        "bakteri tahan menularkan sifatnya melalui endospora ke spesies yang lain",
+        "virus influenza membawa gen tahan antibiotik dari tubuh manusia ke bakteri",
+        "gen tahan sering terdapat di plasmid R yang dapat dipindahkan lewat konjugasi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Gen tahan antibiotik sering terletak di plasmid R. Plasmid ini dapat disalin dan dipindahkan lewat konjugasi, bahkan ke spesies lain, sehingga sifat tahan menyebar cepat. Antibiotik tidak mengubah DNA semua sel; ia menyeleksi sel yang sudah tahan. Endospora adalah cara bertahan hidup, bukan cara memindahkan gen."
+    },
+    {
+      "id": "11d-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang pasien berhenti minum antibiotik pada hari ke-3 karena sudah merasa sehat. Beberapa hari kemudian infeksinya kambuh dan lebih sulit diobati dengan antibiotik yang sama. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "bakteri yang agak tahan masih tersisa lalu berkembang biak dan mendominasi populasi",
+        "antibiotik yang berhenti diminum berubah menjadi racun yang justru memperkuat bakteri",
+        "tubuh pasien menjadi kebal terhadap antibiotik sehingga obat tidak lagi dapat diserap",
+        "bakteri sensitif belajar menjadi tahan karena sempat terpapar antibiotik selama 3 hari"
+      ],
+      "kunci": 0,
+      "pembahasan": "Antibiotik lebih dulu membunuh bakteri yang sensitif, sedangkan bakteri yang agak tahan butuh waktu lebih lama. Jika obat dihentikan, bakteri agak tahan yang tersisa berkembang biak sehingga populasi baru didominasi sel tahan. Ini adalah seleksi alam; bakteri tidak belajar menjadi tahan, dan yang tahan adalah bakterinya, bukan tubuh pasien."
+    },
+    {
+      "id": "11d-39",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang Archaebacteria berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Dinding sel Archaebacteria mengandung peptidoglikan seperti Eubacteria.",
+        "Sintesis protein pada Archaebacteria diawali dengan formil-metionin.",
+        "Pertumbuhan Archaebacteria dihambat oleh streptomisin dan kloramfenikol.",
+        "Beberapa spesies Archaebacteria memiliki protein histon pada DNA-nya."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena dinding Archaebacteria tidak mengandung peptidoglikan. Pernyataan (2) salah karena sintesis protein Archaebacteria diawali metionin, sedangkan formil-metionin adalah ciri Eubacteria. Pernyataan (3) salah karena Archaebacteria tidak dihambat kedua antibiotik itu. Pernyataan (4) benar. Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "11d-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Petani menebar paku air Azolla di sawah sebagai pupuk hijau. Manfaat Azolla terutama berasal dari ....",
+      "opsi": [
+        "Rhizobium di bintil akar Azolla yang mengikat nitrogen",
+        "Nitrobacter di daun Azolla yang mengubah nitrit menjadi nitrat",
+        "Anabaena azollae di rongga daun Azolla yang mengikat nitrogen",
+        "metanogen di akar Azolla yang menghasilkan gas metana"
+      ],
+      "kunci": 2,
+      "pembahasan": "Cyanobacteria Anabaena azollae hidup di rongga daun Azolla dan mengikat nitrogen dari udara di dalam heterosista, sehingga Azolla kaya nitrogen dan menyuburkan sawah. Rhizobium bersimbiosis dengan akar kacang-kacangan, bukan Azolla, dan metana tidak menyuburkan tanah."
+    },
+    {
+      "id": "11d-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Danau yang tercemar limpasan pupuk mengalami ledakan populasi Microcystis. Beberapa minggu kemudian banyak ikan di danau itu mati. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "Microcystis memangsa telur dan anak ikan secara langsung",
+        "racun mikrosistin dan oksigen yang habis saat sel membusuk",
+        "Microcystis menghasilkan oksigen berlebihan yang meracuni ikan",
+        "pupuk langsung membunuh ikan tanpa melibatkan Microcystis"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pupuk memicu ledakan populasi (blooming) Microcystis. Cyanobacteria ini menghasilkan racun mikrosistin, dan ketika sel-selnya mati, penguraiannya oleh bakteri menghabiskan oksigen terlarut sehingga ikan mati. Microcystis adalah produsen, bukan pemangsa ikan, dan oksigen dari fotosintesis tidak meracuni ikan."
+    },
+    {
+      "id": "11d-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Escherichia coli yang hidup di usus besar manusia menghasilkan vitamin K.",
+      "alasan": "Escherichia coli termasuk bakteri Gram negatif.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena E. coli di usus besar menghasilkan vitamin K yang dapat diserap tubuh. Alasan juga benar karena E. coli bergolongan Gram negatif. Namun, sifat Gram negatif tidak menjelaskan kemampuan menghasilkan vitamin K, sehingga keduanya benar tetapi tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "11d-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Chlamydia trachomatis tidak dapat ditumbuhkan pada medium agar biasa, tetapi dapat tumbuh pada biakan sel hewan hidup. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "Chlamydia adalah virus sehingga hanya dapat hidup di sel inang",
+        "Chlamydia hanya dapat tumbuh pada suhu di atas 100 °C",
+        "Chlamydia memerlukan cahaya untuk berfotosintesis",
+        "Chlamydia adalah bakteri parasit intraseluler obligat"
+      ],
+      "kunci": 3,
+      "pembahasan": "Chlamydia adalah bakteri yang hanya dapat hidup di dalam sel hewan, sehingga disebut parasit intraseluler obligat. Ia tetap bakteri karena memiliki sel prokariot, ribosom, dan metabolisme sendiri, sehingga bukan virus. Chlamydia tidak berfotosintesis dan tidak termasuk mikroba penyuka suhu tinggi."
+    },
+    {
+      "id": "11d-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebanyak 10³ sel bakteri dimasukkan ke medium yang mampu menampung paling banyak 10⁹ sel. Bakteri langsung masuk fase log dengan waktu generasi 20 menit. Gunakan log 2 ≈ 0,3. Waktu yang diperlukan sampai kultur mencapai fase stasioner kira-kira ....",
+      "opsi": [
+        "400 menit",
+        "120 menit",
+        "200 menit",
+        "2.000 menit"
+      ],
+      "kunci": 0,
+      "pembahasan": "Jumlah generasi n = (log 10⁹ − log 10³) ÷ log 2 = 6 ÷ 0,3 = 20 generasi. Waktu = 20 × 20 menit = 400 menit. Jawaban 120 menit muncul jika selisih logaritma (6) langsung dianggap jumlah generasi, dan 200 menit muncul jika log 2 dianggap 0,6."
+    },
+    {
+      "id": "11d-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Teori endosimbiosis menyatakan bahwa kloroplas berasal dari Cyanobacteria yang dahulu ditelan sel lain dan menetap di dalamnya. Bukti yang paling mendukung teori ini adalah ....",
+      "opsi": [
+        "kloroplas terdapat pada semua sel eukariot, termasuk sel hewan",
+        "kloroplas dapat dibentuk baru oleh retikulum endoplasma sel inang",
+        "kloroplas memiliki ribosom 70S dan DNA melingkar seperti prokariot",
+        "kloroplas terbentuk dari pembelahan inti pada sel tumbuhan muda"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kloroplas memiliki ribosom 70S dan DNA sendiri yang melingkar, sama seperti prokariot, serta berfotosintesis dengan klorofil a seperti Cyanobacteria. Ciri ini sulit dijelaskan jika kloroplas dibentuk sel itu sendiri. Sel hewan tidak memiliki kloroplas, dan kloroplas tidak dibentuk oleh retikulum endoplasma maupun inti sel."
+    },
+    {
+      "id": "11d-46",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Mikroba yang diisolasi dari lumpur sawah memiliki ciri berikut: tidak tumbuh jika ada oksigen, menghasilkan CH₄ dari CO₂ dan H₂, tidak dihambat kloramfenikol, dan dinding selnya tidak mengandung peptidoglikan. Pernyataan yang benar tentang mikroba ini adalah ....",
+      "pernyataan": [
+        "Mikroba ini kemungkinan besar termasuk Archaebacteria metanogen.",
+        "Mikroba ini tergolong anaerob obligat.",
+        "Mikroba ini dapat dimanfaatkan dalam pembuatan biogas dari kotoran ternak.",
+        "Lipid membran mikroba ini kemungkinan besar berikatan eter."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena pembentukan metana, dinding tanpa peptidoglikan, dan kekebalan terhadap kloramfenikol adalah ciri Archaebacteria metanogen. Pernyataan (2) benar karena oksigen menghambat pertumbuhannya. Pernyataan (3) benar karena metanogen menghasilkan gas metana untuk biogas. Pernyataan (4) benar karena membran Archaebacteria berlipid dengan ikatan eter. Jadi keempat pernyataan benar."
+    },
+    {
+      "id": "11d-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sel E. coli yang membawa plasmid F (sel F⁺) dicampur dengan sel yang tidak membawa plasmid F (sel F⁻). Melalui pilus, satu untai DNA plasmid dipindahkan ke sel F⁻, lalu masing-masing sel melengkapi untai pasangannya. Keadaan kedua sel setelah konjugasi selesai adalah ....",
+      "opsi": [
+        "donor menjadi F⁻ dan resipien menjadi F⁺",
+        "donor tetap F⁺ dan resipien menjadi F⁺",
+        "donor dan resipien sama-sama menjadi F⁻",
+        "terbentuk sel ketiga yang membawa plasmid F"
+      ],
+      "kunci": 1,
+      "pembahasan": "Saat konjugasi, plasmid F disalin: satu untai dikirim ke resipien, untai lainnya tetap di donor, lalu keduanya dilengkapi menjadi DNA utuh. Akibatnya donor tetap memiliki plasmid F, dan resipien juga menjadi F⁺. Konjugasi tidak menambah jumlah sel, sehingga tidak ada sel ketiga."
+    },
+    {
+      "id": "11d-48",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Endospora merupakan cara utama Bacillus dan Clostridium untuk memperbanyak jumlah sel ketika lingkungan memburuk.",
+      "alasan": "Endospora memiliki kadar air tinggi dan metabolisme yang sangat aktif sehingga cepat berkecambah.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena satu sel hanya membentuk satu endospora dan satu endospora tumbuh menjadi satu sel, sehingga endospora adalah cara bertahan hidup, bukan cara memperbanyak sel. Alasan juga salah karena endospora justru berkadar air sangat rendah dan metabolismenya hampir berhenti. Jadi pernyataan dan alasan keduanya salah."
+    },
+    {
+      "id": "11d-49",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Lisozim adalah enzim yang menguraikan peptidoglikan. Sel Bacillus diberi lisozim dalam dua kondisi.\nDalam larutan sukrosa yang isotonis: sel berubah bentuk dari batang menjadi bulat, tetapi tetap utuh.\nDalam air suling: sel membengkak lalu pecah.\nKesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "membran plasma tersusun atas peptidoglikan sehingga ikut rusak oleh lisozim",
+        "lisozim hanya dapat membunuh sel bakteri jika ada sukrosa di lingkungannya",
+        "sukrosa menembus dinding sel dan menggantikan fungsi lapisan peptidoglikan",
+        "dinding sel menentukan bentuk dan mencegah sel pecah akibat osmosis"
+      ],
+      "kunci": 3,
+      "pembahasan": "Tanpa peptidoglikan, sel kehilangan bentuk batangnya sehingga menjadi bulat, berarti dinding sel menentukan bentuk. Di air suling, air masuk secara osmosis dan sel tanpa dinding pecah, sedangkan di larutan isotonis sel selamat. Jadi dinding juga menahan tekanan osmosis. Membran plasma tidak tersusun atas peptidoglikan, dan sel justru pecah di air suling yang tidak mengandung sukrosa."
+    },
+    {
+      "id": "11d-50",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Kultur P dan kultur Q masing-masing dimulai dengan 10² sel dan langsung masuk fase log. Waktu generasi bakteri P adalah 20 menit, sedangkan bakteri Q adalah 30 menit. Perbandingan jumlah sel P dan Q setelah 2 jam adalah ....",
+      "opsi": [
+        "4 : 1",
+        "3 : 2",
+        "2 : 1",
+        "6 : 4"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dalam 120 menit, P mengalami 120 ÷ 20 = 6 generasi sehingga menjadi 10² × 2⁶ = 6.400 sel, sedangkan Q mengalami 120 ÷ 30 = 4 generasi sehingga menjadi 10² × 2⁴ = 1.600 sel. Perbandingannya 6.400 : 1.600 = 4 : 1. Jawaban 6 : 4 hanya membandingkan jumlah generasi, dan 3 : 2 membandingkan waktu generasi secara terbalik."
+    }
+  ]
+}

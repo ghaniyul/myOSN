@@ -1,0 +1,674 @@
+{
+  "id": "15g",
+  "judul": "Sistem Pertahanan Tubuh",
+  "soal": [
+    {
+      "id": "15g-01",
+      "level": "OSK",
+      "teks": "Air mata mengandung enzim lisozim. Bagaimana lisozim melindungi mata dari infeksi bakteri?",
+      "opsi": [
+        "Menelan bakteri lalu mencernanya di dalam vakuola makanan",
+        "Mengikat antigen bakteri sehingga bakteri menggumpal",
+        "Memecah dinding sel bakteri sehingga bakteri pecah dan mati",
+        "Menaikkan suhu permukaan mata sehingga bakteri tidak dapat tumbuh"
+      ],
+      "kunci": 2,
+      "pembahasan": "Lisozim adalah enzim yang menguraikan peptidoglikan penyusun dinding sel bakteri, sehingga sel bakteri pecah. Ini termasuk pertahanan non-spesifik lapis pertama. Menelan bakteri adalah kerja sel fagosit, bukan enzim, sedangkan menggumpalkan antigen adalah kerja antibodi pada pertahanan spesifik."
+    },
+    {
+      "id": "15g-02",
+      "level": "OSK",
+      "teks": "Beberapa hari setelah tertusuk duri, luka di jari Rani bernanah. Nanah tersebut terutama tersusun atas ...",
+      "opsi": [
+        "neutrofil yang mati setelah memfagosit bakteri, sisa jaringan, dan cairan",
+        "kumpulan bakteri hidup yang terus berkembang biak di dalam luka dan menghasilkan cairan",
+        "limfosit B yang sedang menghasilkan antibodi",
+        "keping darah yang menggumpal untuk menutup luka"
+      ],
+      "kunci": 0,
+      "pembahasan": "Neutrofil adalah fagosit yang pertama datang ke tempat infeksi dan umurnya hanya 1 sampai 2 hari. Neutrofil yang mati bersama kuman, sisa jaringan, dan cairan membentuk nanah. Anggapan bahwa nanah adalah kumpulan kuman merupakan miskonsepsi; kuman hanya sebagian kecil isinya."
+    },
+    {
+      "id": "15g-03",
+      "level": "OSK",
+      "teks": "Seorang bayi mendapat antibodi dari ASI ibunya. Kakaknya baru saja disuntik vaksin campak. Jenis kekebalan yang diperoleh bayi dan kakaknya berturut-turut adalah ...",
+      "opsi": [
+        "aktif alami dan pasif buatan",
+        "pasif buatan dan aktif alami",
+        "aktif buatan dan pasif alami",
+        "pasif alami dan aktif buatan"
+      ],
+      "kunci": 3,
+      "pembahasan": "Antibodi dari ASI dibuat oleh tubuh ibu, bukan oleh bayi, dan diterima secara alami, sehingga disebut kekebalan pasif alami. Vaksin berisi antigen yang dilemahkan atau dimatikan, lalu tubuh kakak membuat antibodi dan sel memori sendiri, sehingga disebut kekebalan aktif buatan. Kata 'aktif' berarti tubuh sendiri yang membuat antibodi."
+    },
+    {
+      "id": "15g-04",
+      "level": "OSK",
+      "teks": "Sel yang terinfeksi virus melepaskan interferon. Fungsi utama interferon adalah ...",
+      "opsi": [
+        "melubangi selubung virus secara langsung di dalam plasma darah",
+        "memicu sel-sel tetangga membuat protein antivirus sehingga virus sulit berkembang biak di sana",
+        "melebarkan pembuluh darah sehingga daerah infeksi memerah",
+        "memulihkan sel yang sudah terinfeksi dengan menghancurkan virus di dalamnya sehingga sel itu sembuh kembali"
+      ],
+      "kunci": 1,
+      "pembahasan": "Interferon dilepas sel yang terinfeksi virus. Sel itu sendiri biasanya tetap mati, tetapi interferon 'memperingatkan' sel tetangga agar membuat protein antivirus. Pelebaran pembuluh darah adalah efek histamin pada peradangan, sedangkan pelubangan membran adalah kerja protein komplemen."
+    },
+    {
+      "id": "15g-05",
+      "level": "OSK",
+      "teks": "Bagian kulit yang meradang tampak bengkak. Penyebab utama pembengkakan tersebut adalah ...",
+      "opsi": [
+        "pembuluh darah di sekitar luka menyempit sehingga darah tertahan dan menumpuk di daerah luka",
+        "dinding kapiler menjadi lebih renggang sehingga plasma darah merembes ke jaringan",
+        "sel-sel kulit di sekitar luka membelah sangat cepat",
+        "bakteri menghasilkan gas yang mengisi ruang antarsel"
+      ],
+      "kunci": 1,
+      "pembahasan": "Histamin dari sel mast melebarkan pembuluh darah dan membuat dinding kapiler lebih renggang. Cairan plasma lalu bocor ke jaringan sehingga daerah itu bengkak. Pembuluh justru melebar, bukan menyempit; pelebaran itulah yang membuat daerah radang merah dan panas."
+    },
+    {
+      "id": "15g-06",
+      "level": "OSK",
+      "teks": "Hasil tes darah seseorang saat sehat: leukosit 8.000 sel/µL dengan 60% neutrofil. Saat terkena infeksi bakteri, leukositnya naik menjadi 15.000 sel/µL dengan 80% neutrofil. Jumlah neutrofil per µL saat infeksi adalah ... jumlah neutrofil saat sehat.",
+      "opsi": [
+        "1,33 kali",
+        "1,875 kali",
+        "3 kali",
+        "2,5 kali"
+      ],
+      "kunci": 3,
+      "pembahasan": "Saat sehat: 60% × 8.000 = 4.800 neutrofil/µL. Saat infeksi: 80% × 15.000 = 12.000 neutrofil/µL. Perbandingannya 12.000 ÷ 4.800 = 2,5 kali. Membandingkan persentasenya saja (80 ÷ 60 ≈ 1,33) atau jumlah leukosit totalnya saja (15.000 ÷ 8.000 ≈ 1,875) mengabaikan salah satu besaran."
+    },
+    {
+      "id": "15g-07",
+      "level": "OSP",
+      "teks": "Seekor kelinci disuntik antigen X pada hari ke-0. Pada hari ke-28, kelinci yang sama disuntik antigen X lagi bersama antigen Y yang belum pernah masuk ke tubuhnya. Grafik menunjukkan kadar antibodi dalam darahnya. Mengapa setelah hari ke-28 kadar anti-X naik lebih cepat dan jauh lebih tinggi daripada anti-Y?",
+      "opsi": [
+        "Paparan pertama antigen X membentuk sel B memori yang cepat membelah dan menjadi sel plasma saat bertemu antigen X lagi",
+        "Antibodi anti-X dari suntikan pertama masih tersimpan utuh di dalam darah, lalu ditambah antibodi baru yang dibuat setelah suntikan kedua",
+        "Antigen X lebih berbahaya sehingga tubuh memprioritaskan pembentukan anti-X",
+        "Antigen Y dihancurkan seluruhnya oleh fagosit sehingga tidak merangsang sel B"
+      ],
+      "kunci": 0,
+      "pembahasan": "Respons pertama menghasilkan sel B memori yang bertahan lama. Pada paparan kedua, sel memori ini langsung memperbanyak diri dan berubah menjadi sel plasma, sehingga respons sekunder lebih cepat dan antibodinya jauh lebih banyak. Grafik menunjukkan anti-X sudah turun menjelang hari ke-28, jadi lonjakannya bukan sisa antibodi lama. Anti-Y tetap terbentuk, tetapi mengikuti pola respons primer karena antigen Y baru pertama kali masuk.",
+      "gambar": {
+        "file": "15g-07.png",
+        "alt": "Grafik konsentrasi antibodi anti-X dan anti-Y (skala log) dari hari ke-0 sampai ke-56, dengan suntikan X pada hari ke-0 serta suntikan X dan Y pada hari ke-28"
+      }
+    },
+    {
+      "id": "15g-08",
+      "level": "OSP",
+      "teks": "HIV menginfeksi dan menghancurkan sel T penolong. Namun, penderita AIDS mudah terserang berbagai infeksi, termasuk oleh bakteri dan jamur yang biasanya tidak berbahaya. Penjelasan yang paling tepat adalah ...",
+      "opsi": [
+        "HIV merusak kulit dan selaput lendir sehingga kuman mudah masuk ke tubuh",
+        "HIV mengubah neutrofil menjadi sel yang menyerang tubuh sendiri",
+        "Sel T penolong diperlukan untuk mengaktifkan sel B dan sel T sitotoksik, sehingga kedua jenis respons spesifik melemah",
+        "Sel T penolong adalah satu-satunya sel yang dapat memfagosit bakteri dan jamur"
+      ],
+      "kunci": 2,
+      "pembahasan": "Sel T penolong adalah pengatur respons imun spesifik: ia melepas sitokin yang mengaktifkan sel B (pembuat antibodi) dan sel T sitotoksik. Jika jumlahnya sangat turun, respons humoral dan seluler sama-sama lemah sehingga infeksi oportunistik muncul. Fagositosis dilakukan neutrofil dan makrofag, bukan sel T penolong."
+    },
+    {
+      "id": "15g-09",
+      "level": "OSP",
+      "teks": "Seorang petani digigit ular berbisa dan segera diberi serum antibisa ular yang berisi antibodi buatan tubuh kuda. Perhatikan pernyataan berikut.\n(1) Antibodi dalam serum bekerja dengan menetralkan racun bisa.\n(2) Petani memperoleh kekebalan aktif buatan.\n(3) Perlindungan dari serum hanya berlangsung singkat karena tidak terbentuk sel memori.\n(4) Serum bekerja lebih lambat daripada vaksin karena tubuh harus membuat antibodi dulu.\nPernyataan yang benar adalah ...",
+      "opsi": [
+        "(1) dan (2)",
+        "(2) dan (4)",
+        "(3) dan (4)",
+        "(1) dan (3)"
+      ],
+      "kunci": 3,
+      "pembahasan": "Serum antibisa berisi antibodi siap pakai yang menetralkan racun, sehingga bekerja segera. Karena antibodi berasal dari hewan lain, kekebalannya pasif buatan dan tidak membentuk sel memori, sehingga perlindungannya hilang setelah antibodi itu diuraikan. Vaksinlah yang bekerja lambat karena tubuh harus membuat antibodi sendiri."
+    },
+    {
+      "id": "15g-10",
+      "level": "OSP",
+      "teks": "Dina alergi serbuk sari. Saat pertama kali terpapar serbuk sari, ia tidak menunjukkan gejala apa pun. Gejala bersin dan gatal baru muncul pada paparan berikutnya. Penjelasan yang tepat adalah ...",
+      "opsi": [
+        "Paparan pertama membunuh sebagian sel mast, lalu sel mast yang mati melepas histamin pada paparan berikutnya",
+        "Paparan pertama memicu pembentukan IgE yang menempel pada sel mast; pada paparan berikutnya serbuk sari mengikat IgE itu dan sel mast melepas histamin",
+        "Serbuk sari baru bersifat racun setelah berkembang biak di dalam saluran napas",
+        "Paparan pertama menghabiskan seluruh persediaan histamin di dalam sel mast, sehingga gejala baru muncul setelah histamin terbentuk kembali pada paparan berikutnya"
+      ],
+      "kunci": 1,
+      "pembahasan": "Alergi adalah respons imun berlebihan terhadap zat yang sebenarnya tidak berbahaya (alergen). Paparan pertama menghasilkan IgE yang menempel di permukaan sel mast (tahap sensitisasi) tanpa gejala. Pada paparan berikutnya, alergen mengikat IgE tersebut sehingga sel mast melepas histamin yang menimbulkan bersin, gatal, dan bengkak. Serbuk sari bukan makhluk yang berkembang biak di dalam tubuh."
+    },
+    {
+      "id": "15g-11",
+      "level": "OSP",
+      "teks": "Grafik menunjukkan hasil hitung jenis leukosit empat pasien. Salah satu pasien menderita infeksi cacing, satu pasien terkena infeksi bakteri akut, satu pasien terkena infeksi virus, dan satu pasien sehat. Pasien yang paling mungkin menderita infeksi cacing dan infeksi bakteri akut berturut-turut adalah ...",
+      "opsi": [
+        "P dan R",
+        "R dan Q",
+        "Q dan P",
+        "Q dan S"
+      ],
+      "kunci": 2,
+      "pembahasan": "Eosinofil berperan melawan cacing parasit, sehingga kadar eosinofil yang tinggi (15% pada pasien Q, normalnya sekitar 1 sampai 4%) menunjukkan infeksi cacing. Infeksi bakteri akut memanggil banyak neutrofil, sehingga persentase neutrofil sangat tinggi seperti pada pasien P (84%). Pasien R dengan limfosit tinggi lebih sesuai untuk infeksi virus, sedangkan nilai pasien S normal.",
+      "gambar": {
+        "file": "15g-11.png",
+        "alt": "Diagram batang persentase neutrofil, limfosit, monosit, eosinofil, dan basofil pada pasien P, Q, R, dan S"
+      }
+    },
+    {
+      "id": "15g-12",
+      "level": "OSP",
+      "teks": "Seorang ibu bergolongan darah Rh⁻ mengandung anak kedua yang bergolongan Rh⁺. Anak pertamanya juga Rh⁺ dan lahir sehat. Mengapa janin kedua berisiko mengalami kerusakan sel darah merah (eritroblastosis fetalis), sedangkan anak pertama tidak?",
+      "opsi": [
+        "Saat persalinan pertama, darah bayi Rh⁺ masuk ke tubuh ibu sehingga ibu membentuk anti-Rh dan sel memori; pada kehamilan kedua, anti-Rh menembus plasenta dan menyerang eritrosit janin",
+        "Anti-Rh sudah ada di darah ibu sejak lahir, tetapi baru aktif pada kehamilan kedua",
+        "Janin kedua membentuk antibodi yang menyerang sel darah merahnya sendiri",
+        "Plasenta pada kehamilan kedua lebih tipis dan lebih mudah robek, sehingga eritrosit ibu yang membawa antibodi masuk ke peredaran darah janin lalu menggumpal dan menyumbat pembuluh darah janin"
+      ],
+      "kunci": 0,
+      "pembahasan": "Berbeda dengan anti-A dan anti-B, anti-Rh tidak ada sejak lahir; ia baru dibentuk setelah orang Rh⁻ terpapar antigen Rh. Paparan biasanya terjadi saat persalinan pertama, sehingga anak pertama sudah lahir sebelum antibodi terbentuk. Pada kehamilan berikutnya, sel memori ibu cepat membuat anti-Rh yang dapat menembus plasenta dan menghancurkan eritrosit janin Rh⁺."
+    },
+    {
+      "id": "15g-13",
+      "level": "OSN",
+      "teks": "Seorang peneliti membagi mencit menjadi tiga kelompok:\nK: mencit normal\nL: kelenjar timus diangkat sejak lahir sehingga tidak memiliki sel T\nM: diberi obat yang hanya menghancurkan sel B\nSetiap mencit kemudian dicangkok kulit dari mencit galur lain dan disuntik suatu protein asing. Hasil yang paling mungkin adalah ...",
+      "opsi": [
+        "Mencit L tidak menolak cangkok kulit dan hampir tidak membentuk antibodi; mencit M menolak cangkok kulit tetapi tidak membentuk antibodi",
+        "Mencit L menolak cangkok kulit dan membentuk antibodi normal; mencit M tidak menolak cangkok kulit",
+        "Mencit L tidak menolak cangkok kulit tetapi membentuk antibodi normal; mencit M menolak cangkok dan membentuk antibodi normal",
+        "Mencit L dan M sama-sama menolak cangkok kulit dan sama-sama membentuk antibodi normal"
+      ],
+      "kunci": 0,
+      "pembahasan": "Penolakan jaringan cangkok terutama dilakukan sel T sitotoksik, sehingga mencit tanpa sel T (L) tidak menolak cangkok. Pembentukan antibodi terhadap kebanyakan protein memerlukan sel B yang diaktifkan sel T penolong, sehingga mencit L juga hampir tidak membentuk antibodi. Mencit M masih memiliki sel T sehingga tetap menolak cangkok, tetapi tanpa sel B tidak ada sel plasma pembuat antibodi."
+    },
+    {
+      "id": "15g-14",
+      "level": "OSN",
+      "teks": "Satu penderita campak rata-rata menularkan penyakitnya kepada 12 orang yang belum kebal (R₀ = 12). Agar penyebaran terhenti, proporsi penduduk yang kebal minimal 1 − 1/R₀. Vaksin campak yang dipakai berhasil membentuk kekebalan pada 95% orang yang divaksin. Cakupan vaksinasi minimal yang diperlukan adalah sekitar ...",
+      "opsi": [
+        "91,7%",
+        "87,1%",
+        "96,5%",
+        "95,0%"
+      ],
+      "kunci": 2,
+      "pembahasan": "Proporsi yang harus kebal = 1 − 1/12 ≈ 0,917 atau 91,7%. Karena hanya 95% orang yang divaksin benar-benar menjadi kebal, cakupan vaksinasi harus 0,917 ÷ 0,95 ≈ 0,965 atau sekitar 96,5%. Angka 91,7% belum memperhitungkan keberhasilan vaksin, sedangkan 87,1% didapat dari mengalikan, padahal seharusnya membagi."
+    },
+    {
+      "id": "15g-15",
+      "level": "OSN",
+      "teks": "Sel T sitotoksik mengenali sel yang terinfeksi virus melalui potongan antigen virus yang ditampilkan protein MHC I di permukaan sel. Beberapa jenis virus dapat menekan jumlah MHC I di permukaan sel yang diinfeksinya. Akibat yang paling mungkin bagi sel yang terinfeksi virus tersebut adalah ...",
+      "opsi": [
+        "Sel itu lolos dari sel NK, tetapi lebih mudah dibunuh sel T sitotoksik",
+        "Sel itu lolos dari sel T sitotoksik, tetapi menjadi sasaran sel NK yang menyerang sel yang kehilangan MHC I",
+        "Sel itu lolos dari semua jenis pertahanan karena antibodi tidak dapat lagi dibentuk",
+        "Sel itu menjadi kebal terhadap interferon sehingga sel tetangganya ikut terinfeksi tanpa hambatan"
+      ],
+      "kunci": 1,
+      "pembahasan": "Tanpa MHC I, antigen virus tidak dapat ditampilkan sehingga sel T sitotoksik tidak mengenali sel terinfeksi. Namun sel NK justru memeriksa keberadaan MHC I; sel yang kehilangan penanda ini diserang dengan perforin dan dipicu mengalami apoptosis. Ini contoh pertahanan bawaan dan pertahanan spesifik yang saling melengkapi."
+    },
+    {
+      "id": "15g-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Asam lambung membunuh banyak kuman yang ikut tertelan bersama makanan. Pertahanan ini termasuk ....",
+      "opsi": [
+        "pertahanan non-spesifik lapis kedua",
+        "pertahanan spesifik lapis ketiga",
+        "pertahanan non-spesifik lapis pertama",
+        "kekebalan pasif yang diperoleh alami"
+      ],
+      "kunci": 2,
+      "pembahasan": "Asam lambung bekerja di permukaan tubuh (saluran cerna) dan menyerang semua kuman dengan cara yang sama, sehingga termasuk pertahanan non-spesifik lapis pertama. Lapis kedua bekerja di dalam tubuh, misalnya fagositosis dan inflamasi. Lapis ketiga melibatkan limfosit dan antibodi yang spesifik."
+    },
+    {
+      "id": "15g-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Epitel saluran pernapasan dilapisi lendir dan memiliki silia. Peran keduanya dalam pertahanan tubuh adalah ....",
+      "opsi": [
+        "menangkap debu dan kuman lalu menyapunya ke arah tenggorok",
+        "menelan kuman lalu mencernanya dengan enzim lisosom",
+        "membuat antibodi yang menempel pada kuman di udara",
+        "menaikkan suhu saluran napas agar kuman tidak tumbuh"
+      ],
+      "kunci": 0,
+      "pembahasan": "Lendir menjebak debu dan kuman yang terhirup, lalu gerakan silia menyapunya ke arah tenggorok untuk ditelan atau dibatukkan. Ini pertahanan fisik lapis pertama. Menelan kuman adalah tugas fagosit, dan antibodi dibuat sel plasma, bukan sel epitel bersilia."
+    },
+    {
+      "id": "15g-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sel darah putih yang butirannya berwarna biru tua, jumlahnya kurang dari 1% leukosit, dan melepaskan histamin serta heparin adalah ....",
+      "opsi": [
+        "eosinofil",
+        "neutrofil",
+        "monosit",
+        "basofil"
+      ],
+      "kunci": 3,
+      "pembahasan": "Basofil memiliki butiran biru tua, jumlahnya kurang dari 1% leukosit, dan melepas histamin serta heparin seperti sel mast. Eosinofil butirannya merah jingga dan berperan melawan cacing. Neutrofil adalah fagosit yang paling banyak, sedangkan monosit adalah sel terbesar yang menjadi makrofag."
+    },
+    {
+      "id": "15g-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Monosit yang keluar dari pembuluh darah dan masuk ke jaringan akan berkembang menjadi ....",
+      "opsi": [
+        "sel plasma",
+        "makrofag",
+        "sel mast",
+        "sel NK"
+      ],
+      "kunci": 1,
+      "pembahasan": "Monosit masuk ke jaringan lalu menjadi makrofag, fagosit rakus yang juga menyajikan antigen ke sel T pembantu. Sel plasma berasal dari sel B yang aktif. Sel mast adalah sel jaringan yang mirip basofil, dan sel NK adalah limfosit bawaan."
+    },
+    {
+      "id": "15g-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Saat terjadi infeksi, makrofag melepaskan pirogen seperti interleukin-1 sehingga timbul demam. Cara kerja pirogen adalah ....",
+      "opsi": [
+        "membakar kuman secara langsung di dalam aliran darah",
+        "menaikkan titik setel pengatur suhu di hipotalamus",
+        "menyempitkan semua pembuluh darah di permukaan kulit",
+        "menghentikan kerja kelenjar keringat secara permanen"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pirogen menaikkan \"termostat\" di hipotalamus, sehingga tubuh mempertahankan suhu yang lebih tinggi, sekitar 38 sampai 39 °C. Suhu ini memperlambat pertumbuhan banyak kuman dan mempercepat kerja sel imun. Pirogen tidak membakar kuman secara langsung, dan efeknya tidak permanen."
+    },
+    {
+      "id": "15g-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sel yang menghasilkan antibodi dalam jumlah besar adalah ....",
+      "opsi": [
+        "sel T sitotoksik",
+        "makrofag",
+        "sel NK",
+        "sel plasma"
+      ],
+      "kunci": 3,
+      "pembahasan": "Antibodi hanya dibuat oleh sel B yang telah berubah menjadi sel plasma, yang mampu melepas sekitar 2.000 molekul antibodi per detik. Sel T sitotoksik membunuh sel terinfeksi secara langsung. Makrofag dan sel NK juga bekerja tanpa membuat antibodi."
+    },
+    {
+      "id": "15g-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kelas antibodi yang banyak terdapat dalam air mata, ludah, lendir, dan ASI untuk menjaga permukaan selaput lendir adalah ....",
+      "opsi": [
+        "IgA",
+        "IgG",
+        "IgM",
+        "IgE"
+      ],
+      "kunci": 0,
+      "pembahasan": "IgA berbentuk dimer di dalam sekret dan terdapat di air mata, ludah, lendir, serta ASI, sehingga melindungi permukaan selaput lendir. IgG adalah antibodi terbanyak di serum dan satu-satunya yang menembus plasenta. IgM dibuat pertama kali pada respons primer, sedangkan IgE berperan dalam alergi."
+    },
+    {
+      "id": "15g-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Bagian kecil antigen yang tepat ditempeli oleh antibodi disebut ....",
+      "opsi": [
+        "imunoglobulin",
+        "sitokin",
+        "epitop",
+        "perforin"
+      ],
+      "kunci": 2,
+      "pembahasan": "Epitop (determinan antigen) adalah bagian kecil antigen yang cocok dengan tempat pengikatan antibodi, dan satu antigen dapat memiliki banyak epitop. Imunoglobulin adalah nama lain antibodi itu sendiri. Sitokin adalah zat isyarat dari sel T pembantu, dan perforin adalah protein pelubang membran dari sel T sitotoksik."
+    },
+    {
+      "id": "15g-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Limfosit B dan limfosit T sama-sama berasal dari sel induk di sumsum tulang. Limfosit T kemudian pindah dan dimatangkan di ....",
+      "opsi": [
+        "timus",
+        "sumsum tulang",
+        "limpa",
+        "amandel"
+      ],
+      "kunci": 0,
+      "pembahasan": "Limfosit T pindah dari sumsum tulang ke timus untuk dimatangkan, sedangkan limfosit B dimatangkan di sumsum tulang. Setelah matang, keduanya beredar dan berkumpul di kelenjar limfa, limpa, dan amandel. Jadi limpa dan amandel adalah tempat berkumpul, bukan tempat pematangan sel T."
+    },
+    {
+      "id": "15g-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Vaksin tetanus yang terdapat dalam vaksin DPT berisi ....",
+      "opsi": [
+        "bakteri tetanus hidup yang sudah dilemahkan",
+        "antibodi antitetanus jadi dari serum kuda",
+        "racun kuman yang sudah dilumpuhkan (toksoid)",
+        "cetak biru mRNA untuk protein bakteri tetanus"
+      ],
+      "kunci": 2,
+      "pembahasan": "Vaksin tetanus dan difteri adalah toksoid, yaitu racun kuman yang sudah dilumpuhkan sehingga tidak berbahaya tetapi tetap memicu pembentukan antibodi dan sel memori. Serum berisi antibodi jadi adalah kekebalan pasif, bukan vaksin. Vaksin hidup dilemahkan contohnya campak-rubela, dan vaksin mRNA contohnya sebagian vaksin COVID-19."
+    },
+    {
+      "id": "15g-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang kekebalan aktif dan pasif berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kekebalan aktif ditandai dengan terbentuknya sel memori.",
+        "Kekebalan pasif baru melindungi tubuh setelah beberapa minggu.",
+        "Janin yang menerima IgG dari ibu melalui plasenta memperoleh kekebalan pasif alami.",
+        "Kekebalan pasif bertahan seumur hidup karena antibodinya tidak pernah terurai."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena pada kekebalan aktif tubuh sendiri membuat antibodi dan sel memori. Pernyataan (2) salah: kekebalan pasif langsung melindungi karena antibodinya sudah jadi. Pernyataan (3) benar karena IgG dari ibu diterima secara alami lewat plasenta. Pernyataan (4) salah karena antibodi yang diterima terurai dalam beberapa minggu sampai bulan dan tidak ada sel memori. Jadi yang benar (1) dan (3)."
+    },
+    {
+      "id": "15g-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang tanda-tanda peradangan berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Daerah luka memerah karena histamin dari sel mast melebarkan pembuluh darah.",
+        "Rasa nyeri timbul karena zat seperti prostaglandin dan bradikinin merangsang ujung saraf.",
+        "Daerah luka terasa panas karena darah hangat dari dalam tubuh mengalir lebih banyak ke sana.",
+        "Peradangan selalu merugikan sehingga harus segera dihentikan dengan obat."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1), (2), dan (3) benar dan sesuai penyebab rubor, dolor, dan kalor. Pernyataan (4) salah karena peradangan adalah bagian dari penyembuhan: ia membawa fagosit dan protein pelawan kuman ke tempat luka. Yang berbahaya adalah peradangan yang berlebihan atau berlangsung terus-menerus. Jadi (1), (2), dan (3) benar."
+    },
+    {
+      "id": "15g-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Satu jenis antibodi dapat mengenali banyak jenis kuman yang berbeda.",
+      "alasan": "Satu antigen dapat memiliki banyak epitop.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena satu jenis antibodi hanya cocok dengan satu epitop tertentu, seperti kunci dengan gemboknya. Alasan benar: satu antigen memang dapat memiliki banyak epitop, sehingga dapat ditempeli beberapa jenis antibodi yang berbeda. Jadi pernyataan salah dan alasan benar."
+    },
+    {
+      "id": "15g-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Vaksin tidak langsung melindungi tubuh pada saat disuntikkan.",
+      "alasan": "Vaksin memicu respons imun primer yang membutuhkan sekitar 1 sampai 2 minggu untuk membentuk perlindungan.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: perlindungan dari vaksin belum ada pada hari penyuntikan. Alasan benar: vaksin berisi antigen yang memicu respons primer, dan respons primer memerlukan waktu untuk memilih dan memperbanyak sel B dan sel T yang cocok. Lamanya respons primer inilah penyebab perlindungan tidak langsung muncul, jadi keduanya berhubungan sebab akibat."
+    },
+    {
+      "id": "15g-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada uji golongan darah sistem ABO, darah Sinta menggumpal saat ditetesi serum anti-A dan tidak menggumpal saat ditetesi serum anti-B. Golongan darah Sinta dan antibodi yang terdapat dalam plasmanya adalah ....",
+      "opsi": [
+        "golongan B; plasmanya mengandung anti-A",
+        "golongan A; plasmanya mengandung anti-B",
+        "golongan A; plasmanya mengandung anti-A",
+        "golongan AB; plasmanya tidak berantibodi"
+      ],
+      "kunci": 1,
+      "pembahasan": "Penggumpalan dengan serum anti-A menunjukkan eritrosit Sinta membawa antigen A, dan tidak menggumpal dengan anti-B berarti tidak ada antigen B, jadi golongannya A. Orang bergolongan A memiliki anti-B di plasmanya; jika plasmanya berisi anti-A, eritrositnya sendiri akan menggumpal. Golongan AB akan menggumpal dengan kedua serum."
+    },
+    {
+      "id": "15g-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Menurut teori seleksi klon, pembentukan antibodi yang spesifik terhadap suatu antigen terjadi karena ....",
+      "opsi": [
+        "antigen mengajari setiap sel B untuk membentuk reseptor baru yang sesuai bentuknya",
+        "semua sel B berubah menjadi sel plasma setiap kali ada antigen asing yang masuk",
+        "sel T sitotoksik menyalin bentuk antigen lalu membuat antibodi yang cocok dengannya",
+        "sel B dengan reseptor yang cocok sudah ada, lalu antigen memicunya memperbanyak diri"
+      ],
+      "kunci": 3,
+      "pembahasan": "Teori seleksi klon menyatakan bahwa jutaan jenis sel B dengan reseptor berbeda sudah ada sebelum antigen datang. Antigen hanya memilih sel B yang reseptornya cocok, lalu sel itu memperbanyak diri menjadi satu klon sel plasma dan sel memori. Anggapan bahwa antigen mengajari sel B adalah miskonsepsi, dan sel T tidak membuat antibodi."
+    },
+    {
+      "id": "15g-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kadar antibodi seekor kelinci terhadap antigen P diukur dalam satuan relatif.\nHari ke-7 setelah paparan pertama: IgM 40, IgG 5\nHari ke-5 setelah paparan kedua: IgM 10, IgG 800\nKesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "paparan pertama didominasi IgG, paparan kedua didominasi IgM yang naik lebih cepat dan tinggi",
+        "kedua paparan didominasi IgM karena IgM selalu dibuat paling awal dan paling banyak",
+        "IgG paparan kedua 16 kali lebih tinggi karena antibodi paparan pertama masih tersimpan",
+        "paparan pertama didominasi IgM, paparan kedua didominasi IgG yang naik lebih cepat dan tinggi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada paparan pertama IgM (40) jauh lebih tinggi daripada IgG (5), sesuai respons primer yang membuat IgM lebih dulu. Pada paparan kedua, dalam waktu lebih singkat (hari ke-5), IgG mencapai 800, yaitu 800 ÷ 5 = 160 kali lebih tinggi, karena sel memori sudah siap. Angka 16 kali adalah salah hitung, dan antibodi lama tidak tersimpan utuh karena cepat turun."
+    },
+    {
+      "id": "15g-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "IgM lebih efektif menggumpalkan bakteri daripada IgG. Penjelasan yang tepat berdasarkan strukturnya adalah ....",
+      "opsi": [
+        "IgM berupa monomer dengan 2 tempat pengikatan, sedangkan IgG pentamer dengan 10",
+        "IgM berupa pentamer dengan 10 tempat pengikatan, sedangkan IgG monomer dengan 2",
+        "IgM dapat menembus plasenta, sedangkan IgG hanya beredar di dalam darah ibu",
+        "IgM menempel pada sel mast, sedangkan IgG hanya terdapat di dalam air mata"
+      ],
+      "kunci": 1,
+      "pembahasan": "IgM berbentuk pentamer (lima unit Y) dengan 10 tempat pengikatan, sehingga dapat menghubungkan banyak bakteri sekaligus menjadi gumpalan. IgG adalah monomer dengan 2 tempat pengikatan. Yang menembus plasenta justru IgG, yang menempel pada sel mast adalah IgE, dan yang banyak di air mata adalah IgA."
+    },
+    {
+      "id": "15g-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Vaksin campak-rubela (MR), vaksin polio suntik (IPV), dan vaksin hepatitis B berturut-turut termasuk jenis vaksin ....",
+      "opsi": [
+        "inaktif, hidup dilemahkan, dan toksoid",
+        "hidup dilemahkan, toksoid, dan konjugat",
+        "hidup dilemahkan, inaktif, dan subunit rekombinan",
+        "subunit rekombinan, inaktif, dan hidup dilemahkan"
+      ],
+      "kunci": 2,
+      "pembahasan": "Vaksin MR berisi virus hidup yang sudah dilemahkan. Polio suntik (IPV) berisi virus utuh yang sudah dimatikan, jadi termasuk vaksin inaktif. Vaksin hepatitis B hanya berisi protein tertentu yang dibuat lewat rekayasa genetika, sehingga termasuk subunit rekombinan; toksoid adalah racun yang dilumpuhkan, seperti pada tetanus."
+    },
+    {
+      "id": "15g-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Perhatikan tiga pasien penyakit autoimun berikut.\nPasien K: sel beta pankreasnya dirusak sehingga perlu suntikan insulin seumur hidup.\nPasien L: antibodinya merangsang reseptor TSH sehingga kelenjar tiroid bekerja berlebihan.\nPasien M: selubung mielin saraf pusatnya rusak sehingga timbul kesemutan dan gangguan penglihatan.\nPenyakit pasien K, L, dan M berturut-turut adalah ....",
+      "opsi": [
+        "diabetes melitus tipe 1, penyakit Graves, dan multiple sclerosis",
+        "diabetes melitus tipe 1, multiple sclerosis, dan penyakit Graves",
+        "lupus, penyakit Graves, dan miastenia gravis",
+        "penyakit Graves, diabetes melitus tipe 1, dan multiple sclerosis"
+      ],
+      "kunci": 0,
+      "pembahasan": "Rusaknya sel beta pankreas penghasil insulin adalah diabetes melitus tipe 1. Antibodi yang justru merangsang reseptor TSH menyebabkan penyakit Graves (hipertiroid). Kerusakan selubung mielin saraf pusat adalah multiple sclerosis, sedangkan miastenia gravis menyerang reseptor asetilkolin di otot."
+    },
+    {
+      "id": "15g-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Beberapa menit setelah disengat lebah, seseorang tiba-tiba sesak napas, wajahnya membengkak, dan tekanan darahnya turun drastis. Kondisi ini dan penanganan daruratnya adalah ....",
+      "opsi": [
+        "anafilaksis; segera diberi antibiotik dosis tinggi",
+        "penyakit autoimun; segera diberi suntikan insulin",
+        "anafilaksis; segera disuntik epinefrin (adrenalin)",
+        "imunodefisiensi; segera diberi obat antiretroviral"
+      ],
+      "kunci": 2,
+      "pembahasan": "Reaksi alergi berat di seluruh tubuh dengan tekanan darah turun dan saluran napas menyempit disebut anafilaksis. Keadaan ini darurat medis dan ditangani dengan suntikan epinefrin (adrenalin). Antibiotik membunuh bakteri dan tidak menghentikan reaksi alergi, sedangkan insulin dan ARV dipakai untuk penyakit yang berbeda."
+    },
+    {
+      "id": "15g-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Jumlah sel CD4 seorang pasien HIV yang tidak minum obat tercatat sebagai berikut.\nTahun ke-1: 900 sel/µL\nTahun ke-6: 500 sel/µL\nTahun ke-9: 180 sel/µL, disertai infeksi jamur di mulut\nKesimpulan yang tepat untuk tahun ke-9 adalah ....",
+      "opsi": [
+        "pasien belum AIDS karena virusnya masih ada di dalam darah dan belum menghilang",
+        "pasien sudah sembuh karena tubuhnya membentuk banyak antibodi terhadap HIV",
+        "pasien masuk tahap AIDS karena jumlah sel CD4 turun separuh dari tahun pertama",
+        "pasien masuk tahap AIDS karena CD4 di bawah 200 sel/µL dan ada infeksi oportunistik"
+      ],
+      "kunci": 3,
+      "pembahasan": "Tahap AIDS ditandai jumlah sel CD4 di bawah 200 per mikroliter darah atau munculnya infeksi oportunistik, dan pada tahun ke-9 keduanya terpenuhi (180 sel/µL dan infeksi jamur). Turunnya CD4 separuh dari 900 menjadi 450 belum menjadi patokan AIDS. Antibodi terhadap HIV tidak menyembuhkan, karena virus terus merusak sel T pembantu."
+    },
+    {
+      "id": "15g-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Bayi R lahir dengan kelainan genetik sehingga sel B dan sel T-nya hampir tidak berfungsi. Pak S, penerima cangkok ginjal, harus minum obat penekan imun setiap hari. Jenis gangguan imun yang dialami keduanya berturut-turut adalah ....",
+      "opsi": [
+        "imunodefisiensi bawaan (primer) dan imunodefisiensi didapat (sekunder)",
+        "imunodefisiensi didapat (sekunder) dan imunodefisiensi bawaan (primer)",
+        "penyakit autoimun dan alergi terhadap jaringan ginjal yang dicangkokkan",
+        "alergi bawaan sejak lahir dan penyakit autoimun yang didapat kemudian"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kelainan genetik yang membuat sel B dan sel T hampir tidak berfungsi, seperti SCID, adalah imunodefisiensi bawaan (primer). Obat penekan imun pada penerima transplantasi menyebabkan imunodefisiensi didapat (sekunder), sama seperti akibat HIV atau kemoterapi. Keduanya tidak termasuk alergi maupun autoimun, karena sistem imunnya justru lemah, bukan berlebihan."
+    },
+    {
+      "id": "15g-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sel T regulator berfungsi meredam respons imun. Jika sel T regulator seseorang tidak berfungsi, akibat yang paling mungkin adalah ....",
+      "opsi": [
+        "tubuh sama sekali tidak dapat membentuk antibodi terhadap kuman",
+        "respons imun sulit diredam dan dapat menyerang jaringan tubuh sendiri",
+        "sel T pembantu langsung berubah menjadi sel plasma penghasil antibodi",
+        "fagositosis oleh neutrofil berhenti sehingga luka tidak pernah bernanah"
+      ],
+      "kunci": 1,
+      "pembahasan": "Sel T regulator meredam respons imun setelah antigen bersih dan menekan limfosit yang bereaksi terhadap tubuh sendiri. Tanpa sel ini, respons imun mudah berlebihan dan dapat berkembang menjadi penyakit autoimun. Pembentukan antibodi dan fagositosis tetap berjalan, dan sel T tidak pernah berubah menjadi sel plasma."
+    },
+    {
+      "id": "15g-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang respons imun humoral dan seluler berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Respons humoral terutama diperankan oleh sel T sitotoksik.",
+        "Sasaran respons seluler meliputi sel terinfeksi virus, sel kanker, dan sel jaringan cangkokan.",
+        "Sel T sitotoksik membunuh sel sasaran dengan cara melepaskan antibodi.",
+        "Respons humoral dinamai demikian karena antibodi beredar dalam plasma dan limfa."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena respons humoral diperankan sel B, sel plasma, dan antibodi. Pernyataan (2) benar sesuai sasaran respons seluler. Pernyataan (3) salah karena sel T sitotoksik membunuh lewat kontak langsung dan melepas perforin, tidak membuat antibodi. Pernyataan (4) benar karena humor berarti cairan. Jadi yang benar (2) dan (4)."
+    },
+    {
+      "id": "15g-41",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang limfosit B berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Sel plasma kaya retikulum endoplasma kasar karena membuat banyak protein antibodi.",
+        "Sel B memori dapat bertahan hidup hingga puluhan tahun.",
+        "Sel B berasal dari sel induk di sumsum tulang dan juga dimatangkan di sana.",
+        "Sel B yang teraktifkan membelah menjadi sel plasma dan sel memori."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena antibodi adalah protein yang disintesis di ribosom pada RE kasar. Pernyataan (2) benar: sel memori berumur panjang dan menjadi dasar respons sekunder. Pernyataan (3) benar karena sel B dibuat dan dimatangkan di sumsum tulang. Pernyataan (4) benar sesuai teori seleksi klon. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "15g-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Demam sekitar 38 sampai 39 °C dapat membantu tubuh melawan infeksi.",
+      "alasan": "Demam terjadi karena histamin dari sel mast langsung memanaskan darah di seluruh tubuh.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: suhu sekitar 38 sampai 39 °C memperlambat pertumbuhan banyak kuman dan mempercepat kerja sel imun. Alasan salah karena demam disebabkan pirogen dari makrofag, seperti interleukin-1, yang menaikkan titik setel suhu di hipotalamus. Histamin berperan melebarkan pembuluh darah setempat pada peradangan, bukan memanaskan darah."
+    },
+    {
+      "id": "15g-43",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "IgG adalah satu-satunya kelas antibodi yang dapat menembus plasenta.",
+      "alasan": "IgG merupakan antibodi utama pada respons imun sekunder.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: hanya IgG yang dapat menembus plasenta sehingga janin memperoleh kekebalan pasif alami. Alasan juga benar: IgG adalah antibodi yang dominan pada respons sekunder. Namun perannya dalam respons sekunder tidak menjelaskan kemampuannya menembus plasenta, jadi keduanya tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "15g-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Mencit P disuntik antigen X dua kali sehingga kebal. Dari mencit P diambil dua bahan: serum (berisi antibodi anti-X) yang disuntikkan ke mencit Q, dan limfosit (termasuk sel memori) yang dipindahkan ke mencit R. Mencit Q dan R sebelumnya belum pernah terpapar X dan berasal dari galur yang sama sehingga tidak saling menolak. Enam puluh hari kemudian, mencit Q dan R disuntik antigen X. Hasil yang paling mungkin adalah ....",
+      "opsi": [
+        "mencit Q menunjukkan respons sekunder yang cepat, sedangkan mencit R menunjukkan respons primer",
+        "mencit R menunjukkan respons sekunder yang cepat, sedangkan mencit Q menunjukkan respons primer",
+        "mencit Q dan R sama-sama menunjukkan respons sekunder karena keduanya menerima bahan dari mencit P",
+        "mencit Q dan R sama-sama tidak membentuk antibodi karena sudah menerima bahan dari mencit P"
+      ],
+      "kunci": 1,
+      "pembahasan": "Serum hanya memberi kekebalan pasif: antibodinya terurai dalam beberapa minggu dan tidak meninggalkan sel memori, sehingga pada hari ke-60 mencit Q menanggapi X seperti paparan pertama. Mencit R menerima sel memori yang berumur panjang, sehingga paparan X memicu respons sekunder yang cepat dan tinggi. Inilah ciri \"dapat dipindahkan\" pada respons spesifik: serum memberi kekebalan sementara, sel memori memberi kekebalan jangka panjang."
+    },
+    {
+      "id": "15g-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seekor kelinci disuntik antigen X yang memiliki dua epitop, e1 dan e2. Serum kelinci itu kemudian dicampur dengan tiga antigen lain:\nantigen Y memiliki epitop e2 dan e3\nantigen Z memiliki epitop e4 dan e5\nantigen W memiliki epitop e1 dan e4\nAntigen yang akan digumpalkan oleh serum tersebut adalah ....",
+      "opsi": [
+        "Y dan W saja, karena keduanya memiliki salah satu epitop milik X",
+        "Y saja, karena hanya Y yang memiliki epitop e2 milik antigen X",
+        "Y, Z, dan W, karena antibodi dapat mengenali semua antigen protein",
+        "tidak ada, karena antibodi hanya bereaksi dengan antigen X yang utuh"
+      ],
+      "kunci": 0,
+      "pembahasan": "Penyuntikan X menghasilkan antibodi anti-e1 dan anti-e2, karena satu jenis antibodi cocok dengan satu epitop. Antigen Y memiliki e2 dan antigen W memiliki e1, sehingga keduanya dapat diikat dan digumpalkan. Antigen Z tidak memiliki e1 maupun e2 sehingga tidak bereaksi; antibodi mengenali epitop, bukan harus antigen utuh yang sama."
+    },
+    {
+      "id": "15g-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Satu klon terdiri atas 5.000 sel plasma, dan setiap sel plasma melepaskan sekitar 2.000 molekul antibodi per detik. Jumlah molekul antibodi yang dihasilkan klon itu dalam 10 menit dan organel yang paling berkembang di dalam sel plasma adalah ....",
+      "opsi": [
+        "6 × 10⁹ molekul; retikulum endoplasma halus",
+        "1 × 10⁸ molekul; retikulum endoplasma kasar",
+        "3,6 × 10¹⁰ molekul; retikulum endoplasma kasar",
+        "6 × 10⁹ molekul; retikulum endoplasma kasar"
+      ],
+      "kunci": 3,
+      "pembahasan": "Waktu 10 menit = 600 detik, jadi jumlah antibodi = 5.000 × 2.000 × 600 = 6 × 10⁹ molekul. Angka 1 × 10⁸ muncul jika menit tidak diubah menjadi detik, dan 3,6 × 10¹⁰ jika yang dipakai satu jam. Antibodi adalah protein sekresi, sehingga sel plasma penuh dengan RE kasar yang ditempeli ribosom; RE halus terutama membuat lipid."
+    },
+    {
+      "id": "15g-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "HIV adalah retrovirus yang materi genetiknya berupa RNA. Setelah masuk ke sel T pembantu, RNA HIV diubah menjadi DNA oleh enzim transkriptase balik, lalu DNA itu disisipkan ke DNA sel. Jika seseorang meminum obat yang menghambat enzim transkriptase balik, akibat yang paling mungkin adalah ....",
+      "opsi": [
+        "virus yang sudah ada di dalam darah langsung mati sehingga orang itu sembuh",
+        "sel T pembantu yang sudah berisi DNA virus kembali sehat seperti semula",
+        "virus sulit menyisipkan gennya ke DNA sel sehingga perbanyakannya tertekan",
+        "tubuh langsung membentuk sel memori terhadap HIV seperti setelah vaksinasi"
+      ],
+      "kunci": 2,
+      "pembahasan": "Tanpa transkriptase balik, RNA virus tidak dapat diubah menjadi DNA sehingga tidak dapat disisipkan ke DNA sel, dan perbanyakan virus tertekan. Obat ini tidak membunuh virus yang sudah ada dan tidak mengeluarkan DNA virus yang sudah tersisip, sehingga HIV belum hilang dari tubuh. Itulah sebabnya ARV harus diminum terus, dan obat ini bukan vaksin."
+    },
+    {
+      "id": "15g-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Dua kelompok tikus ditusuk duri yang membawa bakteri. Kelompok I tanpa obat, kelompok II diberi antihistamin sebelumnya. Hasil rata-ratanya:\nBengkak pada jam ke-6: I 40%, II 10%\nNeutrofil di jaringan pada jam ke-6 (sel per bidang pandang): I 900, II 300\nBakteri pada jam ke-24 (relatif): I 50, II 400\nKesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "histamin membantu neutrofil mencapai jaringan, sehingga menghambatnya memperlambat pembersihan bakteri",
+        "histamin langsung membunuh bakteri, sehingga tanpa histamin bakteri berkembang biak lebih cepat",
+        "antihistamin merangsang sel mast, sehingga bengkak dan jumlah neutrofil sama-sama berkurang",
+        "bengkak tidak berkaitan dengan pertahanan, sehingga menghambatnya tidak mengubah jumlah bakteri"
+      ],
+      "kunci": 0,
+      "pembahasan": "Histamin melebarkan pembuluh dan membuat dinding kapiler renggang, sehingga plasma dan neutrofil keluar ke jaringan. Pada kelompok II, bengkak dan jumlah neutrofil turun, dan bakteri pada jam ke-24 justru jauh lebih banyak (400 dibanding 50), jadi peradangan membantu membersihkan bakteri. Histamin sendiri tidak membunuh bakteri, dan antihistamin bekerja menghambat histamin, bukan merangsang sel mast."
+    },
+    {
+      "id": "15g-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Vaksin hepatitis B diberikan dalam beberapa dosis dengan jarak waktu tertentu. Perhatikan pernyataan berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Dosis pertama langsung menghasilkan kadar antibodi tinggi dalam satu hari.",
+        "Kekebalan dari vaksin hepatitis B juga melindungi seseorang dari hepatitis A.",
+        "Vaksin hepatitis B berisi virus hepatitis B hidup yang sudah dilemahkan.",
+        "Dosis lanjutan memicu respons yang lebih cepat dan lebih tinggi karena sel memori sudah terbentuk."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena dosis pertama memicu respons primer dengan waktu tunda sekitar 5 sampai 10 hari dan kadar puncak rendah. Pernyataan (2) salah karena sel memori hanya mengenali antigen yang sama; virus hepatitis A memiliki antigen yang berbeda. Pernyataan (3) salah karena vaksin hepatitis B adalah vaksin subunit rekombinan yang hanya berisi protein tertentu. Pernyataan (4) benar karena dosis berikutnya disambut sel memori. Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "15g-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Kekebalan yang terbentuk setelah sembuh dari cacar air juga melindungi seseorang dari campak.",
+      "alasan": "Sel memori dapat mengenali semua jenis antigen virus, baik yang pernah maupun yang belum pernah masuk ke tubuh.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena kekebalan dari sel memori bersifat spesifik: kebal cacar air tidak membuat kebal campak, sebab keduanya disebabkan virus dengan antigen berbeda. Alasan juga salah karena sel memori hanya mengenali antigen yang sama dengan yang memicu pembentukannya. Jadi pernyataan dan alasan keduanya salah."
+    }
+  ]
+}

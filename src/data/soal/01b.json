@@ -1,0 +1,670 @@
+{
+  "id": "01b",
+  "judul": "Vektor",
+  "soal": [
+    {
+      "id": "01b-01",
+      "level": "OSK",
+      "teks": "Rina berjalan 3 m ke timur, lalu 4 m ke utara. Jarak yang ditempuh dan besar perpindahan Rina berturut-turut adalah ....",
+      "opsi": [
+        "5 m dan 7 m",
+        "7 m dan 7 m",
+        "7 m dan 5 m",
+        "5 m dan 1 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jarak adalah besaran skalar, yaitu panjang lintasan total: 3 + 4 = 7 m. Perpindahan adalah vektor dari titik awal ke titik akhir. Karena kedua langkah saling tegak lurus, besarnya √(3² + 4²) = 5 m. Menjumlahkan 3 dan 4 sebagai perpindahan mengabaikan arah."
+    },
+    {
+      "id": "01b-02",
+      "level": "OSK",
+      "teks": "Sebuah gaya F = 20 N bekerja membentuk sudut 30° terhadap sumbu x positif. Komponen gaya pada sumbu x (Fₓ) dan sumbu y (Fᵧ) adalah ....",
+      "opsi": [
+        "Fₓ = 10√3 N dan Fᵧ = 10 N",
+        "Fₓ = 10 N dan Fᵧ = 10√3 N",
+        "Fₓ = 20 N dan Fᵧ = 0 N",
+        "Fₓ = 10 N dan Fᵧ = 10 N"
+      ],
+      "kunci": 0,
+      "pembahasan": "Fₓ = F cos 30° = 20 × ½√3 = 10√3 N dan Fᵧ = F sin 30° = 20 × ½ = 10 N. Komponen pada sumbu yang membentuk sudut θ dengan vektor memakai cos θ. Menukar sin dan cos menghasilkan Fₓ = 10 N yang keliru."
+    },
+    {
+      "id": "01b-03",
+      "level": "OSK",
+      "teks": "Dua gaya masing-masing 6 N dan 8 N bekerja pada satu titik dengan sudut apit yang dapat diatur bebas. Besar resultan yang TIDAK mungkin dihasilkan adalah ....",
+      "opsi": [
+        "2 N",
+        "10 N",
+        "14 N",
+        "1 N"
+      ],
+      "kunci": 3,
+      "pembahasan": "Resultan terkecil terjadi saat kedua gaya berlawanan arah: 8 − 6 = 2 N. Resultan terbesar saat searah: 8 + 6 = 14 N. Semua nilai di antara 2 N dan 14 N bisa dicapai, misalnya 10 N saat kedua gaya tegak lurus. Nilai 1 N lebih kecil dari batas bawah sehingga tidak mungkin."
+    },
+    {
+      "id": "01b-04",
+      "level": "OSK",
+      "teks": "Dua gaya yang sama besar, masing-masing 3 N, bekerja pada satu titik dan membentuk sudut 120°. Besar resultan kedua gaya adalah ....",
+      "opsi": [
+        "6 N",
+        "3 N",
+        "3√3 N",
+        "0 N"
+      ],
+      "kunci": 1,
+      "pembahasan": "R² = F₁² + F₂² + 2F₁F₂ cos 120° = 9 + 9 + 2 × 9 × (−½) = 9, sehingga R = 3 N. Hasil 3√3 N diperoleh jika cos 120° dianggap +½ (sudut 60°). Hasil 6 N hanya berlaku jika kedua gaya searah."
+    },
+    {
+      "id": "01b-05",
+      "level": "OSK",
+      "teks": "Diketahui vektor A = 3i + 4j dan vektor B = i − 2j. Besar vektor A − 2B adalah ....",
+      "opsi": [
+        "√65",
+        "5",
+        "2√10",
+        "√29"
+      ],
+      "kunci": 0,
+      "pembahasan": "2B = 2i − 4j, sehingga A − 2B = (3 − 2)i + (4 − (−4))j = i + 8j. Besarnya √(1² + 8²) = √65. Hasil 5 berasal dari A + 2B = 5i + 0j, yaitu kesalahan tanda saat mengurangkan komponen j yang negatif."
+    },
+    {
+      "id": "01b-06",
+      "level": "OSK",
+      "teks": "Diketahui vektor P = 2i + 3j dan vektor Q = 4i − j. Hasil perkalian titik P · Q adalah ....",
+      "opsi": [
+        "11",
+        "8i − 3j",
+        "5",
+        "−14k"
+      ],
+      "kunci": 2,
+      "pembahasan": "Perkalian titik menghasilkan skalar: P · Q = (2)(4) + (3)(−1) = 8 − 3 = 5. Jawaban 8i − 3j keliru karena hasil perkalian titik bukan vektor. Jawaban −14k adalah hasil perkalian silang P × Q, operasi yang berbeda."
+    },
+    {
+      "id": "01b-07",
+      "level": "OSP",
+      "teks": "Gambar menunjukkan tiga gaya a, b, dan c pada kertas berpetak (1 kotak = 1 N). Ketiga gaya itu bekerja bersama pada sebuah benda. Besar resultan ketiga gaya adalah ....",
+      "opsi": [
+        "7 N",
+        "5 N",
+        "9 N",
+        "√13 N"
+      ],
+      "kunci": 1,
+      "pembahasan": "Baca komponen setiap vektor dari petak: a = (3, 1), b = (−1, 3), c = (2, −1). Jumlahkan per komponen: Rₓ = 3 − 1 + 2 = 4 dan Rᵧ = 1 + 3 − 1 = 3. Besar resultan √(4² + 3²) = 5 N. Menjumlahkan panjang ketiga panah (sekitar 8,6 N) salah karena arah setiap gaya berbeda.",
+      "gambar": {
+        "file": "01b-07.png",
+        "alt": "Tiga panah gaya pada kertas berpetak: a ke kanan agak naik, b ke kiri atas dengan kemiringan curam, c ke kanan agak turun"
+      }
+    },
+    {
+      "id": "01b-08",
+      "level": "OSP",
+      "teks": "Sebuah perahu dapat bergerak 5 m/s relatif terhadap air. Perahu ingin menyeberangi sungai selebar 120 m tepat ke titik di seberang yang lurus dengan titik berangkat. Kecepatan arus sungai 3 m/s. Waktu yang diperlukan untuk menyeberang adalah ....",
+      "opsi": [
+        "24 s",
+        "15 s",
+        "60 s",
+        "30 s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Agar lurus menyeberang, perahu harus diarahkan agak melawan arus sehingga komponen kecepatannya sejajar arus tepat meniadakan arus 3 m/s. Kecepatan resultan tegak lurus tepi = √(5² − 3²) = 4 m/s, sehingga t = 120 ÷ 4 = 30 s. Jawaban 24 s (120 ÷ 5) berlaku jika perahu diarahkan tegak lurus, tetapi perahu itu akan hanyut ke hilir."
+    },
+    {
+      "id": "01b-09",
+      "level": "OSP",
+      "teks": "Hujan turun vertikal dengan kelajuan 6 m/s. Seorang pesepeda bergerak ke timur dengan kelajuan 8 m/s. Menurut pesepeda, air hujan tampak ....",
+      "opsi": [
+        "berkelajuan 10 m/s dan datang dari arah belakang, miring 53° terhadap vertikal",
+        "berkelajuan 10 m/s dan datang dari arah depan, miring 37° terhadap vertikal",
+        "berkelajuan 14 m/s dan datang dari arah depan, miring 53° terhadap vertikal",
+        "berkelajuan 10 m/s dan datang dari arah depan, miring 53° terhadap vertikal"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kecepatan hujan relatif terhadap pesepeda = v_hujan − v_sepeda, yaitu komponen mendatar 8 m/s ke barat dan komponen vertikal 6 m/s ke bawah. Besarnya √(8² + 6²) = 10 m/s. Karena komponen mendatarnya ke barat (ke arah belakang pesepeda), hujan tampak datang dari depan. Sudut terhadap vertikal: tan θ = 8/6 sehingga θ = 53°. Nilai 14 m/s muncul dari menjumlahkan kelajuan secara aljabar."
+    },
+    {
+      "id": "01b-10",
+      "level": "OSP",
+      "teks": "Sebuah pesawat terbang 200 km ke timur, lalu berbelok dan terbang 200 km ke arah 60° dari timur menuju utara. Besar perpindahan total pesawat adalah ....",
+      "opsi": [
+        "200√3 km",
+        "400 km",
+        "200 km",
+        "200√2 km"
+      ],
+      "kunci": 0,
+      "pembahasan": "Sudut apit kedua vektor perpindahan 60°. R² = 200² + 200² + 2(200)(200)cos 60° = 3 × 200², sehingga R = 200√3 km ≈ 346 km. Jawaban 400 km menganggap kedua perpindahan searah. Jawaban 200 km muncul jika memakai cos 120°, yaitu sudut di dalam segitiga, bukan sudut apit kedua vektor saat pangkalnya disatukan."
+    },
+    {
+      "id": "01b-11",
+      "level": "OSP",
+      "teks": "Sebuah lampu bermassa 4 kg digantung dengan dua tali yang sama panjang. Masing-masing tali membentuk sudut 30° terhadap langit-langit mendatar. Jika g = 10 m/s², tegangan setiap tali adalah ....",
+      "opsi": [
+        "20 N",
+        "23 N",
+        "40 N",
+        "80 N"
+      ],
+      "kunci": 2,
+      "pembahasan": "Berat lampu W = 40 N. Lampu diam, jadi jumlah komponen vertikal tegangan sama dengan berat: 2T sin 30° = 40, sehingga T = 40 N. Jawaban 20 N muncul jika berat dibagi rata ke dua tali tanpa memperhatikan sudut. Karena tali hampir mendatar, tegangan justru lebih besar dari setengah berat."
+    },
+    {
+      "id": "01b-12",
+      "level": "OSP",
+      "teks": "Vektor A = 6i − 8j. Vektor B memiliki arah yang sama dengan A dan besarnya 15 satuan. Vektor B adalah ....",
+      "opsi": [
+        "6i − 8j",
+        "9i − 12j",
+        "15i − 15j",
+        "−9i + 12j"
+      ],
+      "kunci": 1,
+      "pembahasan": "Besar A = √(6² + 8²) = 10, sehingga vektor satuan searah A adalah 0,6i − 0,8j. B = 15 × (0,6i − 0,8j) = 9i − 12j. Vektor −9i + 12j besarnya juga 15 tetapi arahnya berlawanan. Vektor 6i − 8j searah tetapi besarnya hanya 10."
+    },
+    {
+      "id": "01b-13",
+      "level": "OSN",
+      "teks": "Diketahui vektor A = i + 2j + 2k dan vektor B = 2i + j − 2k. Besar vektor A × B adalah ....",
+      "opsi": [
+        "0",
+        "3",
+        "9√2",
+        "9"
+      ],
+      "kunci": 3,
+      "pembahasan": "Hitung dulu A · B = 2 + 2 − 4 = 0, jadi kedua vektor saling tegak lurus. Besar masing-masing |A| = √(1 + 4 + 4) = 3 dan |B| = 3. Karena sudutnya 90°, |A × B| = |A||B| sin 90° = 9. Jawaban 0 keliru karena hasil perkalian titik yang nol justru membuat perkalian silang maksimum."
+    },
+    {
+      "id": "01b-14",
+      "level": "OSN",
+      "teks": "Arus sungai mengalir dengan kelajuan 5 m/s, sedangkan perahu hanya mampu bergerak 4 m/s relatif terhadap air. Lebar sungai 80 m. Jarak hanyut terkecil yang mungkin, yaitu jarak ke arah hilir antara titik tiba perahu dan titik di seberang yang tepat berhadapan dengan titik berangkat, adalah ....",
+      "opsi": [
+        "60 m",
+        "100 m",
+        "0 m",
+        "48 m"
+      ],
+      "kunci": 0,
+      "pembahasan": "Karena arus lebih cepat daripada perahu, perahu pasti hanyut. Ujung vektor kecepatan resultan selalu terletak pada lingkaran berjari-jari 4 m/s yang berpusat di ujung vektor arus 5 m/s; lintasan paling curam terhadap tepi diperoleh saat resultan menyinggung lingkaran itu, yaitu tegak lurus kecepatan perahu, sehingga besarnya √(5² − 4²) = 3 m/s. Resultan ini membentuk segitiga siku-siku 3-4-5 dengan arus, jadi komponen menyeberangnya 3 × 4/5 = 2,4 m/s dan komponen ke hilirnya 3 × 3/5 = 1,8 m/s (perahu diarahkan ke hulu dengan sudut 37° terhadap tepi). Waktu menyeberang 80 ÷ 2,4 ≈ 33,3 s dan hanyutan 1,8 × 33,3 = 60 m. Nilai 100 m adalah hanyutan jika perahu diarahkan tegak lurus tepi (t = 20 s, 5 × 20 = 100 m)."
+    },
+    {
+      "id": "01b-15",
+      "level": "OSN",
+      "teks": "Pada pukul 12.00 kapal B berada 20 km tepat di sebelah timur kapal A. Kapal A berlayar ke utara dengan kelajuan 8 km/jam, sedangkan kapal B berlayar ke barat dengan kelajuan 6 km/jam. Jarak terdekat kedua kapal dan waktu terjadinya adalah ....",
+      "opsi": [
+        "12 km pada pukul 13.12",
+        "16 km pada pukul 14.00",
+        "16 km pada pukul 13.12",
+        "0 km pada pukul 15.20"
+      ],
+      "kunci": 2,
+      "pembahasan": "Tinjau gerak B relatif terhadap A: kecepatan relatif = (−6, −8) km/jam dengan besar 10 km/jam, sedangkan posisi awal relatif (20, 0) km. Jarak terdekat = komponen posisi awal yang tegak lurus kecepatan relatif = 20 × 8/10 = 16 km. Waktunya t = (20 × 6/10) ÷ 10 = 1,2 jam = 1 jam 12 menit, yaitu pukul 13.12. Jawaban 12 km memakai komponen yang sejajar, bukan yang tegak lurus."
+    },
+    {
+      "id": "01b-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kelompok besaran yang seluruh anggotanya merupakan besaran vektor adalah ....",
+      "opsi": [
+        "massa, gaya, dan perpindahan",
+        "jarak, kelajuan, dan percepatan",
+        "gaya, kecepatan, dan perpindahan",
+        "suhu, kecepatan, dan gaya"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gaya, kecepatan, dan perpindahan semuanya memerlukan nilai dan arah, jadi termasuk vektor. Massa, jarak, kelajuan, dan suhu cukup dinyatakan dengan nilai sehingga termasuk skalar. Kelajuan sering tertukar dengan kecepatan, padahal kelajuan tidak memuat arah."
+    },
+    {
+      "id": "01b-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah gaya 10 N membentuk sudut 143° terhadap sumbu x positif (diukur berlawanan arah jarum jam). Dengan sin 37° = 0,6 dan cos 37° = 0,8, komponen gaya tersebut adalah ....",
+      "opsi": [
+        "Fₓ = 8 N dan Fᵧ = 6 N",
+        "Fₓ = −8 N dan Fᵧ = 6 N",
+        "Fₓ = −6 N dan Fᵧ = 8 N",
+        "Fₓ = 6 N dan Fᵧ = −8 N"
+      ],
+      "kunci": 1,
+      "pembahasan": "Sudut 143° berada di kuadran II, yaitu 37° di atas sumbu x negatif. Komponen x bernilai negatif: Fₓ = −10 × cos 37° = −8 N, dan komponen y positif: Fᵧ = 10 × sin 37° = 6 N. Jawaban 8 N dan 6 N benar besarnya tetapi melupakan tanda negatif di kuadran II."
+    },
+    {
+      "id": "01b-18",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Dua gaya masing-masing 5 N yang bekerja pada satu titik dengan arah berlawanan menghasilkan resultan nol.",
+      "alasan": "Vektor −A besarnya sama dengan vektor A tetapi arahnya berlawanan.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: jika gaya pertama A, gaya kedua yang sama besar dan berlawanan arah adalah −A, sehingga A + (−A) = 0. Alasan benar dan menjelaskan pernyataan, karena justru sifat −A itulah yang membuat kedua gaya saling meniadakan. Jadi keduanya benar dan berhubungan sebab akibat."
+    },
+    {
+      "id": "01b-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Vektor R = −5i + 5j. Besar vektor R dan arahnya terhadap sumbu x positif adalah ....",
+      "opsi": [
+        "5√2 pada sudut 135°",
+        "5√2 pada sudut 45°",
+        "10 pada sudut 135°",
+        "5√2 pada sudut 315°"
+      ],
+      "kunci": 0,
+      "pembahasan": "Besar R = √((−5)² + 5²) = √50 = 5√2. Komponen x negatif dan komponen y positif, jadi R berada di kuadran II dengan sudut 180° − 45° = 135°. Kalkulator memberi tan⁻¹(5/−5) = −45°, yang setara dengan 315° di kuadran IV, sehingga kuadran harus selalu dicek."
+    },
+    {
+      "id": "01b-20",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang besaran vektor berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Dua vektor dikatakan sama jika besar dan arahnya sama, walaupun letaknya berbeda.",
+        "Kelajuan termasuk besaran vektor karena dapat bernilai besar atau kecil.",
+        "Jarak tempuh selalu lebih besar daripada atau sama dengan besar perpindahan.",
+        "Resultan dua vektor selalu lebih besar daripada masing-masing vektor penyusunnya."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar, letak vektor tidak memengaruhi kesamaan dua vektor. Pernyataan (2) salah karena kelajuan tidak memuat arah, jadi skalar. Pernyataan (3) benar karena perpindahan adalah garis lurus dari awal ke akhir, sedangkan jarak mengikuti lintasan. Pernyataan (4) salah, misalnya 6 N dan 8 N yang berlawanan menghasilkan 2 N, lebih kecil dari keduanya."
+    },
+    {
+      "id": "01b-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Diketahui A = 5i − 2j dan B = −2i + 6j. Besar vektor A + B adalah ....",
+      "opsi": [
+        "7",
+        "√113",
+        "5",
+        "25"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jumlahkan per komponen: A + B = (5 − 2)i + (−2 + 6)j = 3i + 4j. Besarnya √(3² + 4²) = 5. Jawaban 7 muncul karena menjumlahkan komponen 3 dan 4 secara langsung, sedangkan 25 lupa menarik akar. √113 adalah besar A − B."
+    },
+    {
+      "id": "01b-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah perahu bergerak 4 m/s relatif terhadap air dan diarahkan tegak lurus tepi sungai. Lebar sungai 60 m dan kecepatan arus 3 m/s. Jarak perahu hanyut ke arah hilir saat tiba di seberang adalah ....",
+      "opsi": [
+        "45 m",
+        "60 m",
+        "36 m",
+        "75 m"
+      ],
+      "kunci": 0,
+      "pembahasan": "Waktu menyeberang hanya ditentukan oleh komponen yang tegak lurus tepi: t = 60 ÷ 4 = 15 s. Selama itu arus membawa perahu sejauh 3 × 15 = 45 m. Jawaban 36 m muncul jika waktu dihitung dengan kecepatan resultan 5 m/s (60 ÷ 5 = 12 s), padahal kecepatan resultan tidak tegak lurus tepi."
+    },
+    {
+      "id": "01b-23",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Hasil perkalian titik dua vektor yang saling tegak lurus bernilai nol.",
+      "alasan": "Hasil perkalian titik dua vektor adalah vektor baru yang tegak lurus kedua vektor itu.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena A · B = AB cos 90° = 0. Alasan salah karena perkalian titik menghasilkan skalar, bukan vektor. Vektor baru yang tegak lurus kedua vektor adalah hasil perkalian silang."
+    },
+    {
+      "id": "01b-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Tiga gaya bekerja pada sebuah benda: 10 N ke timur, 4 N ke barat, dan 8 N ke utara. Besar resultan ketiga gaya adalah ....",
+      "opsi": [
+        "22 N",
+        "14 N",
+        "2√13 N",
+        "10 N"
+      ],
+      "kunci": 3,
+      "pembahasan": "Komponen timur-barat: 10 − 4 = 6 N ke timur. Komponen utara: 8 N. Resultan = √(6² + 8²) = 10 N. Jawaban 22 N menjumlahkan semua gaya tanpa memperhatikan arah, sedangkan 14 N menjumlahkan 6 dan 8 seolah-olah searah."
+    },
+    {
+      "id": "01b-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Diketahui vektor A = 2i − 3j. Vektor −3A adalah ....",
+      "opsi": [
+        "−6i − 9j",
+        "6i − 9j",
+        "−1i − 6j",
+        "−6i + 9j"
+      ],
+      "kunci": 3,
+      "pembahasan": "Perkalian skalar dengan vektor mengalikan setiap komponen: −3 × 2 = −6 dan −3 × (−3) = 9, sehingga −3A = −6i + 9j. Tanda negatif membalik arah vektor dan angka 3 membuat besarnya tiga kali. Jawaban −6i − 9j lupa bahwa negatif dikali negatif menjadi positif."
+    },
+    {
+      "id": "01b-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dua gaya masing-masing 5 N dan 3 N bekerja pada satu titik dan membentuk sudut apit 60°. Besar resultan kedua gaya adalah ....",
+      "opsi": [
+        "8 N",
+        "√19 N",
+        "7 N",
+        "2 N"
+      ],
+      "kunci": 2,
+      "pembahasan": "R² = 5² + 3² + 2(5)(3)cos 60° = 25 + 9 + 15 = 49, sehingga R = 7 N. Jawaban √19 N muncul jika suku 2F₁F₂ cos α dikurangkan, yaitu rumus selisih vektor. Jawaban 8 N hanya berlaku jika kedua gaya searah."
+    },
+    {
+      "id": "01b-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang perkalian vektor satuan i, j, dan k berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Hasil i × j adalah −k.",
+        "Hasil j × j adalah nol.",
+        "Hasil j · j adalah nol.",
+        "Hasil i · k adalah nol."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena mengikuti putaran i → j → k, hasil i × j = +k. Pernyataan (2) benar karena perkalian silang vektor dengan dirinya sendiri bernilai nol (sin 0° = 0). Pernyataan (3) salah karena j · j = 1 × 1 × cos 0° = 1. Pernyataan (4) benar karena i dan k saling tegak lurus sehingga perkalian titiknya nol."
+    },
+    {
+      "id": "01b-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah kapal berlayar 30 km ke utara, lalu 40 km ke barat. Perpindahan kapal adalah ....",
+      "opsi": [
+        "70 km ke arah barat laut",
+        "50 km, 53° dari utara ke arah barat",
+        "50 km, 37° dari utara ke arah barat",
+        "10 km ke arah barat"
+      ],
+      "kunci": 1,
+      "pembahasan": "Besar perpindahan = √(30² + 40²) = 50 km. Arahnya diukur dari utara: tan θ = 40/30, sehingga θ = 53° ke arah barat. Jawaban 37° adalah sudut terhadap arah barat, bukan terhadap utara. Jawaban 70 km adalah jarak tempuh, bukan perpindahan."
+    },
+    {
+      "id": "01b-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Mobil A bergerak ke timur dengan kelajuan 80 km/jam, sedangkan mobil B bergerak ke barat dengan kelajuan 60 km/jam di jalan yang sama. Kelajuan mobil A menurut pengemudi mobil B adalah ....",
+      "opsi": [
+        "20 km/jam",
+        "100 km/jam",
+        "70 km/jam",
+        "140 km/jam"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kecepatan A relatif terhadap B = v_A − v_B. Dengan timur positif, v_A = +80 km/jam dan v_B = −60 km/jam, sehingga v_AB = 80 − (−60) = 140 km/jam. Jawaban 20 km/jam berlaku jika kedua mobil bergerak searah. Jawaban 100 km/jam memakai rumus pythagoras, padahal kedua kecepatan segaris."
+    },
+    {
+      "id": "01b-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah gaya F = (3i + 4j) N memindahkan benda sejauh s = (5i − 2j) m. Usaha yang dilakukan gaya itu (W = F · s) adalah ....",
+      "opsi": [
+        "23 J",
+        "7 J",
+        "15i − 8j J",
+        "25 J"
+      ],
+      "kunci": 1,
+      "pembahasan": "W = F · s = (3)(5) + (4)(−2) = 15 − 8 = 7 J. Usaha adalah hasil perkalian titik sehingga berupa skalar, bukan vektor. Jawaban 23 J muncul karena tanda negatif komponen y perpindahan diabaikan."
+    },
+    {
+      "id": "01b-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dua gaya F₁ dan F₂ masing-masing 8 N bekerja pada satu titik dengan sudut apit 60°. Besar resultan dan arahnya terhadap F₁ adalah ....",
+      "opsi": [
+        "8√3 N, membentuk 30° terhadap F₁",
+        "8√3 N, membentuk 60° terhadap F₁",
+        "16 N, membentuk 30° terhadap F₁",
+        "8 N, membentuk 30° terhadap F₁"
+      ],
+      "kunci": 0,
+      "pembahasan": "R² = 8² + 8² + 2(8)(8)cos 60° = 192, sehingga R = 8√3 N. Karena kedua gaya sama besar, jajar genjangnya berupa belah ketupat dan resultan membagi sudut apit sama besar, yaitu 30° terhadap F₁. Jawaban 8 N memakai cos 120°, yaitu rumus selisih, bukan jumlah."
+    },
+    {
+      "id": "01b-32",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Dua gaya masing-masing 9 N dan 12 N bekerja pada satu titik dengan sudut apit yang dapat diubah. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Resultan terbesar yang mungkin adalah 21 N.",
+        "Resultan 15 N diperoleh saat kedua gaya saling tegak lurus.",
+        "Saat sudut apitnya 180°, resultannya 3 N.",
+        "Resultan 2 N dapat diperoleh dengan mengatur sudut apit."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar, resultan terbesar terjadi saat searah: 9 + 12 = 21 N. Pernyataan (2) benar karena √(9² + 12²) = 15 N. Pernyataan (3) benar, saat berlawanan resultannya 12 − 9 = 3 N. Pernyataan (4) salah karena resultan tidak mungkin lebih kecil dari batas bawah 3 N."
+    },
+    {
+      "id": "01b-33",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Perahu yang diarahkan tegak lurus tepi sungai berarus akan tiba tepat di titik seberang yang berhadapan dengan titik berangkatnya.",
+      "alasan": "Waktu menyeberang hanya ditentukan oleh komponen kecepatan perahu yang tegak lurus tepi sungai.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah: selama menyeberang, arus terus membawa perahu ke hilir, sehingga perahu tiba di sebelah hilir titik yang berhadapan. Alasan benar karena komponen yang sejajar arus tidak mendekatkan perahu ke seberang. Untuk tiba tepat di seberang, perahu harus diarahkan agak ke hulu."
+    },
+    {
+      "id": "01b-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tiga gaya bekerja pada sebuah benda yang diam. Dua di antaranya F₁ = (3i + 4j) N dan F₂ = (−5i + 2j) N. Agar benda tetap diam, gaya ketiga F₃ haruslah ....",
+      "opsi": [
+        "(−2i + 6j) N",
+        "(8i + 2j) N",
+        "(−2i − 6j) N",
+        "(2i − 6j) N"
+      ],
+      "kunci": 3,
+      "pembahasan": "Benda diam berarti F₁ + F₂ + F₃ = 0. F₁ + F₂ = (3 − 5)i + (4 + 2)j = −2i + 6j, sehingga F₃ = −(−2i + 6j) = 2i − 6j. Jawaban −2i + 6j adalah resultan F₁ dan F₂ itu sendiri, padahal gaya ketiga harus berlawanan dengan resultan tersebut."
+    },
+    {
+      "id": "01b-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Hujan turun tegak lurus ke tanah karena tidak ada angin. Seorang pesepeda yang bergerak 6 m/s melihat hujan datang dari depan dengan arah miring 37° terhadap vertikal. Jika tan 37° = 0,75, kelajuan hujan terhadap tanah adalah ....",
+      "opsi": [
+        "4,5 m/s",
+        "10 m/s",
+        "8 m/s",
+        "7,5 m/s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kecepatan hujan relatif terhadap pesepeda memiliki komponen mendatar 6 m/s (ke belakang) dan komponen vertikal sama dengan kelajuan hujan v. Sudut terhadap vertikal memenuhi tan 37° = 6/v, sehingga v = 6 ÷ 0,75 = 8 m/s. Nilai 10 m/s adalah kelajuan hujan menurut pesepeda, bukan terhadap tanah, sedangkan 4,5 m/s muncul jika 6 dikalikan 0,75."
+    },
+    {
+      "id": "01b-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Vektor A = 3i + 2j dan vektor B = i + 4j digambar dari titik pangkal yang sama. Luas segitiga yang dibentuk oleh kedua vektor itu adalah ....",
+      "opsi": [
+        "5 satuan luas",
+        "10 satuan luas",
+        "11 satuan luas",
+        "14 satuan luas"
+      ],
+      "kunci": 0,
+      "pembahasan": "A × B = (3 × 4 − 2 × 1)k = 10k, sehingga luas jajar genjang |A × B| = 10. Luas segitiga adalah setengahnya, yaitu 5 satuan luas. Jawaban 10 adalah luas jajar genjang, sedangkan 11 adalah hasil perkalian titik A · B = 3 + 8."
+    },
+    {
+      "id": "01b-37",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Sebuah perahu mampu bergerak 5 m/s relatif terhadap air di sungai selebar 90 m. Kecepatan arus 4 m/s. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Jika diarahkan tegak lurus tepi, perahu tiba di seberang setelah 18 s.",
+        "Jika diarahkan tegak lurus tepi, kelajuan perahu terhadap tanah 9 m/s.",
+        "Agar tiba tepat di seberang, perahu diarahkan ke hulu dengan sin θ = 0,8 terhadap garis tegak lurus tepi.",
+        "Agar tiba tepat di seberang, waktu menyeberangnya juga 18 s."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar: t = 90 ÷ 5 = 18 s. Pernyataan (2) salah karena kecepatan perahu dan arus saling tegak lurus, sehingga resultannya √(5² + 4²) ≈ 6,4 m/s, bukan 9 m/s. Pernyataan (3) benar karena komponen ke hulu harus meniadakan arus: 5 sin θ = 4. Pernyataan (4) salah karena komponen menyeberangnya tinggal √(5² − 4²) = 3 m/s, sehingga waktunya 30 s."
+    },
+    {
+      "id": "01b-38",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Usaha yang dilakukan oleh gaya yang selalu tegak lurus arah perpindahan bernilai nol.",
+      "alasan": "Besar perkalian silang dua vektor sama dengan luas jajar genjang yang dibentuk kedua vektor itu.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena usaha W = F · s = Fs cos 90° = 0. Alasan juga benar, |A × B| = AB sin θ sama dengan luas jajar genjang. Namun usaha dihitung dengan perkalian titik, bukan perkalian silang, sehingga alasan tidak menjelaskan pernyataan. Keduanya benar tetapi tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "01b-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Vektor A dan vektor B masing-masing besarnya 6 satuan dan 8 satuan. Besar A + B adalah 2√37 satuan. Sudut antara kedua vektor adalah ....",
+      "opsi": [
+        "30°",
+        "60°",
+        "90°",
+        "120°"
+      ],
+      "kunci": 1,
+      "pembahasan": "|A + B|² = A² + B² + 2AB cos θ, sehingga 148 = 36 + 64 + 96 cos θ. Diperoleh cos θ = 48 ÷ 96 = 0,5 dan θ = 60°. Jawaban 120° muncul jika rumus selisih |A − B|² dipakai, sedangkan 90° hanya benar jika |A + B| = 10."
+    },
+    {
+      "id": "01b-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah lampu bermassa 10 kg digantung dengan dua tali. Tali pertama membentuk sudut 37° dan tali kedua 53° terhadap langit-langit mendatar (sin 37° = 0,6; cos 37° = 0,8; g = 10 m/s²). Tegangan tali yang membentuk sudut 53° adalah ....",
+      "opsi": [
+        "60 N",
+        "100 N",
+        "50 N",
+        "80 N"
+      ],
+      "kunci": 3,
+      "pembahasan": "Arah mendatar: T₁ cos 37° = T₂ cos 53°, jadi 0,8T₁ = 0,6T₂. Arah vertikal: 0,6T₁ + 0,8T₂ = 100 N. Dengan T₁ = 0,75T₂ diperoleh 0,45T₂ + 0,8T₂ = 100, sehingga T₂ = 80 N dan T₁ = 60 N. Tali yang lebih curam (53°) menahan bagian berat yang lebih besar, jadi 60 N adalah tegangan tali 37°."
+    },
+    {
+      "id": "01b-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang pilot ingin terbang tepat ke utara. Kelajuan pesawat relatif terhadap udara 100 km/jam dan angin bertiup ke timur dengan kelajuan 60 km/jam. Agar lintasannya tetap ke utara, kelajuan pesawat terhadap tanah adalah ....",
+      "opsi": [
+        "160 km/jam",
+        "117 km/jam",
+        "80 km/jam",
+        "40 km/jam"
+      ],
+      "kunci": 2,
+      "pembahasan": "Hidung pesawat harus diarahkan agak ke barat agar komponen baratnya meniadakan angin 60 km/jam. Komponen ke utara yang tersisa √(100² − 60²) = 80 km/jam. Nilai 117 km/jam (√(100² + 60²)) adalah kelajuan jika pesawat menghadap utara tanpa koreksi, sedangkan 40 km/jam muncul dari 100 − 60."
+    },
+    {
+      "id": "01b-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Diketahui A = i + j dan B = j + k. Hasil perkalian silang A × B adalah ....",
+      "opsi": [
+        "i + j + k",
+        "−i + j − k",
+        "i − j + k",
+        "1"
+      ],
+      "kunci": 2,
+      "pembahasan": "A × B = (i + j) × (j + k) = i × j + i × k + j × j + j × k = k − j + 0 + i = i − j + k. Bentuk −i + j − k adalah B × A yang arahnya berlawanan. Angka 1 adalah hasil perkalian titik A · B, yang berupa skalar."
+    },
+    {
+      "id": "01b-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Diketahui A = 3i + 4j dan B = 2i + 11j. Besar proyeksi vektor B pada arah vektor A adalah ....",
+      "opsi": [
+        "50",
+        "2",
+        "√125",
+        "10"
+      ],
+      "kunci": 3,
+      "pembahasan": "Proyeksi skalar B pada A = (A · B) ÷ |A|. A · B = 6 + 44 = 50 dan |A| = 5, jadi proyeksinya 10. Jawaban 50 lupa membagi dengan |A|, sedangkan √125 adalah besar B itu sendiri."
+    },
+    {
+      "id": "01b-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah perahu diarahkan tegak lurus tepi sungai selebar 100 m. Perahu tiba di seberang setelah 20 s di titik 60 m ke arah hilir dari titik yang berhadapan. Jika perahu itu diarahkan sehingga tiba tepat di titik yang berhadapan, waktu menyeberangnya adalah ....",
+      "opsi": [
+        "20 s",
+        "25 s",
+        "33,3 s",
+        "16,7 s"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dari percobaan pertama, kelajuan perahu terhadap air 100 ÷ 20 = 5 m/s dan kelajuan arus 60 ÷ 20 = 3 m/s. Agar tiba tepat di seberang, komponen ke hulu harus 3 m/s, sehingga komponen menyeberang √(5² − 3²) = 4 m/s dan waktunya 100 ÷ 4 = 25 s. Jawaban 20 s menganggap waktu tidak berubah, padahal sebagian kecepatan perahu dipakai melawan arus."
+    },
+    {
+      "id": "01b-45",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Tiga vektor A, B, dan C disusun ujung ke pangkal membentuk segitiga tertutup sehingga A + B + C = 0. Besar ketiganya |A| = 3, |B| = 4, dan |C| = 5. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "A · B = 0.",
+        "Besar A − B adalah 5.",
+        "A · C = −9.",
+        "Besar A × B adalah 12."
+      ],
+      "kunci": 4,
+      "pembahasan": "Dari C = −(A + B) diperoleh 25 = 9 + 16 + 2A · B, sehingga A · B = 0 dan pernyataan (1) benar. Pernyataan (2) benar: |A − B|² = 9 + 16 − 0 = 25. Pernyataan (3) benar: A · C = A · (−A − B) = −9 − 0 = −9. Pernyataan (4) benar karena vektor A dan vektor B tegak lurus, sehingga |A × B| = 3 × 4 × sin 90° = 12. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "01b-46",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Jika besar A + B sama dengan |A| + |B|, kedua vektor tersebut saling tegak lurus.",
+      "alasan": "Perkalian silang dua vektor yang searah bernilai maksimum.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: |A + B| = |A| + |B| hanya terjadi jika kedua vektor searah (sudut 0°). Jika tegak lurus, besarnya √(A² + B²) yang lebih kecil. Alasan juga salah karena |A × B| = AB sin 0° = 0 untuk vektor searah; nilai maksimumnya terjadi saat tegak lurus."
+    },
+    {
+      "id": "01b-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Tiga titik di ruang memiliki koordinat P(1, 0, 0), Q(0, 2, 0), dan R(0, 0, 2). Luas segitiga PQR adalah ....",
+      "opsi": [
+        "√6 satuan luas",
+        "2√6 satuan luas",
+        "3 satuan luas",
+        "6 satuan luas"
+      ],
+      "kunci": 0,
+      "pembahasan": "Bentuk vektor sisi PQ = −i + 2j dan PR = −i + 2k. PQ × PR = (2 × 2 − 0)i − ((−1)(2) − 0)j + (0 − (2)(−1))k = 4i + 2j + 2k, dengan besar √24 = 2√6. Luas segitiga = ½ × 2√6 = √6. Jawaban 2√6 adalah luas jajar genjang yang belum dibagi dua."
+    },
+    {
+      "id": "01b-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah pesawat terbang dengan kelajuan 250 km/jam relatif terhadap udara dari kota P ke kota Q yang berjarak 600 km tepat di timur, lalu langsung kembali ke P. Selama perjalanan angin bertiup ke timur dengan kelajuan tetap 50 km/jam. Waktu total pulang pergi adalah ....",
+      "opsi": [
+        "4,8 jam",
+        "5,0 jam",
+        "4,0 jam",
+        "5,2 jam"
+      ],
+      "kunci": 1,
+      "pembahasan": "Saat ke timur kelajuan terhadap tanah 250 + 50 = 300 km/jam, sehingga t₁ = 600 ÷ 300 = 2 jam. Saat kembali kelajuannya 250 − 50 = 200 km/jam, sehingga t₂ = 600 ÷ 200 = 3 jam. Totalnya 5,0 jam. Jawaban 4,8 jam (1.200 ÷ 250) menganggap pengaruh angin saling meniadakan, padahal pesawat lebih lama berada dalam angin yang menghambat."
+    },
+    {
+      "id": "01b-49",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Gaya F₁ = 20 N bekerja ke arah timur. Sebuah gaya kedua F₂ ditambahkan agar resultan kedua gaya berarah 30° dari timur ke utara. Besar F₂ yang paling kecil adalah ....",
+      "opsi": [
+        "20 N",
+        "10√3 N",
+        "11,5 N",
+        "10 N"
+      ],
+      "kunci": 3,
+      "pembahasan": "Ujung resultan harus terletak pada garis yang membentuk 30° dengan F₁. F₂ terpendek adalah jarak tegak lurus dari ujung F₁ ke garis itu, sehingga F₂ = F₁ sin 30° = 10 N, tegak lurus terhadap resultan. Jawaban 11,5 N (20 tan 30°) muncul jika F₂ dipaksa mengarah ke utara, yang bukan pilihan terkecil."
+    },
+    {
+      "id": "01b-50",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Kapal P berlayar ke timur dengan kelajuan 20 km/jam, sedangkan kapal Q berlayar ke utara dengan kelajuan 15 km/jam. Kecepatan kapal Q menurut penumpang kapal P adalah ....",
+      "opsi": [
+        "25 km/jam, 53° dari utara ke arah barat",
+        "25 km/jam, 37° dari utara ke arah barat",
+        "25 km/jam, 53° dari utara ke arah timur",
+        "35 km/jam, 53° dari utara ke arah barat"
+      ],
+      "kunci": 0,
+      "pembahasan": "v_QP = v_Q − v_P = 15 km/jam ke utara ditambah 20 km/jam ke barat. Besarnya √(15² + 20²) = 25 km/jam dan sudutnya dari utara memenuhi tan θ = 20/15, sehingga θ = 53° ke arah barat. Jawaban ke arah timur lupa bahwa mengurangkan v_P sama dengan menambahkan vektor ke barat, sedangkan 35 km/jam menjumlahkan kelajuan secara aljabar."
+    }
+  ]
+}

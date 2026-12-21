@@ -1,0 +1,1596 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<title>Lab Bumi dan Antariksa (IPBA)</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  /* Gaya clay seperti seri materi interaktif lainnya. Semua gambar berupa SVG inline. */
+  :root{
+    --bg:#f3f6ff; --card:#ffffff; --ink:#22284a; --muted:#5f6688;
+    --coral:#ff6b6b; --teal:#20bfa9; --sun:#ffc93c; --grape:#7b61ff; --sky:#3fa7f5; --mint:#dcf7ee; --orange:#ff9f43; --pink:#e056a0;
+    --ok:#1fae6a; --bad:#e5484d; --line:#dfe4f5; --soft:#f1efff;
+    --font-display:"Baloo 2","Nunito",system-ui,sans-serif;
+    --font-body:"Nunito",system-ui,sans-serif;
+    --clay:0 8px 0 rgba(34,40,74,.14), inset 0 -5px 0 rgba(34,40,74,.05), inset 0 4px 0 rgba(255,255,255,.85);
+    --hero:linear-gradient(140deg,#141a4d 0%,#3b2f9e 50%,#2a8fd6 100%);
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:17px;line-height:1.6;overflow-x:hidden;
+    background-image:radial-gradient(rgba(91,108,255,.13) 1.3px,transparent 1.3px);background-size:24px 24px}
+  h1,h2,h3,.disp{font-family:var(--font-display);line-height:1.15;text-wrap:balance;letter-spacing:-.01em}
+  h2{font-size:2.05rem;margin:.2rem 0 .5rem;font-weight:800}
+  h3{font-size:1.3rem;margin:1.1rem 0 .45rem;font-weight:700}
+  .wrap{max-width:1100px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+  a{color:#4b4fd8}
+
+  /* hero */
+  header.hero{background:var(--hero);color:#fff;position:relative;overflow:hidden}
+  header.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:center;padding-block:32px 58px;position:relative;z-index:1}
+  header.hero h1{font-size:clamp(2rem,5vw,3.2rem);margin:.3rem 0;font-weight:800}
+  header.hero p{font-size:1.08rem;max-width:600px;margin:.4rem 0 0}
+  .tag{display:inline-block;background:rgba(255,255,255,.24);padding:4px 14px;border-radius:999px;font-weight:800;font-size:.85rem}
+  .hero-art{width:100%;max-width:400px;justify-self:center}
+  .hero-art svg{width:100%;height:auto;display:block}
+  .wave{position:absolute;left:0;right:0;bottom:-1px;height:40px;width:100%}
+  .dots{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(255,255,255,.22) 1.6px,transparent 1.6px);background-size:26px 26px}
+  @media (max-width:760px){header.hero .wrap{grid-template-columns:1fr}.hero-art{max-width:320px}}
+
+  /* tab */
+  nav.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(243,246,255,.95);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-bottom:3px solid var(--line)}
+  nav.tabs .wrap{display:flex;gap:10px;overflow-x:auto;padding-block:10px;scrollbar-width:thin}
+  .tab{flex:0 0 auto;min-height:44px;border:3px solid var(--ink);background:#fff;border-radius:16px;padding:6px 15px;font:700 1rem var(--font-display);cursor:pointer;color:var(--ink);display:flex;align-items:center;gap:8px;box-shadow:0 4px 0 var(--ink);transition:transform .15s ease-out}
+  .tab:hover{transform:translateY(-2px)}
+  .tab .num{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:.85rem;border:2px solid var(--ink)}
+  .tab.active{background:var(--ink);color:#fff}
+  .tab.done .num::after{content:"✓"}
+  .tab.done .num span{display:none}
+
+  section.panel{display:none;padding-block:28px 40px;animation:pop .35s ease-out}
+  section.panel.show{display:block}
+  @keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){section.panel,.chip.wrong,.float,.drift,.drift-r{animation:none!important} html{scroll-behavior:auto} *{transition:none!important}}
+
+  .card{background:var(--card);border:3px solid var(--ink);border-radius:24px;padding:22px;box-shadow:var(--clay);margin:18px 0;min-width:0}
+  .card>h3:first-child{margin-top:0}
+  .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px}
+  .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px}
+  .grid2>*,.grid3>*{min-width:0}
+  .grid2.top{align-items:start}
+  .grid2>.card,.grid3>.card{margin:0}
+  .lead{font-size:1.1rem;color:#363d63;max-width:800px}
+  .pill{display:inline-block;padding:1px 10px;border-radius:999px;font-weight:800;font-size:.8rem}
+  .note{background:#fff4cc;border:2px solid #f2d27a;border-radius:16px;padding:12px 16px;margin:12px 0}
+  .tip{background:var(--mint);border:2px solid #a6e3cf;border-radius:16px;padding:12px 16px;margin:12px 0}
+  .miskon{background:#ffe9ec;border:2px solid #f5b3bd;border-radius:16px;padding:12px 16px;margin:12px 0}
+  .miskon b.lbl{font-family:var(--font-display);color:#c4314b}
+  table{border-collapse:collapse;width:100%;font-size:.97rem;font-variant-numeric:tabular-nums}
+  th,td{padding:8px 10px;border-bottom:2px dashed var(--line);text-align:left;vertical-align:top}
+  th{font-family:var(--font-display);font-weight:700;background:var(--soft);font-size:1.02rem}
+  .tbl-wrap{overflow-x:auto}
+  ul.dot{padding-left:22px;margin:6px 0}
+  ul.dot li{margin:3px 0}
+
+  button.btn{min-height:44px;border:3px solid var(--ink);border-radius:16px;padding:6px 18px;font:700 1.02rem var(--font-display);cursor:pointer;background:var(--sun);color:var(--ink);box-shadow:0 4px 0 var(--ink);transition:transform .15s ease-out,box-shadow .15s ease-out}
+  button.btn:active{transform:translateY(4px);box-shadow:0 0 0 var(--ink)}
+  button.btn:disabled{opacity:.5;cursor:default}
+  button.btn.alt{background:#fff}
+  button.btn.teal{background:var(--teal);color:#fff}
+  button.btn.grape{background:var(--grape);color:#fff}
+  button.btn.coral{background:var(--coral);color:#fff}
+  button.btn.on{background:var(--ink);color:#fff}
+  button.btn.small{padding:3px 12px;font-size:.92rem;min-height:38px}
+  button:focus-visible,[tabindex]:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+  input[type=range]{width:100%;accent-color:var(--grape);min-height:32px}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+  .out{font-family:var(--font-display);font-size:1.2rem;background:var(--soft);border-radius:14px;padding:10px 14px;margin-top:8px}
+  .steps{font-size:1.02rem;background:#fafbff;border-radius:14px;padding:10px 14px;border:2px dashed var(--line);margin-top:10px;overflow-x:auto}
+  .feedback{font-weight:800;margin-top:8px;min-height:1.4em}
+  .feedback.ok{color:var(--ok)} .feedback.bad{color:var(--bad)}
+  .score{font-family:var(--font-display);font-weight:700;background:var(--ink);color:#fff;border-radius:999px;padding:3px 14px;display:inline-block}
+  .formula{font-family:var(--font-display);font-weight:600;background:var(--soft);border:2px solid #d9d3ff;border-radius:12px;padding:4px 12px;display:inline-block;margin:4px 2px}
+  sup,sub{font-size:.68em}
+
+  /* simulator */
+  .stage{width:100%;height:auto;display:block;border-radius:16px;border:3px solid var(--ink);touch-action:none;user-select:none;-webkit-user-select:none;background:#fbfcff}
+  .stage.space{background:#11163a}
+  .scroll-x{overflow-x:auto}
+  .scroll-x .stage{min-width:640px}
+  .slider-row{display:grid;grid-template-columns:110px 1fr 120px;gap:10px;align-items:center;margin:6px 0}
+  .slider-row b{font-family:var(--font-display);text-align:right}
+  .slider-row span{font-variant-numeric:tabular-nums;font-weight:700}
+  .readout{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:10px;margin-top:10px}
+  .readout div{background:var(--soft);border-radius:14px;padding:8px 12px;font-size:.95rem}
+  .readout div b{font-family:var(--font-display);font-size:1.15rem;display:block;font-variant-numeric:tabular-nums;line-height:1.25}
+  .modebar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+  .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.88rem;font-weight:700;margin-top:8px}
+  .legend i{display:inline-block;width:14px;height:14px;border-radius:4px;border:2px solid var(--ink);vertical-align:-2px;margin-right:4px}
+  .svgfig{width:100%;height:auto;display:block}
+  .info{background:var(--soft);border:2px solid #d9d3ff;border-radius:16px;padding:12px 16px;margin-top:10px;min-height:96px}
+  .info b:first-child{font-family:var(--font-display);font-size:1.15rem;color:var(--grape)}
+  .hot{cursor:pointer}
+  .hot:hover{filter:brightness(1.1)}
+  .hot.sel{stroke:#e056a0 !important;stroke-width:4 !important}
+  svg text{font-family:Nunito,system-ui,sans-serif}
+
+  /* planet */
+  .planets{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100px,100%),1fr));gap:10px;margin:10px 0}
+  .pl{border:3px solid var(--ink);border-radius:16px;background:#0f1433;color:#fff;cursor:pointer;padding:6px 6px 4px;font:700 .92rem var(--font-display);min-height:44px;display:flex;flex-direction:column;align-items:center;gap:2px;box-shadow:0 4px 0 rgba(34,40,74,.25);transition:transform .15s ease-out}
+  .pl svg{width:100%;max-width:80px;height:auto}
+  .pl small{font:700 .72rem var(--font-body);opacity:.8}
+  .pl:hover{transform:translateY(-3px)}
+  .pl.on{outline:4px solid var(--sun);outline-offset:2px}
+  .mini{display:flex;gap:12px;align-items:flex-start}
+  .mini svg{flex:0 0 86px;width:86px;height:86px;border-radius:16px;border:2px solid var(--ink);background:#11163a}
+
+  /* maskot */
+  .buddy{display:flex;gap:12px;align-items:flex-start;margin:16px 0}
+  .buddy svg{flex:0 0 64px;width:64px;height:72px}
+  .buddy .bub{position:relative;background:#fff;border:3px solid var(--ink);border-radius:18px;padding:10px 14px;box-shadow:0 4px 0 rgba(34,40,74,.12);flex:1;color:var(--ink);min-width:0}
+  .buddy .bub::before{content:"";position:absolute;left:-12px;top:20px;border:9px solid transparent;border-right-color:var(--ink)}
+  .buddy .bub b:first-child{font-family:var(--font-display);color:var(--grape)}
+  .float{animation:float 3.2s ease-in-out infinite}
+  @keyframes float{50%{transform:translateY(-5px)}}
+  .drift{animation:dl 2.4s ease-in-out infinite alternate}
+  .drift-r{animation:dr 2.4s ease-in-out infinite alternate}
+  @keyframes dl{to{transform:translateX(-8px)}}
+  @keyframes dr{to{transform:translateX(8px)}}
+
+  /* game chip */
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{border:3px solid var(--ink);border-radius:16px;padding:8px 12px;background:#fff;display:flex;flex-direction:column;gap:6px;align-items:flex-start;flex:1 1 240px;box-shadow:0 3px 0 rgba(34,40,74,.12)}
+  .chip .nm{font-weight:800}
+  .chip .ch-btns{display:flex;gap:6px;flex-wrap:wrap}
+  .chip .ch-btns button{min-height:40px;font:700 .88rem var(--font-body);border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);padding:2px 10px;cursor:pointer}
+  .chip .ch-btns button:hover:not(:disabled){background:var(--soft)}
+  .chip .ch-btns button:disabled{cursor:default;opacity:.7}
+  .chip.right{background:#d8f8e6;border-color:var(--ok)}
+  .chip.wrong{background:#ffe1e1;border-color:var(--bad);animation:shake .35s}
+  .chip .ans{font-size:.88rem;font-weight:700}
+  @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+
+  /* kuis */
+  .q{margin:14px 0;padding:16px;border:3px solid var(--ink);border-radius:20px;background:#fff;box-shadow:0 4px 0 rgba(34,40,74,.1)}
+  .q .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:8px;margin-top:8px}
+  .q .opts button{min-height:44px;text-align:left;border:2px solid var(--ink);border-radius:14px;background:#fff;color:var(--ink);padding:8px 12px;font:600 1rem var(--font-body);cursor:pointer}
+  .q .opts button:hover:not(:disabled){background:var(--soft)}
+  .q .opts button:disabled{cursor:default}
+  .q .opts button.ok{background:#d8f8e6;border-color:var(--ok)}
+  .q .opts button.no{background:#ffe1e1;border-color:var(--bad)}
+  .q .why{display:none;margin-top:8px;font-size:.96rem;background:var(--mint);border-radius:12px;padding:8px 12px}
+  .q.answered .why{display:block}
+  .bigscore{font-family:var(--font-display);font-size:2.6rem;font-weight:800;text-align:center}
+  #confetti{position:fixed;inset:0;pointer-events:none;z-index:50;width:100%;height:100%}
+
+  .pager{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:26px;padding-top:16px;border-top:3px dashed var(--line)}
+  .status{display:flex;flex-wrap:wrap;gap:8px}
+  .status span{border:2px solid var(--ink);border-radius:12px;padding:4px 10px;font-weight:800;font-size:.9rem}
+
+  footer{color:var(--muted);padding-block:10px 40px;font-size:.88rem}
+  footer details{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:12px 16px;margin-bottom:12px}
+  footer summary{cursor:pointer;font:700 1rem var(--font-display);color:var(--ink);min-height:32px}
+  @media (max-width:640px){ body{font-size:16px} .card{padding:15px;border-radius:20px} h2{font-size:1.65rem} .slider-row{grid-template-columns:78px 1fr 96px;gap:8px} .buddy svg{flex-basis:52px;width:52px;height:60px} .q{padding:13px} }
+</style>
+</head>
+<body>
+<canvas id="confetti"></canvas>
+
+<header class="hero">
+  <div class="dots"></div>
+  <div class="wrap">
+    <div>
+      <span class="tag">IPA SMP · Kelas 7 sampai 8 · Persiapan OSN · Silabus No. 9</span>
+      <h1>Bumi dan Antariksa (IPBA)</h1>
+      <p>Mengapa ada siang dan malam? Kenapa Bulan berubah bentuk? Dari mana datangnya gempa, dan kenapa langit berlapis-lapis? Di sini kamu akan menjelajah dari Matahari sampai ke inti Bumi, lengkap dengan simulasi fase Bulan, gerhana, musim, dan lapisan atmosfer.</p>
+      <div class="buddy" style="max-width:620px"><svg class="lintang float" viewBox="0 0 64 72" aria-hidden="true"></svg><div class="bub"><b>Halo, aku Lintang!</b> Namaku artinya bintang. Aku akan menemanimu keliling tata surya lalu pulang lagi ke Bumi. Mulai dari tab pertama, ya. Tiap tab punya simulasi yang bisa kamu geser-geser.</div></div>
+    </div>
+    <div class="hero-art">
+      <svg viewBox="0 0 400 290" aria-hidden="true">
+        <defs>
+          <radialGradient id="hSun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff6c2"/><stop offset=".6" stop-color="#ffc93c"/><stop offset="1" stop-color="#ff9f43"/></radialGradient>
+          <radialGradient id="hGlow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffe17a" stop-opacity=".6"/><stop offset="1" stop-color="#ffe17a" stop-opacity="0"/></radialGradient>
+        </defs>
+        <g fill="#fff">
+          <circle cx="160" cy="30" r="1.6"/><circle cx="250" cy="22" r="1.2"/><circle cx="330" cy="60" r="1.8"/><circle cx="370" cy="200" r="1.3"/><circle cx="210" cy="260" r="1.5"/><circle cx="40" cy="250" r="1.2"/><circle cx="120" cy="70" r="1"/><circle cx="300" cy="270" r="1.1"/><circle cx="385" cy="120" r="1"/>
+        </g>
+        <path d="M250,40 L330,18" stroke="#bfe6ff" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+        <circle cx="250" cy="40" r="5" fill="#e8f6ff"/>
+        <circle cx="85" cy="150" r="95" fill="url(#hGlow)"/>
+        <circle cx="85" cy="150" r="52" fill="url(#hSun)" stroke="#22284a" stroke-width="4"/>
+        <ellipse cx="205" cy="160" rx="160" ry="58" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2.5" stroke-dasharray="6 7"/>
+        <g transform="translate(318,190)">
+          <circle r="28" fill="#3fa7f5" stroke="#22284a" stroke-width="4"/>
+          <path d="M-18,-12 q8,-8 16,-2 q6,6 -2,12 q-8,4 -14,-4z M6,4 q10,-4 14,4 q-2,10 -10,10 q-8,-4 -4,-14z" fill="#4cc38a"/>
+          <path d="M0,-28 A28,28 0 0 1 0,28 A16,28 0 0 0 0,-28z" fill="#0b1240" opacity=".45"/>
+        </g>
+        <ellipse cx="318" cy="190" rx="56" ry="20" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="2"/>
+        <circle cx="368" cy="182" r="9" fill="#e6e6ea" stroke="#22284a" stroke-width="3"/>
+      </svg>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0,22 C200,42 400,2 600,22 C800,42 1000,2 1200,22 L1200,40 L0,40Z" fill="#f3f6ff"/></svg>
+</header>
+
+<nav class="tabs" aria-label="Bagian materi">
+  <div class="wrap" id="tabbar"></div>
+</nav>
+
+<main class="wrap">
+
+<!-- 1. TATA SURYA -->
+<section class="panel" id="tatasurya">
+  <h2>Sistem Tata Surya</h2>
+  <p class="lead">Tata surya terdiri atas <b>Matahari</b> sebagai pusat dan semua benda yang terikat oleh gravitasinya: <b>8 planet</b> beserta satelitnya, <b>planet kerdil</b>, <b>asteroid</b>, <b>komet</b>, dan <b>meteoroid</b>. Matahari menyimpan hampir seluruh massa tata surya (sekitar 99,8%), sehingga semua benda lain beredar mengelilinginya.</p>
+
+  <div class="card">
+    <h3>Delapan planet</h3>
+    <p style="margin-top:0;color:var(--muted)">Klik sebuah planet untuk melihat cirinya. Urutan dari yang terdekat: Merkurius, Venus, Bumi, Mars, Jupiter, Saturnus, Uranus, Neptunus. Ukuran gambar tidak sesuai skala.</p>
+    <div class="planets" id="plGrid"></div>
+    <div class="info" id="plInfo"></div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Planet dalam (terestrial)</h3>
+      <p style="margin-top:0">Merkurius, Venus, Bumi, Mars. Orbitnya <b>di dalam sabuk asteroid</b>. Ukurannya kecil, tersusun dari <b>batuan dan logam</b> dengan permukaan padat, massa jenis besar, satelitnya sedikit atau tidak ada, dan tidak bercincin.</p>
+    </div>
+    <div class="card">
+      <h3>Planet luar (raksasa / jovian)</h3>
+      <p style="margin-top:0">Jupiter, Saturnus, Uranus, Neptunus. Orbitnya <b>di luar sabuk asteroid</b>. Ukurannya besar, sebagian besar tersusun dari <b>gas</b> (hidrogen, helium) dan es, massa jenis kecil, satelitnya banyak, dan semuanya memiliki cincin (yang paling jelas milik Saturnus).</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Game: Planet dalam atau planet luar?</h3>
+    <p style="margin-top:0">Tentukan kelompok tiap planet. <span class="score" id="pdScore">0 / 0</span></p>
+    <div class="chips" id="pdChips"></div>
+    <div class="row"><button class="btn alt" id="pdReset">Ulangi</button></div>
+  </div>
+
+  <h3>Benda-benda kecil di tata surya</h3>
+  <div class="grid2">
+    <div class="card mini"><svg viewBox="0 0 86 86" aria-hidden="true"><circle cx="43" cy="45" r="24" fill="#c9b8a6" stroke="#fff" stroke-width="2"/><circle cx="35" cy="38" r="5" fill="#a8927d"/><circle cx="52" cy="54" r="4" fill="#a8927d"/><path d="M30,58 q8,-6 16,2" stroke="#fff" stroke-width="2" fill="none" opacity=".6"/></svg>
+      <div><b class="disp" style="font-size:1.15rem">Planet kerdil</b><br>Mengorbit Matahari dan cukup besar sehingga bentuknya hampir bulat, tetapi <b>belum "membersihkan" lintasan orbitnya</b> dari benda lain. Contoh: Pluto (sejak 2006 tidak lagi disebut planet), Ceres, Eris, Haumea, Makemake.</div></div>
+    <div class="card mini"><svg viewBox="0 0 86 86" aria-hidden="true"><path d="M22,40 q6,-18 24,-16 q18,4 18,20 q-2,18 -22,20 q-18,-2 -20,-24z" fill="#8d8173" stroke="#fff" stroke-width="2"/><circle cx="38" cy="38" r="4" fill="#6f6458"/><circle cx="52" cy="50" r="3" fill="#6f6458"/><circle cx="18" cy="18" r="3" fill="#8d8173"/><circle cx="70" cy="70" r="4" fill="#8d8173"/></svg>
+      <div><b class="disp" style="font-size:1.15rem">Asteroid</b><br>Bongkahan batuan dan logam yang bentuknya tidak beraturan. Sebagian besar beredar di <b>sabuk asteroid</b> antara orbit Mars dan Jupiter.</div></div>
+    <div class="card mini"><svg viewBox="0 0 86 86" aria-hidden="true"><circle cx="8" cy="78" r="10" fill="#ffc93c"/><path d="M30,56 L80,12 L84,22 Z" fill="#bfe6ff" opacity=".75"/><path d="M30,56 L72,8 L76,14 Z" fill="#fff" opacity=".6"/><circle cx="30" cy="56" r="7" fill="#e8f6ff" stroke="#fff" stroke-width="2"/></svg>
+      <div><b class="disp" style="font-size:1.15rem">Komet</b><br>"Bola salju kotor" dari es dan debu dengan orbit sangat lonjong. Saat mendekati Matahari, esnya menguap membentuk kepala (koma) dan <b>ekor yang selalu mengarah menjauhi Matahari</b> karena didorong angin matahari dan tekanan cahaya. Contoh: komet Halley, muncul sekitar 76 tahun sekali.</div></div>
+    <div class="card mini"><svg viewBox="0 0 86 86" aria-hidden="true"><path d="M10,10 L54,46" stroke="#ffb35c" stroke-width="6" stroke-linecap="round" opacity=".7"/><path d="M20,18 L54,46" stroke="#fff3c4" stroke-width="3" stroke-linecap="round"/><circle cx="56" cy="48" r="5" fill="#fff"/><rect x="0" y="70" width="86" height="16" fill="#4cc38a"/><path d="M64,72 q4,-6 9,0z" fill="#6f6458"/></svg>
+      <div><b class="disp" style="font-size:1.15rem">Meteoroid, meteor, meteorit</b><br><b>Meteoroid</b>: batuan kecil di antariksa. Saat masuk atmosfer dan terbakar karena gesekan dengan udara, jejak cahayanya disebut <b>meteor</b> (bintang jatuh). Sisa yang tidak habis terbakar dan sampai di permukaan Bumi disebut <b>meteorit</b>.</div></div>
+  </div>
+
+  <div class="card">
+    <h3>Game: Tebak benda langit</h3>
+    <p id="blQ" style="font-size:1.08rem;font-weight:700;margin-top:0"></p>
+    <div class="row" id="blOpts"></div>
+    <div class="feedback" id="blFb"></div>
+    <div class="row"><span class="score" id="blScore">Benar: 0</span><button class="btn alt" id="blNext">Soal berikutnya</button></div>
+  </div>
+
+  <h3>Hukum Kepler (secara kualitatif)</h3>
+  <div class="grid3">
+    <div class="card"><span class="pill" style="background:var(--orange);color:#fff">Hukum I</span><br><b>Orbit planet berbentuk elips</b>, dan Matahari berada di salah satu titik fokusnya. Jadi jarak planet ke Matahari berubah-ubah: titik terdekat disebut <b>perihelion</b>, titik terjauh <b>aphelion</b>.</div>
+    <div class="card"><span class="pill" style="background:var(--grape);color:#fff">Hukum II</span><br>Garis khayal yang menghubungkan planet dan Matahari <b>menyapu luas yang sama dalam waktu yang sama</b>. Akibatnya planet bergerak <b>paling cepat di perihelion</b> dan <b>paling lambat di aphelion</b>.</div>
+    <div class="card"><span class="pill" style="background:var(--teal);color:#fff">Hukum III</span><br><b>Makin jauh planet dari Matahari, makin lama periode revolusinya.</b> Secara matematis T² sebanding dengan a³ (T periode, a jarak rata-rata). Merkurius cukup 88 hari, Neptunus butuh sekitar 165 tahun.</div>
+  </div>
+
+  <div class="card sim">
+    <h3>Simulasi Hukum II Kepler</h3>
+    <p style="margin-top:0">Orbit di bawah sengaja dibuat sangat lonjong agar terlihat jelas. Nyalakan "luas sapuan": tiap juring berwarna ditempuh dalam waktu yang <b>sama</b>, dan luasnya juga sama. Juring dekat Matahari pendek tetapi lebar, juring jauh panjang tetapi sempit.</p>
+    <svg class="stage space" id="kepSvg" viewBox="0 0 640 400" aria-label="Simulasi orbit elips planet"></svg>
+    <div class="row">
+      <button class="btn teal" id="kepPlay">Jeda</button>
+      <button class="btn alt" id="kepSweep">Tampilkan luas sapuan</button>
+    </div>
+    <div class="slider-row"><b>Laju animasi</b><input type="range" id="kepSpd" min="0.3" max="2" step="0.1" value="1" aria-label="Laju animasi"><span id="kepSpdV">1,0×</span></div>
+    <div class="readout">
+      <div>Posisi<b id="kepPos">-</b></div>
+      <div>Jarak ke Matahari<b id="kepR">-</b></div>
+      <div>Kelajuan relatif<b id="kepV">-</b></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Cek Hukum III Kepler dengan data</h3>
+    <p style="margin-top:0">a dalam satuan astronomi (SA, 1 SA = jarak rata-rata Bumi ke Matahari, sekitar 150 juta km) dan T dalam tahun. Perhatikan kolom terakhir: nilainya selalu sekitar 1.</p>
+    <div class="tbl-wrap"><table id="kep3"></table></div>
+  </div>
+</section>
+
+<!-- 2. MATAHARI -->
+<section class="panel" id="matahari">
+  <h2>Matahari: Bintang Terdekat</h2>
+  <p class="lead">Matahari adalah <b>bintang</b>, yaitu bola gas pijar raksasa (sebagian besar hidrogen dan helium) yang memancarkan cahayanya sendiri. Energinya berasal dari <b>reaksi fusi nuklir</b> di inti: hidrogen digabung menjadi helium. Diameternya sekitar 109 kali diameter Bumi.</p>
+
+  <div class="grid2 top">
+    <div class="card sim">
+      <h3>Lapisan dan aktivitas Matahari</h3>
+      <p style="margin-top:0;color:var(--muted)">Klik bagian gambar atau tombol di bawahnya.</p>
+      <svg class="stage space" id="sunSvg" viewBox="0 0 440 440" aria-label="Penampang lapisan Matahari"></svg>
+      <div class="row" id="sunBtns"></div>
+    </div>
+    <div>
+      <div class="info" id="sunInfo" style="margin-top:18px"></div>
+      <div class="card">
+        <h3>Dari dalam ke luar</h3>
+        <div class="tbl-wrap"><table>
+          <tr><th>Lapisan</th><th>Ciri singkat</th></tr>
+          <tr><td>Inti</td><td>Sekitar 15 juta °C, tempat fusi nuklir</td></tr>
+          <tr><td>Zona radiatif</td><td>Energi merambat sebagai radiasi</td></tr>
+          <tr><td>Zona konvektif</td><td>Energi dibawa arus konveksi gas</td></tr>
+          <tr><td>Fotosfer</td><td>Permukaan tampak, sekitar 5.500 °C</td></tr>
+          <tr><td>Kromosfer</td><td>Lapisan tipis kemerahan</td></tr>
+          <tr><td>Korona</td><td>Terluar, jutaan °C, tampak saat gerhana total</td></tr>
+        </table></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Aktivitas Matahari dan pengaruhnya ke Bumi</h3>
+    <div class="grid3">
+      <div><b>Bintik matahari</b><br>Bagian fotosfer yang lebih dingin sehingga tampak gelap. Jumlahnya naik turun dalam siklus sekitar 11 tahun.</div>
+      <div><b>Flare</b><br>Ledakan energi tiba-tiba di dekat bintik. Dapat mengganggu komunikasi radio, satelit, dan GPS.</div>
+      <div><b>Prominensa</b><br>Busur gas panas yang menjulang dari permukaan mengikuti medan magnet Matahari.</div>
+      <div><b>Angin matahari</b><br>Aliran partikel bermuatan dari korona. Saat mengenai atmosfer di dekat kutub, muncul cahaya warna-warni yang disebut <b>aurora</b>.</div>
+    </div>
+  </div>
+  <div class="miskon"><b class="lbl">Miskonsepsi:</b> "Matahari itu bola api yang terbakar seperti kayu." Keliru. Pembakaran biasa butuh oksigen. Energi Matahari berasal dari fusi nuklir di intinya.</div>
+  <div class="note"><b>Keselamatan:</b> jangan pernah menatap Matahari secara langsung, apalagi dengan teropong. Gunakan kacamata khusus gerhana atau proyeksi lubang jarum.</div>
+</section>
+
+<!-- 3. ROTASI DAN REVOLUSI -->
+<section class="panel" id="gerakbumi">
+  <h2>Rotasi dan Revolusi Bumi</h2>
+  <p class="lead">Bumi bergerak dengan dua cara sekaligus. <b>Rotasi</b>: berputar pada porosnya dari <b>barat ke timur</b>, satu putaran sekitar 24 jam. <b>Revolusi</b>: mengelilingi Matahari, satu putaran sekitar <b>365¼ hari</b>, dengan sumbu yang <b>miring 23,5°</b> terhadap garis tegak lurus bidang orbit.</p>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Akibat rotasi</h3>
+      <ul class="dot">
+        <li>Terjadi <b>siang dan malam</b> secara bergantian.</li>
+        <li><b>Gerak semu harian</b>: Matahari, Bulan, dan bintang tampak terbit di timur dan terbenam di barat, padahal yang berputar adalah Bumi.</li>
+        <li><b>Perbedaan waktu</b> antartempat yang berbeda bujur: 360° ditempuh dalam 24 jam, jadi <b>15° = 1 jam</b> (1° = 4 menit).</li>
+        <li>Pembelokan arah angin dan arus laut (efek Coriolis).</li>
+        <li>Bentuk Bumi sedikit pepat di kutub dan menggembung di khatulistiwa.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Akibat revolusi</h3>
+      <ul class="dot">
+        <li><b>Pergantian musim</b> (di daerah subtropis dan sedang ada 4 musim).</li>
+        <li><b>Gerak semu tahunan Matahari</b> antara 23,5° LU dan 23,5° LS.</li>
+        <li><b>Perbedaan lama siang dan malam</b> sepanjang tahun, makin terasa makin jauh dari khatulistiwa.</li>
+        <li>Rasi bintang yang tampak di malam hari berganti dari bulan ke bulan.</li>
+        <li>Dasar perhitungan kalender Masehi, termasuk tahun kabisat tiap 4 tahun.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card sim">
+    <h3>Kalkulator perbedaan waktu</h3>
+    <p style="margin-top:0">Tempat yang lebih ke <b>timur</b> lebih dulu terkena sinar Matahari, jadi jamnya <b>lebih awal (lebih besar)</b>. Geser bujur dan jam, lalu lihat jam di seluruh dunia pada strip di bawah.</p>
+    <div class="slider-row"><b>Bujur A</b><input type="range" id="tzA" min="-180" max="180" step="15" value="105" aria-label="Bujur tempat A"><span id="tzAV"></span></div>
+    <div class="slider-row"><b>Jam di A</b><input type="range" id="tzH" min="0" max="23" step="1" value="9" aria-label="Jam di tempat A"><span id="tzHV"></span></div>
+    <div class="slider-row"><b>Bujur B</b><input type="range" id="tzB" min="-180" max="180" step="15" value="0" aria-label="Bujur tempat B"><span id="tzBV"></span></div>
+    <div class="row" id="tzPre"></div>
+    <div class="scroll-x"><svg class="stage" id="tzSvg" viewBox="0 0 750 150" aria-label="Strip jam dunia"></svg></div>
+    <p style="font-size:.88rem;color:var(--muted);margin:4px 0 0">Kotak kuning: siang, kotak biru: malam. Tanda "+1 hr" atau "−1 hr" berarti tanggal di tempat itu satu hari sesudah atau sebelum tanggal di A.</p>
+    <div class="steps" id="tzSteps"></div>
+    <div class="tip" style="font-size:.95rem">Indonesia memakai tiga zona waktu: <b>WIB</b> (UTC+7, patokan 105° BT), <b>WITA</b> (UTC+8, 120° BT), dan <b>WIT</b> (UTC+9, 135° BT). Selisih tiap zona 1 jam karena bujur patokannya berbeda 15°. Garis bujur 180° dipakai sebagai acuan <b>garis batas tanggal internasional</b>: di sebelah baratnya tanggal sudah lebih maju satu hari.</div>
+  </div>
+
+  <div class="card sim">
+    <h3>Simulasi revolusi dan musim</h3>
+    <p style="margin-top:0">Geser tanggal. Perhatikan sumbu Bumi selalu miring ke arah yang sama. Belahan yang condong <b>ke arah Matahari</b> menerima sinar lebih tegak dan siangnya lebih panjang, sehingga mengalami musim panas.</p>
+    <svg class="stage space" id="ssSvg" viewBox="0 0 640 330" aria-label="Orbit Bumi mengelilingi Matahari"></svg>
+    <div class="slider-row"><b>Tanggal</b><input type="range" id="ssDay" min="0" max="364" step="1" value="171" aria-label="Tanggal"><span id="ssDayV"></span></div>
+    <div class="row" id="ssPre"></div>
+    <div class="grid2" style="margin-top:8px">
+      <div>
+        <svg class="stage space" id="ssGlobe" viewBox="0 0 320 260" aria-label="Posisi semu Matahari terhadap lintang Bumi"></svg>
+      </div>
+      <div class="readout" style="align-content:start;margin-top:0">
+        <div>Matahari tegak lurus di<b id="ssLat">-</b></div>
+        <div>Belahan Bumi utara<b id="ssN">-</b></div>
+        <div>Belahan Bumi selatan<b id="ssS">-</b></div>
+        <div>Siang lebih panjang di<b id="ssLong">-</b></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Gerak semu tahunan Matahari</h3>
+    <div class="tbl-wrap"><table>
+      <tr><th>Tanggal</th><th>Matahari tampak tegak lurus di</th><th>Belahan Bumi utara</th><th>Belahan Bumi selatan</th></tr>
+      <tr><td>21 Maret</td><td>Khatulistiwa (0°)</td><td>Awal musim semi</td><td>Awal musim gugur</td></tr>
+      <tr><td>21 Juni</td><td>23,5° LU (garis balik utara)</td><td>Awal musim panas, siang terpanjang</td><td>Awal musim dingin</td></tr>
+      <tr><td>23 September</td><td>Khatulistiwa (0°)</td><td>Awal musim gugur</td><td>Awal musim semi</td></tr>
+      <tr><td>22 Desember</td><td>23,5° LS (garis balik selatan)</td><td>Awal musim dingin</td><td>Awal musim panas, siang terpanjang</td></tr>
+    </table></div>
+    <p>Pada 21 Maret dan 23 September, panjang siang dan malam di seluruh Bumi hampir sama, masing-masing sekitar 12 jam (ekuinoks).</p>
+  </div>
+  <div class="miskon"><b class="lbl">Miskonsepsi:</b> "Musim panas terjadi karena Bumi sedang dekat dengan Matahari." Keliru. Bumi justru paling dekat dengan Matahari (perihelion) sekitar awal Januari, saat belahan utara sedang musim dingin. Penyebab musim adalah <b>kemiringan sumbu Bumi</b>.</div>
+  <div class="tip">Indonesia terletak di sekitar khatulistiwa, jadi tidak mengalami empat musim. Kita mengenal <b>musim hujan</b> dan <b>musim kemarau</b> yang dipengaruhi <b>angin muson</b>. Angin ini terjadi karena perbedaan pemanasan Benua Asia dan Australia yang bergantian mengikuti gerak semu tahunan Matahari.</div>
+</section>
+
+<!-- 4. BULAN -->
+<section class="panel" id="bulan">
+  <h2>Bulan, Gerhana, dan Pasang Surut</h2>
+  <p class="lead">Bulan adalah satelit alami Bumi. Diameternya sekitar ¼ diameter Bumi dan jarak rata-ratanya sekitar 384.000 km. Bulan <b>tidak memancarkan cahaya sendiri</b>; yang kita lihat adalah cahaya Matahari yang dipantulkan. Waktu rotasi Bulan sama dengan waktu revolusinya, sehingga sisi yang menghadap Bumi selalu sama.</p>
+
+  <div class="card sim">
+    <h3>Simulasi fase Bulan</h3>
+    <p style="margin-top:0">Seret Bulan di orbitnya (atau pakai slider). Gambar kiri adalah tampak atas dari kutub utara, gambar kanan adalah bentuk Bulan yang terlihat dari Bumi.</p>
+    <div class="grid2">
+      <svg class="stage space" id="mnSvg" viewBox="0 0 520 400" aria-label="Orbit Bulan mengelilingi Bumi, tampak atas"></svg>
+      <div style="display:flex;align-items:center;justify-content:center">
+        <svg class="stage space" id="mnView" viewBox="0 0 200 200" style="max-width:300px;margin-inline:auto" aria-label="Bentuk Bulan dilihat dari Bumi"></svg>
+      </div>
+    </div>
+    <div class="readout">
+      <div>Fase<b id="mnName">-</b></div>
+      <div>Umur Bulan<b id="mnAge">-</b></div>
+      <div>Bagian tersinari<b id="mnPct">-</b></div>
+      <div>Terbit sekitar pukul<b id="mnRise">-</b></div>
+    </div>
+    <div class="slider-row"><b>Posisi Bulan</b><input type="range" id="mnAng" min="0" max="359" step="1" value="60" aria-label="Posisi Bulan di orbit"><span id="mnAngV"></span></div>
+    <div class="row"><button class="btn teal" id="mnPlay">Putar</button></div>
+    <div class="out" id="mnNote" style="font-size:1.02rem;font-family:var(--font-body)"></div>
+    <p style="font-size:.9rem;color:var(--muted)">Bentuk Bulan digambar untuk pengamat di belahan Bumi utara. Dari Indonesia yang dekat khatulistiwa, Bulan sabit sering tampak "rebah" seperti perahu.</p>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Urutan fase</h3>
+      <p style="margin-top:0">Bulan baru → sabit awal → kuartal pertama (setengah) → cembung awal → purnama → cembung akhir → kuartal ketiga (setengah) → sabit akhir → bulan baru lagi.</p>
+      <p>Dari bulan baru ke bulan baru berikutnya butuh sekitar <b>29,5 hari</b> (satu bulan sinodis). Inilah dasar <b>kalender Hijriah</b>, yang setahunnya sekitar 354 hari.</p>
+    </div>
+    <div class="card">
+      <h3>Kenapa fase terjadi?</h3>
+      <p style="margin-top:0">Separuh Bulan <b>selalu</b> tersinari Matahari. Yang berubah adalah <b>berapa banyak bagian terang itu yang menghadap ke Bumi</b>, karena posisi Bulan di orbitnya terus berpindah.</p>
+      <div class="miskon" style="margin-bottom:0"><b class="lbl">Miskonsepsi:</b> "Fase Bulan disebabkan bayangan Bumi." Keliru. Bayangan Bumi hanya mengenai Bulan saat gerhana Bulan.</div>
+    </div>
+  </div>
+
+  <div class="card sim">
+    <h3>Simulasi gerhana</h3>
+    <div class="modebar" id="ecMode"></div>
+    <svg class="stage space" id="ecSvg" viewBox="0 0 640 340" aria-label="Simulasi gerhana"></svg>
+    <div id="ecCtrl"></div>
+    <div class="out" id="ecOut" style="font-size:1.02rem;font-family:var(--font-body)"></div>
+    <div class="legend"><span><i style="background:#05081f"></i>Umbra (bayangan inti)</span><span><i style="background:#525a8c"></i>Penumbra (bayangan kabur)</span><span><i style="background:#2c346a"></i>Antumbra</span></div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Gerhana Matahari</h3>
+      <p style="margin-top:0"><b>Syarat:</b> fase <b>bulan baru</b>, posisi <b>Matahari, Bulan, Bumi</b> segaris, sehingga bayangan Bulan jatuh ke Bumi. Hanya dialami di siang hari, di daerah yang terkena bayangan.</p>
+      <ul class="dot">
+        <li><b>Total</b>: pengamat berada di umbra Bulan. Langit gelap sesaat, korona tampak.</li>
+        <li><b>Sebagian</b>: pengamat berada di penumbra; hanya sebagian Matahari tertutup.</li>
+        <li><b>Cincin</b>: Bulan sedang jauh dari Bumi sehingga tampak lebih kecil; umbranya tidak sampai ke Bumi dan pengamat di antumbra melihat cincin cahaya.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Gerhana Bulan</h3>
+      <p style="margin-top:0"><b>Syarat:</b> fase <b>purnama</b>, posisi <b>Matahari, Bumi, Bulan</b> segaris, sehingga Bulan masuk ke bayangan Bumi. Dapat dilihat dari semua tempat di Bumi yang sedang malam.</p>
+      <ul class="dot">
+        <li><b>Total</b>: seluruh Bulan masuk umbra Bumi. Bulan tampak merah tembaga karena cahaya merah dibiaskan atmosfer Bumi.</li>
+        <li><b>Sebagian</b>: hanya sebagian Bulan masuk umbra.</li>
+        <li><b>Penumbra</b>: Bulan hanya masuk penumbra; Bulan sedikit meredup dan sulit dibedakan.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="note"><b>Kenapa gerhana tidak terjadi setiap bulan?</b> Bidang orbit Bulan miring sekitar 5° terhadap bidang orbit Bumi (ekliptika). Biasanya saat bulan baru atau purnama, Bulan lewat sedikit di atas atau di bawah garis Matahari dan Bumi. Gerhana hanya terjadi jika bulan baru atau purnama jatuh di dekat <b>titik simpul</b>, yaitu titik potong kedua bidang orbit.</div>
+
+  <div class="card">
+    <h3>Pasang surut air laut</h3>
+    <p style="margin-top:0">Pasang surut terutama disebabkan <b>gaya gravitasi Bulan</b> dan juga Matahari. Pengaruh Bulan lebih besar karena jaraknya jauh lebih dekat (pengaruh Matahari sekitar separuhnya). Air laut menggembung di sisi yang menghadap Bulan dan di sisi sebaliknya, sehingga di banyak tempat terjadi dua kali pasang dan dua kali surut dalam sehari.</p>
+    <div class="grid2">
+      <div><svg class="svgfig" id="tideA" viewBox="0 0 320 200" aria-label="Pasang purnama"></svg>
+        <p><b>Pasang purnama</b> (pasang tertinggi): saat <b>bulan baru dan purnama</b>. Matahari, Bumi, dan Bulan segaris sehingga gaya pasangnya saling menguatkan. Pasang sangat tinggi, surut sangat rendah.</p></div>
+      <div><svg class="svgfig" id="tideB" viewBox="0 0 320 200" aria-label="Pasang perbani"></svg>
+        <p><b>Pasang perbani</b> (pasang terendah): saat <b>kuartal pertama dan kuartal ketiga</b>. Arah tarikan Matahari dan Bulan membentuk sudut 90° sehingga saling melemahkan. Selisih pasang dan surut kecil.</p></div>
+    </div>
+    <div class="tip" style="margin-bottom:0">Manfaat pasang surut: membantu nelayan keluar dan masuk pelabuhan, mengisi tambak garam dan tambak ikan, serta dapat dimanfaatkan untuk pembangkit listrik tenaga pasang surut.</div>
+  </div>
+</section>
+
+<!-- 5. STRUKTUR BUMI -->
+<section class="panel" id="struktur">
+  <h2>Struktur Bumi dan Lempeng Tektonik</h2>
+  <p class="lead">Bumi tersusun berlapis seperti telur: <b>kerak</b> (kulit), <b>mantel</b> (putih telur), dan <b>inti</b> (kuning telur). Para ahli mengetahuinya dari cara gelombang gempa merambat dan dipantulkan di dalam Bumi. Jari-jari Bumi sekitar 6.370 km.</p>
+
+  <div class="grid2 top">
+    <div class="card sim">
+      <h3>Penampang Bumi</h3>
+      <p style="margin-top:0;color:var(--muted)">Klik lapisan untuk melihat cirinya. Tebal kerak dibesarkan agar terlihat.</p>
+      <svg class="stage space" id="erSvg" viewBox="0 0 470 400" aria-label="Penampang lapisan Bumi"></svg>
+      <div class="row" id="erBtns"></div>
+    </div>
+    <div>
+      <div class="info" id="erInfo" style="margin-top:18px"></div>
+      <div class="card">
+        <h3>Kedalaman lapisan (dibulatkan)</h3>
+        <div class="tbl-wrap"><table>
+          <tr><th>Lapisan</th><th>Kedalaman</th><th>Wujud</th></tr>
+          <tr><td>Kerak</td><td>0 sampai sekitar 5 km (samudra) atau 30 sampai 70 km (benua)</td><td>Padat</td></tr>
+          <tr><td>Mantel</td><td>sampai sekitar 2.900 km</td><td>Padat, bagian atas (astenosfer) lunak dan bisa mengalir perlahan</td></tr>
+          <tr><td>Inti luar</td><td>2.900 sampai 5.100 km</td><td>Cair</td></tr>
+          <tr><td>Inti dalam</td><td>5.100 sampai 6.370 km</td><td>Padat</td></tr>
+        </table></div>
+        <p style="margin-bottom:0"><b>Litosfer</b> = kerak + bagian paling atas mantel yang kaku. Litosfer inilah yang terpecah menjadi lempeng-lempeng.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Lempeng tektonik</h3>
+    <p style="margin-top:0">Litosfer terpecah menjadi lempeng-lempeng yang "mengapung" dan bergerak sangat lambat (beberapa sentimeter per tahun) di atas astenosfer. Penggeraknya adalah <b>arus konveksi</b> di mantel. Indonesia berada di pertemuan tiga lempeng besar: <b>Eurasia</b>, <b>Indo-Australia</b>, dan <b>Pasifik</b>. Itulah sebabnya Indonesia kaya gunung api dan sering mengalami gempa.</p>
+    <div class="modebar" id="bdMode"></div>
+    <svg class="stage" id="bdSvg" viewBox="0 0 600 270" aria-label="Jenis batas lempeng" style="max-width:820px;margin-inline:auto"></svg>
+    <div class="info" id="bdInfo"></div>
+  </div>
+
+  <div class="card">
+    <h3>Game: Batas lempeng apa?</h3>
+    <p style="margin-top:0">Tentukan jenis batas lempeng untuk tiap contoh. <span class="score" id="bgScore">0 / 0</span></p>
+    <div class="chips" id="bgChips"></div>
+    <div class="row"><button class="btn alt" id="bgReset">Ulangi</button></div>
+  </div>
+</section>
+
+<!-- 6. BENCANA GEOLOGI -->
+<section class="panel" id="bencana">
+  <h2>Gempa, Gunung Api, Tsunami, dan Mitigasinya</h2>
+  <p class="lead">Gerak lempeng membuat batuan di sekitar batasnya tertekan dan menyimpan energi. Saat batuan tidak kuat lagi menahan, batuan patah dan bergeser tiba-tiba, lalu energinya dilepas sebagai getaran: itulah <b>gempa tektonik</b>.</p>
+
+  <div>
+    <div class="card">
+      <h3>Anatomi gempa</h3>
+      <svg class="svgfig" id="eqSvg" viewBox="0 0 600 300" style="max-width:720px;margin-inline:auto" aria-label="Hiposentrum dan episentrum gempa"></svg>
+      <ul class="dot">
+        <li><b>Hiposentrum</b> (fokus): titik sumber gempa di dalam Bumi.</li>
+        <li><b>Episentrum</b>: titik di permukaan Bumi yang tepat berada di atas hiposentrum. Guncangan biasanya paling kuat di sekitarnya.</li>
+        <li><b>Seismograf</b>: alat pencatat getaran gempa; hasil catatannya disebut <b>seismogram</b>.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Gelombang gempa</h3>
+      <div class="tbl-wrap"><table>
+        <tr><th>Gelombang</th><th>Ciri</th></tr>
+        <tr><td>Primer (P)</td><td>Longitudinal, paling cepat, tiba paling awal; dapat melewati zat padat, cair, dan gas.</td></tr>
+        <tr><td>Sekunder (S)</td><td>Transversal, lebih lambat; <b>hanya melewati zat padat</b>. Gelombang S tidak menembus inti luar, inilah bukti bahwa inti luar cair.</td></tr>
+        <tr><td>Permukaan</td><td>Merambat di permukaan, paling lambat tetapi paling merusak.</td></tr>
+      </table></div>
+      <p style="margin-bottom:0">Makin besar selisih waktu tiba gelombang P dan S di sebuah stasiun, makin jauh stasiun itu dari episentrum.</p>
+    </div>
+  </div>
+
+  <div class="card sim">
+    <h3>Magnitudo dan intensitas</h3>
+    <p style="margin-top:0"><b>Magnitudo</b> menyatakan besar energi yang dilepaskan di sumber gempa (skala Richter atau magnitudo momen). Satu gempa hanya punya satu nilai magnitudo. Naik <b>1</b> angka magnitudo berarti amplitudo getaran pada seismogram sekitar <b>10 kali</b> lebih besar dan energinya sekitar <b>32 kali</b> lebih besar. Bandingkan dua gempa berikut.</p>
+    <div class="slider-row"><b>Gempa 1</b><input type="range" id="mgA" min="3" max="9" step="0.1" value="5" aria-label="Magnitudo gempa 1"><span id="mgAV"></span></div>
+    <div class="slider-row"><b>Gempa 2</b><input type="range" id="mgB" min="3" max="9" step="0.1" value="7" aria-label="Magnitudo gempa 2"><span id="mgBV"></span></div>
+    <svg class="stage" id="mgSvg" viewBox="0 0 640 230" aria-label="Seismogram dua gempa"></svg>
+    <div class="out" id="mgOut"></div>
+    <p><b>Intensitas</b> (misalnya skala MMI, angka Romawi I sampai XII) menyatakan seberapa kuat guncangan <b>dirasakan dan dampaknya di suatu tempat</b>. Satu gempa bisa berintensitas tinggi di dekat episentrum dan rendah di tempat yang jauh. Contoh: I tidak terasa, IV terasa banyak orang di dalam rumah, VII bangunan biasa mulai rusak, XII hampir semua bangunan hancur.</p>
+  </div>
+
+  <div>
+    <div class="card">
+      <h3>Gunung api</h3>
+      <svg class="svgfig" id="vcSvg" viewBox="0 0 600 330" style="max-width:720px;margin-inline:auto" aria-label="Penampang gunung api"></svg>
+      <p>Gunung api terbentuk ketika <b>magma</b> dari dalam Bumi naik ke permukaan. Di Indonesia, sebagian besar gunung api terbentuk di zona subduksi dan berderet dari Sumatra, Jawa, Nusa Tenggara, sampai Sulawesi dan Maluku. Indonesia termasuk <b>Cincin Api Pasifik</b> dan memiliki lebih dari 100 gunung api aktif.</p>
+      <ul class="dot">
+        <li><b>Lava</b>: magma yang sudah keluar ke permukaan.</li>
+        <li><b>Awan panas</b> (aliran piroklastik): campuran gas panas dan material vulkanik yang meluncur sangat cepat menuruni lereng. Sangat mematikan.</li>
+        <li><b>Lahar</b>: aliran material vulkanik bercampur air (misalnya air hujan) yang mengalir lewat sungai.</li>
+        <li><b>Abu vulkanik</b>: mengganggu pernapasan dan penerbangan.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Bentuk gunung api</h3>
+      <div class="tbl-wrap"><table>
+        <tr><th>Bentuk</th><th>Ciri</th><th>Contoh</th></tr>
+        <tr><td>Strato (kerucut)</td><td>Berlapis lava dan material lepas, lereng curam. Paling banyak di Indonesia.</td><td>Merapi, Semeru</td></tr>
+        <tr><td>Perisai</td><td>Lereng sangat landai, lava encer meleleh jauh.</td><td>Mauna Loa (Hawaii)</td></tr>
+        <tr><td>Maar</td><td>Kawah berbentuk cekungan bekas letusan eksplosif, sering terisi air menjadi danau.</td><td>Danau-danau di sekitar Gunung Lamongan (Jawa Timur)</td></tr>
+      </table></div>
+      <h3>Status gunung api (PVMBG)</h3>
+      <div class="status">
+        <span style="background:#d8f8e6">Level I Normal</span><span style="background:#fff4cc">Level II Waspada</span><span style="background:#ffe1c4">Level III Siaga</span><span style="background:#ffd0d0">Level IV Awas</span>
+      </div>
+      <p>Manfaat gunung api: tanah di sekitarnya subur, sumber bahan tambang dan pasir, energi panas bumi, serta objek wisata.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Tsunami</h3>
+    <svg class="svgfig" id="tsSvg" viewBox="0 0 640 240" aria-label="Proses terjadinya tsunami"></svg>
+    <div class="grid2">
+      <div>
+        <p style="margin-top:0"><b>Tsunami</b> adalah gelombang laut besar yang terjadi karena dasar laut terangkat atau turun secara tiba-tiba. Penyebabnya: gempa besar yang dangkal di dasar laut (paling sering), longsor bawah laut, atau letusan gunung api di laut (misalnya Krakatau tahun 1883).</p>
+        <p>Di laut dalam, tsunami melaju sangat cepat (bisa secepat pesawat jet) tetapi tingginya kecil. Mendekati pantai yang dangkal, lajunya berkurang dan gelombangnya meninggi.</p>
+      </div>
+      <div>
+        <b>Tanda-tanda alam tsunami</b>
+        <ul class="dot">
+          <li>Gempa kuat terasa di daerah pantai.</li>
+          <li><b>Air laut surut tiba-tiba</b> secara tidak wajar.</li>
+          <li>Terdengar suara gemuruh dari arah laut.</li>
+        </ul>
+        Jika ada tanda ini, <b>segera lari ke tempat tinggi</b> atau menjauh dari pantai tanpa menunggu sirene.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Mitigasi bencana di Indonesia</h3>
+    <p style="margin-top:0">Mitigasi adalah upaya mengurangi risiko dan dampak bencana. Lembaga yang terlibat antara lain <b>BMKG</b> (gempa, tsunami, cuaca), <b>PVMBG</b> (gunung api), serta <b>BNPB</b> dan <b>BPBD</b> (penanggulangan bencana).</p>
+    <div class="grid3">
+      <div class="tip" style="margin:0"><b>Sebelum</b><br>Bangun rumah tahan gempa, kenali jalur evakuasi dan titik kumpul, ikut simulasi bencana, siapkan tas siaga (air, makanan, senter, obat, dokumen penting).</div>
+      <div class="note" style="margin:0"><b>Saat gempa</b><br><b>Merunduk, berlindung, berpegangan</b> (di bawah meja yang kuat). Jauhi kaca dan lemari. Di luar ruangan, jauhi bangunan, pohon, dan tiang listrik. Di pantai, segera menuju tempat tinggi.</div>
+      <div class="miskon" style="margin:0"><b>Sesudah</b><br>Keluar dengan tertib, jangan memakai lift, waspadai gempa susulan, periksa luka, dan ikuti informasi resmi BMKG atau BPBD. Jangan mudah percaya kabar bohong (hoaks).</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Game: Tepat atau keliru?</h3>
+    <p style="margin-top:0">Nilai setiap tindakan berikut. <span class="score" id="mtScore">0 / 0</span></p>
+    <div class="chips" id="mtChips"></div>
+    <div class="row"><button class="btn alt" id="mtReset">Ulangi</button></div>
+  </div>
+</section>
+
+<!-- 7. ATMOSFER -->
+<section class="panel" id="atmosfer">
+  <h2>Lapisan Atmosfer</h2>
+  <p class="lead">Atmosfer adalah selimut udara yang menyelubungi Bumi, tertahan oleh gravitasi. Komposisinya sebagian besar <b>nitrogen (sekitar 78%)</b> dan <b>oksigen (sekitar 21%)</b>, sisanya argon, karbon dioksida, uap air, dan gas lain. Berdasarkan perubahan suhu terhadap ketinggian, atmosfer dibagi menjadi lima lapisan.</p>
+
+  <div class="card sim">
+    <h3>Naik dari permukaan Bumi ke antariksa</h3>
+    <p style="margin-top:0">Geser ketinggian. Kiri: lapisan atmosfer (skala tinggi tidak seragam agar semua lapisan muat). Kanan: grafik suhu terhadap ketinggian. Perhatikan suhu turun, naik, turun, lalu naik lagi.</p>
+    <svg class="stage" id="atSvg" viewBox="0 0 680 540" aria-label="Lapisan atmosfer dan grafik suhu"></svg>
+    <div class="slider-row"><b>Ketinggian</b><input type="range" id="atH" min="0" max="1000" step="1" value="60" aria-label="Ketinggian"><span id="atHV"></span></div>
+    <div class="readout">
+      <div>Lapisan<b id="atL">-</b></div>
+      <div>Suhu kira-kira<b id="atT">-</b></div>
+      <div>Kecenderungan suhu<b id="atTr">-</b></div>
+    </div>
+    <div class="info" id="atInfo"></div>
+  </div>
+
+  <div class="card">
+    <h3>Ringkasan lapisan</h3>
+    <div class="tbl-wrap"><table id="atTbl"></table></div>
+    <p style="margin-bottom:0">Batas antarlapisan diberi akhiran <b>-pause</b>: tropopause, stratopause, mesopause. Ketinggian setiap batas berbeda-beda menurut tempat dan waktu, jadi angka di atas adalah perkiraan.</p>
+  </div>
+
+  <div class="miskon"><b class="lbl">Miskonsepsi:</b> "Makin tinggi, makin dingin." Hanya benar di troposfer dan mesosfer. Di stratosfer suhu naik karena ozon menyerap sinar UV, dan di termosfer suhu naik sangat tinggi.</div>
+  <div class="note"><b>Lapisan ozon</b> melindungi makhluk hidup dari sinar UV yang dapat menyebabkan kanker kulit dan merusak mata. Ozon dapat menipis karena gas CFC (dulu banyak dipakai di kulkas, AC, dan semprotan aerosol). Karena itu penggunaan CFC kini dilarang di banyak negara.</div>
+
+  <div class="card">
+    <h3>Game: Lapisan apa?</h3>
+    <p id="alQ" style="font-size:1.08rem;font-weight:700;margin-top:0"></p>
+    <div class="row" id="alOpts"></div>
+    <div class="feedback" id="alFb"></div>
+    <div class="row"><span class="score" id="alScore">Benar: 0</span><button class="btn alt" id="alNext">Soal berikutnya</button></div>
+  </div>
+</section>
+
+<!-- 8. KUIS -->
+<section class="panel" id="kuis">
+  <h2>Kuis Akhir</h2>
+  <p class="lead">Delapan soal untuk mengecek pemahamanmu. Pembahasan muncul setelah kamu menjawab tiap soal, dan ringkasan hasil muncul di akhir.</p>
+  <p><span class="score" id="quizProg">Terjawab: 0 / 8</span></p>
+  <div id="quizBox"></div>
+  <div class="card" id="quizResult" style="display:none">
+    <div class="bigscore" id="quizScore"></div>
+    <p style="text-align:center" id="quizMsg"></p>
+    <div id="quizReview"></div>
+    <div style="text-align:center"><button class="btn grape" id="quizRetry">Ulangi kuis</button></div>
+  </div>
+</section>
+
+</main>
+<footer class="wrap">
+  <details>
+    <summary>Tentang gambar</summary>
+    <p style="margin:6px 0 0">Semua ilustrasi, diagram, dan simulasi di halaman ini digambar khusus dengan SVG, tanpa foto dari internet. Gambar tidak sesuai skala sebenarnya. Angka-angka dibulatkan mengikuti buku IPA SMP.</p>
+  </details>
+  <p style="text-align:center;margin:0">Media pembelajaran interaktif · Bumi dan Antariksa (IPBA) · IPA SMP Persiapan OSN</p>
+</footer>
+
+<script>
+/* ---------- util ---------- */
+const $ = id => document.getElementById(id);
+const shuffle = a => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+const id_ = (x, d) => (+x).toFixed(d).replace('.', ',');
+const TAU = Math.PI * 2;
+const INK = '#22284a';
+const pad2 = n => String(n).padStart(2, '0');
+
+/* ---------- tabs ---------- */
+const sections = [
+  ['tatasurya','Tata Surya','#ff9f43'],
+  ['matahari','Matahari','#e07b00'],
+  ['gerakbumi','Rotasi & Revolusi','#3fa7f5'],
+  ['bulan','Bulan & Gerhana','#7b61ff'],
+  ['struktur','Struktur Bumi','#b5654a'],
+  ['bencana','Gempa & Gunung Api','#ff6b6b'],
+  ['atmosfer','Atmosfer','#20bfa9'],
+  ['kuis','Kuis','#22284a']
+];
+const tabbar = $('tabbar');
+sections.forEach(([id, name, color], i) => {
+  const b = document.createElement('button');
+  b.className = 'tab'; b.dataset.id = id;
+  b.innerHTML = `<span class="num" style="background:${color}"><span>${i+1}</span></span>${name}`;
+  b.onclick = () => show(id);
+  tabbar.appendChild(b);
+});
+sections.forEach(([id], i) => {
+  const p = document.createElement('div'); p.className = 'pager';
+  const prev = sections[i-1], next = sections[i+1];
+  p.innerHTML = (prev ? `<button class="btn alt" data-go="${prev[0]}">← ${prev[1]}</button>` : '<span></span>') +
+                (next ? `<button class="btn grape" data-go="${next[0]}">${next[1]} →</button>` : '');
+  $(id).appendChild(p);
+});
+document.querySelectorAll('[data-go]').forEach(b => b.onclick = () => show(b.dataset.go));
+let current = '';
+function show(id){
+  current = id;
+  document.querySelectorAll('section.panel').forEach(s => s.classList.toggle('show', s.id === id));
+  document.querySelectorAll('.tab').forEach(t => {
+    t.classList.toggle('active', t.dataset.id === id);
+    if (t.dataset.id === id) { t.classList.add('done'); t.scrollIntoView({block:'nearest', inline:'center'}); }
+  });
+  window.scrollTo({top: document.querySelector('nav.tabs').offsetTop, behavior:'smooth'});
+  try { localStorage.setItem('ipba-tab', id); } catch(e){}
+}
+
+/* ---------- maskot Lintang ---------- */
+function lintang(){
+  let pts = '';
+  for (let i = 0; i < 10; i++) { const a = -Math.PI/2 + i * Math.PI / 5, r = i % 2 ? 13 : 29; pts += `${(32 + r*Math.cos(a)).toFixed(1)},${(38 + r*Math.sin(a)).toFixed(1)} `; }
+  return `<polygon points="${pts}" fill="#ffc93c" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="26" cy="36" r="3" fill="${INK}"/><circle cx="38" cy="36" r="3" fill="${INK}"/><circle cx="27" cy="35" r="1" fill="#fff"/><circle cx="39" cy="35" r="1" fill="#fff"/>
+    <path d="M27,43 Q32,48 37,43" fill="none" stroke="${INK}" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="21" cy="42" r="2.6" fill="#ff6b6b" opacity=".55"/><circle cx="43" cy="42" r="2.6" fill="#ff6b6b" opacity=".55"/>`;
+}
+document.querySelectorAll('svg.lintang').forEach(el => el.innerHTML = lintang());
+
+/* ---------- game generik ---------- */
+function chipsGame(box, scoreEl, items, choices, resetBtn){
+  function build(){
+    let right = 0, done = 0;
+    const list = shuffle(items);
+    box.innerHTML = list.map((it, i) => `<div class="chip" data-i="${i}"><span class="nm">${it[0]}</span><span class="ch-btns">${choices.map(c => `<button data-c="${c}">${c}</button>`).join('')}</span><span class="ans"></span></div>`).join('');
+    scoreEl.textContent = `0 / ${list.length}`;
+    box.querySelectorAll('.chip').forEach(ch => {
+      const it = list[+ch.dataset.i];
+      ch.querySelectorAll('button').forEach(b => b.onclick = () => {
+        if (ch.dataset.done) return;
+        ch.dataset.done = '1'; done++;
+        const ok = b.dataset.c === it[1];
+        ch.classList.add(ok ? 'right' : 'wrong'); if (ok) right++;
+        ch.querySelector('.ans').textContent = (ok ? 'Benar! ' : `Jawabannya: ${it[1]}. `) + (it[2] || '');
+        ch.querySelectorAll('button').forEach(x => x.disabled = true);
+        scoreEl.textContent = `${right} / ${list.length}`;
+        if (done === list.length && right >= list.length - 1) confetti();
+      });
+    });
+  }
+  resetBtn.onclick = build; build();
+}
+function rotGame(qEl, optsEl, fbEl, scoreEl, nextBtn, cases, all, prefix){
+  let order = shuffle(cases), idx = -1, right = 0, done = false;
+  function next(){
+    idx = (idx + 1) % order.length; done = false;
+    const [q, a] = order[idx];
+    const opts = shuffle([a, ...shuffle(all.filter(n => n !== a)).slice(0, 3)]);
+    qEl.textContent = prefix + q; fbEl.textContent = '';
+    optsEl.innerHTML = opts.map(o => `<button class="btn alt" data-o="${o}">${o}</button>`).join('');
+    optsEl.querySelectorAll('button').forEach(b => b.onclick = () => {
+      if (done) return; done = true;
+      const ok = b.dataset.o === a; if (ok) right++;
+      b.style.background = ok ? '#d8f8e6' : '#ffe1e1';
+      fbEl.className = 'feedback ' + (ok ? 'ok' : 'bad');
+      fbEl.textContent = ok ? 'Benar!' : `Belum tepat. Jawabannya ${a}.`;
+      scoreEl.textContent = `Benar: ${right}`;
+      if (ok && right % 5 === 0) confetti();
+    });
+  }
+  nextBtn.onclick = next; next();
+}
+
+/* ========== 1. TATA SURYA ========== */
+const PL = [
+  {n:'Merkurius', g:'Planet dalam', d:'0,39', T:'88 hari', D:'0,38', c:'#a8a29e', r:12,
+   ciri:'Planet terkecil dan terdekat ke Matahari. Hampir tidak punya atmosfer, sehingga siangnya sangat panas dan malamnya sangat dingin. Permukaannya penuh kawah seperti Bulan. Tidak punya satelit.'},
+  {n:'Venus', g:'Planet dalam', d:'0,72', T:'225 hari', D:'0,95', c:'#e9c46a', r:19,
+   ciri:'Planet terpanas, bukan Merkurius, karena atmosfernya sangat tebal dan kaya karbon dioksida sehingga efek rumah kacanya kuat. Berotasi berlawanan arah dengan kebanyakan planet. Paling terang dilihat dari Bumi dan dijuluki bintang fajar atau bintang senja. Tidak punya satelit.'},
+  {n:'Bumi', g:'Planet dalam', d:'1', T:'365¼ hari', D:'1', c:'#3fa7f5', r:20,
+   ciri:'Satu-satunya planet yang diketahui memiliki kehidupan dan air cair di permukaannya. Atmosfernya kaya nitrogen dan oksigen. Punya satu satelit alami, yaitu Bulan.'},
+  {n:'Mars', g:'Planet dalam', d:'1,52', T:'687 hari (sekitar 1,9 tahun)', D:'0,53', c:'#d9603b', r:15,
+   ciri:'Dijuluki planet merah karena tanahnya mengandung besi oksida (karat). Ada gunung api raksasa Olympus Mons dan es di kedua kutubnya. Punya dua satelit kecil, Phobos dan Deimos.'},
+  {n:'Jupiter', g:'Planet luar', d:'5,2', T:'11,9 tahun', D:'11', c:'#d9a066', r:32,
+   ciri:'Planet terbesar, raksasa gas yang sebagian besar tersusun dari hidrogen dan helium. Memiliki Bintik Merah Besar, yaitu badai raksasa yang sudah berlangsung ratusan tahun. Satelitnya sangat banyak; empat yang terbesar adalah Io, Europa, Ganymede, dan Callisto.'},
+  {n:'Saturnus', g:'Planet luar', d:'9,5', T:'29,5 tahun', D:'9,4', c:'#e8cf8a', r:24,
+   ciri:'Raksasa gas dengan sistem cincin paling jelas, tersusun dari bongkahan es dan batu. Massa jenis rata-ratanya lebih kecil daripada air. Satelit terbesarnya, Titan, memiliki atmosfer tebal.'},
+  {n:'Uranus', g:'Planet luar', d:'19,2', T:'84 tahun', D:'4', c:'#7fd6d9', r:20,
+   ciri:'Raksasa es berwarna biru kehijauan karena gas metana. Sumbu rotasinya hampir rebah, sehingga planet ini seolah berotasi sambil menggelinding di orbitnya.'},
+  {n:'Neptunus', g:'Planet luar', d:'30,1', T:'165 tahun', D:'3,9', c:'#3f6fe0', r:20,
+   ciri:'Planet terjauh dari Matahari, raksasa es berwarna biru tua. Anginnya paling kencang di tata surya. Keberadaannya diramalkan lewat perhitungan sebelum akhirnya diamati dengan teleskop.'}
+];
+function planetIcon(p){
+  const r = p.r, c = 40;
+  let s = '';
+  if (p.n === 'Saturnus') s += `<ellipse cx="40" cy="40" rx="38" ry="10" fill="none" stroke="#c9b27a" stroke-width="4" transform="rotate(-15 40 40)"/>`;
+  s += `<circle cx="40" cy="40" r="${r}" fill="${p.c}" stroke="#fff" stroke-width="2"/>`;
+  if (p.n === 'Merkurius') s += `<circle cx="36" cy="37" r="3" fill="#8a8580"/><circle cx="44" cy="44" r="2" fill="#8a8580"/>`;
+  if (p.n === 'Venus') s += `<path d="M24,36 q16,-6 32,0 M26,44 q14,4 28,0" stroke="#d4a84a" stroke-width="2.5" fill="none"/>`;
+  if (p.n === 'Bumi') s += `<path d="M27,33 q8,-8 14,-1 q4,6 -3,10 q-8,3 -11,-9z M44,42 q8,-3 11,4 q-2,8 -9,8 q-6,-4 -2,-12z" fill="#4cc38a"/><path d="M33,22 q7,-3 14,0" stroke="#fff" stroke-width="3" fill="none"/>`;
+  if (p.n === 'Mars') s += `<path d="M34,27 q6,-3 12,0" stroke="#fff" stroke-width="3" fill="none"/><circle cx="44" cy="44" r="3" fill="#b44a2c"/>`;
+  if (p.n === 'Jupiter') { [-18,-8,4,14].forEach((dy, k) => { const w = Math.sqrt(r*r - dy*dy); s += `<line x1="${c-w+2}" y1="${c+dy}" x2="${c+w-2}" y2="${c+dy}" stroke="${k%2?'#b97a45':'#f0c999'}" stroke-width="4"/>`; }); s += `<ellipse cx="48" cy="50" rx="6" ry="3.5" fill="#c4452f"/>`; }
+  if (p.n === 'Saturnus') s += `<path d="M14,47 A38,10 0 0 0 66,33" transform="rotate(-15 40 40)" fill="none" stroke="#c9b27a" stroke-width="4"/>`;
+  if (p.n === 'Uranus') s += `<ellipse cx="40" cy="40" rx="5" ry="27" fill="none" stroke="#bdf0f2" stroke-width="2" opacity=".8"/>`;
+  if (p.n === 'Neptunus') s += `<ellipse cx="34" cy="36" rx="5" ry="3" fill="#24459a"/>`;
+  return `<svg viewBox="0 0 80 80" aria-hidden="true">${s}</svg>`;
+}
+$('plGrid').innerHTML = PL.map((p, i) => `<button class="pl" data-i="${i}" aria-pressed="false">${planetIcon(p)}<span>${p.n}</span><small>${p.d} SA</small></button>`).join('');
+function plSel(i){
+  const p = PL[i];
+  document.querySelectorAll('.pl').forEach((b, k) => { b.classList.toggle('on', k === i); b.setAttribute('aria-pressed', k === i); });
+  $('plInfo').innerHTML = `<b>${p.n}</b> <span class="pill" style="background:${p.g === 'Planet dalam' ? 'var(--orange)' : 'var(--sky)'};color:#fff">${p.g}</span>
+    <div class="readout" style="margin:8px 0"><div>Jarak rata-rata ke Matahari<b>${p.d} SA</b></div><div>Periode revolusi<b>${p.T}</b></div><div>Diameter (Bumi = 1)<b>${p.D}</b></div></div>${p.ciri}`;
+}
+document.querySelectorAll('.pl').forEach(b => b.onclick = () => plSel(+b.dataset.i));
+plSel(2);
+
+chipsGame($('pdChips'), $('pdScore'), PL.map(p => [p.n, p.g === 'Planet dalam' ? 'Dalam' : 'Luar']), ['Dalam','Luar'], $('pdReset'));
+
+rotGame($('blQ'), $('blOpts'), $('blFb'), $('blScore'), $('blNext'), [
+  ['Bongkahan es dan debu yang membentuk ekor saat mendekati Matahari.','Komet'],
+  ['Jejak cahaya batuan antariksa yang terbakar di atmosfer, sering disebut bintang jatuh.','Meteor'],
+  ['Sisa batuan antariksa yang tidak habis terbakar dan jatuh di permukaan Bumi.','Meteorit'],
+  ['Batuan tak beraturan yang kebanyakan beredar di antara orbit Mars dan Jupiter.','Asteroid'],
+  ['Pluto, Ceres, dan Eris termasuk kelompok ini.','Planet kerdil'],
+  ['Mengorbit Matahari, hampir bulat, dan sudah membersihkan lintasan orbitnya.','Planet'],
+  ['Benda yang mengorbit sebuah planet, misalnya Titan dan Ganymede.','Satelit'],
+  ['Ekornya selalu mengarah menjauhi Matahari.','Komet'],
+  ['Hampir bulat dan mengorbit Matahari, tetapi lintasan orbitnya masih dipenuhi benda lain.','Planet kerdil']
+], ['Komet','Meteor','Meteorit','Asteroid','Planet kerdil','Planet','Satelit'], 'Benda apakah ini? ');
+
+/* Kepler II */
+const KA = 220, KE = 0.6, KB = KA * Math.sqrt(1 - KE*KE), KFX = 452, KFY = 200, KCX = KFX - KA*KE;
+function kepPos(M){
+  let E = M;
+  for (let i = 0; i < 10; i++) E -= (E - KE*Math.sin(E) - M) / (1 - KE*Math.cos(E));
+  return [KFX + KA*(Math.cos(E) - KE), KFY - KB*Math.sin(E)];
+}
+let kepT = 0, kepRun = true, kepSweep = false;
+const KEP_PERIOD = 14;
+const kepStars = Array.from({length: 40}, (_, i) => [(i * 137.5) % 640, (i * 71.3 + 13) % 400, (i % 3) * 0.5 + 0.6]);
+function kepStatic(){
+  let g = kepStars.map(s => `<circle cx="${s[0].toFixed(0)}" cy="${s[1].toFixed(0)}" r="${s[2]}" fill="#fff" opacity=".5"/>`).join('');
+  if (kepSweep) {
+    const cols = ['#7b61ff','#20bfa9'];
+    for (let k = 0; k < 12; k++) {
+      let pts = `${KFX},${KFY} `;
+      for (let j = 0; j <= 12; j++) { const [x, y] = kepPos(TAU * (k + j/12) / 12); pts += `${x.toFixed(1)},${y.toFixed(1)} `; }
+      g += `<polygon points="${pts}" fill="${cols[k%2]}" fill-opacity=".45" stroke="#fff" stroke-opacity=".35" stroke-width="1"/>`;
+    }
+  }
+  g += `<ellipse cx="${KCX}" cy="${KFY}" rx="${KA}" ry="${KB.toFixed(1)}" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2" stroke-dasharray="6 6"/>`;
+  g += `<circle cx="${KFX}" cy="${KFY}" r="34" fill="#ffc93c" opacity=".25"/><circle cx="${KFX}" cy="${KFY}" r="22" fill="#ffc93c" stroke="${INK}" stroke-width="3"/>`;
+  g += `<text x="${KFX}" y="${KFY + 44}" text-anchor="middle" fill="#fff" font-weight="800" font-size="14">Matahari (fokus)</text>`;
+  g += `<text x="${KFX + KA*(1-KE) + 8}" y="${KFY - 10}" fill="#ffe08a" font-weight="800" font-size="14">perihelion</text>`;
+  g += `<text x="${KFX - KA*(1+KE) - 4}" y="${KFY - 14}" fill="#ffe08a" font-weight="800" font-size="14">aphelion</text>`;
+  g += `<g id="kepDyn"></g>`;
+  $('kepSvg').innerHTML = g;
+}
+function kepDraw(){
+  const M = TAU * ((kepT / KEP_PERIOD) % 1);
+  const [x, y] = kepPos(M);
+  const r = Math.hypot(x - KFX, y - KFY);
+  const v = Math.sqrt(2 / r - 1 / KA), vmax = Math.sqrt(2 / (KA*(1-KE)) - 1/KA);
+  const rel = v / vmax;
+  $('kepDyn').innerHTML = `<line x1="${KFX}" y1="${KFY}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#ffe08a" stroke-width="2" stroke-dasharray="4 4"/>
+    <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="11" fill="#3fa7f5" stroke="#fff" stroke-width="3"/>`;
+  const rAU = r / (KA*(1-KE));
+  $('kepR').textContent = `${id_(rAU, 1)} × jarak terdekat`;
+  $('kepV').textContent = `${Math.round(rel * 100)}% dari kelajuan maksimum`;
+  $('kepPos').textContent = rAU < 1.6 ? 'Dekat perihelion: cepat' : rAU > 3.2 ? 'Dekat aphelion: lambat' : 'Di antara keduanya';
+}
+kepStatic(); kepDraw();
+$('kepPlay').onclick = () => { kepRun = !kepRun; $('kepPlay').textContent = kepRun ? 'Jeda' : 'Putar'; };
+$('kepSweep').onclick = () => { kepSweep = !kepSweep; $('kepSweep').classList.toggle('on', kepSweep); $('kepSweep').textContent = kepSweep ? 'Sembunyikan luas sapuan' : 'Tampilkan luas sapuan'; kepStatic(); kepDraw(); };
+$('kepSpd').oninput = () => $('kepSpdV').textContent = id_($('kepSpd').value, 1) + '×';
+
+const K3 = [['Merkurius',0.39,0.24],['Venus',0.72,0.62],['Bumi',1,1],['Mars',1.52,1.88],['Jupiter',5.2,11.86],['Saturnus',9.54,29.46]];
+$('kep3').innerHTML = '<tr><th>Planet</th><th>a (SA)</th><th>T (tahun)</th><th>T²</th><th>a³</th><th>T² / a³</th></tr>' +
+  K3.map(([n, a, T]) => `<tr><td>${n}</td><td>${id_(a, 2)}</td><td>${id_(T, 2)}</td><td>${id_(T*T, 2)}</td><td>${id_(a*a*a, 2)}</td><td><b>${id_(T*T/(a*a*a), 2)}</b></td></tr>`).join('');
+
+/* ========== 2. MATAHARI ========== */
+const SUN = {
+  inti:{n:'Inti', t:'Pusat Matahari dengan suhu sekitar 15 juta °C dan tekanan sangat besar. Di sini terjadi reaksi fusi nuklir: inti atom hidrogen bergabung menjadi helium sambil melepaskan energi yang sangat besar. Inilah sumber energi Matahari.'},
+  radiatif:{n:'Zona radiatif', t:'Energi dari inti merambat keluar sebagai radiasi (cahaya) yang terus-menerus diserap dan dipancarkan ulang oleh partikel gas yang sangat padat. Karena itu perjalanan energi di lapisan ini sangat lama, bisa ribuan tahun lebih.'},
+  konvektif:{n:'Zona konvektif', t:'Gas panas naik ke dekat permukaan, mendingin, lalu turun lagi, mirip air yang mendidih di panci. Arus konveksi ini membawa energi sampai ke permukaan.'},
+  fotosfer:{n:'Fotosfer', t:'"Permukaan" Matahari yang kita lihat, suhunya sekitar 5.500 °C. Tampak berbutir halus (granulasi) karena puncak arus konveksi. Bintik matahari muncul di lapisan ini. Cahaya yang sampai ke Bumi sebagian besar dipancarkan dari fotosfer.'},
+  kromosfer:{n:'Kromosfer', t:'Lapisan tipis di atas fotosfer yang berwarna kemerahan. Biasanya tidak terlihat karena kalah terang oleh fotosfer, tetapi tampak sebagai pinggiran merah sesaat ketika gerhana Matahari total.'},
+  korona:{n:'Korona', t:'Lapisan terluar atmosfer Matahari. Sangat renggang, tetapi suhunya mencapai jutaan °C. Tampak seperti mahkota putih saat gerhana Matahari total. Dari korona mengalir angin matahari ke seluruh tata surya.'},
+  bintik:{n:'Bintik matahari', t:'Daerah di fotosfer yang tampak gelap karena suhunya lebih rendah daripada sekitarnya (walaupun tetap sangat panas). Muncul akibat medan magnet yang sangat kuat. Jumlahnya naik turun dalam siklus sekitar 11 tahun.'},
+  flare:{n:'Flare', t:'Ledakan energi yang tiba-tiba dan sangat terang di dekat bintik matahari. Flare memancarkan sinar-X dan partikel berenergi tinggi yang dapat mengganggu komunikasi radio, satelit, dan GPS di Bumi.'},
+  prominensa:{n:'Prominensa', t:'Gumpalan gas panas berbentuk busur atau lidah yang menjulang dari permukaan Matahari, mengikuti garis medan magnet. Tampak jelas di tepi Matahari saat gerhana total.'}
+};
+function sector(cx, cy, r){ return `M${cx},${cy} L${cx + r},${cy} A${r},${r} 0 0 0 ${cx},${cy - r} Z`; }
+(function drawSun(){
+  const cx = 210, cy = 230;
+  let g = `<defs><radialGradient id="cor" cx="50%" cy="50%" r="50%"><stop offset=".55" stop-color="#fff8d6" stop-opacity=".55"/><stop offset="1" stop-color="#fff8d6" stop-opacity="0"/></radialGradient></defs>`;
+  g += `<circle class="hot" data-k="korona" cx="${cx}" cy="${cy}" r="200" fill="url(#cor)" stroke="none"/>`;
+  g += `<circle class="hot" data-k="kromosfer" cx="${cx}" cy="${cy}" r="150" fill="#ff5a3c" stroke="${INK}" stroke-width="1.5"/>`;
+  g += `<circle class="hot" data-k="fotosfer" cx="${cx}" cy="${cy}" r="142" fill="#ffb627" stroke="${INK}" stroke-width="2"/>`;
+  for (let i = 0; i < 40; i++) { const a = i * 2.4, rr = 30 + (i * 37 % 100); const x = cx + rr*Math.cos(a), y = cy + rr*Math.sin(a); if (!(x > cx && y < cy)) g += `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="3" fill="#ffd166" opacity=".7" pointer-events="none"/>`; }
+  g += `<path class="hot" data-k="konvektif" d="${sector(cx, cy, 142)}" fill="#ff8c42" stroke="${INK}" stroke-width="2"/>`;
+  for (let i = 0; i < 4; i++) { const a = -Math.PI/2 * (i + 0.5) / 4, r1 = 122; const x = cx + r1*Math.cos(a), y = cy + r1*Math.sin(a); g += `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="9" fill="none" stroke="#ffd166" stroke-width="2.5" stroke-dasharray="10 5" pointer-events="none"/>`; }
+  g += `<path class="hot" data-k="radiatif" d="${sector(cx, cy, 100)}" fill="#ffd166" stroke="${INK}" stroke-width="2"/>`;
+  for (let i = 0; i < 5; i++) { const a = -Math.PI/2 * (i + 0.5) / 5; g += `<path d="M${(cx + 58*Math.cos(a)).toFixed(0)},${(cy + 58*Math.sin(a)).toFixed(0)} l${(18*Math.cos(a)).toFixed(0)},${(18*Math.sin(a)).toFixed(0)}" stroke="#e07b00" stroke-width="2.5" pointer-events="none" stroke-dasharray="3 3"/>`; }
+  g += `<path class="hot" data-k="inti" d="${sector(cx, cy, 50)}" fill="#fff6c2" stroke="${INK}" stroke-width="2"/>`;
+  g += `<g class="hot" data-k="bintik"><circle cx="${cx - 60}" cy="${cy + 50}" r="11" fill="#7a3b10"/><circle cx="${cx - 60}" cy="${cy + 50}" r="5" fill="#3b1a05"/><circle cx="${cx - 38}" cy="${cy + 60}" r="7" fill="#7a3b10"/><circle cx="${cx - 38}" cy="${cy + 60}" r="3" fill="#3b1a05"/></g>`;
+  g += `<g class="hot" data-k="flare"><path d="M${cx - 50},${cy + 40} l-6,-14 l10,6 l2,-16 l6,14 l8,-8 l-2,16z" fill="#fffbe0" stroke="#fff" stroke-width="1.5" opacity=".95"/></g>`;
+  g += `<path class="hot" data-k="prominensa" d="M${cx - 135},${cy + 55} C${cx - 200},${cy + 40} ${cx - 205},${cy + 115} ${cx - 120},${cy + 85}" fill="none" stroke="#ff5a3c" stroke-width="9" stroke-linecap="round"/>`;
+  const lab = (x, y, t) => `<text x="${x}" y="${y}" fill="#fff" stroke="${INK}" stroke-width="4" stroke-linejoin="round" paint-order="stroke" font-size="15" font-weight="800" pointer-events="none">${t}</text>`;
+  g += lab(cx + 8, cy - 18, 'inti') + lab(cx + 56, cy - 40, 'radiatif') + lab(cx + 96, cy - 74, 'konvektif');
+  g += lab(cx - 170, 44, 'korona') + lab(cx + 120, cy + 140, 'fotosfer') + lab(cx - 200, cy + 140, 'prominensa');
+  $('sunSvg').innerHTML = g;
+})();
+const sunOrder = ['inti','radiatif','konvektif','fotosfer','kromosfer','korona','bintik','flare','prominensa'];
+$('sunBtns').innerHTML = sunOrder.map(k => `<button class="btn small alt" data-k="${k}">${SUN[k].n}</button>`).join('');
+function sunSel(k){
+  $('sunInfo').innerHTML = `<b>${SUN[k].n}</b><br>${SUN[k].t}`;
+  document.querySelectorAll('#sunSvg .hot').forEach(el => el.classList.toggle('sel', el.dataset.k === k));
+  document.querySelectorAll('#sunBtns button').forEach(b => b.classList.toggle('on', b.dataset.k === k));
+}
+document.querySelectorAll('#sunSvg .hot, #sunBtns button').forEach(el => el.addEventListener('click', e => { e.stopPropagation(); sunSel(el.dataset.k); }));
+sunSel('inti');
+
+/* ========== 3. ROTASI & REVOLUSI ========== */
+const lonTxt = l => l === 0 ? '0°' : Math.abs(l) === 180 ? '180°' : (Math.abs(l) + '° ' + (l > 0 ? 'BT' : 'BB'));
+const hhmm = h => pad2(((Math.round(h) % 24) + 24) % 24) + '.00';
+const TZP = [['Jakarta (WIB)',105],['Makassar (WITA)',120],['Jayapura (WIT)',135],['London',0],['Tokyo',135],['Mekkah',45],['New York',-75]];
+$('tzPre').innerHTML = '<b style="font-family:var(--font-display)">Pilih B:</b> ' + TZP.map(([n, l]) => `<button class="btn small alt" data-l="${l}">${n}</button>`).join('');
+document.querySelectorAll('#tzPre button').forEach(b => b.onclick = () => { $('tzB').value = b.dataset.l; tzDraw(); });
+function tzDraw(){
+  const A = +$('tzA').value, H = +$('tzH').value, B = +$('tzB').value;
+  $('tzAV').textContent = lonTxt(A); $('tzHV').textContent = 'pukul ' + hhmm(H); $('tzBV').textContent = lonTxt(B);
+  const W = 750, n = 25, cw = (W - 20) / n;
+  let g = '';
+  for (let i = 0; i < n; i++) {
+    const lon = -180 + 15 * i, loc = H + (lon - A) / 15, day = Math.floor(loc / 24), h = ((loc % 24) + 24) % 24;
+    const isDay = h >= 6 && h < 18, x = 10 + i * cw;
+    g += `<rect x="${x.toFixed(1)}" y="40" width="${(cw - 2).toFixed(1)}" height="54" rx="6" fill="${isDay ? '#ffe8a3' : '#2b3a7a'}" stroke="${INK}" stroke-width="1.5"/>`;
+    g += `<text x="${(x + cw/2 - 1).toFixed(1)}" y="66" text-anchor="middle" font-size="13" font-weight="800" fill="${isDay ? INK : '#fff'}">${pad2(h)}</text>`;
+    if (day !== 0) g += `<text x="${(x + cw/2 - 1).toFixed(1)}" y="84" text-anchor="middle" font-size="10" font-weight="800" fill="${isDay ? '#c4314b' : '#ffb3c0'}">${day > 0 ? '+1 hr' : '−1 hr'}</text>`;
+    if (i % 2 === 0) g += `<text x="${(x + cw/2 - 1).toFixed(1)}" y="112" text-anchor="middle" font-size="10" fill="${INK}">${lon === 0 ? '0°' : Math.abs(lon) + (lon > 0 ? 'T' : 'B')}</text>`;
+  }
+  const mark = (lon, lbl, col, up) => {
+    const x = 10 + ((lon + 180) / 15) * cw + cw/2 - 1;
+    return up ? `<path d="M${x.toFixed(1)},36 l-7,-12 h14z" fill="${col}" stroke="${INK}" stroke-width="1.5"/><text x="${x.toFixed(1)}" y="18" text-anchor="middle" font-size="13" font-weight="800" fill="${col}">${lbl}</text>`
+              : `<path d="M${x.toFixed(1)},118 l-7,12 h14z" fill="${col}" stroke="${INK}" stroke-width="1.5"/><text x="${x.toFixed(1)}" y="146" text-anchor="middle" font-size="13" font-weight="800" fill="${col}">${lbl}</text>`;
+  };
+  g += mark(A, 'A', '#7b61ff', true) + mark(B, 'B', '#e5484d', false);
+  $('tzSvg').innerHTML = g;
+  const dl = B - A, dh = dl / 15, hb = H + dh, dayB = Math.floor(hb / 24);
+  let s = `Selisih bujur A dan B = ${Math.abs(dl)}°<br>Selisih waktu = ${Math.abs(dl)}° ÷ 15° = <b>${Math.abs(dh)} jam</b><br>`;
+  if (dl === 0) s += 'A dan B berada pada bujur yang sama, jadi jamnya sama.';
+  else s += `B berada di sebelah <b>${dl > 0 ? 'timur' : 'barat'}</b> A, jadi jam di B <b>${dl > 0 ? 'lebih awal (ditambah)' : 'lebih lambat (dikurangi)'}</b> ${Math.abs(dh)} jam.`;
+  s += `<div class="out">Jam di B: pukul ${hhmm(hb)}${dayB > 0 ? ' (hari berikutnya)' : dayB < 0 ? ' (hari sebelumnya)' : ''}</div>`;
+  $('tzSteps').innerHTML = s;
+}
+['tzA','tzH','tzB'].forEach(i => $(i).addEventListener('input', tzDraw)); tzDraw();
+
+/* musim */
+const MON = ['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
+const MLEN = [31,28,31,30,31,30,31,31,30,31,30,31];
+function dateOf(d){ let m = 0; while (d >= MLEN[m]) { d -= MLEN[m]; m++; } return `${d + 1} ${MON[m]}`; }
+const SSP = [['21 Mar',79],['21 Jun',171],['23 Sep',265],['22 Des',355],['Awal Jan (perihelion)',2]];
+$('ssPre').innerHTML = SSP.map(([n, d]) => `<button class="btn small alt" data-d="${d}">${n}</button>`).join('');
+document.querySelectorAll('#ssPre button').forEach(b => b.onclick = () => { $('ssDay').value = b.dataset.d; ssDraw(); });
+const ssStars = Array.from({length: 36}, (_, i) => [(i * 151.3) % 640, (i * 83.7 + 9) % 330]);
+function earthGlyph(x, y, R, tilt, sunAng){
+  /* tilt: derajat kemiringan sumbu (positif = kutub utara condong ke kanan); sunAng: arah ke Matahari (rad, layar) */
+  const darkRot = (Math.atan2(-Math.sin(sunAng), -Math.cos(sunAng)) * 180 / Math.PI);
+  return `<g transform="translate(${x.toFixed(1)},${y.toFixed(1)})">
+    <circle r="${R}" fill="#3fa7f5" stroke="#fff" stroke-width="2"/>
+    <g transform="rotate(${tilt})"><path d="M-14,-6 q6,-8 12,-2 q4,6 -3,9 q-7,2 -9,-7z M4,5 q7,-3 10,3 q-2,7 -8,7 q-5,-3 -2,-10z" fill="#4cc38a"/>
+    <line x1="0" y1="${-R - 12}" x2="0" y2="${R + 12}" stroke="#fff" stroke-width="2.5"/><ellipse rx="${R}" ry="${R*0.28}" fill="none" stroke="#ffe08a" stroke-width="1.6"/>
+    <text x="0" y="${-R - 15}" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">U</text></g>
+    <path d="M0,${-R} A${R},${R} 0 0 1 0,${R} Z" transform="rotate(${darkRot.toFixed(1)})" fill="#050816" opacity=".55"/>
+  </g>`;
+}
+function ssDraw(){
+  const d = +$('ssDay').value;
+  $('ssDayV').textContent = dateOf(d);
+  const cx = 320, cy = 165, rx = 240, ry = 105;
+  const th = Math.PI + TAU * (d - 171) / 365;
+  const ex = cx + rx * Math.cos(th), ey = cy - ry * Math.sin(th);
+  let g = ssStars.map(s => `<circle cx="${s[0].toFixed(0)}" cy="${s[1].toFixed(0)}" r="1" fill="#fff" opacity=".5"/>`).join('');
+  g += `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="6 6"/>`;
+  [[171,'21 Jun'],[355,'22 Des'],[79,'21 Mar'],[265,'23 Sep']].forEach(([dd, t]) => {
+    const a = Math.PI + TAU * (dd - 171) / 365, x = cx + rx*Math.cos(a), y = cy - ry*Math.sin(a);
+    g += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4" fill="#ffe08a"/>`;
+    const side = Math.abs(Math.cos(a)) > 0.5, lx = x + (side ? (Math.cos(a) > 0 ? 32 : -32) : 38), ly = y + 4;
+    g += `<text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="${side && Math.cos(a) < 0 ? 'end' : 'start'}" font-size="12" font-weight="800" fill="#ffe08a">${t}</text>`;
+  });
+  const behind = Math.sin(th) > 0;
+  const sun = `<circle cx="${cx}" cy="${cy}" r="48" fill="#ffc93c" opacity=".22"/><circle cx="${cx}" cy="${cy}" r="34" fill="#ffc93c" stroke="${INK}" stroke-width="3"/>`;
+  const earth = earthGlyph(ex, ey, 24, 23.5, Math.atan2(cy - ey, cx - ex));
+  g += behind ? earth + sun : sun + earth;
+  g += `<text x="12" y="22" font-size="13" font-weight="800" fill="#fff">Arah sumbu Bumi selalu tetap</text>`;
+  $('ssSvg').innerHTML = g;
+
+  const lat = 23.5 * Math.sin(TAU * (d - 79) / 365);
+  $('ssLat').textContent = Math.abs(lat) < 0.3 ? 'khatulistiwa (0°)' : `${id_(Math.abs(lat), 1)}° ${lat > 0 ? 'LU' : 'LS'}`;
+  const seasonN = d >= 79 && d < 171 ? 'Musim semi' : d >= 171 && d < 265 ? 'Musim panas' : d >= 265 && d < 355 ? 'Musim gugur' : 'Musim dingin';
+  const opp = {'Musim semi':'Musim gugur','Musim panas':'Musim dingin','Musim gugur':'Musim semi','Musim dingin':'Musim panas'};
+  $('ssN').textContent = seasonN; $('ssS').textContent = opp[seasonN];
+  $('ssLong').textContent = Math.abs(lat) < 0.3 ? 'sama (12 jam)' : lat > 0 ? 'belahan utara' : 'belahan selatan';
+
+  /* globe */
+  const gx = 175, gy = 130, R = 92;
+  let s = '';
+  for (let i = 0; i < 6; i++) { const y = gy - 70 + i * 28; s += `<line x1="12" y1="${y}" x2="${gx - R - 8}" y2="${y}" stroke="#ffe08a" stroke-width="2"/><path d="M${gx - R - 8},${y} l-8,-4 v8z" fill="#ffe08a"/>`; }
+  s += `<line x1="12" y1="${gy}" x2="${gx - R}" y2="${gy}" stroke="#ff6b6b" stroke-width="3"/>`;
+  s += `<text x="12" y="${gy - 80}" font-size="12" font-weight="800" fill="#ffe08a">sinar Matahari</text>`;
+  s += `<g transform="rotate(${(-lat).toFixed(2)} ${gx} ${gy})">`;
+  s += `<circle cx="${gx}" cy="${gy}" r="${R}" fill="#3fa7f5" stroke="#fff" stroke-width="2"/>`;
+  [[0,'0°','#fff'],[23.5,'23,5° LU','#ffe08a'],[-23.5,'23,5° LS','#ffe08a'],[66.5,'66,5° LU','#bde4ff'],[-66.5,'66,5° LS','#bde4ff']].forEach(([L, t, c]) => {
+    const y = gy - R * Math.sin(L * Math.PI / 180), w = R * Math.cos(L * Math.PI / 180);
+    s += `<line x1="${(gx - w).toFixed(1)}" y1="${y.toFixed(1)}" x2="${(gx + w).toFixed(1)}" y2="${y.toFixed(1)}" stroke="${c}" stroke-width="${L === 0 ? 2.5 : 1.6}" ${L === 0 ? '' : 'stroke-dasharray="5 4"'}/>`;
+    s += `<text x="${(gx + w + 6).toFixed(1)}" y="${(y + 4).toFixed(1)}" font-size="11" font-weight="800" fill="${c}">${t}</text>`;
+  });
+  s += `<line x1="${gx}" y1="${gy - R - 14}" x2="${gx}" y2="${gy + R + 14}" stroke="#fff" stroke-width="2.5"/><text x="${gx}" y="${gy - R - 18}" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">U</text>`;
+  s += `</g>`;
+  s += `<path d="M${gx},${gy - R} A${R},${R} 0 0 1 ${gx},${gy + R} Z" fill="#050816" opacity=".5"/>`;
+  s += `<circle cx="${gx - R}" cy="${gy}" r="6" fill="#ff6b6b" stroke="#fff" stroke-width="2"/>`;
+  s += `<text x="${gx}" y="${gy + R + 34}" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">titik merah: sinar jatuh tegak lurus</text>`;
+  $('ssGlobe').innerHTML = s;
+}
+$('ssDay').addEventListener('input', ssDraw); ssDraw();
+
+/* ========== 4. BULAN ========== */
+let mnPhi = 60, mnPlay = false, mnDrag = false;
+const MEX = 300, MEY = 200, MOR = 140;
+const PHASES = [[11.25,'Bulan baru'],[78.75,'Sabit awal'],[101.25,'Kuartal pertama'],[168.75,'Cembung awal'],[191.25,'Purnama'],[258.75,'Cembung akhir'],[281.25,'Kuartal ketiga'],[348.75,'Sabit akhir'],[360,'Bulan baru']];
+const phaseName = p => PHASES.find(x => p < x[0])[1];
+function moonXY(phi){ const t = Math.PI + phi * Math.PI / 180; return [MEX + MOR * Math.cos(t), MEY - MOR * Math.sin(t)]; }
+function mnStatic(){
+  let g = '';
+  for (let i = 0; i < 7; i++) { const y = 60 + i * 48; g += `<line x1="8" y1="${y}" x2="62" y2="${y}" stroke="#ffe08a" stroke-width="2.5"/><path d="M62,${y} l-9,-5 v10z" fill="#ffe08a"/>`; }
+  g += `<text x="8" y="36" font-size="13" font-weight="800" fill="#ffe08a">Cahaya Matahari</text>`;
+  g += `<circle cx="${MEX}" cy="${MEY}" r="${MOR}" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2" stroke-dasharray="6 6"/>`;
+  for (let k = 0; k < 8; k++) { const [x, y] = moonXY(k * 45); g += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5" fill="#fff" opacity=".25"/>`; }
+  g += `<g transform="translate(${MEX},${MEY})"><circle r="28" fill="#3fa7f5" stroke="#fff" stroke-width="2"/><path d="M-16,-8 q6,-8 12,-2 q4,6 -3,9 q-7,2 -9,-7z M4,4 q8,-3 11,4 q-2,8 -9,7 q-5,-3 -2,-11z" fill="#4cc38a"/><path d="M0,-28 A28,28 0 0 1 0,28 Z" fill="#050816" opacity=".55"/></g>`;
+  g += `<text x="${MEX}" y="${MEY + 46}" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">Bumi</text>`;
+  g += `<path d="M${MEX + 40},${MEY - 150} a160,160 0 0 0 -60,-4" fill="none" stroke="#bde4ff" stroke-width="2" marker-end="url(#arr)"/>`;
+  g += `<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="#bde4ff"/></marker></defs>`;
+  g += `<text x="${MEX + 46}" y="${MEY - 150}" font-size="12" font-weight="700" fill="#bde4ff">arah revolusi</text>`;
+  g += `<g id="mnDyn"></g>`;
+  $('mnSvg').innerHTML = g;
+}
+function litPath(phi, cx, cy, R){
+  const p = phi * Math.PI / 180, rx = Math.abs(R * Math.cos(p)).toFixed(2);
+  const top = `${cx},${cy - R}`, bot = `${cx},${cy + R}`;
+  if (phi <= 180) return `M${top} A${R},${R} 0 0 1 ${bot} A${rx},${R} 0 0 ${phi < 90 ? 0 : 1} ${top} Z`;
+  return `M${top} A${R},${R} 0 0 0 ${bot} A${rx},${R} 0 0 ${phi > 270 ? 1 : 0} ${top} Z`;
+}
+function mnDraw(){
+  const phi = ((mnPhi % 360) + 360) % 360;
+  const [x, y] = moonXY(phi);
+  $('mnDyn').innerHTML = `<line x1="${MEX}" y1="${MEY}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"/>
+    <g transform="translate(${x.toFixed(1)},${y.toFixed(1)})" style="cursor:grab"><circle r="26" fill="#fff" opacity=".001"/><circle r="15" fill="#e6e6ea" stroke="#fff" stroke-width="2"/><path d="M0,-15 A15,15 0 0 1 0,15 Z" fill="#050816" opacity=".6"/></g>
+    <text x="${x.toFixed(1)}" y="${(y + (y > MEY ? 34 : -22)).toFixed(1)}" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">Bulan</text>`;
+  let v = `<circle cx="100" cy="100" r="80" fill="#2f3456" stroke="#555c88" stroke-width="2"/>`;
+  if (phi > 0.6 && phi < 359.4) v += Math.abs(phi - 180) < 0.6 ? `<circle cx="100" cy="100" r="80" fill="#f3f0dc"/>` : `<path d="${litPath(phi, 100, 100, 80)}" fill="#f3f0dc"/>`;
+  v += `<circle cx="80" cy="80" r="9" fill="#000" opacity=".07"/><circle cx="122" cy="118" r="12" fill="#000" opacity=".07"/><circle cx="110" cy="70" r="6" fill="#000" opacity=".07"/>`;
+  $('mnView').innerHTML = v;
+  const name = phaseName(phi);
+  $('mnName').textContent = name;
+  $('mnAge').textContent = `${id_(phi / 360 * 29.5, 1)} hari`;
+  $('mnPct').textContent = `${Math.round((1 - Math.cos(phi * Math.PI / 180)) / 2 * 100)}%`;
+  const rise = (6 + phi / 15) % 24, hh = Math.floor(rise), mm = Math.round((rise - hh) * 60 / 10) * 10;
+  $('mnRise').textContent = `${pad2((hh + (mm === 60 ? 1 : 0)) % 24)}.${pad2(mm % 60)}`;
+  $('mnAng').value = Math.round(phi) % 360; $('mnAngV').textContent = `${Math.round(phi) % 360}°`;
+  const near = (a, b, t) => Math.abs(((a - b + 540) % 360) - 180) < t;
+  let note = '';
+  if (near(phi, 0, 25) || near(phi, 180, 25)) note = '<b>Pasang purnama:</b> Matahari, Bumi, dan Bulan hampir segaris. Pasang naik sangat tinggi dan surut sangat rendah.';
+  else if (near(phi, 90, 25) || near(phi, 270, 25)) note = '<b>Pasang perbani:</b> tarikan Bulan dan Matahari membentuk sudut sekitar 90°. Selisih pasang dan surut kecil.';
+  else note = 'Pasang surut sedang (peralihan antara purnama dan perbani).';
+  if (near(phi, 0, 8)) note += ' <br><b>Gerhana Matahari</b> bisa terjadi sekarang jika Bulan juga berada di dekat titik simpul.';
+  if (near(phi, 180, 8)) note += ' <br><b>Gerhana Bulan</b> bisa terjadi sekarang jika Bulan juga berada di dekat titik simpul.';
+  $('mnNote').innerHTML = note;
+}
+mnStatic(); mnDraw();
+$('mnAng').addEventListener('input', () => { mnPhi = +$('mnAng').value; mnDraw(); });
+$('mnPlay').onclick = () => { mnPlay = !mnPlay; $('mnPlay').textContent = mnPlay ? 'Jeda' : 'Putar'; };
+function svgPt(svg, e){ const pt = svg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY; return pt.matrixTransform(svg.getScreenCTM().inverse()); }
+function mnFromEvent(e){
+  const p = svgPt($('mnSvg'), e);
+  const t = Math.atan2(-(p.y - MEY), p.x - MEX);
+  mnPhi = ((t - Math.PI) * 180 / Math.PI + 720) % 360; mnDraw();
+}
+$('mnSvg').addEventListener('pointerdown', e => { mnDrag = true; mnPlay = false; $('mnPlay').textContent = 'Putar'; try { $('mnSvg').setPointerCapture(e.pointerId); } catch(_){} mnFromEvent(e); });
+$('mnSvg').addEventListener('pointermove', e => { if (mnDrag) mnFromEvent(e); });
+['pointerup','pointercancel'].forEach(ev => $('mnSvg').addEventListener(ev, () => mnDrag = false));
+
+/* gerhana */
+let ecMode = 'gm', ecSub = 'total', ecOff = 0;
+$('ecMode').innerHTML = `<button class="btn small" data-m="gm">Gerhana Matahari</button><button class="btn small alt" data-m="gb">Gerhana Bulan</button>`;
+document.querySelectorAll('#ecMode button').forEach(b => b.onclick = () => { ecMode = b.dataset.m; ecCtrl(); ecDraw(); });
+const yAt = (x1, y1, x2, y2, x) => y1 + (y2 - y1) * (x - x1) / (x2 - x1);
+function ecCtrl(){
+  document.querySelectorAll('#ecMode button').forEach(b => { b.classList.toggle('alt', b.dataset.m !== ecMode); });
+  if (ecMode === 'gm') {
+    $('ecCtrl').innerHTML = `<div class="row"><button class="btn small" data-s="total">Bulan dekat Bumi</button><button class="btn small alt" data-s="cincin">Bulan jauh dari Bumi</button></div>`;
+    document.querySelectorAll('#ecCtrl [data-s]').forEach(b => b.onclick = () => { ecSub = b.dataset.s; ecCtrl(); ecDraw(); });
+    document.querySelectorAll('#ecCtrl [data-s]').forEach(b => b.classList.toggle('alt', b.dataset.s !== ecSub));
+  } else {
+    $('ecCtrl').innerHTML = `<div class="slider-row"><b>Posisi Bulan</b><input type="range" id="ecOff" min="-100" max="100" step="1" value="${ecOff}" aria-label="Posisi Bulan terhadap bayangan Bumi"><span id="ecOffV"></span></div>`;
+    $('ecOff').addEventListener('input', () => { ecOff = +$('ecOff').value; ecDraw(); });
+  }
+}
+function skyView(x, y, sunR, moonR, dx, label, total){
+  return `<g transform="translate(${x},${y})"><rect x="-62" y="-44" width="124" height="96" rx="12" fill="#0b0f2e" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/>
+    ${total ? `<circle r="${sunR + 9}" fill="#fff8d6" opacity=".35"/>` : ''}<circle r="${sunR}" fill="#ffc93c"/><circle cx="${dx}" r="${moonR}" fill="#11163a"/>
+    <text y="44" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">${label}</text></g>`;
+}
+function ecDraw(){
+  let g = '';
+  for (let i = 0; i < 30; i++) g += `<circle cx="${(i * 97.3) % 640}" cy="${(i * 53.1 + 7) % 340}" r="1" fill="#fff" opacity=".45"/>`;
+  if (ecMode === 'gm') {
+    const sx = 70, sy = 170, SR = 55, ex = 590, eR = 130;
+    const [mx, mr] = ecSub === 'total' ? [370, 14] : [330, 12];
+    const apex = sx + SR * (mx - sx) / (SR - mr), XE = 640;
+    const U1 = x => yAt(sx, sy - SR, mx, sy - mr, x), U2 = x => yAt(sx, sy + SR, mx, sy + mr, x);
+    const P1 = x => yAt(sx, sy - SR, mx, sy + mr, x), P2 = x => yAt(sx, sy + SR, mx, sy - mr, x);
+    g += `<defs><clipPath id="ecClip"><circle cx="${ex}" cy="${sy}" r="${eR}"/></clipPath><clipPath id="ecBand"><rect x="0" y="0" width="${ex - eR + 26}" height="340"/></clipPath></defs>`;
+    let sh = `<polygon points="${mx},${sy - mr} ${XE},${P2(XE).toFixed(1)} ${XE},${P1(XE).toFixed(1)} ${mx},${sy + mr}" fill="#525a8c" opacity=".75"/>`;
+    sh += `<polygon points="${mx},${sy - mr} ${apex.toFixed(1)},${sy} ${mx},${sy + mr}" fill="#05081f"/>`;
+    if (apex < XE) sh += `<polygon points="${apex.toFixed(1)},${sy} ${XE},${U2(XE).toFixed(1)} ${XE},${U1(XE).toFixed(1)}" fill="#2c346a" opacity=".9"/>`;
+    g += sh;
+    [[U1, '#ffe08a'], [U2, '#ffe08a'], [P1, '#bde4ff'], [P2, '#bde4ff']].forEach(([f, c]) => g += `<line x1="${sx}" y1="${f(sx).toFixed(1)}" x2="${XE}" y2="${f(XE).toFixed(1)}" stroke="${c}" stroke-opacity=".35" stroke-width="1" stroke-dasharray="4 4"/>`);
+    g += `<circle cx="${ex}" cy="${sy}" r="${eR}" fill="#3fa7f5" stroke="#fff" stroke-width="2"/><path d="M${ex - 110},${sy - 40} q30,-30 60,-6 q20,20 -10,34 q-30,10 -50,-28z" fill="#4cc38a"/>`;
+    g += `<g clip-path="url(#ecBand)"><g clip-path="url(#ecClip)">${sh}</g></g>`;
+    g += `<circle cx="${sx}" cy="${sy}" r="${SR + 12}" fill="#ffc93c" opacity=".2"/><circle cx="${sx}" cy="${sy}" r="${SR}" fill="#ffc93c" stroke="${INK}" stroke-width="3"/><text x="${sx}" y="${sy + SR + 26}" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">Matahari</text>`;
+    g += `<circle cx="${mx}" cy="${sy}" r="${mr}" fill="#e6e6ea" stroke="#fff" stroke-width="2"/><text x="${mx}" y="${sy - mr - 10}" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">Bulan</text>`;
+    const Ax = ex - eR, Ay = sy, bA = 12 * Math.PI / 180, Bx = ex - eR * Math.cos(bA), By = sy - eR * Math.sin(bA);
+    g += `<circle cx="${Ax}" cy="${Ay}" r="5" fill="#ff6b6b" stroke="#fff" stroke-width="2"/><text x="${Ax + 10}" y="${Ay + 24}" font-size="14" font-weight="800" fill="#fff">A</text>`;
+    g += `<circle cx="${Bx.toFixed(1)}" cy="${By.toFixed(1)}" r="5" fill="#ffc93c" stroke="#fff" stroke-width="2"/><text x="${(Bx + 10).toFixed(1)}" y="${(By - 4).toFixed(1)}" font-size="14" font-weight="800" fill="#fff">B</text>`;
+    g += `<text x="${ex - 40}" y="40" font-size="13" font-weight="800" fill="#fff">Bumi</text>`;
+    const tot = ecSub === 'total';
+    g += skyView(200, 280, 26, tot ? 28 : 20, 0, tot ? 'Dari A: total' : 'Dari A: cincin', tot);
+    g += skyView(340, 280, 26, tot ? 28 : 20, -22, 'Dari B: sebagian', false);
+    $('ecOut').innerHTML = tot
+      ? '<b>Bulan dekat Bumi:</b> umbra Bulan sampai ke permukaan Bumi. Pengamat di A (dalam umbra) mengalami <b>gerhana Matahari total</b>; pengamat di B (dalam penumbra) melihat <b>gerhana sebagian</b>. Daerah lain yang siang tidak mengalami gerhana.'
+      : '<b>Bulan jauh dari Bumi:</b> Bulan tampak lebih kecil daripada Matahari dan umbranya berakhir sebelum mencapai Bumi. Pengamat di A berada di antumbra dan melihat <b>gerhana Matahari cincin</b>; pengamat di B melihat <b>gerhana sebagian</b>.';
+  } else {
+    const sx = 60, sy = 170, ex = 290, eR = 50, mX = 510, mR = 13;
+    const su = 0.068, sp = 0.118, XE = 640;
+    g += `<circle cx="${sx}" cy="${sy}" r="58" fill="#ffc93c" opacity=".2"/><circle cx="${sx}" cy="${sy}" r="46" fill="#ffc93c" stroke="${INK}" stroke-width="3"/><text x="${sx}" y="${sy + 72}" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">Matahari</text>`;
+    for (let i = -2; i <= 2; i++) g += `<line x1="${sx + 50}" y1="${sy + i * 18}" x2="${ex - eR - 8}" y2="${sy + i * 14}" stroke="#ffe08a" stroke-opacity=".5" stroke-width="1.5"/>`;
+    const pu = d => eR + sp * d, uu = d => eR - su * d, D = XE - ex;
+    g += `<polygon points="${ex},${sy - eR} ${XE},${(sy - pu(D)).toFixed(1)} ${XE},${(sy + pu(D)).toFixed(1)} ${ex},${sy + eR}" fill="#525a8c" opacity=".55"/>`;
+    g += `<polygon points="${ex},${sy - eR} ${XE},${(sy - uu(D)).toFixed(1)} ${XE},${(sy + uu(D)).toFixed(1)} ${ex},${sy + eR}" fill="#05081f" opacity=".85"/>`;
+    g += `<circle cx="${ex}" cy="${sy}" r="${eR}" fill="#3fa7f5" stroke="#fff" stroke-width="2"/><path d="M${ex - 30},${sy - 14} q12,-16 26,-4 q8,10 -6,16 q-14,4 -20,-12z" fill="#4cc38a"/><path d="M${ex},${sy - eR} A${eR},${eR} 0 0 1 ${ex},${sy + eR} Z" fill="#050816" opacity=".5"/><text x="${ex}" y="${sy - eR - 10}" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">Bumi</text>`;
+    const my = sy + ecOff, d = mX - ex, wu = uu(d), wp = pu(d), a = Math.abs(ecOff);
+    const type = a + mR <= wu ? 'total' : a - mR < wu ? 'sebagian' : a - mR < wp ? 'penumbra' : 'tidak';
+    g += `<defs><clipPath id="mClip"><circle cx="${mX}" cy="${my}" r="${mR}"/></clipPath></defs>`;
+    g += `<circle cx="${mX}" cy="${my}" r="${mR}" fill="${type === 'total' ? '#b5482f' : '#e6e6ea'}" stroke="#fff" stroke-width="2"/>`;
+    if (type !== 'total') g += `<g clip-path="url(#mClip)"><rect x="0" y="${sy - wp}" width="640" height="${2*wp}" fill="#525a8c" opacity=".35"/><rect x="0" y="${sy - wu}" width="640" height="${2*wu}" fill="#05081f" opacity=".75"/></g>`;
+    g += `<text x="${mX}" y="${my - mR - 8}" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">Bulan</text>`;
+    g += `<text x="${XE - 8}" y="${sy + 5}" text-anchor="end" font-size="12" font-weight="800" fill="#bde4ff">umbra</text><text x="${XE - 8}" y="${(sy - wp - 4).toFixed(0)}" text-anchor="end" font-size="12" font-weight="800" fill="#bde4ff">penumbra</text>`;
+    /* tampak dari Bumi */
+    const k = 30 / mR;
+    g += `<g transform="translate(150,282)"><rect x="-64" y="-46" width="128" height="100" rx="12" fill="#0b0f2e" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/>
+      <defs><clipPath id="skyM"><circle r="30"/></clipPath></defs>
+      <circle r="30" fill="${type === 'total' ? '#b5482f' : '#e6e6ea'}"/>
+      ${type !== 'total' ? `<g clip-path="url(#skyM)"><circle cy="${(-ecOff * k).toFixed(1)}" r="${(wp * k).toFixed(1)}" fill="#525a8c" opacity=".35"/><circle cy="${(-ecOff * k).toFixed(1)}" r="${(wu * k).toFixed(1)}" fill="#05081f" opacity=".8"/></g>` : ''}
+      <text y="47" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">Tampak dari Bumi</text></g>`;
+    $('ecOut').innerHTML = {
+      total: '<b>Gerhana Bulan total:</b> seluruh Bulan berada di umbra Bumi. Bulan tidak hilang, tetapi tampak merah tembaga karena cahaya merah dibelokkan atmosfer Bumi ke arah Bulan.',
+      sebagian: '<b>Gerhana Bulan sebagian:</b> hanya sebagian Bulan masuk umbra Bumi, sehingga tampak seperti "tergigit" gelap.',
+      penumbra: '<b>Gerhana Bulan penumbra:</b> Bulan hanya masuk penumbra. Bulan sedikit meredup dan sering tidak disadari orang.',
+      tidak: '<b>Tidak terjadi gerhana:</b> Bulan purnama lewat di atas atau di bawah bayangan Bumi. Inilah yang paling sering terjadi, karena orbit Bulan miring sekitar 5°.'
+    }[type];
+    if ($('ecOffV')) $('ecOffV').textContent = ecOff === 0 ? 'tepat segaris' : (Math.abs(ecOff) < 45 ? 'sedikit ' : 'jauh ') + (ecOff < 0 ? 'di atas' : 'di bawah');
+  }
+  $('ecSvg').innerHTML = g;
+}
+ecCtrl(); ecDraw();
+
+/* pasang surut */
+function tideSVG(perb){
+  const ex = 165, ey = 100;
+  let g = `<rect width="320" height="200" rx="14" fill="#11163a"/>`;
+  g += `<circle cx="-30" cy="100" r="60" fill="#ffc93c"/><text x="8" y="186" font-size="12" font-weight="800" fill="#ffe08a">Matahari</text>`;
+  const mx = perb ? ex : 285, my = perb ? 22 : 100;
+  const rxw = perb ? 44 : 52, ryw = perb ? 40 : 34;
+  g += `<ellipse cx="${ex}" cy="${ey}" rx="${perb ? 40 : rxw}" ry="${perb ? 44 : ryw}" fill="#6cc4ff" opacity=".75"/>`;
+  g += `<circle cx="${ex}" cy="${ey}" r="30" fill="#4cc38a" stroke="#fff" stroke-width="2"/><text x="${ex}" y="${ey + 5}" text-anchor="middle" font-size="12" font-weight="800" fill="${INK}">Bumi</text>`;
+  g += `<circle cx="${mx}" cy="${my}" r="11" fill="#e6e6ea" stroke="#fff" stroke-width="2"/><text x="${mx + (perb ? 18 : 0)}" y="${my + (perb ? 5 : 28)}" text-anchor="${perb ? 'start' : 'middle'}" font-size="12" font-weight="800" fill="#fff">Bulan</text>`;
+  g += `<line x1="${perb ? 40 : 40}" y1="100" x2="${perb ? 110 : 110}" y2="100" stroke="#ffe08a" stroke-width="2.5" marker-end="url(#ta${perb ? 'b' : 'a'})"/>`;
+  g += perb ? `<line x1="${ex}" y1="52" x2="${ex}" y2="38" stroke="#e6e6ea" stroke-width="2.5"/>` : `<line x1="220" y1="100" x2="268" y2="100" stroke="#e6e6ea" stroke-width="2.5"/>`;
+  g += `<defs><marker id="ta${perb ? 'b' : 'a'}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="#ffe08a"/></marker></defs>`;
+  g += `<text x="300" y="186" text-anchor="end" font-size="12" font-weight="800" fill="#bde4ff">${perb ? 'gembungan air kecil' : 'gembungan air besar'}</text>`;
+  return g;
+}
+$('tideA').innerHTML = tideSVG(false); $('tideB').innerHTML = tideSVG(true);
+
+/* ========== 5. STRUKTUR BUMI ========== */
+const ER = {
+  kerak:{n:'Kerak Bumi', t:'Lapisan terluar yang padat dan paling tipis. Kerak samudra tersusun dari batuan basal, tipis (sekitar 5 sampai 10 km) tetapi lebih berat. Kerak benua tersusun dari batuan granit, lebih tebal (30 sampai 70 km) tetapi lebih ringan. Di lapisan inilah kita hidup.'},
+  mantel:{n:'Mantel', t:'Lapisan paling tebal, sampai kedalaman sekitar 2.900 km, tersusun dari batuan panas yang kaya besi dan magnesium. Bagian atasnya yang lunak disebut astenosfer. Batuan mantel mengalir sangat lambat membentuk arus konveksi yang menggerakkan lempeng tektonik.'},
+  intiluar:{n:'Inti luar', t:'Berwujud cair, tersusun terutama dari besi dan nikel, dengan suhu ribuan °C. Gerakan logam cair di inti luar menghasilkan medan magnet Bumi, yang membuat kompas bisa bekerja dan melindungi Bumi dari angin matahari.'},
+  intidalam:{n:'Inti dalam', t:'Bola padat dari besi dan nikel di pusat Bumi. Suhunya sangat tinggi (sekitar 5.000 °C lebih, setara permukaan Matahari), tetapi tetap padat karena tekanannya luar biasa besar.'}
+};
+(function drawEarth(){
+  const cx = 190, cy = 210, R = 175;
+  let g = '';
+  for (let i = 0; i < 30; i++) g += `<circle cx="${(i * 89.3) % 440}" cy="${(i * 61.7 + 5) % 400}" r="1" fill="#fff" opacity=".45"/>`;
+  g += `<circle class="hot" data-k="kerak" cx="${cx}" cy="${cy}" r="${R}" fill="#3fa7f5" stroke="#fff" stroke-width="2"/>`;
+  g += `<path d="M${cx - 120},${cy - 40} q30,-60 80,-30 q30,30 -10,60 q-40,20 -70,-30z M${cx - 60},${cy + 60} q40,-20 70,10 q10,40 -30,50 q-40,-10 -40,-60z" fill="#4cc38a" pointer-events="none"/>`;
+  g += `<path class="hot" data-k="kerak" d="${sector(cx, cy, R)}" fill="#8d6e63" stroke="${INK}" stroke-width="2"/>`;
+  g += `<path class="hot" data-k="mantel" d="${sector(cx, cy, R - 14)}" fill="#e8743b" stroke="${INK}" stroke-width="2"/>`;
+  g += `<path d="M${cx + 30},${cy - 120} a20,20 0 1 1 30,10" fill="none" stroke="#ffd166" stroke-width="2.5" stroke-dasharray="5 4" pointer-events="none"/>`;
+  g += `<path class="hot" data-k="intiluar" d="${sector(cx, cy, 95)}" fill="#ffb627" stroke="${INK}" stroke-width="2"/>`;
+  g += `<path class="hot" data-k="intidalam" d="${sector(cx, cy, 52)}" fill="#fff1a8" stroke="${INK}" stroke-width="2"/>`;
+  const lab = (x1, y1, x2, y2, t) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#fff" stroke-width="1.5"/><text x="${x2 + 4}" y="${y2 + 4}" fill="#fff" font-size="14" font-weight="800">${t}</text>`;
+  g += lab(cx + 120, cy - 124, 330, 40, 'kerak') + lab(cx + 110, cy - 60, 330, 100, 'mantel') + lab(cx + 70, cy - 30, 330, 160, 'inti luar (cair)') + lab(cx + 30, cy - 12, 330, 210, 'inti dalam (padat)');
+  $('erSvg').innerHTML = g;
+})();
+$('erBtns').innerHTML = Object.keys(ER).map(k => `<button class="btn small alt" data-k="${k}">${ER[k].n}</button>`).join('');
+function erSel(k){
+  $('erInfo').innerHTML = `<b>${ER[k].n}</b><br>${ER[k].t}`;
+  document.querySelectorAll('#erSvg .hot').forEach(el => el.classList.toggle('sel', el.dataset.k === k && el.tagName === 'path'));
+  document.querySelectorAll('#erBtns button').forEach(b => b.classList.toggle('on', b.dataset.k === k));
+}
+document.querySelectorAll('#erSvg .hot, #erBtns button').forEach(el => el.addEventListener('click', () => erSel(el.dataset.k)));
+erSel('kerak');
+
+/* batas lempeng */
+const BD = {
+  div:{n:'Divergen', t:'<b>Divergen: lempeng saling menjauh.</b> Magma dari mantel naik mengisi celah dan membeku menjadi kerak baru. Di dasar samudra terbentuk <b>punggungan tengah samudra</b> (contoh: Punggungan Tengah Atlantik); di darat terbentuk lembah retakan (contoh: Lembah Retakan Afrika Timur). Gempanya umumnya dangkal dan tidak terlalu besar.'},
+  kon:{n:'Konvergen', t:'<b>Konvergen: lempeng saling mendekat dan bertumbukan.</b> Jika lempeng samudra bertemu lempeng benua, lempeng samudra yang lebih berat <b>menunjam (subduksi)</b> ke bawah, membentuk <b>palung laut</b>, deretan <b>gunung api</b>, dan sering memicu <b>gempa besar</b> serta tsunami. Contoh: Lempeng Indo-Australia menunjam di bawah Lempeng Eurasia di barat Sumatra dan selatan Jawa (Palung Jawa). Jika dua lempeng benua bertumbukan, terbentuk pegunungan tinggi seperti Himalaya.'},
+  tra:{n:'Transform', t:'<b>Transform: lempeng saling bergeser berpapasan secara mendatar.</b> Kerak tidak dibentuk dan tidak dihancurkan, tetapi gesekannya sering memicu gempa dangkal. Jalan, pagar, atau sungai yang melintasi batas ini bisa tergeser. Contoh terkenal: Sesar San Andreas di California, Amerika Serikat.'}
+};
+let bdCur = 'kon';
+$('bdMode').innerHTML = Object.keys(BD).map(k => `<button class="btn small alt" data-k="${k}">${BD[k].n}</button>`).join('');
+document.querySelectorAll('#bdMode button').forEach(b => b.onclick = () => { bdCur = b.dataset.k; bdDraw(); });
+function arrowH(x, y, dir, col){ const L = 50 * dir; return `<line x1="${x}" y1="${y}" x2="${x + L}" y2="${y}" stroke="${col}" stroke-width="5"/><path d="M${x + L + 10*dir},${y} l${-14*dir},-9 v18z" fill="${col}"/>`; }
+function bdDraw(){
+  document.querySelectorAll('#bdMode button').forEach(b => b.classList.toggle('alt', b.dataset.k !== bdCur));
+  let g = '';
+  const T = (x, y, t, a) => `<text x="${x}" y="${y}" font-size="14" font-weight="800" fill="${INK}" text-anchor="${a || 'middle'}">${t}</text>`;
+  if (bdCur === 'div') {
+    g += `<rect width="600" height="270" fill="#eaf6ff"/><rect y="40" width="600" height="70" fill="#9fd6ff"/>`;
+    g += `<rect y="150" width="600" height="120" fill="#f6b48a"/>`;
+    g += `<path d="M150,210 a60,40 0 1 1 120,0" fill="none" stroke="#c4542a" stroke-width="3" stroke-dasharray="7 5"/><path d="M450,210 a60,40 0 1 0 -120,0" fill="none" stroke="#c4542a" stroke-width="3" stroke-dasharray="7 5"/>`;
+    g += `<g class="drift"><polygon points="0,112 286,100 286,150 0,150" fill="#8d6e63" stroke="${INK}" stroke-width="2"/>${arrowH(170, 128, -1, '#fff')}</g>`;
+    g += `<g class="drift-r"><polygon points="314,100 600,112 600,150 314,150" fill="#8d6e63" stroke="${INK}" stroke-width="2"/>${arrowH(430, 128, 1, '#fff')}</g>`;
+    g += `<path d="M300,270 C292,220 308,180 296,140 L304,140 C312,180 300,220 312,270z" fill="#ff5a3c"/><path d="M286,100 q14,-14 28,0 L304,140 L296,140z" fill="#ff8c42" stroke="${INK}" stroke-width="2"/>`;
+    g += T(300, 30, 'Punggungan tengah samudra') + T(300, 262, 'magma naik dari mantel') + T(150, 190, 'arus konveksi');
+  } else if (bdCur === 'kon') {
+    g += `<rect width="600" height="270" fill="#eaf6ff"/><rect y="70" width="330" height="52" fill="#9fd6ff"/>`;
+    g += `<rect y="175" width="600" height="95" fill="#f6b48a"/>`;
+    g += `<g class="drift-r"><polygon points="0,122 300,122 330,128 470,262 430,270 300,146 0,146" fill="#6d5a52" stroke="${INK}" stroke-width="2"/>${arrowH(120, 134, 1, '#fff')}</g>`;
+    g += `<g class="drift"><polygon points="322,98 600,86 600,180 470,180 330,124" fill="#a1887f" stroke="${INK}" stroke-width="2"/>${arrowH(560, 150, -1, '#fff')}</g>`;
+    g += `<path d="M430,220 C440,180 470,140 488,92" stroke="#ff5a3c" stroke-width="7" fill="none"/>`;
+    g += `<polygon points="450,94 488,50 526,90" fill="#8d6e63" stroke="${INK}" stroke-width="2"/><path d="M480,52 q8,-16 18,-2" fill="#ff5a3c"/><circle cx="500" cy="28" r="10" fill="#9aa0b5"/><circle cx="514" cy="20" r="8" fill="#9aa0b5"/>`;
+    [[360,156],[395,190],[420,222]].forEach(([x, y]) => g += `<path d="M${x},${y - 9} l3,6 7,1 -5,5 1,7 -6,-3 -6,3 1,-7 -5,-5 7,-1z" fill="#ffc93c" stroke="${INK}" stroke-width="1.5"/>`);
+    g += T(318, 64, 'palung') + `<line x1="318" y1="68" x2="324" y2="120" stroke="${INK}" stroke-width="1.5"/>`;
+    g += T(150, 60, 'lempeng samudra') + T(592, 174, 'lempeng benua', 'end') + T(444, 52, 'gunung api', 'end') + T(300, 230, 'pusat gempa ★', 'end') + T(150, 168, 'menunjam (subduksi)');
+  } else {
+    g += `<rect width="600" height="270" fill="#cfe9c0"/>`;
+    g += `<g class="drift-r"><rect x="0" y="20" width="600" height="112" fill="#b9dca6" stroke="${INK}" stroke-width="2"/><rect x="270" y="20" width="34" height="112" fill="#9aa0b5"/><line x1="287" y1="24" x2="287" y2="128" stroke="#fff" stroke-width="3" stroke-dasharray="10 8"/>${arrowH(90, 76, 1, INK)}</g>`;
+    g += `<g class="drift"><rect x="0" y="138" width="600" height="112" fill="#a9d293" stroke="${INK}" stroke-width="2"/><rect x="330" y="138" width="34" height="112" fill="#9aa0b5"/><line x1="347" y1="142" x2="347" y2="246" stroke="#fff" stroke-width="3" stroke-dasharray="10 8"/>${arrowH(510, 194, -1, INK)}</g>`;
+    g += `<line x1="0" y1="135" x2="600" y2="135" stroke="#c4314b" stroke-width="5"/>`;
+    g += `<rect x="410" y="98" width="180" height="28" rx="8" fill="#fff" opacity=".85"/>` + T(500, 117, 'garis sesar (tampak atas)');
+    g += `<rect x="190" y="150" width="140" height="26" rx="8" fill="#fff" opacity=".85"/>` + T(260, 168, 'jalan tergeser');
+  }
+  $('bdSvg').innerHTML = g;
+  $('bdInfo').innerHTML = BD[bdCur].t;
+}
+bdDraw();
+
+chipsGame($('bgChips'), $('bgScore'), [
+  ['Punggungan Tengah Atlantik','Divergen'],
+  ['Palung Jawa di selatan Pulau Jawa','Konvergen'],
+  ['Pegunungan Himalaya (India bertumbukan dengan Asia)','Konvergen'],
+  ['Sesar San Andreas di California','Transform'],
+  ['Lembah Retakan Afrika Timur','Divergen'],
+  ['Deretan gunung api di Sumatra dan Jawa','Konvergen'],
+  ['Jalan dan pagar tergeser mendatar di sepanjang garis sesar','Transform']
+], ['Divergen','Konvergen','Transform'], $('bgReset'));
+
+/* ========== 6. BENCANA ========== */
+(function drawEq(){
+  let g = `<rect width="600" height="300" rx="14" fill="#eaf6ff"/><rect y="78" width="600" height="222" fill="#c8a27a"/><rect y="150" width="600" height="150" fill="#b08860"/><rect y="230" width="600" height="70" fill="#9a7450"/>`;
+  g += `<defs><clipPath id="gnd"><rect y="78" width="600" height="222"/></clipPath></defs>`;
+  g += `<g clip-path="url(#gnd)">${[40, 80, 120, 160].map(r => `<circle cx="330" cy="215" r="${r}" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="6 6" opacity=".8"/>`).join('')}</g>`;
+  g += `<line x1="250" y1="78" x2="390" y2="300" stroke="#5a3a1e" stroke-width="4"/><text x="396" y="292" font-size="13" font-weight="800" fill="#fff">sesar</text>`;
+  g += `<line x1="330" y1="78" x2="330" y2="208" stroke="${INK}" stroke-width="2" stroke-dasharray="5 4"/><text x="338" y="150" font-size="13" font-weight="800" fill="${INK}">kedalaman</text>`;
+  g += `<path d="M330,201 l4,9 10,1 -7,7 2,10 -9,-5 -9,5 2,-10 -7,-7 10,-1z" fill="#ffc93c" stroke="${INK}" stroke-width="2"/>`;
+  g += `<text x="200" y="232" font-size="15" font-weight="800" fill="#fff">hiposentrum</text>`;
+  g += `<circle cx="330" cy="78" r="8" fill="#e5484d" stroke="${INK}" stroke-width="2"/><text x="330" y="60" text-anchor="middle" font-size="15" font-weight="800" fill="#c4314b">episentrum</text>`;
+  g += `<g transform="translate(520,54)"><rect x="-26" y="-6" width="52" height="30" fill="#fff" stroke="${INK}" stroke-width="2"/><polygon points="-30,-6 0,-26 30,-6" fill="#ff6b6b" stroke="${INK}" stroke-width="2"/><path d="M-18,10 l6,0 3,-8 4,14 4,-10 3,4 10,0" fill="none" stroke="${INK}" stroke-width="1.6"/></g><text x="520" y="100" text-anchor="middle" font-size="12" font-weight="800" fill="${INK}">stasiun seismograf</text>`;
+  g += `<g transform="translate(90,60)"><rect x="-16" y="-4" width="32" height="22" fill="#fff" stroke="${INK}" stroke-width="2"/><polygon points="-20,-4 0,-20 20,-4" fill="#ffc93c" stroke="${INK}" stroke-width="2"/></g>`;
+  $('eqSvg').innerHTML = g;
+})();
+function mgDraw(){
+  const A = +$('mgA').value, B = +$('mgB').value;
+  $('mgAV').textContent = 'M ' + id_(A, 1); $('mgBV').textContent = 'M ' + id_(B, 1);
+  const top = Math.max(A, B);
+  const amp = m => Math.max(0.6, 48 * Math.pow(10, m - top));
+  const trace = (y0, m, col) => {
+    const a = amp(m); let d = `M20,${y0}`;
+    for (let x = 20; x <= 620; x += 3) {
+      const t = (x - 140) / 40; const env = x < 140 ? 0.04 : Math.exp(-Math.pow(t - 1.2, 2) / 3) + (x > 140 && x < 200 ? 0.25 : 0);
+      d += ` L${x},${(y0 + a * env * Math.sin(x * 0.55 + m)).toFixed(1)}`;
+    }
+    return `<path d="${d}" fill="none" stroke="${col}" stroke-width="2"/>`;
+  };
+  let g = `<rect width="640" height="230" fill="#fffdf5"/>`;
+  for (let x = 20; x <= 620; x += 40) g += `<line x1="${x}" y1="0" x2="${x}" y2="230" stroke="#eee5cc"/>`;
+  g += `<text x="24" y="20" font-size="13" font-weight="800" fill="#7b61ff">Gempa 1 (M ${id_(A, 1)})</text><text x="24" y="134" font-size="13" font-weight="800" fill="#e5484d">Gempa 2 (M ${id_(B, 1)})</text>`;
+  g += trace(62, A, '#7b61ff') + trace(176, B, '#e5484d');
+  $('mgSvg').innerHTML = g;
+  const dm = B - A, ra = Math.pow(10, Math.abs(dm)), re = Math.pow(10, 1.5 * Math.abs(dm));
+  const fmt = x => {
+    if (x < 10) return id_(x, 1);
+    const p = Math.pow(10, Math.floor(Math.log10(x)) - 1), r = Math.round(x / p) * p;
+    if (r >= 1e9) return id_(r / 1e9, r < 1e10 ? 1 : 0).replace(',0', '') + ' miliar';
+    if (r >= 1e6) return id_(r / 1e6, r < 1e7 ? 1 : 0).replace(',0', '') + ' juta';
+    return Math.round(r).toLocaleString('id-ID');
+  };
+  $('mgOut').innerHTML = Math.abs(dm) < 0.05 ? 'Kedua gempa sama besar.'
+    : `Gempa ${dm > 0 ? 2 : 1} lebih besar ${id_(Math.abs(dm), 1)} angka magnitudo: amplitudonya sekitar <b>${fmt(ra)} kali</b> dan energinya sekitar <b>${fmt(re)} kali</b> lebih besar.`;
+}
+['mgA','mgB'].forEach(i => $(i).addEventListener('input', mgDraw)); mgDraw();
+
+(function drawVolcano(){
+  let g = `<rect width="600" height="330" rx="14" fill="#eaf6ff"/>`;
+  g += `<circle cx="300" cy="60" r="26" fill="#9aa0b5"/><circle cx="270" cy="44" r="20" fill="#b3b8c9"/><circle cx="330" cy="40" r="22" fill="#b3b8c9"/><circle cx="300" cy="24" r="18" fill="#c7cbd8"/>`;
+  g += `<rect y="262" width="600" height="68" fill="#b08860"/>`;
+  g += `<polygon points="100,262 268,96 332,96 500,262" fill="#8d6e63" stroke="${INK}" stroke-width="2"/><path d="M268,96 q32,18 64,0" fill="#5a3a1e"/>`;
+  g += `<ellipse cx="300" cy="300" rx="90" ry="22" fill="#ff5a3c" stroke="${INK}" stroke-width="2"/>`;
+  g += `<path d="M292,282 L294,100 L306,100 L308,282z" fill="#ff5a3c"/>`;
+  g += `<path d="M330,100 C350,140 370,170 380,220 C384,240 394,252 404,262 L416,262 C400,240 392,214 386,180 C378,150 360,124 340,98z" fill="#ff8c42" stroke="#e5484d" stroke-width="1.5"/>`;
+  g += `<path d="M270,104 C250,140 215,170 190,200 C175,220 160,236 150,250 q30,12 56,-18 q20,-28 40,-60 q16,-30 30,-62z" fill="#9c8a7a" opacity=".85"/>`;
+  g += `<path d="M140,262 q40,-10 70,6 q40,14 90,2" fill="none" stroke="#6b4a2b" stroke-width="9" stroke-linecap="round"/>`;
+  const L = (x1, y1, x2, y2, t, a) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${INK}" stroke-width="1.5"/><text x="${x2 + (a === 'end' ? -4 : 4)}" y="${y2 + 5}" text-anchor="${a || 'start'}" font-size="14" font-weight="800" fill="${INK}">${t}</text>`;
+  g += L(330, 50, 420, 40, 'abu vulkanik') + L(300, 98, 420, 92, 'kawah') + L(386, 200, 470, 190, 'aliran lava') + L(300, 200, 420, 140, 'pipa kepundan');
+  g += L(200, 190, 110, 150, 'awan panas', 'end') + `<line x1="170" y1="266" x2="120" y2="296" stroke="${INK}" stroke-width="1.5"/><text x="24" y="312" font-size="14" font-weight="800" fill="#fff">lahar (lewat sungai)</text>` + L(380, 300, 480, 312, 'dapur magma');
+  $('vcSvg').innerHTML = g;
+})();
+(function drawTsunami(){
+  let g = `<rect width="640" height="240" rx="14" fill="#eaf6ff"/>`;
+  g += `<path d="M0,100 C60,96 90,104 140,100 C200,94 240,104 300,100 C360,96 390,100 420,98 C460,92 480,60 505,62 C520,64 528,90 540,104 L640,104 L640,240 L0,240z" fill="#6cc4ff"/>`;
+  g += `<path d="M0,230 L200,226 L216,214 L232,226 L420,214 C480,190 520,150 560,112 L640,92 L640,240 L0,240z" fill="#b08860"/>`;
+  g += `<path d="M560,112 L640,92 L640,104z" fill="#4cc38a"/><rect x="596" y="72" width="16" height="16" fill="#fff" stroke="${INK}" stroke-width="1.5"/><polygon points="592,72 604,62 616,72" fill="#ff6b6b"/>`;
+  g += `<path d="M206,224 l10,-22 6,20" fill="none" stroke="#c4314b" stroke-width="3"/><text x="216" y="196" text-anchor="middle" font-size="12" font-weight="800" fill="#c4314b">dasar laut terangkat</text>`;
+  g += `<text x="140" y="80" text-anchor="middle" font-size="13" font-weight="800" fill="${INK}">laut dalam: cepat, tetapi rendah</text>`;
+  g += `<text x="425" y="50" text-anchor="middle" font-size="13" font-weight="800" fill="${INK}">dekat pantai: melambat dan meninggi</text>`;
+  g += `<path d="M280,120 l60,0" stroke="${INK}" stroke-width="3"/><path d="M350,120 l-12,-7 v14z" fill="${INK}"/>`;
+  g += `<path d="M612,60 q10,-20 22,-24" stroke="#1fae6a" stroke-width="3" fill="none"/><text x="634" y="30" text-anchor="end" font-size="12" font-weight="800" fill="#1fae6a">lari ke tempat tinggi</text>`;
+  $('tsSvg').innerHTML = g;
+})();
+
+chipsGame($('mtChips'), $('mtScore'), [
+  ['Saat gempa di dalam kelas, merunduk di bawah meja yang kuat dan berpegangan pada kakinya.','Tepat'],
+  ['Berdesakan lari lewat tangga saat guncangan masih kuat.','Keliru','Tunggu guncangan reda, lalu keluar dengan tertib.'],
+  ['Memakai lift untuk turun dari gedung setelah gempa.','Keliru','Listrik bisa padam dan lift macet.'],
+  ['Melihat air laut surut tiba-tiba, lalu segera lari ke tempat tinggi.','Tepat'],
+  ['Turun ke pantai memungut ikan saat air laut surut setelah gempa.','Keliru','Surut mendadak adalah tanda tsunami.'],
+  ['Menyiapkan tas siaga berisi air, makanan, senter, obat, dan dokumen penting.','Tepat'],
+  ['Berlindung di bawah pohon besar atau tiang listrik saat gempa di luar ruangan.','Keliru','Cari tempat terbuka yang jauh dari benda yang bisa roboh.'],
+  ['Mengikuti informasi resmi BMKG dan BPBD, bukan pesan berantai.','Tepat'],
+  ['Tetap tinggal di rumah dalam zona bahaya saat status gunung api Awas.','Keliru','Status Awas berarti harus mengungsi.'],
+  ['Memakai masker saat terjadi hujan abu vulkanik.','Tepat']
+], ['Tepat','Keliru'], $('mtReset'));
+
+/* ========== 7. ATMOSFER ========== */
+const LAY = [
+  {n:'Troposfer', a:0, b:12, c:'#cfeeff', h:'0 sampai sekitar 12 km', tr:'turun',
+   t:'Lapisan terbawah tempat kita hidup. Hampir semua uap air dan awan ada di sini, sehingga <b>cuaca</b> (hujan, angin, petir) terjadi di troposfer. Suhu turun sekitar 0,6 °C setiap naik 100 m. Tebalnya sekitar 16 km di khatulistiwa dan sekitar 8 km di kutub.'},
+  {n:'Stratosfer', a:12, b:50, c:'#e3ddff', h:'sekitar 12 sampai 50 km', tr:'naik',
+   t:'Mengandung <b>lapisan ozon</b> yang menyerap sinar ultraviolet (UV) dari Matahari. Karena penyerapan itu, suhu justru <b>naik</b> seiring ketinggian. Udaranya stabil dan hampir tanpa awan.'},
+  {n:'Mesosfer', a:50, b:85, c:'#d3f5e9', h:'sekitar 50 sampai 85 km', tr:'turun',
+   t:'Suhu turun lagi sampai menjadi bagian <b>terdingin</b> atmosfer, sekitar −90 °C di batas atasnya. Sebagian besar <b>meteor terbakar</b> di lapisan ini, sehingga Bumi terlindung dari hujan batuan antariksa.'},
+  {n:'Termosfer', a:85, b:500, c:'#ffe6cf', h:'sekitar 85 sampai 500 km', tr:'naik tajam',
+   t:'Udara sangat tipis, tetapi suhunya naik sangat tinggi, bisa ratusan sampai lebih dari 1.000 °C, karena menyerap sinar-X dan UV berenergi tinggi. Di sini ada <b>ionosfer</b> yang memantulkan gelombang radio, tempat terjadinya <b>aurora</b>, dan orbit Stasiun Luar Angkasa Internasional (ISS).'},
+  {n:'Eksosfer', a:500, b:1000, c:'#ece8f7', h:'di atas sekitar 500 km', tr:'hampir tetap',
+   t:'Lapisan terluar, peralihan menuju antariksa. Partikel gas sangat jarang dan sebagian bisa lepas ke luar angkasa. Banyak <b>satelit</b> beredar di sini. Partikelnya bergerak sangat cepat (suhu tinggi), tetapi udaranya terlalu tipis untuk terasa panas.'}
+];
+const AT_Y = [[0,500],[12,410],[50,300],[85,200],[500,80],[1000,20]];
+function atY(h){ for (let i = 1; i < AT_Y.length; i++) { const [h0, y0] = AT_Y[i-1], [h1, y1] = AT_Y[i]; if (h <= h1) return y0 + (y1 - y0) * (h - h0) / (h1 - h0); } return 20; }
+const AT_T = [[0,15],[12,-56],[20,-56],[50,-2],[85,-90],[100,-78],[110,-33],[120,87],[150,360],[200,580],[300,700],[500,730],[1000,730]];
+function atTemp(h){ for (let i = 1; i < AT_T.length; i++) { const [h0, t0] = AT_T[i-1], [h1, t1] = AT_T[i]; if (h <= h1) return t0 + (t1 - t0) * (h - h0) / (h1 - h0); } return 730; }
+const hFromSlider = v => v <= 300 ? v * 0.4 : 120 + (v - 300) / 700 * 880;
+const TX0 = 416, TX1 = 664, tX = t => TX0 + (t + 100) / 200 * (TX1 - TX0);
+function atStatic(){
+  let g = `<defs><clipPath id="chart"><rect x="${TX0}" y="20" width="${TX1 - TX0}" height="480"/></clipPath></defs>`;
+  LAY.forEach(L => {
+    const y0 = atY(L.a), y1 = atY(L.b);
+    g += `<rect x="20" y="${y1}" width="340" height="${y0 - y1}" fill="${L.c}" stroke="${INK}" stroke-width="1.5"/>`;
+    g += `<text x="30" y="${y1 + 22}" font-size="15" font-weight="800" fill="${INK}">${L.n}</text>`;
+    g += `<rect x="${TX0}" y="${y1}" width="${TX1 - TX0}" height="${y0 - y1}" fill="${L.c}" opacity=".45"/>`;
+  });
+  [[12,'tropopause'],[50,'stratopause'],[85,'mesopause']].forEach(([h, t]) => g += `<text x="356" y="${atY(h) - 4}" text-anchor="end" font-size="11" font-weight="700" fill="${INK}" opacity=".75">${t}</text>`);
+  g += `<rect x="20" y="${atY(35)}" width="340" height="${atY(15) - atY(35)}" fill="#7b61ff" opacity=".18"/><text x="190" y="${(atY(25) + 4).toFixed(0)}" text-anchor="middle" font-size="13" font-weight="800" fill="#4b3fc4">lapisan ozon</text>`;
+  g += `<polygon points="200,500 245,${atY(8.8).toFixed(0)} 290,500" fill="#8d6e63" stroke="${INK}" stroke-width="1.5"/><text x="258" y="448" font-size="11" font-weight="700" fill="${INK}">Everest ~9 km</text>`;
+  g += `<g transform="translate(80,${atY(4).toFixed(0)})"><circle r="10" fill="#fff"/><circle cx="12" cy="2" r="12" fill="#fff"/><circle cx="26" r="9" fill="#fff"/></g><text x="80" y="${(atY(4) + 26).toFixed(0)}" font-size="11" font-weight="700" fill="${INK}">awan</text>`;
+  g += `<g transform="translate(150,${atY(10.5).toFixed(0)})"><path d="M-16,0 L14,0 L20,-3 L14,2 L-16,2z M-4,0 L-10,-8 L-6,-8 L4,0z" fill="${INK}"/></g><text x="176" y="${(atY(10.5) + 4).toFixed(0)}" font-size="11" font-weight="700" fill="${INK}">pesawat jet</text>`;
+  g += `<g transform="translate(300,${atY(32).toFixed(0)})"><ellipse rx="9" ry="11" fill="#ff6b6b" stroke="${INK}" stroke-width="1.5"/><line x1="0" y1="11" x2="0" y2="20" stroke="${INK}"/></g><text x="292" y="${(atY(32) + 34).toFixed(0)}" text-anchor="middle" font-size="11" font-weight="700" fill="${INK}">balon cuaca</text>`;
+  g += `<path d="M150,${atY(78).toFixed(0)} l40,14" stroke="#ff9f43" stroke-width="4" stroke-linecap="round"/><circle cx="191" cy="${(atY(78) + 14).toFixed(0)}" r="3" fill="#fff"/><text x="200" y="${(atY(78) + 18).toFixed(0)}" font-size="11" font-weight="700" fill="${INK}">meteor terbakar</text>`;
+  g += `<path d="M40,${atY(200).toFixed(0)} q30,-22 60,0 q30,22 60,0 q30,-22 60,0" fill="none" stroke="#20bfa9" stroke-width="6" opacity=".7"/><text x="230" y="${(atY(200) + 4).toFixed(0)}" font-size="11" font-weight="700" fill="${INK}">aurora</text>`;
+  g += `<g transform="translate(260,${atY(400).toFixed(0)})"><rect x="-6" y="-4" width="12" height="8" fill="#9aa0b5" stroke="${INK}"/><rect x="-26" y="-3" width="18" height="6" fill="#3fa7f5" stroke="${INK}"/><rect x="8" y="-3" width="18" height="6" fill="#3fa7f5" stroke="${INK}"/></g><text x="292" y="${(atY(400) + 4).toFixed(0)}" font-size="11" font-weight="700" fill="${INK}">ISS</text>`;
+  g += `<g transform="translate(120,${atY(750).toFixed(0)})"><rect x="-5" y="-5" width="10" height="10" fill="#ffc93c" stroke="${INK}"/><rect x="-22" y="-2" width="15" height="4" fill="#3fa7f5" stroke="${INK}"/><rect x="7" y="-2" width="15" height="4" fill="#3fa7f5" stroke="${INK}"/></g><text x="150" y="${(atY(750) + 4).toFixed(0)}" font-size="11" font-weight="700" fill="${INK}">satelit</text>`;
+  [-100, -50, 0, 50, 100].forEach(t => g += `<line x1="${tX(t)}" y1="20" x2="${tX(t)}" y2="500" stroke="${INK}" stroke-opacity=".15"/><text x="${tX(t)}" y="518" text-anchor="middle" font-size="11" font-weight="700" fill="${INK}">${t === 0 ? '0' : (t < 0 ? '−' : '') + Math.abs(t)}</text>`);
+  g += `<text x="${(TX0 + TX1) / 2}" y="536" text-anchor="middle" font-size="12" font-weight="800" fill="${INK}">suhu (°C)</text>`;
+  let d = '';
+  for (let v = 0; v <= 1000; v += 4) { const h = hFromSlider(v); d += (v ? ' L' : 'M') + tX(atTemp(h)).toFixed(1) + ',' + atY(h).toFixed(1); }
+  g += `<path d="${d}" fill="none" stroke="#e5484d" stroke-width="3.5" clip-path="url(#chart)"/>`;
+  g += `<text x="${TX1 - 4}" y="${atY(140)}" text-anchor="end" font-size="11" font-weight="800" fill="#e5484d">terus naik →</text><text x="${TX1 - 4}" y="${atY(140) + 14}" text-anchor="end" font-size="11" font-weight="800" fill="#e5484d">ratusan °C</text>`;
+  g += `<rect x="${TX0}" y="20" width="${TX1 - TX0}" height="480" fill="none" stroke="${INK}" stroke-width="2"/><rect x="20" y="20" width="340" height="480" fill="none" stroke="${INK}" stroke-width="2"/>`;
+  [0, 12, 50, 85, 500].forEach(h => g += `<text x="${TX0 - 6}" y="${atY(h) + 4}" text-anchor="end" font-size="11" font-weight="800" fill="${INK}">${h} km</text>`);
+  g += `<g id="atDyn"></g>`;
+  $('atSvg').innerHTML = g;
+}
+function atDraw(){
+  const h = hFromSlider(+$('atH').value), y = atY(h), T = atTemp(h);
+  const L = LAY.find(l => h < l.b) || LAY[4];
+  const hTxt = h < 10 ? id_(h, 1) : Math.round(h);
+  $('atHV').textContent = `${hTxt} km`;
+  const tx = Math.min(TX1, Math.max(TX0, tX(T)));
+  $('atDyn').innerHTML = `<line x1="20" y1="${y.toFixed(1)}" x2="${TX1}" y2="${y.toFixed(1)}" stroke="#e056a0" stroke-width="2" stroke-dasharray="6 4"/>
+    <g transform="translate(340,${y.toFixed(1)})"><path d="M0,0 l-12,-8 v16z" fill="#e056a0" stroke="${INK}" stroke-width="1.5"/></g>
+    <circle cx="${tx.toFixed(1)}" cy="${y.toFixed(1)}" r="7" fill="#e056a0" stroke="${INK}" stroke-width="2"/>`;
+  $('atL').textContent = L.n;
+  const Tr = h > 120 ? Math.round(T / 10) * 10 : Math.round(T / 5) * 5;
+  $('atT').textContent = h > 120 ? `sekitar ${Tr.toLocaleString('id-ID')} °C` : `sekitar ${Tr < 0 ? '−' + Math.abs(Tr) : Tr} °C`;
+  $('atTr').textContent = h > 12 && h < 20 ? 'hampir tetap, lalu naik' : 'makin tinggi, suhu ' + L.tr;
+  $('atInfo').innerHTML = `<b>${L.n}</b> (${L.h})<br>${L.t}`;
+}
+atStatic(); $('atH').addEventListener('input', atDraw); atDraw();
+$('atTbl').innerHTML = '<tr><th>Lapisan</th><th>Ketinggian (perkiraan)</th><th>Suhu makin ke atas</th><th>Ciri penting</th></tr>' + [
+  ['Troposfer','0 sampai 12 km','turun','cuaca, awan, hujan; tempat hidup kita'],
+  ['Stratosfer','12 sampai 50 km','naik','lapisan ozon penyerap UV; udara stabil'],
+  ['Mesosfer','50 sampai 85 km','turun','terdingin; meteor terbakar'],
+  ['Termosfer','85 sampai 500 km','naik tajam','ionosfer (pantulan radio), aurora, ISS'],
+  ['Eksosfer','di atas 500 km','hampir tetap','sangat tipis, peralihan ke antariksa; satelit']
+].map(r => `<tr>${r.map((c, i) => i ? `<td>${c}</td>` : `<td><b>${c}</b></td>`).join('')}</tr>`).join('');
+
+rotGame($('alQ'), $('alOpts'), $('alFb'), $('alScore'), $('alNext'), [
+  ['Tempat terjadinya hujan, awan, dan petir.','Troposfer'],
+  ['Mengandung lapisan ozon penyerap sinar UV.','Stratosfer'],
+  ['Lapisan terdingin, tempat sebagian besar meteor terbakar.','Mesosfer'],
+  ['Tempat aurora dan ionosfer yang memantulkan gelombang radio.','Termosfer'],
+  ['Lapisan paling luar, peralihan menuju antariksa.','Eksosfer'],
+  ['Suhu turun sekitar 0,6 °C setiap naik 100 m.','Troposfer'],
+  ['Suhu naik seiring ketinggian karena ozon menyerap UV.','Stratosfer'],
+  ['ISS mengorbit di lapisan ini, sekitar 400 km di atas Bumi.','Termosfer'],
+  ['Batas atasnya disebut tropopause.','Troposfer']
+], LAY.map(l => l.n), 'Lapisan apakah ini? ');
+
+/* ========== 8. KUIS ========== */
+const quiz = [
+  ['Planet terpanas di tata surya adalah Venus, bukan Merkurius yang paling dekat ke Matahari. Penyebabnya adalah...',
+   ['Venus lebih besar daripada Merkurius','Atmosfer Venus tebal dan kaya CO₂ sehingga efek rumah kacanya kuat','Venus berotasi sangat cepat','Venus tidak memiliki satelit'], 1,
+   'Atmosfer Venus yang tebal dan kaya karbon dioksida memerangkap panas (efek rumah kaca kuat). Merkurius hampir tanpa atmosfer sehingga panasnya lepas saat malam.', 'tatasurya'],
+  ['Menurut Hukum II Kepler, sebuah planet bergerak paling cepat ketika...',
+   ['berada di aphelion','berada di perihelion','berada di tengah-tengah orbit','kelajuannya selalu sama'], 1,
+   'Garis planet-Matahari menyapu luas yang sama dalam waktu sama. Di dekat Matahari (perihelion) garisnya pendek, jadi planet harus bergerak lebih cepat agar luas sapuannya sama.', 'tatasurya'],
+  ['Kota A terletak di 105° BT dan kota B di 135° BT. Jika di kota A pukul 10.00, maka di kota B pukul...',
+   ['08.00','10.00','12.00','12.30'], 2,
+   'Selisih bujur 30°, jadi selisih waktu 30 ÷ 15 = 2 jam. B ada di timur A, sehingga jamnya lebih awal: 10.00 + 2 jam = 12.00.', 'gerakbumi'],
+  ['Pada tanggal 21 Juni, Matahari tampak tegak lurus di atas...',
+   ['khatulistiwa','garis 23,5° LU','garis 23,5° LS','kutub utara'], 1,
+   'Pada 21 Juni belahan utara condong ke arah Matahari, sehingga Matahari tegak lurus di garis balik utara (23,5° LU). Belahan utara mengalami awal musim panas.', 'gerakbumi'],
+  ['Gerhana Bulan total terjadi ketika...',
+   ['bulan baru, posisi Matahari, Bulan, Bumi segaris','purnama, posisi Matahari, Bumi, Bulan segaris dan Bulan masuk umbra Bumi','kuartal pertama, Bulan masuk bayangan Bumi','purnama, Bulan hanya masuk penumbra Bumi'], 1,
+   'Gerhana Bulan butuh fase purnama dengan Bumi di tengah. Jika seluruh Bulan masuk umbra Bumi, terjadi gerhana Bulan total dan Bulan tampak merah tembaga.', 'bulan'],
+  ['Pasang perbani (selisih pasang dan surut paling kecil) terjadi saat fase Bulan...',
+   ['bulan baru','purnama','kuartal pertama dan kuartal ketiga','sabit akhir saja'], 2,
+   'Saat kuartal pertama dan ketiga, arah tarikan Bulan dan Matahari membentuk sudut 90° sehingga saling melemahkan. Pasang purnama justru terjadi saat bulan baru dan purnama.', 'bulan'],
+  ['Banyaknya gempa dan gunung api di Sumatra dan Jawa terutama disebabkan oleh...',
+   ['Lempeng Indo-Australia menunjam di bawah Lempeng Eurasia (batas konvergen)','Lempeng Eurasia dan Pasifik saling menjauh (batas divergen)','Inti Bumi yang mendekati permukaan','Pasang surut air laut yang kuat'], 0,
+   'Di barat Sumatra dan selatan Jawa, Lempeng Indo-Australia bertumbukan dan menunjam (subduksi) di bawah Lempeng Eurasia. Subduksi ini memicu gempa dan membentuk deretan gunung api.', 'struktur'],
+  ['Lapisan atmosfer yang mengandung ozon dan suhunya naik seiring ketinggian adalah...',
+   ['troposfer','stratosfer','mesosfer','termosfer'], 1,
+   'Lapisan ozon ada di stratosfer. Ozon menyerap sinar UV sehingga suhu stratosfer naik makin ke atas.', 'atmosfer']
+];
+const tabName = id => sections.find(s => s[0] === id)[1];
+let qAnswered = 0, qRight = 0, qWrong = [];
+function buildQuiz(){
+  qAnswered = 0; qRight = 0; qWrong = []; $('quizResult').style.display = 'none';
+  $('quizProg').textContent = `Terjawab: 0 / ${quiz.length}`;
+  $('quizBox').innerHTML = quiz.map((q, i) => `
+    <div class="q" data-i="${i}">
+      <div><span class="pill" style="background:var(--grape);color:#fff">Soal ${i+1}</span> <b>${q[0]}</b></div>
+      <div class="opts">${q[1].map((o, j) => `<button data-j="${j}">${'ABCD'[j]}. ${o}</button>`).join('')}</div>
+      <div class="why">${q[3]}</div>
+    </div>`).join('');
+  document.querySelectorAll('#quizBox .q').forEach(box => {
+    const i = +box.dataset.i, q = quiz[i];
+    box.querySelectorAll('button').forEach(b => b.onclick = () => {
+      if (box.classList.contains('answered')) return;
+      box.classList.add('answered'); qAnswered++;
+      const j = +b.dataset.j;
+      if (j === q[2]) qRight++; else { b.classList.add('no'); qWrong.push(i); }
+      box.querySelectorAll('button')[q[2]].classList.add('ok');
+      box.querySelectorAll('button').forEach(x => x.disabled = true);
+      $('quizProg').textContent = `Terjawab: ${qAnswered} / ${quiz.length}`;
+      if (qAnswered === quiz.length) finishQuiz();
+    });
+  });
+}
+function finishQuiz(){
+  const r = $('quizResult'); r.style.display = 'block';
+  $('quizScore').textContent = `Benar ${qRight} dari ${quiz.length}`;
+  $('quizMsg').textContent = qRight === quiz.length ? 'Sempurna! Kamu siap menjelajah antariksa.' :
+    qRight >= 6 ? 'Bagus sekali. Baca lagi pembahasan soal yang belum tepat.' :
+    qRight >= 4 ? 'Lumayan. Ulangi simulasi di bagian yang disarankan, lalu coba lagi.' :
+    'Tidak apa-apa. Pelajari lagi tiap bagian pelan-pelan, lalu kerjakan kuis sekali lagi.';
+  const tabs = [...new Set(qWrong.sort((a, b) => a - b).map(i => quiz[i][4]))];
+  $('quizReview').innerHTML = qWrong.length
+    ? `<p style="text-align:center;margin-bottom:4px"><b>Soal yang perlu dicek lagi:</b> nomor ${qWrong.sort((a, b) => a - b).map(i => i + 1).join(', ')}</p>
+       <div class="row" style="justify-content:center">${tabs.map(t => `<button class="btn small alt" data-go="${t}">Buka bagian ${tabName(t)}</button>`).join('')}</div>`
+    : '';
+  $('quizReview').querySelectorAll('[data-go]').forEach(b => b.onclick = () => show(b.dataset.go));
+  r.scrollIntoView({behavior:'smooth', block:'center'});
+  if (qRight >= 6) confetti();
+}
+$('quizRetry').onclick = () => { buildQuiz(); window.scrollTo({top: $('kuis').offsetTop - 70, behavior:'smooth'}); };
+buildQuiz();
+
+/* ---------- animasi ---------- */
+let lastTs = 0;
+function loop(ts){
+  requestAnimationFrame(loop);
+  const dt = Math.min(0.05, (ts - lastTs) / 1000 || 0); lastTs = ts;
+  if (document.hidden) return;
+  if (current === 'tatasurya' && kepRun) { kepT += dt * +$('kepSpd').value; kepDraw(); }
+  if (current === 'bulan' && mnPlay && !mnDrag) { mnPhi = (mnPhi + dt * 30) % 360; mnDraw(); }
+}
+requestAnimationFrame(loop);
+
+/* ---------- confetti ---------- */
+function confetti(){
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const c = $('confetti'), ctx = c.getContext('2d');
+  c.width = innerWidth; c.height = innerHeight;
+  const cols = ['#ff6b6b','#ffc93c','#20bfa9','#7b61ff','#3fa7f5','#e056a0'];
+  const ps = Array.from({length: 160}, () => ({x: Math.random()*c.width, y: -20 - Math.random()*c.height*0.5, vx: (Math.random()-.5)*3, vy: 2 + Math.random()*3, r: 4 + Math.random()*5, a: Math.random()*6, col: cols[Math.floor(Math.random()*cols.length)]}));
+  let f = 0;
+  (function step(){
+    ctx.clearRect(0, 0, c.width, c.height);
+    ps.forEach(p => { p.x += p.vx; p.y += p.vy; p.a += .1; ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.a); ctx.fillStyle = p.col; ctx.fillRect(-p.r/2, -p.r/2, p.r, p.r*1.6); ctx.restore(); });
+    if (++f < 200) requestAnimationFrame(step); else ctx.clearRect(0, 0, c.width, c.height);
+  })();
+}
+
+/* ---------- mulai ---------- */
+let start = 'tatasurya';
+try { const s = localStorage.getItem('ipba-tab'); if (s && $(s) && sections.some(x => x[0] === s)) start = s; } catch(e){}
+show(start);
+window.scrollTo(0, 0);
+</script>
+</body>
+</html>

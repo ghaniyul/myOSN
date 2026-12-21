@@ -1,0 +1,674 @@
+{
+  "id": "03b",
+  "judul": "Metabolisme (Respirasi dan Fotosintesis)",
+  "soal": [
+    {
+      "id": "03b-01",
+      "level": "OSK",
+      "teks": "Aktivitas enzim amilase diukur pada berbagai suhu. Aktivitasnya paling tinggi pada sekitar 37 °C dan turun tajam pada 70 °C. Penurunan aktivitas pada 70 °C disebabkan oleh ....",
+      "opsi": [
+        "enzim habis terpakai karena ikut bereaksi dan berubah menjadi produk bersama substrat",
+        "bentuk sisi aktif enzim rusak (denaturasi) sehingga substrat tidak lagi cocok",
+        "energi aktivasi reaksi bertambah besar pada suhu tinggi sehingga reaksi melambat",
+        "molekul substrat bergerak terlalu lambat pada suhu tinggi sehingga jarang bertumbukan"
+      ],
+      "kunci": 1,
+      "pembahasan": "Enzim adalah protein yang bentuk tiga dimensinya dijaga ikatan lemah. Suhu tinggi memutus ikatan tersebut sehingga bentuk sisi aktif berubah dan substrat tidak dapat terikat. Enzim tidak habis terpakai karena keluar dari reaksi dalam keadaan utuh. Pada suhu tinggi partikel justru bergerak lebih cepat, bukan lebih lambat."
+    },
+    {
+      "id": "03b-02",
+      "level": "OSK",
+      "teks": "Pernyataan yang tepat tentang metabolisme adalah ....",
+      "opsi": [
+        "fotosintesis termasuk katabolisme karena memecah CO₂ dan air menjadi zat yang lebih sederhana",
+        "respirasi seluler termasuk anabolisme karena menghasilkan dan menyusun molekul ATP",
+        "sintesis protein termasuk katabolisme karena melepaskan energi saat asam amino bergabung",
+        "respirasi seluler termasuk katabolisme karena memecah glukosa dan melepaskan energi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Katabolisme memecah molekul kompleks menjadi sederhana dan melepaskan energi, misalnya respirasi yang memecah glukosa menjadi CO₂ dan H₂O. Anabolisme menyusun molekul kompleks dan memerlukan energi, misalnya fotosintesis dan sintesis protein. Terbentuknya ATP tidak menjadikan respirasi anabolisme karena reaksi utamanya pemecahan."
+    },
+    {
+      "id": "03b-03",
+      "level": "OSK",
+      "teks": "Seorang peneliti memberi tanda radioaktif pada glukosa lalu melacak jalurnya di dalam sel otot. Urutan tempat berlangsungnya glikolisis, siklus Krebs, dan rantai transpor elektron adalah ....",
+      "opsi": [
+        "sitoplasma, membran dalam mitokondria, matriks mitokondria",
+        "matriks mitokondria, sitoplasma, membran dalam mitokondria",
+        "membran luar mitokondria, matriks mitokondria, sitoplasma",
+        "sitoplasma, matriks mitokondria, membran dalam mitokondria"
+      ],
+      "kunci": 3,
+      "pembahasan": "Glikolisis berlangsung di sitoplasma dan tidak memerlukan mitokondria. Piruvat masuk ke mitokondria, lalu siklus Krebs berlangsung di matriks. Rantai transpor elektron berlangsung pada membran dalam mitokondria (krista) yang memuat protein pembawa elektron dan ATP sintase."
+    },
+    {
+      "id": "03b-04",
+      "level": "OSK",
+      "teks": "Adonan roti yang diberi ragi dan didiamkan beberapa jam akan mengembang. Penyebab adonan mengembang adalah ....",
+      "opsi": [
+        "gas CO₂ hasil fermentasi alkohol oleh ragi",
+        "gas O₂ hasil fotosintesis oleh ragi",
+        "asam laktat yang menguap dari adonan",
+        "uap air hasil pemanasan adonan oleh ragi"
+      ],
+      "kunci": 0,
+      "pembahasan": "Ragi (Saccharomyces) memfermentasi gula dalam adonan menjadi etanol dan gas CO₂. Gas CO₂ terperangkap dalam jaringan gluten sehingga adonan mengembang. Ragi adalah jamur yang tidak berfotosintesis, dan asam laktat dihasilkan oleh bakteri asam laktat, bukan ragi."
+    },
+    {
+      "id": "03b-05",
+      "level": "OSK",
+      "teks": "Dalam suatu percobaan, tumbuhan air diberi air yang atom oksigennya ditandai isotop ¹⁸O (H₂¹⁸O), sedangkan CO₂ yang diberikan bertanda biasa. Isotop ¹⁸O akan ditemukan pada ....",
+      "opsi": [
+        "glukosa yang dibentuk tumbuhan",
+        "gas CO₂ yang diserap tumbuhan",
+        "gas oksigen yang dilepaskan tumbuhan",
+        "glukosa dan gas oksigen dalam jumlah sama"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada reaksi terang, molekul air dipecah (fotolisis) menghasilkan elektron, ion H⁺, dan gas O₂. Karena itu oksigen yang dilepaskan berasal dari air, sehingga isotop ¹⁸O muncul pada gas O₂. Atom oksigen dalam glukosa berasal dari CO₂ yang difiksasi pada siklus Calvin."
+    },
+    {
+      "id": "03b-06",
+      "level": "OSK",
+      "teks": "Daun sebagian besar tumbuhan tampak berwarna hijau. Penjelasan yang tepat adalah ....",
+      "opsi": [
+        "klorofil paling banyak menyerap cahaya hijau untuk fotosintesis",
+        "klorofil sedikit menyerap cahaya hijau sehingga cahaya hijau banyak dipantulkan",
+        "klorofil memancarkan cahaya hijau hasil fotosintesis",
+        "cahaya hijau paling efektif untuk fotosintesis sehingga terlihat"
+      ],
+      "kunci": 1,
+      "pembahasan": "Klorofil menyerap kuat cahaya biru dan merah, tetapi menyerap sedikit cahaya hijau. Cahaya hijau yang tidak diserap dipantulkan dan diteruskan sehingga sampai ke mata kita. Karena itu cahaya hijau justru paling tidak efektif untuk fotosintesis dibandingkan cahaya merah dan biru."
+    },
+    {
+      "id": "03b-07",
+      "level": "OSP",
+      "teks": "Anggaplah satu molekul glukosa menghasilkan 38 ATP melalui respirasi aerob dan 2 ATP melalui fermentasi asam laktat. Sel otot memerlukan 76 ATP. Banyaknya glukosa yang diperlukan jika seluruh ATP diperoleh secara aerob dan jika seluruhnya diperoleh secara anaerob berturut-turut adalah ....",
+      "opsi": [
+        "38 glukosa dan 2 glukosa",
+        "2 glukosa dan 19 glukosa",
+        "1 glukosa dan 38 glukosa",
+        "2 glukosa dan 38 glukosa"
+      ],
+      "kunci": 3,
+      "pembahasan": "Secara aerob: 76 ÷ 38 = 2 glukosa. Secara anaerob: 76 ÷ 2 = 38 glukosa. Fermentasi hanya menghasilkan ATP dari glikolisis, sehingga sel memerlukan glukosa jauh lebih banyak. Jawaban 19 glukosa memakai hasil kotor glikolisis (4 ATP), padahal 2 ATP dipakai kembali pada tahap awal glikolisis."
+    },
+    {
+      "id": "03b-08",
+      "level": "OSP",
+      "teks": "Grafik menunjukkan laju pembentukan gelembung O₂ oleh Hydrilla pada berbagai intensitas cahaya dan dua konsentrasi CO₂ (suhu dijaga tetap). Pernyataan yang benar adalah ....",
+      "opsi": [
+        "di titik P, menaikkan konsentrasi CO₂ tidak menambah laju karena faktor pembatasnya cahaya",
+        "di titik Q, menaikkan intensitas cahaya masih akan menambah laju fotosintesis secara berarti",
+        "di titik P, faktor pembatas laju fotosintesis adalah konsentrasi CO₂, bukan intensitas cahaya",
+        "laju pada CO₂ 0,04% tidak pernah dibatasi oleh intensitas cahaya pada intensitas berapa pun"
+      ],
+      "kunci": 0,
+      "pembahasan": "Di titik P kedua kurva berimpit, artinya perbedaan CO₂ tidak berpengaruh dan laju hanya naik jika cahaya ditambah, jadi cahaya yang membatasi. Di titik Q kurva CO₂ 0,01% sudah mendatar, sehingga menambah cahaya tidak berpengaruh dan CO₂ menjadi faktor pembatas. Pada intensitas rendah, kurva CO₂ 0,04% pun naik sebanding cahaya, jadi tetap dapat dibatasi cahaya.",
+      "gambar": {
+        "file": "03b-08.png",
+        "alt": "Grafik gelembung O₂ per menit terhadap intensitas cahaya untuk CO₂ 0,04% dan 0,01%; titik P pada intensitas rendah tempat kedua kurva berimpit, titik Q pada kurva CO₂ 0,01% yang sudah mendatar"
+      }
+    },
+    {
+      "id": "03b-09",
+      "level": "OSP",
+      "teks": "Pernyataan yang benar tentang reaksi terang dan siklus Calvin adalah ....",
+      "opsi": [
+        "siklus Calvin berlangsung di membran tilakoid dan menghasilkan O₂ dari pemecahan CO₂",
+        "reaksi terang berlangsung di stroma dan langsung mengikat CO₂ menjadi glukosa",
+        "reaksi terang di membran tilakoid menghasilkan ATP dan NADPH untuk siklus Calvin",
+        "siklus Calvin hanya berlangsung pada malam hari karena disebut juga reaksi gelap"
+      ],
+      "kunci": 2,
+      "pembahasan": "Reaksi terang berlangsung di membran tilakoid: air dipecah, O₂ dilepas, dan energi cahaya disimpan dalam ATP dan NADPH. Siklus Calvin di stroma memakai ATP dan NADPH itu untuk mengikat CO₂ menjadi gula. Siklus Calvin tidak memerlukan cahaya secara langsung, tetapi bergantung pada hasil reaksi terang, sehingga pada tumbuhan umumnya berlangsung siang hari."
+    },
+    {
+      "id": "03b-10",
+      "level": "OSP",
+      "teks": "Tiga tabung berisi larutan gula dan ragi diletakkan pada suhu berbeda. Gas yang terbentuk dialirkan ke air kapur. Setelah 30 menit:\nTabung 10 °C: sedikit gas, air kapur agak keruh.\nTabung 35 °C: banyak gas, air kapur sangat keruh.\nTabung 60 °C: tidak ada gas, air kapur tetap jernih.\nKesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "gas yang dihasilkan adalah O₂ dan ragi bekerja paling baik pada suhu 10 °C",
+        "gas yang dihasilkan adalah CO₂ dan makin tinggi suhu makin cepat fermentasi",
+        "gas yang dihasilkan adalah CO₂ dan enzim ragi rusak pada suhu 60 °C",
+        "gas yang dihasilkan adalah etanol dan ragi tidak dipengaruhi suhu"
+      ],
+      "kunci": 2,
+      "pembahasan": "Air kapur menjadi keruh karena bereaksi dengan CO₂, jadi gas hasil fermentasi adalah CO₂. Gas paling banyak pada 35 °C, mendekati suhu optimum enzim ragi. Pada 60 °C tidak ada gas karena enzim terdenaturasi dan ragi mati. Kesimpulan bahwa makin tinggi suhu makin cepat fermentasi dibantah oleh hasil tabung 60 °C."
+    },
+    {
+      "id": "03b-11",
+      "level": "OSP",
+      "teks": "Setelah berlari cepat 400 m, otot paha seorang pelari terasa lelah dan pegal, dan ia bernapas terengah-engah beberapa menit. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "kekurangan O₂ membuat otot melakukan fermentasi asam laktat, lalu O₂ tambahan dipakai untuk mengolah asam laktat",
+        "otot melakukan fermentasi alkohol sehingga menumpuk etanol dan CO₂ yang membuat otot terasa pegal",
+        "otot berhenti melakukan glikolisis sehingga ATP sama sekali tidak terbentuk sampai napas kembali normal",
+        "asam laktat terbentuk di siklus Krebs karena O₂ yang dihirup selama berlari terlalu banyak"
+      ],
+      "kunci": 0,
+      "pembahasan": "Saat aktivitas berat, pasokan O₂ tidak mencukupi sehingga piruvat hasil glikolisis diubah menjadi asam laktat agar glikolisis tetap berjalan. Asam laktat menumpuk dan berkaitan dengan rasa lelah. Setelah berlari, napas tetap cepat untuk membayar utang oksigen, antara lain mengolah kembali asam laktat di hati. Sel otot manusia tidak melakukan fermentasi alkohol."
+    },
+    {
+      "id": "03b-12",
+      "level": "OSP",
+      "teks": "Kadar asam dalam cairan sel daun nanas diukur pada pagi dan sore hari. Cairan sel lebih asam (pH lebih rendah) pada pagi hari dibandingkan sore hari. Penjelasan yang tepat adalah ....",
+      "opsi": [
+        "pada siang hari stomata terbuka dan CO₂ disimpan sebagai asam malat di vakuola",
+        "pada malam hari sel daun melakukan fermentasi asam laktat",
+        "pada pagi hari fotosintesis menghasilkan asam yang dilepas ke vakuola",
+        "pada malam hari stomata terbuka dan CO₂ disimpan sebagai asam malat di vakuola"
+      ],
+      "kunci": 3,
+      "pembahasan": "Nanas adalah tumbuhan CAM. Untuk menghemat air, stomata dibuka pada malam hari dan CO₂ diikat menjadi asam malat yang disimpan di vakuola, sehingga pagi hari cairan sel paling asam. Siang hari stomata tertutup, asam malat dipecah melepaskan CO₂ untuk siklus Calvin, sehingga keasaman turun menjelang sore."
+    },
+    {
+      "id": "03b-13",
+      "level": "OSN",
+      "teks": "Sebuah kultur alga berfotosintesis di bawah cahaya terang dengan CO₂ cukup, lalu lampu tiba-tiba dimatikan sementara CO₂ tetap tersedia. Perubahan kadar senyawa siklus Calvin, yaitu 3-fosfogliserat (PGA) dan ribulosa bisfosfat (RuBP), sesaat setelah lampu dimatikan adalah ....",
+      "opsi": [
+        "kadar PGA turun dan kadar RuBP naik",
+        "kadar PGA naik dan kadar RuBP turun",
+        "kadar PGA dan RuBP sama-sama naik",
+        "kadar PGA dan RuBP sama-sama turun"
+      ],
+      "kunci": 1,
+      "pembahasan": "Tanpa cahaya, ATP dan NADPH dari reaksi terang segera habis. Pengikatan CO₂ oleh RuBP menjadi PGA tidak memerlukan ATP sehingga masih berlangsung, tetapi pengubahan PGA menjadi gula dan pembentukan kembali RuBP memerlukan ATP dan NADPH. Akibatnya PGA menumpuk dan RuBP terus terpakai tanpa diganti. Pola PGA turun dan RuBP naik justru terjadi jika CO₂ yang dihentikan."
+    },
+    {
+      "id": "03b-14",
+      "level": "OSN",
+      "teks": "Grafik menunjukkan laju reaksi suatu enzim pada berbagai konsentrasi substrat tanpa inhibitor, dengan inhibitor X, dan dengan inhibitor Y (konsentrasi enzim sama). Kesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "X adalah inhibitor kompetitif yang bersaing di sisi aktif, sedangkan Y adalah inhibitor nonkompetitif",
+        "X adalah inhibitor nonkompetitif, sedangkan Y adalah inhibitor kompetitif yang bersaing di sisi aktif",
+        "X dan Y sama-sama inhibitor kompetitif karena keduanya menurunkan laju reaksi",
+        "X merusak enzim secara permanen, sedangkan Y mempercepat reaksi pada substrat rendah"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada inhibitor X, laju mendekati laju tanpa inhibitor ketika substrat sangat banyak, artinya substrat dapat mengalahkan inhibitor dalam memperebutkan sisi aktif (kompetitif). Pada inhibitor Y, laju maksimum tetap sekitar setengah walaupun substrat ditambah, karena Y terikat di luar sisi aktif dan mengubah bentuk enzim (nonkompetitif). Inhibitor yang merusak enzim permanen tidak akan memberi laju yang terus naik mendekati 100%.",
+      "gambar": {
+        "file": "03b-14.png",
+        "alt": "Grafik laju reaksi terhadap konsentrasi substrat: tanpa inhibitor mendekati 100%, inhibitor X naik lebih lambat tetapi terus mendekati 100%, inhibitor Y mendatar di sekitar 50%"
+      }
+    },
+    {
+      "id": "03b-15",
+      "level": "OSN",
+      "teks": "Biji yang sedang berkecambah dimasukkan ke dua respirometer pada suhu sama. Respirometer I berisi KOH yang menyerap CO₂, respirometer II tanpa KOH. Dalam 1 jam, volume gas di respirometer I berkurang 10 mL dan di respirometer II berkurang 3 mL. Sebagai acuan, RQ untuk oksidasi karbohidrat = 1,0; protein sekitar 0,8; dan lemak sekitar 0,7. Kuosien respirasi (RQ = volume CO₂ dilepas ÷ volume O₂ dipakai) dan cadangan makanan utama biji tersebut adalah ....",
+      "opsi": [
+        "RQ = 0,3; cadangan makanan utamanya protein",
+        "RQ = 1,4; cadangan makanan utamanya karbohidrat",
+        "RQ = 0,7; cadangan makanan utamanya lemak",
+        "RQ = 0,7; cadangan makanan utamanya karbohidrat"
+      ],
+      "kunci": 2,
+      "pembahasan": "Di respirometer I, CO₂ diserap KOH sehingga penurunan 10 mL sama dengan O₂ yang dipakai. Di respirometer II, penurunan 3 mL adalah O₂ dipakai dikurangi CO₂ dilepas, sehingga CO₂ = 10 − 3 = 7 mL. RQ = 7/10 = 0,7, sesuai dengan lemak. Lemak kaya hidrogen dan miskin oksigen sehingga memerlukan O₂ lebih banyak daripada CO₂ yang dilepas, sedangkan glukosa (C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O) memberi RQ = 1. Nilai 0,3 muncul jika penurunan volume di respirometer II langsung dianggap sebagai CO₂."
+    },
+    {
+      "id": "03b-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Koenzim FAD berperan sebagai pembawa elektron dalam siklus Krebs. Koenzim ini dibentuk dari vitamin ....",
+      "opsi": [
+        "niasin (vitamin B3)",
+        "asam askorbat (vitamin C)",
+        "riboflavin (vitamin B2)",
+        "asam pantotenat (vitamin B5)"
+      ],
+      "kunci": 2,
+      "pembahasan": "FAD (flavin adenin dinukleotida) dibentuk dari riboflavin atau vitamin B2. Niasin adalah bahan pembentuk NAD⁺, sedangkan asam pantotenat adalah bahan koenzim A. Vitamin C bukan bahan koenzim pembawa elektron dalam respirasi."
+    },
+    {
+      "id": "03b-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Enzim yang lengkap dan aktif disebut holoenzim. Bagian holoenzim yang berupa protein dan mudah rusak oleh panas disebut ....",
+      "opsi": [
+        "koenzim",
+        "kofaktor",
+        "apoenzim",
+        "gugus prostetik"
+      ],
+      "kunci": 2,
+      "pembahasan": "Holoenzim = apoenzim + kofaktor. Apoenzim adalah bagian protein sehingga mudah terdenaturasi oleh panas. Koenzim adalah kofaktor organik nonprotein (misalnya NAD⁺), dan gugus prostetik adalah kofaktor yang terikat sangat kuat (misalnya heme), sehingga keduanya bukan bagian protein enzim."
+    },
+    {
+      "id": "03b-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Malonat menghambat kerja enzim suksinat dehidrogenase. Hambatan ini berkurang ketika konsentrasi suksinat (substrat) ditambah. Berdasarkan data tersebut, malonat termasuk ....",
+      "opsi": [
+        "inhibitor kompetitif yang menempati sisi aktif enzim",
+        "inhibitor nonkompetitif yang menempel di sisi alosterik",
+        "aktivator yang mengubah bentuk sisi aktif enzim",
+        "kofaktor yang diperlukan enzim agar menjadi aktif"
+      ],
+      "kunci": 0,
+      "pembahasan": "Hambatan yang dapat diatasi dengan menambah substrat menandakan inhibitor kompetitif: bentuk malonat mirip suksinat sehingga keduanya berebut sisi aktif. Inhibitor nonkompetitif menempel di sisi lain (alosterik) sehingga hambatannya tidak hilang walaupun substrat ditambah. Malonat menurunkan kerja enzim, jadi bukan aktivator atau kofaktor."
+    },
+    {
+      "id": "03b-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Molekul ATP yang menjadi sumber energi langsung bagi sel tersusun atas ....",
+      "opsi": [
+        "basa adenin, gula ribosa, dan tiga gugus fosfat",
+        "basa adenin, gula deoksiribosa, dan tiga gugus fosfat",
+        "basa adenin, gula ribosa, dan dua gugus fosfat",
+        "basa adenin, gula glukosa, dan tiga gugus fosfat"
+      ],
+      "kunci": 0,
+      "pembahasan": "ATP (adenosin trifosfat) terdiri atas basa adenin, gula ribosa, dan tiga gugus fosfat; kata tri pada namanya menunjukkan tiga fosfat. Deoksiribosa adalah gula penyusun DNA, bukan ATP. Molekul dengan dua gugus fosfat adalah ADP, yang terbentuk setelah ATP melepas satu fosfat beserta energinya."
+    },
+    {
+      "id": "03b-20",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang glikolisis berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Glikolisis berlangsung di sitoplasma.",
+        "Glikolisis hanya dapat berlangsung bila tersedia oksigen.",
+        "Glikolisis satu molekul glukosa menghasilkan 2 ATP bersih dan 2 NADH.",
+        "Glikolisis melepaskan dua molekul CO₂ dari setiap glukosa."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar: glikolisis terjadi di sitoplasma. Pernyataan (2) salah karena glikolisis tidak memerlukan O₂, sehingga tetap berjalan pada fermentasi. Pernyataan (3) benar: glikolisis menghasilkan 2 ATP bersih dan 2 NADH per glukosa. Pernyataan (4) salah karena glikolisis tidak melepas CO₂; CO₂ baru dilepas pada dekarboksilasi oksidatif dan siklus Krebs."
+    },
+    {
+      "id": "03b-21",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang fermentasi berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Fermentasi asam laktat di sel otot melepaskan CO₂.",
+        "Fermentasi alkohol oleh ragi menghasilkan etanol dan CO₂.",
+        "Fermentasi menghasilkan ATP per glukosa lebih banyak daripada respirasi aerob.",
+        "Fermentasi berfungsi mengembalikan NAD⁺ sehingga glikolisis dapat terus berjalan."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena piruvat langsung direduksi menjadi asam laktat tanpa melepas CO₂. Pernyataan (2) benar: piruvat diubah menjadi asetaldehida dan CO₂, lalu asetaldehida direduksi menjadi etanol. Pernyataan (3) salah karena fermentasi hanya menghasilkan 2 ATP per glukosa, jauh lebih sedikit daripada respirasi aerob. Pernyataan (4) benar: NADH dioksidasi kembali menjadi NAD⁺ yang diperlukan glikolisis."
+    },
+    {
+      "id": "03b-22",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Satu molekul enzim dapat mengkatalisis reaksi yang sama berulang kali.",
+      "alasan": "Enzim keluar dari reaksi dalam keadaan utuh dan tidak ikut berubah menjadi produk.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar; satu molekul katalase, misalnya, dapat menguraikan jutaan molekul H₂O₂ per detik. Alasan benar karena enzim hanya menurunkan energi aktivasi dan dilepas kembali dalam bentuk semula setelah produk terbentuk. Alasan menjelaskan pernyataan: karena enzim tidak habis, enzim yang sama bisa langsung mengikat substrat berikutnya."
+    },
+    {
+      "id": "03b-23",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Tumbuhan hanya melakukan respirasi pada malam hari ketika tidak ada cahaya.",
+      "alasan": "Pada siang hari, laju fotosintesis tumbuhan biasanya lebih besar daripada laju respirasinya.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena sel tumbuhan berespirasi terus-menerus, siang dan malam, untuk menghasilkan ATP. Alasan benar: pada siang hari fotosintesis biasanya lebih cepat daripada respirasi, sehingga tumbuhan melepas O₂ bersih. Karena itulah respirasi siang hari tidak tampak, tetapi tetap berlangsung."
+    },
+    {
+      "id": "03b-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Membran dalam mitokondria berlipat-lipat membentuk krista. Fungsi lipatan ini adalah ....",
+      "opsi": [
+        "memperluas tempat berlangsungnya glikolisis di mitokondria",
+        "memperluas tempat rantai transpor elektron dan ATP sintase",
+        "menyediakan ruang untuk enzim siklus Krebs di dalam matriks",
+        "menyimpan cadangan glukosa yang siap dipecah oleh sel"
+      ],
+      "kunci": 1,
+      "pembahasan": "Rantai transpor elektron dan ATP sintase tertanam di membran dalam mitokondria, sehingga lipatan krista memperluas tempat pembentukan ATP lewat fosforilasi oksidatif. Glikolisis berlangsung di sitoplasma, bukan di mitokondria. Enzim siklus Krebs berada di matriks yang larut, bukan pada lipatan membran."
+    },
+    {
+      "id": "03b-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada respirasi aerob, atom oksigen dari O₂ yang dihirup akhirnya menjadi bagian dari ....",
+      "opsi": [
+        "CO₂ yang dilepaskan selama berlangsungnya siklus Krebs",
+        "air yang terbentuk pada rantai transpor elektron",
+        "CO₂ yang dilepas pada tahap dekarboksilasi oksidatif",
+        "gugus fosfat ATP yang dibentuk oleh ATP sintase"
+      ],
+      "kunci": 1,
+      "pembahasan": "O₂ adalah akseptor elektron terakhir: di ujung rantai transpor elektron, O₂ menerima elektron dan ion H⁺ sehingga terbentuk H₂O. CO₂ yang dihembuskan berasal dari karbon glukosa yang dilepas pada dekarboksilasi oksidatif dan siklus Krebs, bukan dari O₂ yang dihirup. Gugus fosfat ATP berasal dari fosfat anorganik."
+    },
+    {
+      "id": "03b-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Engelmann menyinari alga Spirogyra dengan spektrum cahaya dan menaburkan bakteri aerob di sekitarnya. Bakteri paling banyak berkumpul di daerah cahaya ....",
+      "opsi": [
+        "merah dan biru",
+        "hijau dan kuning",
+        "jingga dan hijau",
+        "kuning saja"
+      ],
+      "kunci": 0,
+      "pembahasan": "Bakteri aerob berkumpul di tempat yang paling banyak O₂, yaitu tempat fotosintesis paling cepat. Klorofil menyerap paling baik cahaya merah dan biru, sehingga O₂ paling banyak dihasilkan di bagian alga yang terkena cahaya itu. Cahaya hijau justru banyak dipantulkan, sehingga fotosintesis di daerah hijau paling lambat."
+    },
+    {
+      "id": "03b-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Bakteri yang memperoleh energi dengan mengoksidasi amonia (NH₃) menjadi asam nitrit (HNO₂) adalah ....",
+      "opsi": [
+        "Nitrobacter",
+        "Thiobacillus",
+        "Nitrosomonas",
+        "Lactobacillus"
+      ],
+      "kunci": 2,
+      "pembahasan": "Nitrosomonas (dan Nitrosococcus) melakukan nitritasi: 2 NH₃ + 3 O₂ → 2 HNO₂ + 2 H₂O + energi. Nitrobacter melakukan tahap berikutnya, yaitu mengoksidasi nitrit menjadi nitrat. Thiobacillus mengoksidasi H₂S, sedangkan Lactobacillus adalah bakteri fermentasi asam laktat, bukan bakteri kemosintetik."
+    },
+    {
+      "id": "03b-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada siang yang terik dan kering, stomata daun padi menutup, dan enzim rubisco dapat mengikat O₂ sebagai pengganti CO₂ sehingga hasil fotosintesis berkurang. Peristiwa ini disebut ....",
+      "opsi": [
+        "fotofosforilasi",
+        "fermentasi",
+        "fotorespirasi",
+        "kemosintesis"
+      ],
+      "kunci": 2,
+      "pembahasan": "Fotorespirasi terjadi ketika rubisco mengikat O₂, bukan CO₂, terutama pada tumbuhan C3 seperti padi saat stomata menutup dan kadar CO₂ di daun turun. Fotofosforilasi adalah pembentukan ATP memakai energi cahaya, fermentasi adalah pembongkaran glukosa tanpa O₂, dan kemosintesis adalah penyusunan bahan organik dengan energi dari oksidasi zat anorganik."
+    },
+    {
+      "id": "03b-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebungkus camilan mengandung 10 g karbohidrat, 5 g lemak, dan 5 g protein. Energi total yang dapat dihasilkan camilan itu kira-kira ....",
+      "opsi": [
+        "80 kkal",
+        "130 kkal",
+        "180 kkal",
+        "105 kkal"
+      ],
+      "kunci": 3,
+      "pembahasan": "Karbohidrat dan protein masing-masing menghasilkan sekitar 4 kkal/g, sedangkan lemak sekitar 9 kkal/g. Energi total = 10 × 4 + 5 × 9 + 5 × 4 = 40 + 45 + 20 = 105 kkal. Nilai 80 kkal muncul jika lemak dianggap 4 kkal/g, dan 130 kkal jika protein dianggap 9 kkal/g seperti lemak."
+    },
+    {
+      "id": "03b-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dalam respirasi aerob satu molekul glukosa, anggap setiap NADH (termasuk NADH dari glikolisis) setara 2,5 ATP dan setiap FADH₂ setara 1,5 ATP. Jumlah ATP maksimum yang dihasilkan adalah ....",
+      "opsi": [
+        "38 ATP",
+        "28 ATP",
+        "32 ATP",
+        "36 ATP"
+      ],
+      "kunci": 2,
+      "pembahasan": "Per glukosa terbentuk 10 NADH (2 dari glikolisis, 2 dari dekarboksilasi oksidatif, 6 dari siklus Krebs), 2 FADH₂, dan 4 ATP langsung (2 dari glikolisis, 2 dari siklus Krebs). Total = 10 × 2,5 + 2 × 1,5 + 4 = 25 + 3 + 4 = 32 ATP. Nilai 28 melupakan 4 ATP dari fosforilasi tingkat substrat, sedangkan 38 memakai konvensi lama (NADH = 3, FADH₂ = 2)."
+    },
+    {
+      "id": "03b-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Glukosa yang semua atom karbonnya ditandai ¹⁴C diberikan kepada sel hati yang mendapat oksigen cukup. Dari satu molekul glukosa yang dioksidasi sempurna, jumlah molekul CO₂ bertanda yang dilepaskan pada dekarboksilasi oksidatif dan pada siklus Krebs berturut-turut adalah ....",
+      "opsi": [
+        "1 dan 2",
+        "2 dan 2",
+        "0 dan 6",
+        "2 dan 4"
+      ],
+      "kunci": 3,
+      "pembahasan": "Satu glukosa (6C) dipecah menjadi 2 piruvat (3C). Dekarboksilasi oksidatif melepas 1 CO₂ dari setiap piruvat, jadi 2 CO₂, dan menghasilkan 2 asetil-KoA (2C). Setiap asetil-KoA dioksidasi dalam satu putaran siklus Krebs yang melepas 2 CO₂, jadi 4 CO₂. Pasangan 1 dan 2 adalah hasil per piruvat, bukan per glukosa."
+    },
+    {
+      "id": "03b-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Asam palmitat adalah asam lemak jenuh dengan 16 atom karbon. Melalui β-oksidasi, satu molekul asam palmitat dipotong seluruhnya menjadi asetil-KoA sebanyak ....",
+      "opsi": [
+        "16 molekul",
+        "8 molekul",
+        "7 molekul",
+        "4 molekul"
+      ],
+      "kunci": 1,
+      "pembahasan": "β-oksidasi memotong rantai asam lemak per dua atom karbon menjadi asetil-KoA (2C), sehingga 16 ÷ 2 = 8 asetil-KoA. Diperlukan 7 putaran β-oksidasi karena potongan terakhir sudah berupa asetil-KoA tanpa perlu dipotong lagi. Pengecoh 7 molekul tertukar dengan jumlah putaran."
+    },
+    {
+      "id": "03b-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dalam siklus Calvin, setiap fiksasi satu molekul CO₂ memerlukan 3 ATP dan 2 NADPH. Jumlah ATP dan NADPH yang diperlukan untuk membentuk 2 molekul glukosa adalah ....",
+      "opsi": [
+        "18 ATP dan 12 NADPH",
+        "36 ATP dan 12 NADPH",
+        "24 ATP dan 36 NADPH",
+        "36 ATP dan 24 NADPH"
+      ],
+      "kunci": 3,
+      "pembahasan": "Satu glukosa memerlukan 6 CO₂ yang difiksasi, sehingga 2 glukosa memerlukan 12 CO₂. Kebutuhannya 12 × 3 = 36 ATP dan 12 × 2 = 24 NADPH. Pasangan 18 ATP dan 12 NADPH hanya cukup untuk 1 glukosa."
+    },
+    {
+      "id": "03b-34",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Sianida menghambat sitokrom oksidase (kompleks IV) pada rantai transpor elektron. Pada sel yang keracunan sianida, pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Aliran elektron di sepanjang rantai transpor elektron terhenti.",
+        "Pembentukan ATP melalui fosforilasi oksidatif turun drastis.",
+        "Sel lebih bergantung pada glikolisis dan fermentasi sehingga kadar laktat meningkat.",
+        "Konsumsi O₂ oleh sel meningkat untuk menggantikan ATP yang hilang."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar: kompleks IV tidak dapat menyerahkan elektron ke O₂, sehingga seluruh rantai macet. Pernyataan (2) benar karena pemompaan H⁺ berhenti dan ATP sintase tidak lagi digerakkan. Pernyataan (3) benar: NADH menumpuk, sehingga sel memakai fermentasi untuk mengembalikan NAD⁺ dan laktat meningkat. Pernyataan (4) salah karena O₂ tidak bisa dipakai lagi sebagai akseptor elektron, jadi konsumsi O₂ justru turun."
+    },
+    {
+      "id": "03b-35",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang tumbuhan C4 dan CAM berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Tumbuhan C4 seperti jagung mula-mula mengikat CO₂ dengan PEP karboksilase di sel mesofil, lalu melepasnya di sel seludang pembuluh.",
+        "Tumbuhan CAM seperti kaktus membuka stomata pada malam hari dan menyimpan CO₂ sebagai asam malat.",
+        "Pada tumbuhan CAM, siklus Calvin berlangsung pada siang hari memakai CO₂ yang dilepas dari asam malat.",
+        "Fotorespirasi pada tumbuhan C4 jauh lebih kecil daripada pada tumbuhan C3."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: PEP karboksilase membentuk senyawa 4C di sel mesofil, lalu CO₂ dilepas di sel seludang pembuluh untuk siklus Calvin. Pernyataan (2) benar: stomata dibuka malam hari agar air tidak banyak hilang. Pernyataan (3) benar karena siklus Calvin memerlukan ATP dan NADPH dari reaksi terang yang hanya ada pada siang hari. Pernyataan (4) benar karena kadar CO₂ yang tinggi di sel seludang membuat rubisco jarang mengikat O₂."
+    },
+    {
+      "id": "03b-36",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Fermentasi asam laktat di sel otot menghasilkan 2 ATP dari setiap molekul glukosa.",
+      "alasan": "ATP pada fermentasi asam laktat dibentuk ketika piruvat direduksi menjadi asam laktat.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: hasil bersih fermentasi adalah 2 ATP per glukosa. Alasan salah karena seluruh ATP itu dibentuk pada glikolisis melalui fosforilasi tingkat substrat. Reduksi piruvat menjadi asam laktat tidak menghasilkan ATP; tahap ini hanya mengembalikan NAD⁺ agar glikolisis dapat berlanjut."
+    },
+    {
+      "id": "03b-37",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Bakteri nitrifikasi seperti Nitrobacter berperan menyuburkan tanah.",
+      "alasan": "Bakteri nitrifikasi bersifat kemoautotrof yang mampu mengikat CO₂ menjadi gula.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena bakteri nitrifikasi mengubah nitrit menjadi nitrat, bentuk nitrogen yang mudah diserap akar. Alasan juga benar: bakteri ini memakai energi dari oksidasi senyawa nitrogen untuk mengikat CO₂ menjadi gula. Namun kemampuan mengikat CO₂ tidak menjelaskan mengapa tanah menjadi subur; yang menyuburkan adalah nitrat yang dihasilkan."
+    },
+    {
+      "id": "03b-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Robert Hill menyinari kloroplas terisolasi yang diberi akseptor elektron tetapi tidak diberi CO₂. Ternyata O₂ tetap dilepaskan. Kesimpulan yang paling tepat dari percobaan ini adalah ....",
+      "opsi": [
+        "O₂ yang dilepaskan berasal dari penguraian molekul CO₂",
+        "pelepasan O₂ tidak bergantung pada fiksasi CO₂",
+        "fiksasi CO₂ dapat berlangsung tanpa adanya cahaya matahari",
+        "kloroplas memerlukan CO₂ untuk dapat menyerap energi cahaya"
+      ],
+      "kunci": 1,
+      "pembahasan": "O₂ tetap dilepas walaupun tidak ada CO₂, jadi pemecahan air dan pelepasan O₂ pada reaksi terang terpisah dari fiksasi CO₂ di siklus Calvin. Percobaan ini justru menunjukkan O₂ tidak berasal dari CO₂, karena CO₂ tidak diberikan. Percobaan ini tidak menguji fiksasi CO₂ dalam gelap."
+    },
+    {
+      "id": "03b-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Laju fotosintesis (gelembung O₂ per menit) suatu tumbuhan air diukur pada dua intensitas cahaya dan dua suhu, dengan CO₂ berlebih.\nCahaya rendah: 10 pada 20 °C; 10 pada 30 °C\nCahaya tinggi: 30 pada 20 °C; 55 pada 30 °C\nKesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "suhu tidak memengaruhi fotosintesis karena reaksi terang sama sekali tidak memerlukan enzim",
+        "cahaya membatasi laju saat redup, sedangkan saat terang tahap enzimatis yang peka suhu menjadi pembatas",
+        "suhu 30 °C mendenaturasi rubisco sehingga laju pada cahaya rendah tidak dapat naik lagi",
+        "cahaya rendah merusak klorofil sehingga kenaikan suhu tidak lagi menaikkan laju fotosintesis"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada cahaya rendah, kenaikan suhu tidak mengubah laju, jadi faktor pembatasnya adalah cahaya. Pada cahaya tinggi, kenaikan suhu menaikkan laju dari 30 menjadi 55, jadi pembatasnya tahap yang dikendalikan enzim (siklus Calvin) yang peka suhu; ini sesuai kesimpulan Blackman. Jika rubisco rusak pada 30 °C, laju pada cahaya tinggi tidak akan naik."
+    },
+    {
+      "id": "03b-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Melvin Calvin memberi ¹⁴CO₂ kepada alga Chlorella yang disinari, lalu menghentikan reaksinya pada waktu berbeda. Setelah 2 detik, ¹⁴C hampir seluruhnya ditemukan pada PGA. Setelah 30 detik, ¹⁴C juga ditemukan pada G3P, gula heksosa, dan RuBP. Urutan aliran karbon yang sesuai dengan data ini adalah ....",
+      "opsi": [
+        "CO₂ → G3P → PGA → gula heksosa dan RuBP",
+        "CO₂ → PGA → G3P → gula heksosa dan RuBP",
+        "CO₂ → RuBP → G3P → PGA dan gula heksosa",
+        "CO₂ → gula heksosa → G3P → PGA dan RuBP"
+      ],
+      "kunci": 1,
+      "pembahasan": "Senyawa yang paling dulu berlabel adalah produk pertama fiksasi, yaitu PGA (CO₂ + RuBP → 2 PGA). PGA kemudian direduksi menjadi G3P, dan G3P dipakai untuk membentuk gula heksosa serta disusun ulang menjadi RuBP. RuBP memang menerima CO₂, tetapi karbon berlabel baru muncul pada RuBP setelah melewati G3P, sesuai data 30 detik."
+    },
+    {
+      "id": "03b-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seseorang yang kekurangan karbohidrat mulai memakai protein sebagai sumber energi. Pernyataan yang tepat tentang pembongkaran asam amino adalah ....",
+      "opsi": [
+        "gugus aminonya masuk ke siklus Krebs, kerangka karbonnya diubah menjadi urea",
+        "seluruh asam aminonya diubah menjadi glikogen lalu disimpan di dalam otot",
+        "gugus aminonya diubah menjadi urea di ginjal, kerangka karbonnya dibuang",
+        "gugus aminonya diubah menjadi urea di hati, kerangka karbonnya masuk ke respirasi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Asam amino mengalami deaminasi: gugus aminonya dilepas menjadi amonia lalu diubah menjadi urea di hati. Kerangka karbonnya masuk respirasi sebagai piruvat, asetil-KoA, atau zat antara siklus Krebs. Ginjal hanya menyaring dan membuang urea, tidak membentuknya, dan kerangka karbon tidak dibuang karena masih menghasilkan energi."
+    },
+    {
+      "id": "03b-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seseorang makan sangat sedikit lemak tetapi sering mengonsumsi minuman manis secara berlebihan, dan jaringan lemaknya bertambah. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "kelebihan glukosa diubah menjadi asam amino, lalu dirakit menjadi lemak tubuh",
+        "kelebihan glukosa diubah menjadi urea di hati, lalu ditimbun di jaringan lemak",
+        "kelebihan glukosa diubah menjadi asetil-KoA, lalu dirakit menjadi asam lemak",
+        "kelebihan glukosa dibongkar menjadi CO₂ dan H₂O, lalu disusun ulang menjadi lemak"
+      ],
+      "kunci": 2,
+      "pembahasan": "Glukosa dipecah lewat glikolisis menjadi piruvat lalu asetil-KoA. Bila ATP sudah cukup, asetil-KoA dipakai untuk menyusun asam lemak (anabolisme) yang disimpan di jaringan lemak. Urea adalah sisa pembongkaran protein, dan CO₂ serta H₂O adalah hasil akhir yang energinya sudah dilepas, sehingga keduanya tidak dirakit menjadi lemak."
+    },
+    {
+      "id": "03b-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Siklus Calvin memerlukan ATP dan NADPH dengan perbandingan 3 : 2, sedangkan aliran elektron nonsiklik menghasilkan ATP per NADPH yang lebih kecil daripada itu. Kekurangan ATP di kloroplas ini ditutupi oleh ....",
+      "opsi": [
+        "aliran elektron siklik yang menghasilkan ATP tanpa NADPH dan tanpa O₂",
+        "aliran elektron siklik yang menghasilkan NADPH dan O₂ tanpa ATP",
+        "aliran elektron nonsiklik yang menghasilkan ATP tanpa memecah air",
+        "fermentasi di stroma yang menghasilkan ATP dari glukosa yang baru"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada aliran siklik, elektron dari fotosistem I kembali ke rantai transpor elektron sehingga H⁺ tetap dipompa dan ATP terbentuk, tetapi NADP⁺ tidak direduksi dan air tidak dipecah. Karena itu aliran siklik menambah ATP tanpa NADPH dan tanpa O₂. Aliran nonsiklik selalu memecah air dan menghasilkan NADPH bersama ATP."
+    },
+    {
+      "id": "03b-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Suatu zat X membuat membran dalam mitokondria bocor terhadap ion H⁺, sehingga H⁺ dapat kembali ke matriks tanpa melewati ATP sintase. Rantai transpor elektron sendiri tidak dihambat. Pada sel yang diberi zat X, yang paling mungkin terjadi adalah ....",
+      "opsi": [
+        "konsumsi O₂ tetap tinggi, pembentukan ATP turun, dan suhu sel naik",
+        "konsumsi O₂ berhenti, pembentukan ATP turun, dan suhu sel turun",
+        "konsumsi O₂ turun, pembentukan ATP naik, dan suhu sel tetap",
+        "konsumsi O₂ naik, pembentukan ATP naik, dan suhu sel naik"
+      ],
+      "kunci": 0,
+      "pembahasan": "Rantai transpor elektron tetap bekerja, jadi elektron tetap mengalir ke O₂ dan O₂ tetap dikonsumsi, bahkan cenderung naik karena sel kekurangan ATP. Gradien H⁺ bocor sehingga ATP sintase jarang berputar dan ATP turun. Energi gradien yang tidak tersimpan dalam ATP dilepas sebagai panas. Konsumsi O₂ baru berhenti jika rantai itu sendiri dihambat, misalnya oleh sianida."
+    },
+    {
+      "id": "03b-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Ragi memfermentasi 36 g glukosa (Mr 180) seluruhnya menjadi etanol (Mr 46) dan CO₂ secara anaerob. Massa etanol yang terbentuk dan jumlah ATP yang diperoleh ragi berturut-turut adalah ....",
+      "opsi": [
+        "18,4 g dan 0,4 mol ATP",
+        "9,2 g dan 0,4 mol ATP",
+        "18,4 g dan 7,6 mol ATP",
+        "36,8 g dan 0,2 mol ATP"
+      ],
+      "kunci": 0,
+      "pembahasan": "36 g glukosa = 36 ÷ 180 = 0,2 mol. Reaksinya C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂, sehingga terbentuk 0,4 mol etanol = 0,4 × 46 = 18,4 g. Fermentasi menghasilkan 2 ATP per glukosa, jadi 0,2 × 2 = 0,4 mol ATP. Nilai 7,6 mol memakai hasil respirasi aerob (38 × 0,2), padahal prosesnya anaerob."
+    },
+    {
+      "id": "03b-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Cacing tabung raksasa di ventilasi hidrotermal dasar laut tidak memiliki mulut dan usus. Di dalam tubuhnya hidup bakteri dalam jumlah sangat besar, dan darahnya mengangkut H₂S, O₂, serta CO₂ ke bakteri tersebut. Pernyataan paling tepat tentang sumber energi dan sumber karbon cacing ini adalah ....",
+      "opsi": [
+        "energi dari cahaya matahari di dasar laut, karbon dari CO₂ yang difiksasi alga",
+        "energi dari fermentasi glukosa air laut, karbon dari glukosa yang sama",
+        "energi dari panas air ventilasi secara langsung, karbon dari CO₂ terlarut",
+        "energi dari oksidasi H₂S oleh bakteri, karbon dari CO₂ yang difiksasi bakteri"
+      ],
+      "kunci": 3,
+      "pembahasan": "Bakteri simbion melakukan kemosintesis: mengoksidasi H₂S (2 H₂S + O₂ → 2 S + 2 H₂O + energi) dan memakai energinya untuk mengikat CO₂ menjadi bahan organik yang dimanfaatkan cacing. Cahaya matahari tidak sampai ke dasar laut dalam, dan panas tidak dapat langsung diubah menjadi energi kimia oleh sel. Darah yang membawa H₂S dan CO₂ ke bakteri adalah petunjuk utamanya."
+    },
+    {
+      "id": "03b-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Kadar laktat darah seorang pelari diukur sebelum dan sesudah lari cepat 800 m.\nIstirahat: 1,0 mmol/L\nSegera setelah lari: 12,0 mmol/L\n30 menit setelah lari: 5,0 mmol/L\n60 menit setelah lari: 1,5 mmol/L\nRasa nyeri otot paling kuat dirasakan 48 jam setelah lari. Kesimpulan yang paling didukung data adalah ....",
+      "opsi": [
+        "nyeri pada jam ke-48 tidak disebabkan laktat, karena laktat hampir normal dalam 1 jam",
+        "nyeri pada jam ke-48 disebabkan laktat yang terus menumpuk di otot selama dua hari",
+        "laktat dibuang seluruhnya melalui keringat sehingga kadarnya cepat turun",
+        "lari cepat tidak memicu fermentasi karena kadar laktat cepat kembali normal"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kadar laktat naik tajam setelah lari (bukti fermentasi asam laktat), lalu hampir kembali normal dalam 60 menit. Karena nyeri paling kuat muncul 48 jam kemudian, saat laktat sudah normal, nyeri itu tidak dapat dijelaskan oleh laktat; nyeri ini lebih berkaitan dengan robekan kecil serat otot. Laktat dibersihkan terutama dengan dibawa darah ke hati dan diubah kembali menjadi glukosa (siklus Cori), bukan lewat keringat."
+    },
+    {
+      "id": "03b-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Pertukaran O₂ sebuah tanaman dalam wadah tertutup diukur. Dalam keadaan terang, tanaman melepas O₂ bersih 30 mL per jam. Dalam keadaan gelap, tanaman menyerap O₂ 10 mL per jam. Anggap laju respirasi sama pada keadaan terang dan gelap. Laju fotosintesis kotor dan perubahan O₂ bersih dalam sehari (12 jam terang dan 12 jam gelap) berturut-turut adalah ....",
+      "opsi": [
+        "30 mL/jam dan bertambah 360 mL",
+        "40 mL/jam dan bertambah 480 mL",
+        "20 mL/jam dan bertambah 240 mL",
+        "40 mL/jam dan bertambah 240 mL"
+      ],
+      "kunci": 3,
+      "pembahasan": "Saat terang, O₂ bersih = fotosintesis kotor − respirasi, sehingga fotosintesis kotor = 30 + 10 = 40 mL/jam. Dalam sehari: 12 jam terang menambah 12 × 30 = 360 mL, dan 12 jam gelap mengurangi 12 × 10 = 120 mL, sehingga bertambah 240 mL. Nilai 360 mL melupakan respirasi malam, sedangkan 480 mL memakai laju kotor selama 12 jam tanpa dikurangi respirasi sepanjang hari."
+    },
+    {
+      "id": "03b-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Ragi dibiakkan dalam larutan glukosa di wadah tertutup rapat yang awalnya berisi udara. Setelah beberapa jam, O₂ di dalam wadah habis. Dibandingkan dengan saat O₂ masih tersedia, pernyataan yang benar tentang ragi setelah O₂ habis adalah ....",
+      "pernyataan": [
+        "Ragi menghasilkan etanol lebih lambat.",
+        "Laju penggunaan glukosa oleh ragi menurun.",
+        "CO₂ berhenti terbentuk karena siklus Krebs tidak berjalan.",
+        "Ragi memerlukan glukosa jauh lebih banyak untuk memperoleh jumlah ATP yang sama."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena setelah O₂ habis ragi beralih ke fermentasi alkohol sehingga etanol justru lebih cepat terbentuk. Pernyataan (2) salah: ATP per glukosa turun dari puluhan menjadi 2, sehingga ragi memecah glukosa lebih cepat untuk menutupi kebutuhan ATP. Pernyataan (3) salah karena fermentasi alkohol tetap melepas CO₂ saat piruvat diubah menjadi asetaldehida. Pernyataan (4) benar karena fermentasi hanya menghasilkan 2 ATP per glukosa."
+    },
+    {
+      "id": "03b-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Bakteri belerang yang berfotosintesis menggunakan H₂S melepaskan gas O₂ sebagai hasil sampingnya.",
+      "alasan": "Gas O₂ yang dilepaskan tumbuhan saat fotosintesis berasal dari molekul CO₂ yang difiksasi.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: van Niel menunjukkan bakteri belerang memakai H₂S sebagai sumber elektron dan menghasilkan belerang (S), bukan O₂. Alasan juga salah karena O₂ pada tumbuhan berasal dari pemecahan air, sebagaimana dibuktikan dengan isotop ¹⁸O. Kedua fakta ini saling menguatkan: zat yang dipecah sebagai sumber elektron (H₂O atau H₂S) menentukan hasil sampingnya (O₂ atau S)."
+    }
+  ]
+}

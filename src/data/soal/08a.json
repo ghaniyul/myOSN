@@ -1,0 +1,674 @@
+{
+  "id": "08a",
+  "judul": "Listrik Statis",
+  "soal": [
+    {
+      "id": "08a-01",
+      "level": "OSK",
+      "teks": "Sebatang kaca digosok dengan kain sutra sehingga kaca bermuatan positif. Hal ini terjadi karena ....",
+      "opsi": [
+        "proton berpindah dari kain sutra ke kaca",
+        "elektron berpindah dari kaca ke kain sutra",
+        "elektron berpindah dari kain sutra ke kaca",
+        "proton berpindah dari kaca ke kain sutra"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada penggosokan, yang berpindah adalah elektron, karena proton terikat kuat di dalam inti atom. Kaca kehilangan elektron sehingga kekurangan muatan negatif dan menjadi positif, sedangkan kain sutra menerima elektron dan menjadi negatif. Jika elektron berpindah ke kaca, kaca justru menjadi negatif."
+    },
+    {
+      "id": "08a-02",
+      "level": "OSK",
+      "teks": "Dua muatan titik terpisah sejauh r dan saling mengerjakan gaya sebesar F. Jika besar masing-masing muatan dijadikan dua kali semula dan jaraknya dijadikan tiga kali semula, gaya antara keduanya menjadi ....",
+      "opsi": [
+        "4F/9",
+        "2F/3",
+        "4F/3",
+        "2F/9"
+      ],
+      "kunci": 0,
+      "pembahasan": "Menurut hukum Coulomb, F sebanding dengan q₁q₂ dan berbanding terbalik dengan r². Hasil kali muatan menjadi 2 × 2 = 4 kali dan r² menjadi 9 kali, sehingga gaya menjadi 4F/9. Nilai 4F/3 muncul jika gaya dianggap berbanding terbalik dengan r, bukan r²."
+    },
+    {
+      "id": "08a-03",
+      "level": "OSK",
+      "teks": "Sebuah benda bermuatan −3,2 μC. Jika muatan elementer 1,6 × 10⁻¹⁹ C, keadaan benda tersebut adalah ....",
+      "opsi": [
+        "kekurangan 2 × 10¹³ elektron",
+        "kelebihan 5 × 10¹² elektron",
+        "kelebihan 2 × 10¹³ elektron",
+        "kelebihan 2 × 10¹⁹ elektron"
+      ],
+      "kunci": 2,
+      "pembahasan": "Banyaknya muatan elementer n = q/e = 3,2 × 10⁻⁶ / 1,6 × 10⁻¹⁹ = 2 × 10¹³. Muatan negatif berarti benda kelebihan elektron. Nilai 2 × 10¹⁹ muncul jika awalan mikro (10⁻⁶) dilupakan."
+    },
+    {
+      "id": "08a-04",
+      "level": "OSK",
+      "teks": "Daun sebuah elektroskop mula-mula mekar karena elektroskop bermuatan negatif. Sebuah batang bermuatan positif kemudian didekatkan ke kepala elektroskop tanpa menyentuhnya. Yang terjadi pada daun elektroskop adalah ....",
+      "opsi": [
+        "daun makin mekar karena muatan negatif pada daun bertambah",
+        "daun menguncup karena proton berpindah dari batang ke elektroskop",
+        "daun tidak berubah karena batang tidak menyentuh elektroskop",
+        "daun menguncup karena sebagian elektron di daun tertarik ke kepala elektroskop"
+      ],
+      "kunci": 3,
+      "pembahasan": "Batang positif menarik sebagian elektron elektroskop ke arah kepala (induksi), sehingga kelebihan elektron di daun berkurang dan gaya tolak antardaun melemah. Akibatnya daun menguncup walaupun tidak ada muatan yang berpindah antara batang dan elektroskop. Proton tidak dapat berpindah, dan induksi tetap terjadi tanpa sentuhan."
+    },
+    {
+      "id": "08a-05",
+      "level": "OSK",
+      "teks": "Sebuah muatan titik +2 μC berada di udara. Kuat medan listrik di titik yang berjarak 30 cm dari muatan tersebut adalah .... (k = 9 × 10⁹ N m²/C²)",
+      "opsi": [
+        "2 × 10⁵ N/C, arahnya menjauhi muatan",
+        "2 × 10⁵ N/C, arahnya menuju muatan",
+        "6 × 10⁴ N/C, arahnya menjauhi muatan",
+        "20 N/C, arahnya menjauhi muatan"
+      ],
+      "kunci": 0,
+      "pembahasan": "E = kq/r² = 9 × 10⁹ × 2 × 10⁻⁶ / (0,3)² = 1,8 × 10⁴ / 0,09 = 2 × 10⁵ N/C. Medan dari muatan positif arahnya menjauhi muatan. Nilai 6 × 10⁴ N/C muncul jika jarak tidak dikuadratkan, sedangkan 20 N/C muncul jika jarak tidak diubah ke meter."
+    },
+    {
+      "id": "08a-06",
+      "level": "OSK",
+      "teks": "Perhatikan pernyataan tentang garis-garis medan listrik berikut.\n(1) Garis medan keluar dari muatan positif.\n(2) Dua garis medan dapat saling berpotongan.\n(3) Makin rapat garis medan, makin kuat medan listriknya.\n(4) Garis medan masuk ke muatan negatif.\nPernyataan yang benar adalah ....",
+      "opsi": [
+        "(1) dan (2)",
+        "(1), (3), dan (4)",
+        "(2), (3), dan (4)",
+        "(1) dan (4)"
+      ],
+      "kunci": 1,
+      "pembahasan": "Garis medan keluar dari muatan positif dan masuk ke muatan negatif, dan kerapatannya menunjukkan kuat medan. Garis medan tidak pernah berpotongan, karena di satu titik medan listrik hanya memiliki satu arah. Jadi hanya (2) yang salah."
+    },
+    {
+      "id": "08a-07",
+      "level": "OSP",
+      "teks": "Muatan +4 μC berada di titik K dan muatan −1 μC berada di titik L, dengan jarak KL = 30 cm. Letak titik yang kuat medan listriknya nol adalah ....",
+      "opsi": [
+        "10 cm dari L, di antara K dan L",
+        "30 cm dari K, di luar ruas KL pada sisi K",
+        "15 cm dari L, di antara K dan L",
+        "30 cm dari L, di luar ruas KL pada sisi L"
+      ],
+      "kunci": 3,
+      "pembahasan": "Untuk dua muatan tak sejenis, di antara keduanya medan dari masing-masing muatan searah sehingga tidak mungkin nol. Titik nol berada di luar, dekat muatan yang lebih kecil (L). Dengan jarak x dari L: 4/(0,3 + x)² = 1/x², sehingga 2x = 0,3 + x dan x = 0,3 m. Jawaban 10 cm di antara K dan L adalah hasil jika kedua muatan dianggap sejenis."
+    },
+    {
+      "id": "08a-08",
+      "level": "OSP",
+      "teks": "Tiga muatan terletak pada satu garis lurus dengan urutan K, L, M. Muatan K = +2 μC, L = +1 μC, dan M = −3 μC. Jarak KL = 20 cm dan LM = 30 cm. Besar dan arah gaya listrik total pada muatan L adalah .... (k = 9 × 10⁹ N m²/C²)",
+      "opsi": [
+        "0,15 N ke arah M",
+        "0,15 N ke arah K",
+        "0,75 N ke arah M",
+        "0,75 N ke arah K"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gaya dari K: 9 × 10⁹ × 2 × 10⁻⁶ × 1 × 10⁻⁶ / 0,04 = 0,45 N, tolak-menolak sehingga mendorong L ke arah M. Gaya dari M: 9 × 10⁹ × 3 × 10⁻⁶ × 1 × 10⁻⁶ / 0,09 = 0,3 N, tarik-menarik sehingga menarik L ke arah M. Kedua gaya searah, jadi totalnya 0,75 N ke arah M. Nilai 0,15 N muncul jika kedua gaya dianggap berlawanan arah."
+    },
+    {
+      "id": "08a-09",
+      "level": "OSP",
+      "teks": "Gambar menunjukkan pola garis-garis medan listrik di sekitar dua muatan titik P dan Q. Pernyataan yang benar tentang kedua muatan adalah ....",
+      "opsi": [
+        "P positif, Q negatif, dan besar muatan P dua kali besar muatan Q",
+        "P negatif, Q positif, dan besar kedua muatan sama",
+        "P positif, Q negatif, dan besar muatan Q dua kali besar muatan P",
+        "P dan Q sama-sama positif, dan besar muatan P dua kali besar muatan Q"
+      ],
+      "kunci": 0,
+      "pembahasan": "Arah panah menunjukkan garis medan keluar dari P dan masuk ke Q, sehingga P positif dan Q negatif. Banyaknya garis sebanding dengan besar muatan: dari P keluar 16 garis, sedangkan yang masuk ke Q hanya 8 garis. Jadi besar muatan P dua kali besar muatan Q; sisa garis dari P menuju jauh tak terhingga.",
+      "gambar": {
+        "file": "08a-09.png",
+        "alt": "Garis-garis medan listrik di sekitar dua muatan P dan Q: 16 garis keluar dari P dengan panah menjauhi P, delapan di antaranya melengkung dan masuk ke Q, sisanya menyebar menjauh"
+      }
+    },
+    {
+      "id": "08a-10",
+      "level": "OSP",
+      "teks": "Bola kecil A bermassa 10 g digantung dengan benang ringan. Bola B yang bermuatan sama dengan A dipasang pada penyangga isolator. Pada keadaan setimbang, kedua bola berada pada ketinggian yang sama dengan jarak antarpusat 3 cm, dan benang membentuk sudut 45° terhadap garis vertikal seperti gambar. Besar muatan masing-masing bola adalah .... (g = 10 m/s², k = 9 × 10⁹ N m²/C²)",
+      "opsi": [
+        "1 μC",
+        "0,01 μC",
+        "0,3 μC",
+        "0,1 μC"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada keadaan setimbang, gaya listrik mendatar F diimbangi komponen mendatar tegangan benang, sehingga F = mg tan 45° = 0,01 × 10 × 1 = 0,1 N. Dari F = kq²/r²: q² = 0,1 × (0,03)² / 9 × 10⁹ = 10⁻¹⁴, sehingga q = 10⁻⁷ C = 0,1 μC. Kesalahan umum adalah lupa mengubah 3 cm dan 10 g ke satuan SI.",
+      "gambar": {
+        "file": "08a-10.png",
+        "alt": "Bola A tergantung pada benang yang membentuk sudut 45° terhadap garis vertikal, bola B di atas penyangga isolator pada ketinggian sama, berjarak 3 cm dari A"
+      }
+    },
+    {
+      "id": "08a-11",
+      "level": "OSP",
+      "teks": "Dua bola konduktor identik bermuatan +8 μC dan −2 μC terpisah sejauh r dan saling mengerjakan gaya F. Kedua bola disentuhkan sebentar, lalu dikembalikan ke jarak semula. Gaya antara kedua bola sekarang adalah ....",
+      "opsi": [
+        "9F/16, tarik-menarik",
+        "9F/16, tolak-menolak",
+        "3F/4, tolak-menolak",
+        "F/16, tolak-menolak"
+      ],
+      "kunci": 1,
+      "pembahasan": "Saat disentuhkan, muatan total (+8 − 2) = +6 μC terbagi rata pada dua bola identik, sehingga masing-masing +3 μC. Gaya baru sebanding dengan 3 × 3 = 9, sedangkan gaya awal sebanding dengan 8 × 2 = 16, jadi F' = 9F/16. Karena kini keduanya positif, gayanya tolak-menolak, padahal semula tarik-menarik."
+    },
+    {
+      "id": "08a-12",
+      "level": "OSP",
+      "teks": "Sebuah bola konduktor netral diletakkan di atas penyangga isolator. Batang bermuatan positif didekatkan ke bola tanpa menyentuhnya. Sambil batang tetap di dekatnya, bola dihubungkan ke tanah dengan kawat, lalu kawat diputus. Setelah itu batang dijauhkan. Muatan akhir bola adalah ....",
+      "opsi": [
+        "positif, tersebar merata di permukaan bola",
+        "netral, karena bola tidak pernah disentuh batang",
+        "negatif, tersebar merata di permukaan bola",
+        "negatif, berkumpul hanya di sisi yang tadinya dekat batang"
+      ],
+      "kunci": 2,
+      "pembahasan": "Batang positif menarik elektron ke sisi dekat dan menolak muatan positif ke sisi jauh. Saat dibumikan, elektron dari tanah naik ke bola untuk menetralkan sisi jauh. Setelah kawat diputus, kelebihan elektron itu terperangkap di bola, sehingga bola bermuatan negatif. Ketika batang dijauhkan, muatan pada konduktor menyebar merata di permukaannya."
+    },
+    {
+      "id": "08a-13",
+      "level": "OSN",
+      "teks": "Muatan +3 μC berada di titik K dan muatan −3 μC berada di titik L, dengan jarak KL = 30 cm. Titik M membentuk segitiga sama sisi KLM. Kuat medan listrik di titik M adalah .... (k = 9 × 10⁹ N m²/C²)",
+      "opsi": [
+        "5,2 × 10⁵ N/C, tegak lurus KL menjauhi KL",
+        "6 × 10⁵ N/C, sejajar KL ke arah L",
+        "nol, karena kedua muatan sama besar dan berlawanan jenis",
+        "3 × 10⁵ N/C, sejajar KL ke arah L"
+      ],
+      "kunci": 3,
+      "pembahasan": "Medan dari masing-masing muatan di M sama besar: E = 9 × 10⁹ × 3 × 10⁻⁶ / 0,09 = 3 × 10⁵ N/C. Medan dari K menjauhi K (sepanjang KM), sedangkan medan dari L menuju L (sepanjang ML). Kedua vektor mengapit sudut 120°, sehingga resultannya √(E² + E² + 2E² cos 120°) = E = 3 × 10⁵ N/C. Komponen tegak lurus KL saling meniadakan, sehingga resultan sejajar KL ke arah L."
+    },
+    {
+      "id": "08a-14",
+      "level": "OSN",
+      "teks": "Dalam percobaan tetes minyak Millikan, sebuah tetes minyak bermassa 4,8 × 10⁻¹⁵ kg melayang diam di antara dua keping sejajar yang menghasilkan medan listrik homogen 1,0 × 10⁵ N/C. Tetes minyak itu bermuatan negatif. Banyaknya kelebihan elektron pada tetes minyak dan arah medan listriknya adalah .... (g = 10 m/s², e = 1,6 × 10⁻¹⁹ C)",
+      "opsi": [
+        "3 elektron, medan listrik berarah ke atas",
+        "3 elektron, medan listrik berarah ke bawah",
+        "30 elektron, medan listrik berarah ke bawah",
+        "6 elektron, medan listrik berarah ke atas"
+      ],
+      "kunci": 1,
+      "pembahasan": "Agar melayang, gaya listrik ke atas harus sama dengan berat: qE = mg, sehingga q = 4,8 × 10⁻¹⁵ × 10 / 1,0 × 10⁵ = 4,8 × 10⁻¹⁹ C = 3e. Gaya pada muatan negatif berlawanan arah dengan medan, sehingga agar gayanya ke atas, medan harus berarah ke bawah. Percobaan seperti ini membuktikan bahwa muatan selalu kelipatan bulat muatan elementer."
+    },
+    {
+      "id": "08a-15",
+      "level": "OSN",
+      "teks": "Muatan +q diletakkan di x = 0 dan muatan +4q diletakkan di x = L. Keduanya bebas bergerak. Sebuah muatan ketiga akan diletakkan sehingga ketiga muatan berada dalam keadaan setimbang. Besar dan letak muatan ketiga adalah ....",
+      "opsi": [
+        "−4q/9, berjarak L/3 dari muatan +q",
+        "+4q/9, berjarak L/3 dari muatan +q",
+        "−4q/9, berjarak 2L/3 dari muatan +q",
+        "−2q/3, berjarak L/3 dari muatan +q"
+      ],
+      "kunci": 0,
+      "pembahasan": "Muatan ketiga harus berada di antara keduanya, dekat muatan yang lebih kecil: q/x² = 4q/(L − x)² memberi x = L/3. Agar +q dan +4q tidak saling menjauh, muatan ketiga harus negatif dan menarik +q dengan gaya yang sama dengan tolakan dari +4q: k q Q/(L/3)² = k q (4q)/L², sehingga Q = 4q/9. Muatan positif di titik itu memang membuat dirinya setimbang, tetapi kedua muatan lain akan terdorong menjauh."
+    },
+    {
+      "id": "08a-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dua muatan titik di udara saling mengerjakan gaya 1,2 N. Kedua muatan kemudian dicelupkan ke dalam zat cair yang permitivitas relatifnya 3, tanpa mengubah jaraknya. Gaya antara kedua muatan sekarang adalah ....",
+      "opsi": [
+        "3,6 N",
+        "1,2 N",
+        "0,4 N",
+        "0,13 N"
+      ],
+      "kunci": 2,
+      "pembahasan": "Di dalam bahan, gaya Coulomb mengecil sebesar permitivitas relatifnya: F = F udara/εr = 1,2/3 = 0,4 N. Nilai 3,6 N muncul jika gaya dikalikan εr, padahal bahan dielektrik justru melemahkan gaya. Nilai 0,13 N muncul jika gaya dibagi εr²."
+    },
+    {
+      "id": "08a-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Medan listrik homogen 500 N/C menembus sebuah bidang datar seluas 0,4 m². Arah medan membentuk sudut 30° terhadap permukaan bidang. Fluks listrik yang menembus bidang adalah ....",
+      "opsi": [
+        "100 N m²/C",
+        "173 N m²/C",
+        "200 N m²/C",
+        "50 N m²/C"
+      ],
+      "kunci": 0,
+      "pembahasan": "Sudut pada rumus fluks diukur dari garis normal, jadi θ = 90° − 30° = 60°. Φ = EA cos θ = 500 × 0,4 × cos 60° = 100 N m²/C. Nilai 173 N m²/C muncul jika sudut 30° langsung dimasukkan sebagai θ, dan 200 N m²/C muncul jika sudut diabaikan."
+    },
+    {
+      "id": "08a-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah kotak tertutup berisi muatan +26,55 nC dan −8,85 nC. Di luar kotak terdapat muatan +8,85 nC. Fluks listrik total yang menembus permukaan kotak adalah .... (ε₀ = 8,85 × 10⁻¹² C²/N m²)",
+      "opsi": [
+        "3.000 N m²/C",
+        "4.000 N m²/C",
+        "1.000 N m²/C",
+        "2.000 N m²/C"
+      ],
+      "kunci": 3,
+      "pembahasan": "Menurut hukum Gauss, fluks total hanya ditentukan muatan di dalam permukaan: q dalam = 26,55 − 8,85 = 17,7 nC, sehingga Φ = 17,7 × 10⁻⁹ / 8,85 × 10⁻¹² = 2.000 N m²/C. Muatan di luar kotak tidak menyumbang fluks total, karena garis medannya yang masuk pasti keluar lagi. Nilai 3.000 N m²/C muncul jika muatan luar ikut dijumlahkan, dan 4.000 N m²/C jika tanda negatif diabaikan."
+    },
+    {
+      "id": "08a-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Potensial listrik di titik yang berjarak 45 cm dari muatan titik −3 μC adalah .... (k = 9 × 10⁹ N m²/C²)",
+      "opsi": [
+        "6 × 10⁴ V",
+        "−6 × 10⁴ V",
+        "−1,3 × 10⁵ V",
+        "−6 × 10² V"
+      ],
+      "kunci": 1,
+      "pembahasan": "V = kq/r = 9 × 10⁹ × (−3 × 10⁻⁶)/0,45 = −6 × 10⁴ V. Potensial adalah besaran skalar, jadi tanda muatan ikut dimasukkan dan hasilnya negatif. Nilai −1,3 × 10⁵ V muncul jika jarak dikuadratkan seperti rumus medan, sedangkan −6 × 10² V muncul jika jarak tidak diubah ke meter."
+    },
+    {
+      "id": "08a-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah kapasitor 4 μF dihubungkan ke baterai 12 V sampai terisi penuh. Muatan pada keping kapasitor dan energi yang tersimpan berturut-turut adalah ....",
+      "opsi": [
+        "48 μC dan 5,76 × 10⁻⁴ J",
+        "48 μC dan 2,88 × 10⁻⁴ J",
+        "3 μC dan 2,88 × 10⁻⁴ J",
+        "48 μC dan 2,40 × 10⁻⁵ J"
+      ],
+      "kunci": 1,
+      "pembahasan": "Q = CV = 4 μF × 12 V = 48 μC. Energi W = ½CV² = ½ × 4 × 10⁻⁶ × 144 = 2,88 × 10⁻⁴ J. Nilai 5,76 × 10⁻⁴ J muncul jika faktor ½ dilupakan, sedangkan 2,40 × 10⁻⁵ J muncul jika tegangan tidak dikuadratkan."
+    },
+    {
+      "id": "08a-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kapasitor 2 μF dan 6 μF dirangkai seri lalu dihubungkan ke sumber tegangan 16 V. Beda potensial pada kapasitor 6 μF adalah ....",
+      "opsi": [
+        "12 V",
+        "8 V",
+        "16 V",
+        "4 V"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kapasitas seri C = 2 × 6/(2 + 6) = 1,5 μF, sehingga Q = 1,5 μF × 16 V = 24 μC. Pada rangkaian seri muatannya sama, jadi V = Q/C = 24/6 = 4 V (dan 12 V pada kapasitor 2 μF). Jawaban 12 V tertukar: kapasitor yang lebih kecil justru mendapat tegangan lebih besar."
+    },
+    {
+      "id": "08a-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah elektron mula-mula diam lalu dipercepat oleh beda potensial 2 kV. Energi kinetik akhir elektron adalah .... (e = 1,6 × 10⁻¹⁹ C)",
+      "opsi": [
+        "3,2 × 10⁻¹⁶ J",
+        "3,2 × 10⁻¹⁹ J",
+        "6,4 × 10⁻¹⁶ J",
+        "1,6 × 10⁻¹⁶ J"
+      ],
+      "kunci": 0,
+      "pembahasan": "Usaha medan listrik seluruhnya menjadi energi kinetik: EK = eΔV = 1,6 × 10⁻¹⁹ × 2.000 = 3,2 × 10⁻¹⁶ J, atau 2.000 eV. Nilai 3,2 × 10⁻¹⁹ J muncul jika awalan kilo dilupakan, sedangkan 6,4 × 10⁻¹⁶ J dan 1,6 × 10⁻¹⁶ J muncul jika hasilnya keliru dikalikan atau dibagi dua."
+    },
+    {
+      "id": "08a-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dua keping sejajar berjarak 4 mm diberi beda potensial 200 V. Sebuah elektron berada di antara kedua keping. Besar dan arah gaya listrik pada elektron adalah .... (e = 1,6 × 10⁻¹⁹ C)",
+      "opsi": [
+        "8 × 10⁻¹⁵ N, menuju keping negatif",
+        "8 × 10⁻¹⁸ N, menuju keping positif",
+        "8 × 10⁻¹⁵ N, menuju keping positif",
+        "3,2 × 10⁻¹⁷ N, menuju keping positif"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kuat medan E = V/d = 200/0,004 = 5 × 10⁴ N/C, sehingga F = eE = 1,6 × 10⁻¹⁹ × 5 × 10⁴ = 8 × 10⁻¹⁵ N. Elektron bermuatan negatif sehingga gayanya berlawanan arah medan, yaitu menuju keping positif. Nilai 8 × 10⁻¹⁸ N muncul jika 4 mm dianggap 4 m, dan 3,2 × 10⁻¹⁷ N muncul jika lupa membagi dengan jarak keping."
+    },
+    {
+      "id": "08a-24",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang muatan listrik dan cara memberi muatan berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Pada pemberian muatan secara konduksi, benda netral akhirnya bermuatan sejenis dengan benda yang menyentuhnya.",
+        "Benda netral tidak mengandung muatan listrik sama sekali.",
+        "Muatan total sistem terisolasi sebelum dan sesudah penggosokan selalu sama.",
+        "Benda netral tidak dapat ditarik oleh benda bermuatan."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena pada konduksi sebagian muatan berpindah sehingga keduanya bermuatan sejenis. Pernyataan (2) salah karena benda netral mengandung muatan positif dan negatif dalam jumlah sama. Pernyataan (3) benar sesuai hukum kekekalan muatan: muatan hanya dipindahkan. Pernyataan (4) salah karena benda netral terpolarisasi sehingga tetap ditarik, misalnya kertas oleh sisir bermuatan. Jadi (1) dan (3) benar."
+    },
+    {
+      "id": "08a-25",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang medan dan potensial listrik berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kuat medan listrik merupakan besaran vektor.",
+        "Potensial listrik di sekitar beberapa muatan dihitung dengan menjumlahkan potensial tiap muatan beserta tandanya.",
+        "Satuan kuat medan listrik N/C setara dengan V/m.",
+        "Proton yang berada dalam medan listrik mendapat gaya yang berlawanan arah dengan medan."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena medan memiliki besar dan arah. Pernyataan (2) benar karena potensial skalar sehingga cukup dijumlahkan aljabar dengan tanda muatannya. Pernyataan (3) benar karena E = V/d memberi satuan V/m yang setara dengan N/C. Pernyataan (4) salah karena proton bermuatan positif sehingga didorong searah medan, yang berlawanan arah medan adalah elektron. Jadi (1), (2), dan (3) benar."
+    },
+    {
+      "id": "08a-26",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Sisir plastik yang telah digosokkan pada rambut kering dapat menarik potongan kertas kecil yang netral.",
+      "alasan": "Muatan pada sisir membuat muatan di dalam kertas tertata ulang sehingga bagian kertas yang berlawanan jenis menjadi lebih dekat ke sisir.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: sisir yang digosok rambut menjadi bermuatan negatif dan mampu menarik kertas. Alasan benar: kertas terpolarisasi, sisi yang muatannya berlawanan lebih dekat sehingga gaya tariknya lebih besar daripada gaya tolak pada sisi jauh. Alasan inilah yang menjelaskan mengapa benda netral bisa tertarik, jadi keduanya berhubungan sebab akibat."
+    },
+    {
+      "id": "08a-27",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Kapasitas sebuah kapasitor keping sejajar menjadi dua kali semula jika tegangan baterai yang dihubungkan padanya dijadikan dua kali.",
+      "alasan": "Muatan yang tersimpan pada kapasitor sebanding dengan beda potensial antara kedua kepingnya.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena kapasitas hanya ditentukan luas keping, jarak keping, dan bahan dielektrik (C = ε₀εr A/d), bukan oleh tegangan. Alasan benar: Q = CV, jadi untuk kapasitor yang sama muatannya sebanding dengan tegangan. Ketika tegangan dijadikan dua kali, yang berubah adalah muatannya, sedangkan kapasitasnya tetap."
+    },
+    {
+      "id": "08a-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah bola konduktor berjari-jari 20 cm diberi muatan +8 μC. Kuat medan listrik di titik yang berjarak 10 cm dan 40 cm dari pusat bola berturut-turut adalah .... (k = 9 × 10⁹ N m²/C²)",
+      "opsi": [
+        "7,2 × 10⁶ N/C dan 4,5 × 10⁵ N/C",
+        "nol dan 1,8 × 10⁵ N/C",
+        "1,8 × 10⁶ N/C dan 4,5 × 10⁵ N/C",
+        "nol dan 4,5 × 10⁵ N/C"
+      ],
+      "kunci": 3,
+      "pembahasan": "Muatan bola konduktor berada di permukaan, jadi di dalam bola (r = 10 cm < 20 cm) medannya nol. Di luar bola, E = kQ/r² = 9 × 10⁹ × 8 × 10⁻⁶/(0,4)² = 4,5 × 10⁵ N/C. Nilai 7,2 × 10⁶ N/C muncul jika rumus muatan titik dipakai untuk titik di dalam bola, dan 1,8 × 10⁵ N/C muncul jika jarak tidak dikuadratkan."
+    },
+    {
+      "id": "08a-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Muatan −2 μC dipindahkan dari titik P yang potensialnya 100 V ke titik Q yang potensialnya 400 V tanpa perubahan kecepatan. Usaha yang dilakukan gaya luar adalah ....",
+      "opsi": [
+        "+6 × 10⁻⁴ J",
+        "−1 × 10⁻³ J",
+        "−6 × 10⁻⁴ J",
+        "+1 × 10⁻³ J"
+      ],
+      "kunci": 2,
+      "pembahasan": "W = q(V Q − V P) = (−2 × 10⁻⁶)(400 − 100) = −6 × 10⁻⁴ J. Tandanya negatif karena muatan negatif secara alami tertarik ke potensial yang lebih tinggi, sehingga gaya luar justru menahan. Jawaban +6 × 10⁻⁴ J muncul jika tanda muatan diabaikan, dan ±1 × 10⁻³ J muncul jika kedua potensial dijumlahkan, bukan dikurangkan."
+    },
+    {
+      "id": "08a-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Muatan +6 μC berada di titik K dan muatan −2 μC berada di titik L, dengan jarak KL = 40 cm. Titik pada ruas KL yang potensial listriknya nol terletak ....",
+      "opsi": [
+        "10 cm dari K",
+        "30 cm dari K",
+        "20 cm dari K",
+        "25,4 cm dari K"
+      ],
+      "kunci": 1,
+      "pembahasan": "Potensial nol jika k(6/x) = k(2/(0,4 − x)), sehingga 6(0,4 − x) = 2x, 2,4 = 8x, dan x = 0,3 m = 30 cm dari K. Potensial adalah skalar dan berbanding terbalik dengan r, bukan r². Jawaban 25,4 cm muncul jika memakai syarat medan nol (perbandingan akar), padahal itu berlaku untuk medan, bukan potensial."
+    },
+    {
+      "id": "08a-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kapasitor C₁ = 3 μF dan C₂ = 6 μF dirangkai seri. Rangkaian seri itu kemudian dirangkai paralel dengan C₃ = 4 μF, lalu seluruhnya dihubungkan ke sumber 12 V. Muatan pada kapasitor C₁ adalah ....",
+      "opsi": [
+        "24 μC",
+        "36 μC",
+        "48 μC",
+        "72 μC"
+      ],
+      "kunci": 0,
+      "pembahasan": "Cabang seri: C = 3 × 6/(3 + 6) = 2 μF dan mendapat tegangan penuh 12 V karena paralel dengan C₃. Muatan cabang seri Q = 2 × 12 = 24 μC, dan muatan ini sama pada C₁ dan C₂. Nilai 36 μC muncul jika C₁ dianggap mendapat 12 V penuh, 48 μC adalah muatan C₃, dan 72 μC adalah muatan total."
+    },
+    {
+      "id": "08a-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kapasitor 5 μF dihubungkan ke baterai 20 V. Sambil baterai tetap terhubung, celah kapasitor diisi penuh dengan bahan dielektrik berpermitivitas relatif 3. Muatan dan energi kapasitor setelah dielektrik dimasukkan adalah ....",
+      "opsi": [
+        "300 μC dan 3,0 × 10⁻³ J",
+        "100 μC dan 3,3 × 10⁻⁴ J",
+        "300 μC dan 1,0 × 10⁻³ J",
+        "100 μC dan 3,0 × 10⁻³ J"
+      ],
+      "kunci": 0,
+      "pembahasan": "Baterai tetap terhubung, jadi V tetap 20 V. Kapasitas menjadi 3 × 5 = 15 μF, sehingga Q = 15 × 20 = 300 μC dan W = ½CV² = ½ × 15 × 10⁻⁶ × 400 = 3,0 × 10⁻³ J. Jawaban 100 μC dan 3,3 × 10⁻⁴ J berlaku jika baterai sudah diputus (Q tetap), bukan pada keadaan ini."
+    },
+    {
+      "id": "08a-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah bola kecil bermassa 4 g bermuatan +4 μC berada di atas lantai mendatar licin, 10 cm dari muatan tetap +5 μC. Bola dilepas dari keadaan diam. Kelajuan bola ketika sudah sangat jauh dari muatan tetap adalah .... (k = 9 × 10⁹ N m²/C²)",
+      "opsi": [
+        "42,4 m/s",
+        "30 m/s",
+        "21,2 m/s",
+        "94,9 m/s"
+      ],
+      "kunci": 1,
+      "pembahasan": "Energi potensial awal EP = kq₁q₂/r = 9 × 10⁹ × 4 × 10⁻⁶ × 5 × 10⁻⁶/0,1 = 1,8 J, dan di jauh tak hingga EP = 0. Semua energi itu menjadi energi kinetik: ½ × 0,004 × v² = 1,8, sehingga v² = 900 dan v = 30 m/s. Nilai 42,4 m/s muncul jika faktor ½ dilupakan, sedangkan 94,9 m/s muncul jika energi potensial dihitung dengan r² seperti gaya."
+    },
+    {
+      "id": "08a-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Bola konduktor kecil K berjari-jari 2 cm bermuatan +8 μC dan bola konduktor besar L berjari-jari 6 cm tidak bermuatan. Kedua bola terpisah jauh, lalu dihubungkan dengan kawat tipis. Setelah setimbang, muatan bola K dan perbandingan kuat medan di permukaannya adalah ....",
+      "opsi": [
+        "4 μC, medan di permukaan K sama dengan medan di permukaan L",
+        "2 μC, medan di permukaan L tiga kali medan di permukaan K",
+        "2 μC, medan di permukaan K tiga kali medan di permukaan L",
+        "6 μC, medan di permukaan K sembilan kali medan di permukaan L"
+      ],
+      "kunci": 2,
+      "pembahasan": "Setelah dihubungkan, potensial kedua bola sama: kQ K/2 = kQ L/6, jadi Q L = 3Q K. Dengan Q K + Q L = 8 μC diperoleh Q K = 2 μC dan Q L = 6 μC. Medan permukaan sebanding dengan Q/R²: untuk K 2/4 = 0,5, untuk L 6/36 = 1/6, sehingga medan di K tiga kali medan di L. Inilah sebabnya muatan cenderung meloncat dari bagian konduktor yang runcing."
+    },
+    {
+      "id": "08a-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah muatan titik 53,1 nC diletakkan tepat di pusat sebuah kubus khayal. Fluks listrik yang menembus salah satu sisi kubus adalah .... (ε₀ = 8,85 × 10⁻¹² C²/N m²)",
+      "opsi": [
+        "6.000 N m²/C",
+        "3.000 N m²/C",
+        "1.500 N m²/C",
+        "1.000 N m²/C"
+      ],
+      "kunci": 3,
+      "pembahasan": "Fluks total keluar kubus Φ = q/ε₀ = 53,1 × 10⁻⁹/8,85 × 10⁻¹² = 6.000 N m²/C. Karena muatan tepat di pusat, keenam sisi kubus simetris dan masing-masing ditembus fluks yang sama, yaitu 6.000/6 = 1.000 N m²/C. Nilai 6.000 N m²/C adalah fluks seluruh kubus, bukan satu sisi."
+    },
+    {
+      "id": "08a-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dua bola kecil bermuatan sama besar (q) diukur gaya tolaknya pada berbagai jarak, dengan hasil berikut.\nJarak (cm): 3; 6; 9; 12\nGaya (N): 0,40; 0,10; X; 0,025\nNilai X dan besar q berturut-turut adalah .... (k = 9 × 10⁹ N m²/C²)",
+      "opsi": [
+        "0,133 N dan 0,2 μC",
+        "0,044 N dan 0,02 μC",
+        "0,044 N dan 0,2 μC",
+        "0,133 N dan 2 μC"
+      ],
+      "kunci": 2,
+      "pembahasan": "Data menunjukkan gaya berbanding terbalik dengan kuadrat jarak: jarak 3 kali (9 cm) membuat gaya 1/9 kali, X = 0,40/9 ≈ 0,044 N. Dari F = kq²/r²: q² = 0,40 × (0,03)²/9 × 10⁹ = 4 × 10⁻¹⁴, sehingga q = 2 × 10⁻⁷ C = 0,2 μC. Nilai 0,133 N muncul jika gaya dianggap berbanding terbalik dengan r saja."
+    },
+    {
+      "id": "08a-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Muatan +4 μC berada di titik K dan muatan +3 μC berada di titik L. Titik P membentuk segitiga siku-siku di P dengan PK = PL = 30 cm. Besar kuat medan listrik di titik P adalah .... (k = 9 × 10⁹ N m²/C²)",
+      "opsi": [
+        "7 × 10⁵ N/C",
+        "1 × 10⁵ N/C",
+        "3,5 × 10⁵ N/C",
+        "5 × 10⁵ N/C"
+      ],
+      "kunci": 3,
+      "pembahasan": "E dari K = 9 × 10⁹ × 4 × 10⁻⁶/0,09 = 4 × 10⁵ N/C dan E dari L = 9 × 10⁹ × 3 × 10⁻⁶/0,09 = 3 × 10⁵ N/C. Kedua medan saling tegak lurus karena sudut KPL siku-siku, jadi E = √(4² + 3²) × 10⁵ = 5 × 10⁵ N/C. Nilai 7 × 10⁵ N/C muncul jika medan dijumlahkan secara aljabar, padahal medan adalah vektor."
+    },
+    {
+      "id": "08a-38",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Kapasitor keping sejajar berisi udara diisi oleh baterai, lalu baterai diputus. Setelah itu jarak antarkeping diperbesar menjadi dua kali semula. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Muatan pada keping menjadi setengah kali semula.",
+        "Beda potensial antarkeping menjadi dua kali semula.",
+        "Kuat medan listrik di antara keping menjadi setengah kali semula.",
+        "Energi yang tersimpan menjadi dua kali semula."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena baterai sudah diputus sehingga muatan tidak bisa berpindah dan Q tetap. Pernyataan (2) benar: C = ε₀A/d menjadi setengahnya, sehingga V = Q/C menjadi dua kali. Pernyataan (3) salah karena E = σ/ε₀ = Q/(ε₀A) hanya bergantung pada muatan dan luas, sehingga tetap (V dua kali, d dua kali). Pernyataan (4) benar: W = Q²/2C menjadi dua kali karena C setengahnya. Jadi (2) dan (4) benar."
+    },
+    {
+      "id": "08a-39",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Sebuah bola konduktor berjari-jari 10 cm bermuatan +2 μC berada di udara (k = 9 × 10⁹ N m²/C²). Perhatikan pernyataan berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Potensial di pusat bola sama dengan potensial di permukaannya, yaitu 1,8 × 10⁵ V.",
+        "Kuat medan listrik di pusat bola bernilai nol.",
+        "Kuat medan listrik di titik 20 cm dari pusat bola adalah 4,5 × 10⁵ N/C.",
+        "Potensial listrik di titik 30 cm dari pusat bola adalah 6 × 10⁴ V."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: seluruh bola konduktor ekuipotensial dengan V = kQ/R = 9 × 10⁹ × 2 × 10⁻⁶/0,1 = 1,8 × 10⁵ V. Pernyataan (2) benar karena muatan berada di permukaan sehingga medan di dalam nol. Pernyataan (3) benar: E = 9 × 10⁹ × 2 × 10⁻⁶/0,04 = 4,5 × 10⁵ N/C. Pernyataan (4) benar: V = 1,8 × 10⁴/0,3 = 6 × 10⁴ V. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "08a-40",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Kuat medan listrik di titik tengah antara muatan +q dan −q yang sama besar tidak bernilai nol.",
+      "alasan": "Potensial listrik di titik tengah antara muatan +q dan −q yang sama besar bernilai nol.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: di titik tengah, medan dari +q menjauhi +q dan medan dari −q menuju −q, keduanya searah sehingga saling menguatkan. Alasan benar: potensial kq/r dan −kq/r saling meniadakan karena skalar. Namun potensial nol tidak menjelaskan mengapa medannya tidak nol; medan ditentukan oleh arah vektor masing-masing muatan. Jadi keduanya benar tetapi tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "08a-41",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Elektron yang dilepas dari keadaan diam di antara dua keping sejajar bermuatan akan bergerak menuju keping positif.",
+      "alasan": "Gaya listrik pada elektron searah dengan arah medan listrik.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: elektron bermuatan negatif sehingga tertarik ke keping positif, yaitu bergerak ke potensial yang lebih tinggi. Alasan salah karena gaya pada muatan negatif berlawanan arah dengan medan (F = qE dengan q negatif). Medan di antara keping mengarah dari keping positif ke keping negatif, sedangkan gaya pada elektron mengarah ke keping positif."
+    },
+    {
+      "id": "08a-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tiga muatan masing-masing +2 μC akan disusun pada titik-titik sudut segitiga sama sisi bersisi 30 cm. Mula-mula ketiga muatan terpisah sangat jauh. Usaha minimum yang diperlukan untuk menyusunnya adalah .... (k = 9 × 10⁹ N m²/C²)",
+      "opsi": [
+        "0,36 J",
+        "0,12 J",
+        "1,2 J",
+        "0,24 J"
+      ],
+      "kunci": 0,
+      "pembahasan": "Ada tiga pasangan muatan, masing-masing berenergi potensial kq²/r = 9 × 10⁹ × (2 × 10⁻⁶)²/0,3 = 0,12 J. Energi potensial sistem 3 × 0,12 = 0,36 J, dan karena semula nol, usaha minimum sama dengan 0,36 J. Nilai 0,12 J hanya menghitung satu pasangan, sedangkan 1,2 J muncul jika memakai r² seperti rumus gaya."
+    },
+    {
+      "id": "08a-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Bola kecil bermassa 3 g bermuatan +2 μC digantung dengan benang ringan di dalam medan listrik homogen mendatar 1,5 × 10⁴ N/C. Pada keadaan setimbang, sudut benang terhadap garis vertikal dan tegangan benang berturut-turut adalah .... (g = 10 m/s²)",
+      "opsi": [
+        "45° dan 3,0 × 10⁻² N",
+        "45° dan 4,2 × 10⁻² N",
+        "30° dan 6,0 × 10⁻² N",
+        "60° dan 4,2 × 10⁻² N"
+      ],
+      "kunci": 1,
+      "pembahasan": "Gaya listrik F = qE = 2 × 10⁻⁶ × 1,5 × 10⁴ = 0,03 N mendatar, dan berat mg = 0,003 × 10 = 0,03 N. tan θ = F/mg = 1, jadi θ = 45°. Tegangan benang mengimbangi resultan keduanya: T = √(0,03² + 0,03²) ≈ 4,2 × 10⁻² N. Jawaban 3,0 × 10⁻² N keliru karena hanya menyamakan tegangan dengan berat."
+    },
+    {
+      "id": "08a-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Kapasitor C₁ = 2 μF diisi sampai 12 V, lalu dilepas dari baterai. Kapasitor itu kemudian dihubungkan dengan kapasitor C₂ = 4 μF yang mula-mula kosong (keping positif dengan keping, negatif dengan negatif). Tegangan akhir dan energi listrik yang hilang dalam proses ini adalah ....",
+      "opsi": [
+        "4 V dan 0 μJ",
+        "4 V dan 96 μJ",
+        "6 V dan 36 μJ",
+        "4 V dan 48 μJ"
+      ],
+      "kunci": 1,
+      "pembahasan": "Muatan total kekal: Q = 2 × 12 = 24 μC, dibagi pada kapasitas paralel 6 μF sehingga V = 24/6 = 4 V. Energi awal ½ × 2 × 10⁻⁶ × 144 = 144 μJ, energi akhir ½ × 6 × 10⁻⁶ × 16 = 48 μJ, jadi energi yang hilang 96 μJ (menjadi panas dan radiasi di kawat penghubung). Jawaban 0 μJ keliru karena pada penghubungan kapasitor yang kekal adalah muatan, bukan energi listrik. Nilai 48 μJ adalah energi akhir, bukan energi yang hilang."
+    },
+    {
+      "id": "08a-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seberkas elektron masuk mendatar dengan kelajuan 4 × 10⁷ m/s ke tengah celah dua keping sejajar mendatar sepanjang 10 cm. Kuat medan listrik di antara keping 910 N/C. Pergeseran vertikal elektron ketika keluar dari keping dan arahnya adalah .... (e = 1,6 × 10⁻¹⁹ C, m e = 9,1 × 10⁻³¹ kg, gravitasi diabaikan)",
+      "opsi": [
+        "0,5 mm ke arah keping positif",
+        "1,0 mm ke arah keping positif",
+        "0,5 mm ke arah keping negatif",
+        "5,0 mm ke arah keping positif"
+      ],
+      "kunci": 0,
+      "pembahasan": "Percepatan a = eE/m = 1,6 × 10⁻¹⁹ × 910/9,1 × 10⁻³¹ = 1,6 × 10¹⁴ m/s². Waktu di dalam keping t = 0,1/(4 × 10⁷) = 2,5 × 10⁻⁹ s, sehingga y = ½at² = ½ × 1,6 × 10¹⁴ × 6,25 × 10⁻¹⁸ = 5 × 10⁻⁴ m = 0,5 mm. Gerak ini mirip gerak peluru dan elektron dibelokkan menuju keping positif. Nilai 1,0 mm muncul jika faktor ½ dilupakan."
+    },
+    {
+      "id": "08a-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Empat muatan diletakkan di titik-titik sudut persegi yang setiap titik sudutnya berjarak 30 cm dari pusat persegi. Dua titik sudut yang berhadapan diagonal masing-masing bermuatan +2 μC. Pada diagonal yang lain, satu titik sudut bermuatan +4 μC dan titik sudut di seberangnya −2 μC. Kuat medan di pusat persegi dan usaha untuk membawa muatan +1 μC dari jauh tak hingga ke pusat persegi adalah .... (k = 9 × 10⁹ N m²/C²)",
+      "opsi": [
+        "2 × 10⁵ N/C dan 0,18 J",
+        "6 × 10⁵ N/C dan 0,30 J",
+        "nol dan 0,18 J",
+        "6 × 10⁵ N/C dan 0,18 J"
+      ],
+      "kunci": 3,
+      "pembahasan": "Medan dari dua muatan +2 μC yang berhadapan saling meniadakan. Pada diagonal lain, medan dari +4 μC (4 × 10⁵ N/C) menjauhi +4 μC dan medan dari −2 μC (2 × 10⁵ N/C) menuju −2 μC, keduanya searah sehingga E = 6 × 10⁵ N/C. Potensial pusat V = k(2 + 2 + 4 − 2) × 10⁻⁶/0,3 = 1,8 × 10⁵ V, jadi W = qV = 10⁻⁶ × 1,8 × 10⁵ = 0,18 J. Nilai 0,30 J muncul jika tanda muatan −2 μC diabaikan pada perhitungan potensial."
+    },
+    {
+      "id": "08a-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah muatan titik 70,8 nC diletakkan tepat di salah satu titik sudut sebuah kubus khayal. Fluks listrik yang menembus seluruh permukaan kubus tersebut adalah .... (ε₀ = 8,85 × 10⁻¹² C²/N m²)",
+      "opsi": [
+        "8.000 N m²/C",
+        "2.667 N m²/C",
+        "1.000 N m²/C",
+        "nol, karena muatan tidak berada di dalam kubus"
+      ],
+      "kunci": 2,
+      "pembahasan": "Bayangkan delapan kubus identik disusun mengelilingi titik sudut itu sehingga muatan berada di pusat kubus besar. Fluks total kubus besar q/ε₀ = 70,8 × 10⁻⁹/8,85 × 10⁻¹² = 8.000 N m²/C, dan setiap kubus kecil kebagian seperdelapannya, yaitu 1.000 N m²/C. Jawaban nol keliru karena muatan di titik sudut tetap memancarkan garis medan yang keluar melalui sisi-sisi jauh kubus, dan 8.000 N m²/C berlaku jika muatan berada di dalam kubus."
+    },
+    {
+      "id": "08a-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Udara kering mulai menghantarkan listrik (terjadi loncatan bunga api) jika kuat medannya mencapai 3 × 10⁶ N/C. Kubah sebuah generator Van de Graaff berbentuk bola berjari-jari 15 cm. Potensial maksimum kubah dan muatan maksimum yang dapat ditampungnya adalah .... (k = 9 × 10⁹ N m²/C²)",
+      "opsi": [
+        "4,5 × 10⁵ V dan 7,5 μC",
+        "2,0 × 10⁷ V dan 7,5 μC",
+        "6,8 × 10⁴ V dan 1,1 μC",
+        "4,5 × 10⁵ V dan 50 μC"
+      ],
+      "kunci": 0,
+      "pembahasan": "Di permukaan bola E = kQ/R² dan V = kQ/R, sehingga V = ER = 3 × 10⁶ × 0,15 = 4,5 × 10⁵ V. Muatannya Q = ER²/k = 3 × 10⁶ × 0,0225/9 × 10⁹ = 7,5 × 10⁻⁶ C = 7,5 μC. Nilai 2,0 × 10⁷ V muncul jika V = E/R, sedangkan 50 μC muncul jika Q dihitung dengan R, bukan R². Kubah yang lebih besar mampu mencapai potensial lebih tinggi."
+    },
+    {
+      "id": "08a-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Sebuah proton dan sebuah partikel alfa (muatan 2e, massa 4 kali massa proton) dilepas dari keadaan diam di dekat keping positif dan dipercepat oleh medan listrik homogen yang sama di antara dua keping sejajar sampai menumbuk keping negatif. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Energi kinetik kedua partikel saat menumbuk keping negatif sama besar.",
+        "Kelajuan partikel alfa saat menumbuk keping negatif √2 kali kelajuan proton.",
+        "Gaya listrik yang dialami kedua partikel selama bergerak sama besar.",
+        "Percepatan proton dua kali percepatan partikel alfa."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena EK = qV, sehingga energi kinetik alfa dua kali energi kinetik proton. Pernyataan (2) salah: v = √(2qV/m), untuk proton √(2eV/m) dan untuk alfa √(4eV/4m) = √(eV/m), jadi justru proton yang √2 kali lebih cepat. Pernyataan (3) salah karena F = qE dan muatan alfa dua kali muatan proton. Pernyataan (4) benar: a = qE/m, proton eE/m sedangkan alfa 2eE/4m = eE/2m. Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "08a-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Usaha untuk memindahkan muatan uji dari pusat ke permukaan sebuah bola konduktor bermuatan bergantung pada besar muatan bola tersebut.",
+      "alasan": "Kuat medan listrik di dalam bola konduktor bermuatan sebanding dengan jaraknya dari pusat bola.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: seluruh bola konduktor merupakan bidang ekuipotensial, sehingga beda potensial antara pusat dan permukaan nol dan usahanya nol berapa pun muatan bola. Alasan juga salah karena medan di dalam bola konduktor bernilai nol di semua titik; medan yang sebanding dengan jarak berlaku untuk bola isolator bermuatan merata, bukan konduktor. Jadi pernyataan dan alasan keduanya salah."
+    }
+  ]
+}

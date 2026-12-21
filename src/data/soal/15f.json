@@ -1,0 +1,674 @@
+{
+  "id": "15f",
+  "judul": "Sistem Gerak",
+  "soal": [
+    {
+      "id": "15f-01",
+      "level": "OSK",
+      "teks": "Lengan dapat diayun membentuk lingkaran penuh pada sendi bahu, tetapi lengan bawah tidak dapat diayun melingkar pada sendi siku; lengan bawah hanya dapat diayun untuk ditekuk dan diluruskan. Penjelasan yang tepat adalah ...",
+      "opsi": [
+        "bahu memiliki sendi engsel, sedangkan siku memiliki sendi peluru",
+        "bahu memiliki sendi pelana, sedangkan siku memiliki sendi putar",
+        "bahu dan siku sama-sama memiliki sendi peluru, tetapi otot siku lebih kecil",
+        "bahu memiliki sendi peluru, sedangkan siku memiliki sendi engsel"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada sendi peluru, ujung tulang yang bulat masuk ke mangkuk tulang lain sehingga gerakan dapat ke segala arah, seperti pada bahu dan pangkal paha. Sendi engsel hanya memungkinkan gerak satu arah (menekuk dan meluruskan), seperti pada siku dan lutut. Sendi pelana terdapat pada pangkal ibu jari, sedangkan sendi putar (misalnya antara tulang atlas dan tulang leher kedua) hanya memungkinkan gerak memutar pada porosnya."
+    },
+    {
+      "id": "15f-02",
+      "level": "OSK",
+      "teks": "Pada proses osifikasi, tulang rawan anak-anak berangsur berubah menjadi tulang keras. Sel yang membentuk tulang keras dan zat utama yang diendapkan dalam matriksnya adalah ...",
+      "opsi": [
+        "osteoklas; garam kalsium fosfat",
+        "osteoblas; garam kalsium fosfat",
+        "kondrosit; kolagen saja",
+        "osteoblas; glikogen"
+      ],
+      "kunci": 1,
+      "pembahasan": "Osteoblas adalah sel pembentuk tulang yang mengeluarkan matriks berisi kolagen, lalu matriks itu mengeras karena diendapi garam kalsium fosfat. Osteoklas justru merombak tulang, sedangkan kondrosit adalah sel tulang rawan. Karena itu anak-anak yang sedang tumbuh membutuhkan cukup kalsium, fosfat, dan vitamin D."
+    },
+    {
+      "id": "15f-03",
+      "level": "OSK",
+      "teks": "Di bawah mikroskop, seorang siswa mengamati sel otot yang bercabang, memiliki garis-garis melintang, berinti satu atau dua di tengah, dan dihubungkan oleh cakram interkalar. Jaringan otot tersebut dan sifat kerjanya adalah ...",
+      "opsi": [
+        "otot lurik, bekerja menurut kehendak dan cepat lelah",
+        "otot polos, bekerja di luar kesadaran dan lambat",
+        "otot jantung, bekerja di luar kesadaran dan tidak mudah lelah",
+        "otot lurik, bekerja di luar kesadaran dan tidak mudah lelah"
+      ],
+      "kunci": 2,
+      "pembahasan": "Sel otot yang bercabang, bergaris melintang, berinti di tengah, dan memiliki cakram interkalar adalah ciri khas otot jantung. Otot jantung berkontraksi di luar kesadaran secara terus-menerus dan tidak mudah lelah. Otot lurik (otot rangka) memang bergaris, tetapi selnya panjang tidak bercabang dengan banyak inti di tepi, sedangkan otot polos tidak bergaris."
+    },
+    {
+      "id": "15f-04",
+      "level": "OSK",
+      "teks": "Saat seseorang meluruskan lengan bawahnya untuk mendorong pintu, keadaan otot lengan atasnya adalah ...",
+      "opsi": [
+        "triseps berkontraksi, sedangkan biseps berelaksasi",
+        "biseps berkontraksi, sedangkan triseps berelaksasi",
+        "biseps dan triseps sama-sama berkontraksi kuat",
+        "biseps dan triseps sama-sama berelaksasi"
+      ],
+      "kunci": 0,
+      "pembahasan": "Biseps dan triseps bekerja secara antagonis. Untuk meluruskan lengan (ekstensi), triseps di bagian belakang lengan atas berkontraksi dan menarik tulang hasta, sementara biseps berelaksasi. Otot hanya dapat menarik, tidak dapat mendorong, sehingga menekuk dan meluruskan lengan membutuhkan dua otot yang berbeda."
+    },
+    {
+      "id": "15f-05",
+      "level": "OSK",
+      "teks": "Seorang siswa bertahun-tahun terbiasa membawa tas berat hanya di satu bahu dan duduk miring saat menulis. Pemeriksaan menunjukkan tulang belakangnya membengkok ke samping. Kelainan ini disebut ...",
+      "opsi": [
+        "skoliosis",
+        "lordosis",
+        "kifosis",
+        "osteoporosis"
+      ],
+      "kunci": 0,
+      "pembahasan": "Skoliosis adalah tulang belakang yang membengkok ke samping kiri atau kanan, dan dapat diperberat oleh kebiasaan sikap tubuh yang miring. Lordosis adalah lengkungan berlebih ke depan di daerah pinggang, sedangkan kifosis adalah lengkungan berlebih ke belakang di daerah punggung (bungkuk). Osteoporosis adalah berkurangnya massa tulang sehingga tulang rapuh."
+    },
+    {
+      "id": "15f-06",
+      "level": "OSK",
+      "teks": "Setelah lari cepat sejauh 400 m, otot kaki seorang pelari terasa pegal dan napasnya masih terengah-engah beberapa menit. Zat yang menumpuk di otot akibat respirasi tanpa oksigen dan dikaitkan dengan kelelahan ini adalah ...",
+      "opsi": [
+        "urea",
+        "alkohol (etanol)",
+        "asam laktat",
+        "glikogen"
+      ],
+      "kunci": 2,
+      "pembahasan": "Saat lari cepat, kebutuhan energi otot melebihi pasokan O₂, sehingga sebagian glukosa diubah melalui fermentasi asam laktat. Penumpukan asam laktat dan perubahan kimia lain di otot dikaitkan dengan rasa lelah. Napas terengah-engah setelah lari membantu membayar utang oksigen, antara lain untuk mengolah kembali asam laktat. Fermentasi alkohol terjadi pada ragi, bukan pada otot manusia."
+    },
+    {
+      "id": "15f-07",
+      "level": "OSP",
+      "teks": "Menurut perhitungan baku, rangka orang dewasa terdiri atas 206 tulang: 80 tulang rangka aksial dan 126 tulang rangka apendikular. Rangka aksial terdiri atas tengkorak 22 tulang, tulang pendengaran 6 tulang, tulang lidah (hioid) 1 tulang, tulang belakang 26 tulang, serta tulang rusuk dan tulang dada. Jika tulang rusuk berjumlah 12 pasang, berapa jumlah tulang dada dalam perhitungan tersebut, dan termasuk rangka apakah tulang belikat?",
+      "opsi": [
+        "1 tulang; tulang belikat termasuk rangka aksial",
+        "1 tulang; tulang belikat termasuk rangka apendikular",
+        "13 tulang; tulang belikat termasuk rangka apendikular",
+        "3 tulang; tulang belikat termasuk rangka aksial"
+      ],
+      "kunci": 1,
+      "pembahasan": "Jumlah tulang aksial selain rusuk dan tulang dada = 22 + 6 + 1 + 26 = 55, sehingga rusuk dan tulang dada = 80 − 55 = 25. Tulang rusuk 12 pasang = 24 tulang, jadi tulang dada dihitung 1. Angka 13 muncul jika 12 pasang dianggap 12 tulang. Tulang belikat adalah bagian gelang bahu yang menghubungkan lengan dengan badan, sehingga termasuk rangka apendikular."
+    },
+    {
+      "id": "15f-08",
+      "level": "OSP",
+      "teks": "Gambar berikut menunjukkan sebuah sarkomer saat otot berelaksasi. Panjang filamen aktin dari garis Z adalah 1,0 µm dan panjang filamen miosin 1,6 µm.\nJika otot berkontraksi sehingga panjang sarkomer menjadi 2,0 µm, panjang pita I dan zona H berturut-turut menjadi ...",
+      "opsi": [
+        "0,8 µm dan 0,4 µm",
+        "0,4 µm dan 0,4 µm",
+        "0,2 µm dan 0,8 µm",
+        "0,4 µm dan 0 µm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pita I adalah daerah yang hanya berisi aktin, panjangnya = panjang sarkomer − panjang miosin. Zona H adalah daerah miosin yang tidak tertutup aktin, panjangnya = panjang sarkomer − 2 × panjang aktin. Saat sarkomer 2,0 µm: pita I = 2,0 − 1,6 = 0,4 µm dan zona H = 2,0 − 2 × 1,0 = 0 µm (ujung-ujung aktin bertemu di tengah). Nilai 0,8 µm dan 0,4 µm adalah ukuran saat relaksasi; pita A (1,6 µm) dan panjang filamen tidak berubah karena filamen hanya bergeser.",
+      "gambar": {
+        "file": "15f-08.png",
+        "alt": "Skema sarkomer saat relaksasi: dua garis Z berjarak 2,4 µm, filamen aktin 1,0 µm dari tiap garis Z, dan filamen miosin 1,6 µm di tengah"
+      }
+    },
+    {
+      "id": "15f-09",
+      "level": "OSP",
+      "teks": "Seorang pelari 100 m (sekitar 10 detik) dan seorang pelari maraton (lebih dari 2 jam) sama-sama memerlukan ATP untuk kontraksi otot. Sumber pembentukan ATP yang paling dominan pada masing-masing pelari adalah ...",
+      "opsi": [
+        "pelari 100 m: respirasi aerob; pelari maraton: kreatin fosfat",
+        "pelari 100 m: fermentasi alkohol; pelari maraton: fermentasi asam laktat",
+        "pelari 100 m: ATP tersimpan dan kreatin fosfat; pelari maraton: respirasi aerob",
+        "keduanya terutama memakai kreatin fosfat karena paling cepat menghasilkan ATP"
+      ],
+      "kunci": 2,
+      "pembahasan": "Simpanan ATP dan kreatin fosfat di otot hanya cukup untuk sekitar 10 detik kerja maksimal, tetapi menyediakan ATP paling cepat, sehingga cocok untuk lari 100 m. Pada maraton, kebutuhan berlangsung lama sehingga ATP terutama berasal dari respirasi aerob glukosa dan lemak di mitokondria, yang lebih lambat tetapi menghasilkan ATP jauh lebih banyak. Kreatin fosfat terlalu sedikit untuk aktivitas berjam-jam."
+    },
+    {
+      "id": "15f-10",
+      "level": "OSP",
+      "teks": "Perhatikan tiga pasien berikut.\nPasien X: seorang nenek pascamenopause yang tulangnya rapuh dan patah hanya karena terjatuh ringan.\nPasien Y: seorang balita yang jarang terkena sinar matahari dan kekurangan vitamin D; tulang kakinya melengkung membentuk huruf O.\nPasien Z: seorang pria yang sendi ibu jari kakinya bengkak, merah, dan nyeri setelah banyak makan jeroan.\nGangguan yang dialami X, Y, dan Z berturut-turut adalah ...",
+      "opsi": [
+        "osteoporosis, rakitis, dan gout (asam urat)",
+        "rakitis, osteoporosis, dan gout (asam urat)",
+        "osteoporosis, gout (asam urat), dan rakitis",
+        "fraktur, skoliosis, dan rakitis"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada osteoporosis massa tulang berkurang sehingga tulang rapuh; risikonya naik setelah menopause karena kadar estrogen yang membantu menjaga massa tulang menurun. Rakitis terjadi pada anak yang kekurangan vitamin D sehingga penyerapan kalsium terganggu dan tulang lunak serta melengkung. Gout disebabkan penumpukan kristal asam urat di sendi, sering dipicu makanan tinggi purin seperti jeroan."
+    },
+    {
+      "id": "15f-11",
+      "level": "OSP",
+      "teks": "Saat menuangkan air dari botol, seseorang memutar telapak tangannya dari menghadap ke atas menjadi menghadap ke bawah. Nama gerakan tersebut dan sendi yang memungkinkannya adalah ...",
+      "opsi": [
+        "supinasi; sendi putar antara tulang pengumpil dan tulang hasta",
+        "pronasi; sendi engsel antara tulang lengan atas dan tulang hasta",
+        "fleksi; sendi peluru pada bahu",
+        "pronasi; sendi putar antara tulang pengumpil (radius) dan tulang hasta (ulna)"
+      ],
+      "kunci": 3,
+      "pembahasan": "Memutar telapak tangan dari menghadap ke atas menjadi ke bawah disebut pronasi, sedangkan kebalikannya disebut supinasi. Gerakan ini terjadi karena tulang pengumpil berputar mengelilingi tulang hasta pada sendi putar di dekat siku dan pergelangan tangan. Sendi engsel di siku hanya untuk menekuk (fleksi) dan meluruskan (ekstensi) lengan bawah."
+    },
+    {
+      "id": "15f-12",
+      "level": "OSP",
+      "teks": "Beberapa jam setelah hewan mati, otot-ototnya menjadi kaku (rigor mortis). Penjelasan yang paling tepat berdasarkan mekanisme kontraksi otot adalah ...",
+      "opsi": [
+        "ion kalsium habis sehingga aktin dan miosin terus bergeser",
+        "ATP habis sehingga kepala miosin tidak dapat melepaskan diri dari aktin",
+        "filamen aktin memendek dengan sendirinya karena tidak ada lagi impuls saraf",
+        "asam laktat mengeras di antara serabut otot"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dalam siklus jembatan silang, kepala miosin menempel pada aktin dan menarik, lalu memerlukan ATP baru untuk melepaskan diri. Setelah hewan mati ATP tidak lagi dibentuk, sehingga kepala miosin tetap terikat pada aktin dan otot terkunci kaku. Filamen aktin tidak pernah memendek; yang terjadi adalah pergeseran antarfilamen. Kekakuan ini hilang setelah protein otot mulai terurai."
+    },
+    {
+      "id": "15f-13",
+      "level": "OSN",
+      "teks": "Gambar berikut memodelkan lengan bawah yang memegang beban 5 kg dalam posisi mendatar. Otot biseps menempel 4 cm dari sendi siku, sedangkan beban berada 30 cm dari siku. Massa lengan bawah diabaikan dan g = 10 m/s².\nBesar gaya otot biseps agar lengan tetap seimbang dan sifat tuas ini adalah ...",
+      "opsi": [
+        "375 N; tuas ini merugikan gaya tetapi menguntungkan jarak dan kecepatan gerak tangan",
+        "375 N; tuas ini menguntungkan gaya karena gaya otot bekerja lebih dekat ke titik tumpu",
+        "6,7 N; tuas ini menguntungkan gaya sehingga otot bekerja jauh lebih ringan daripada beban",
+        "50 N; dalam keadaan seimbang gaya otot selalu sama dengan berat beban"
+      ],
+      "kunci": 0,
+      "pembahasan": "Syarat seimbang: gaya otot × lengan gaya = berat beban × lengan beban, sehingga F × 4 cm = (5 × 10) N × 30 cm dan F = 1.500 ÷ 4 = 375 N. Gaya otot jauh lebih besar daripada berat beban (50 N), jadi tuas jenis ketiga ini merugikan gaya. Keuntungannya, pemendekan otot yang sedikit di dekat siku menghasilkan gerakan tangan yang jauh dan cepat. Nilai 6,7 N muncul jika lengan gaya dan lengan beban tertukar.",
+      "gambar": {
+        "file": "15f-13.png",
+        "alt": "Model tuas lengan bawah mendatar: siku sebagai titik tumpu, gaya biseps ke atas pada jarak 4 cm, beban 5 kg pada jarak 30 cm"
+      }
+    },
+    {
+      "id": "15f-14",
+      "level": "OSN",
+      "teks": "Otot dada burung merpati pos, yang mampu terbang ratusan kilometer, berwarna merah gelap. Otot dada ayam pedaging, yang jarang terbang dan hanya mengepak sebentar, berwarna pucat. Interpretasi yang paling tepat adalah ...",
+      "opsi": [
+        "Otot merpati berwarna merah karena banyak mengandung asam laktat hasil fermentasi, sedangkan otot ayam miskin asam laktat",
+        "Otot ayam lebih tahan lelah karena sama sekali tidak memerlukan oksigen, sedangkan otot merpati terus bergantung pada oksigen",
+        "Otot merpati kaya mioglobin dan mitokondria sehingga tahan kerja aerob yang lama; otot ayam mengandalkan glikolisis dan mudah lelah",
+        "Warna otot hanya dipengaruhi jenis makanan kedua burung, bukan oleh cara serabut otot menghasilkan energi"
+      ],
+      "kunci": 2,
+      "pembahasan": "Serabut otot merah (lambat dan oksidatif) kaya mioglobin yang menyimpan O₂ dan berwarna merah, serta memiliki banyak mitokondria dan kapiler, sehingga cocok untuk kerja aerob yang lama seperti terbang jauh. Serabut putih (cepat dan glikolitik) memiliki sedikit mioglobin dan mitokondria; serabut ini mampu berkontraksi cepat dan kuat, tetapi energi dari glikolisis cepat habis dan menimbulkan kelelahan. Asam laktat tidak berwarna merah, dan otot putih justru lebih cepat lelah."
+    },
+    {
+      "id": "15f-15",
+      "level": "OSN",
+      "teks": "Pada sebuah serabut otot, panjang filamen aktin dari garis Z adalah 1,0 µm dan panjang filamen miosin 1,6 µm (abaikan bagian tengah miosin yang tidak berkepala). Serabut ditarik sehingga sarkomernya meregang, lalu dirangsang listrik. Pada panjang sarkomer berapakah serabut tidak lagi mampu menghasilkan tegangan aktif, dan mengapa?",
+      "opsi": [
+        "3,0 µm, karena aktin dan miosin tidak lagi bertumpang tindih sehingga jembatan silang tidak dapat terbentuk",
+        "2,6 µm, karena miosin sudah meregang melebihi panjang normalnya",
+        "2,2 µm, karena zona H menghilang sehingga ATP tidak dapat dipakai",
+        "3,6 µm, karena aktin dan miosin tidak lagi bertumpang tindih sehingga jembatan silang tidak dapat terbentuk"
+      ],
+      "kunci": 3,
+      "pembahasan": "Tumpang tindih hilang ketika jarak dari garis Z ke tepi miosin sama dengan panjang aktin. Setengah sarkomer = aktin + setengah miosin = 1,0 + 0,8 = 1,8 µm, sehingga panjang sarkomer = 2 × 1,8 = 3,6 µm. Pada panjang ini kepala miosin tidak dapat meraih aktin, jadi jembatan silang tidak terbentuk dan tegangan aktif nol. Pada 3,0 µm masih ada tumpang tindih 0,3 µm di tiap sisi sehingga tegangan masih ada walaupun lebih kecil."
+    },
+    {
+      "id": "15f-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada orang dewasa, pembentukan sel darah (hemopoiesis) oleh sumsum merah terutama berlangsung di ....",
+      "opsi": [
+        "rongga batang tulang pipa yang berisi sumsum kuning",
+        "tulang rawan hialin yang melapisi ujung tulang di sendi",
+        "tulang pipih, ruas tulang belakang, dan ujung tulang pipa",
+        "cakram tulang rawan fibrosa di antara ruas tulang belakang"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada orang dewasa, sumsum merah tersisa di tulang pipih, ruas tulang belakang, dan ujung tulang pipa, dan di sanalah sel darah dibentuk. Rongga batang tulang pipa orang dewasa justru berisi sumsum kuning yang kaya lemak. Tulang rawan, termasuk cakram antarruas, tidak berisi sumsum sama sekali."
+    },
+    {
+      "id": "15f-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Bagian tubuh berikut yang disusun oleh tulang rawan elastis adalah ....",
+      "opsi": [
+        "daun telinga",
+        "cincin trakea",
+        "cakram antarruas tulang belakang",
+        "ujung tulang paha di sendi lutut"
+      ],
+      "kunci": 0,
+      "pembahasan": "Tulang rawan elastis banyak mengandung serat elastin sehingga sangat lentur; contohnya daun telinga dan epiglotis. Cincin trakea dan ujung tulang di sendi tersusun atas tulang rawan hialin. Cakram antarruas tulang belakang tersusun atas tulang rawan fibrosa yang kuat menahan tekanan."
+    },
+    {
+      "id": "15f-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Cedera tulang rawan di lutut biasanya sembuh jauh lebih lambat daripada patah tulang keras. Penyebab utamanya adalah ....",
+      "opsi": [
+        "tulang rawan tidak mengandung sel yang hidup",
+        "tulang rawan tersusun atas garam kalsium saja",
+        "tulang rawan dipenuhi sumsum kuning berlemak",
+        "tulang rawan tidak memiliki pembuluh darah"
+      ],
+      "kunci": 3,
+      "pembahasan": "Tulang rawan tidak berpembuluh darah, sehingga zat makanan hanya merembes dari perikondrium dan perbaikan jaringannya lambat. Tulang rawan tetap berisi sel hidup, yaitu kondrosit di dalam lakuna. Matriksnya berupa kolagen dan kondrin yang kenyal, bukan garam kalsium, dan tidak berisi sumsum."
+    },
+    {
+      "id": "15f-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Jaringan ikat kuat yang menghubungkan otot rangka dengan tulang disebut ....",
+      "opsi": [
+        "ligamen",
+        "tendon",
+        "cakra epifisis",
+        "perikondrium"
+      ],
+      "kunci": 1,
+      "pembahasan": "Tendon (urat) menghubungkan otot dengan tulang sehingga tarikan otot diteruskan ke tulang. Ligamen menghubungkan tulang dengan tulang di sekitar sendi, dan keduanya sering tertukar. Cakra epifisis adalah lempeng tumbuh tulang pipa, sedangkan perikondrium adalah selaput pembungkus tulang rawan."
+    },
+    {
+      "id": "15f-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Hubungan antarruas tulang belakang hanya memungkinkan gerak yang sedikit dan terbatas, dan ruas-ruasnya dihubungkan oleh tulang rawan fibrosa. Hubungan antartulang ini disebut ....",
+      "opsi": [
+        "sinartrosis",
+        "amfiartrosis",
+        "diartrosis",
+        "sinfibrosis"
+      ],
+      "kunci": 1,
+      "pembahasan": "Amfiartrosis (sendi kaku) memungkinkan gerak sedikit dan dihubungkan tulang rawan, terutama fibrosa, seperti antarruas tulang belakang. Sinartrosis adalah sendi mati yang tidak dapat bergerak; sinfibrosis adalah salah satu jenisnya, misalnya sutura tengkorak. Diartrosis adalah sendi gerak yang leluasa dengan rongga berisi cairan sinovial."
+    },
+    {
+      "id": "15f-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Saat senam pagi, Budi merentangkan kedua lengannya ke samping sehingga menjauhi sumbu tubuh. Gerakan ini disebut ....",
+      "opsi": [
+        "adduksi",
+        "elevasi",
+        "ekstensi",
+        "abduksi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Abduksi adalah gerakan menjauhi sumbu tubuh, seperti merentangkan lengan ke samping. Adduksi adalah kebalikannya, yaitu merapatkan lengan kembali ke badan. Elevasi berarti mengangkat (misalnya mengangkat bahu), dan ekstensi berarti meluruskan sendi."
+    },
+    {
+      "id": "15f-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Tinggi badan seseorang berhenti bertambah setelah bagian tulang pipa tertentu mengeras seluruhnya. Bagian tersebut adalah ....",
+      "opsi": [
+        "cakra epifisis di antara batang dan ujung tulang",
+        "bagian tengah batang tulang yang berisi sumsum",
+        "tulang rawan hialin yang melapisi permukaan sendi",
+        "sistem Havers di dalam lapisan tulang kompak"
+      ],
+      "kunci": 0,
+      "pembahasan": "Tulang pipa memanjang di cakra epifisis, yaitu lempeng tulang rawan di antara batang dan ujung tulang. Setelah lempeng ini mengeras seluruhnya, pemanjangan tulang berhenti. Anggapan bahwa tulang memanjang dari bagian tengah batangnya adalah miskonsepsi yang sering muncul."
+    },
+    {
+      "id": "15f-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Setelah enam minggu kakinya digips, otot betis Andi tampak mengecil dan lemah. Kelainan otot ini disebut ....",
+      "opsi": [
+        "hipertrofi",
+        "kram",
+        "atrofi",
+        "stiff neck"
+      ],
+      "kunci": 2,
+      "pembahasan": "Atrofi adalah otot yang mengecil dan melemah karena lama tidak digunakan, misalnya setelah digips. Hipertrofi justru pembesaran otot akibat latihan teratur. Kram adalah kontraksi terus-menerus yang nyeri, sedangkan stiff neck adalah kaku otot leher."
+    },
+    {
+      "id": "15f-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Udang harus berganti kulit (ekdisis) berkali-kali agar tubuhnya dapat bertambah besar. Hal ini terjadi karena ....",
+      "opsi": [
+        "rangka luarnya dari kitin keras tidak dapat ikut membesar",
+        "rangka dalamnya dari tulang rawan berhenti tumbuh",
+        "rangka hidrostatiknya kehilangan cairan setiap minggu",
+        "otot udang melekat di permukaan luar rangka kitinnya"
+      ],
+      "kunci": 0,
+      "pembahasan": "Udang memiliki eksoskeleton dari kitin yang keras di luar tubuh. Rangka ini tidak dapat tumbuh, sehingga hewan harus melepasnya dan membentuk rangka baru yang lebih besar. Udang tidak memiliki rangka dalam, dan otot artropoda melekat di sisi dalam rangka luar, bukan di permukaan luarnya."
+    },
+    {
+      "id": "15f-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ketika kadar kalsium darah turun, tulang melepaskan sebagian simpanan kalsiumnya. Sel tulang yang merombak matriks sehingga kalsium terlepas ke darah adalah ....",
+      "opsi": [
+        "osteoblas",
+        "osteosit",
+        "osteoklas",
+        "kondroblas"
+      ],
+      "kunci": 2,
+      "pembahasan": "Osteoklas adalah sel penghancur tulang yang merombak matriks sehingga mineralnya, termasuk kalsium, terlepas ke darah. Osteoblas justru membentuk tulang baru, dan osteosit merawat matriks yang sudah ada. Kondroblas adalah sel pembentuk tulang rawan."
+    },
+    {
+      "id": "15f-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang fungsi rangka manusia berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Tengkorak melindungi otak, sedangkan tulang rusuk dan tulang dada memagari jantung dan paru-paru.",
+        "Sumsum kuning di rongga batang tulang paha orang dewasa adalah tempat utama pembentukan sel darah merah.",
+        "Sekitar 99% kalsium tubuh tersimpan di tulang bersama fosfat.",
+        "Tulang disebut alat gerak aktif karena dapat bergerak sendiri tanpa bantuan otot."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena melindungi organ lunak adalah salah satu tugas rangka. Pernyataan (2) salah karena sumsum kuning kaya lemak; sel darah dibuat oleh sumsum merah di tulang pipih, ruas tulang belakang, dan ujung tulang pipa. Pernyataan (3) benar karena tulang adalah gudang kalsium dan fosfat tubuh. Pernyataan (4) salah karena tulang adalah alat gerak pasif yang digerakkan otot. Jadi yang benar (1) dan (3)."
+    },
+    {
+      "id": "15f-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang otot rangka berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Setiap sel otot rangka memiliki banyak inti yang terletak di tepi sel.",
+        "Otot rangka bekerja di bawah kesadaran (volunter).",
+        "Otot rangka melekat pada tulang melalui tendon.",
+        "Otot rangka mudah lelah bila dipakai bekerja keras terus-menerus."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: sel otot rangka berbentuk silinder panjang dengan banyak inti di tepi. Pernyataan (2) benar karena otot rangka dapat digerakkan sesuai kehendak. Pernyataan (3) benar karena otot rangka melekat pada tulang lewat tendon. Pernyataan (4) juga benar: otot rangka bekerja cepat dan kuat tetapi mudah lelah, berbeda dengan otot polos dan otot jantung. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "15f-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Bayi baru lahir memiliki lebih banyak bagian tulang dan tulang rawan daripada jumlah tulang orang dewasa.",
+      "alasan": "Sebagian tulang bayi menyatu satu sama lain seiring bertambahnya umur.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: bayi memiliki lebih dari 270 bagian tulang dan tulang rawan, sedangkan orang dewasa sekitar 206 tulang. Alasan benar: sebagian bagian itu menyatu ketika tumbuh, misalnya tulang-tulang tengkorak dan ruas tulang ekor. Penyatuan inilah yang menyebabkan jumlah tulang berkurang, jadi keduanya berhubungan sebab akibat."
+    },
+    {
+      "id": "15f-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Sendi lutut termasuk sendi peluru.",
+      "alasan": "Lutut dapat sedikit berputar ketika sedang ditekuk.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena lutut terutama sendi engsel yang bergerak fleksi dan ekstensi; sendi peluru hanya ada di bahu dan pangkal paha. Alasan benar karena lutut memang dapat berputar sedikit saat ditekuk. Putaran kecil itu tidak membuat lutut menjadi sendi peluru yang dapat bergerak ke segala arah."
+    },
+    {
+      "id": "15f-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah otot panjangnya 12 cm saat relaksasi, dengan panjang setiap sarkomernya 2,4 µm. Saat berkontraksi, panjang setiap sarkomer menjadi 2,0 µm. Anggap semua sarkomer memendek dengan perbandingan yang sama. Panjang otot saat berkontraksi dan pita yang panjangnya tetap adalah ....",
+      "opsi": [
+        "10 cm, dan pita I tetap panjangnya",
+        "10 cm, dan pita A tetap panjangnya",
+        "14,4 cm, dan pita A tetap panjangnya",
+        "11,6 cm, dan pita A tetap panjangnya"
+      ],
+      "kunci": 1,
+      "pembahasan": "Panjang otot sebanding dengan panjang sarkomer yang berderet, jadi panjang kontraksi = 12 cm × 2,0 ÷ 2,4 = 10 cm. Pita A sama dengan panjang miosin sehingga tidak berubah, sedangkan pita I dan zona H menyempit. Angka 14,4 cm muncul jika perbandingannya dibalik, dan 11,6 cm muncul jika selisih 0,4 µm langsung dikurangkan dari panjang otot."
+    },
+    {
+      "id": "15f-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dua tulang ayam diberi perlakuan berbeda. Tulang A direndam cuka selama lima hari dan menjadi lentur seperti karet. Tulang B dipanaskan lama di atas api dan menjadi rapuh seperti kapur. Kesimpulan yang tepat tentang matriks tulang adalah ....",
+      "opsi": [
+        "garam kalsium memberi kelenturan, sedangkan kolagen memberi kekerasan",
+        "cuka menambah kolagen baru, sedangkan api menambah garam kalsium",
+        "kedua perlakuan hanya mematikan osteosit tanpa mengubah matriks",
+        "kolagen memberi kelenturan, sedangkan garam kalsium memberi kekerasan"
+      ],
+      "kunci": 3,
+      "pembahasan": "Cuka melarutkan garam kalsium sehingga yang tersisa di tulang A hanya kolagen, dan tulang menjadi lentur. Api membakar kolagen sehingga tulang B tinggal mineral yang keras tetapi rapuh. Jadi kolagen memberi kelenturan dan garam kalsium memberi kekerasan; perlakuan tidak menambah zat baru."
+    },
+    {
+      "id": "15f-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Suatu racun menghambat pompa yang mengembalikan ion Ca²⁺ ke dalam retikulum sarkoplasma, tetapi tidak mengganggu impuls saraf. Akibat yang paling mungkin pada otot rangka adalah ....",
+      "opsi": [
+        "otot tidak dapat berkontraksi karena Ca²⁺ tidak pernah dilepas",
+        "otot berkontraksi lebih lemah karena asetilkolin berkurang",
+        "otot langsung lelah karena kreatin fosfat cepat terurai",
+        "otot sulit berelaksasi karena sisi ikat aktin terus terbuka"
+      ],
+      "kunci": 3,
+      "pembahasan": "Relaksasi terjadi ketika Ca²⁺ dipompa kembali ke retikulum sarkoplasma sehingga tropomiosin menutup sisi ikat aktin lagi. Jika pompa dihambat, Ca²⁺ tetap tinggi di sarkoplasma, jembatan silang terus terbentuk, dan otot sulit relaksasi. Pelepasan Ca²⁺ dan pelepasan asetilkolin tidak terganggu, jadi otot tetap dapat berkontraksi."
+    },
+    {
+      "id": "15f-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Saat bermain voli, Rafi jatuh dan ujung tulang lengan atasnya keluar dari mangkuk sendi bahu. Pada hari yang sama, Tono menginjak tanah miring sehingga pergelangan kakinya terpuntir dan ligamennya tertarik. Kondisi Rafi dan Tono berturut-turut adalah ....",
+      "opsi": [
+        "terkilir dan dislokasi",
+        "dislokasi dan terkilir",
+        "dislokasi dan ankilosis",
+        "fraktur dan terkilir"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dislokasi adalah bergesernya ujung tulang keluar dari mangkuk sendinya, seperti bahu Rafi yang lepas. Terkilir (keseleo) adalah ligamen yang tertarik atau robek sebagian akibat gerakan memutar mendadak, seperti pada Tono. Ankilosis adalah menyatunya permukaan sendi, sedangkan fraktur adalah patah tulang."
+    },
+    {
+      "id": "15f-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang anak berusia 8 tahun jatuh dari sepeda. Hasil sinar-X menunjukkan tulang lengan bawahnya retak sebagian dan sedikit bengkok, tidak terpisah, dan kulitnya utuh. Jenis patah tulang ini dan sel yang berperan menyambungnya kembali adalah ....",
+      "opsi": [
+        "greenstick; osteoklas membentuk kalus",
+        "fraktur terbuka; osteoblas membentuk kalus",
+        "greenstick; osteoblas membentuk kalus",
+        "fisura; kondrosit membentuk tulang baru"
+      ],
+      "kunci": 2,
+      "pembahasan": "Patah greenstick adalah retak sebagian pada tulang anak yang masih lentur sehingga tulang bengkok tanpa terpisah. Penyambungan dilakukan oleh kalus yang dibentuk osteoblas, sel pembentuk tulang. Osteoklas justru merombak tulang, fraktur terbuka berarti patahan menembus kulit, dan fisura adalah retak lurus tanpa bengkok."
+    },
+    {
+      "id": "15f-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Otot betis katak dirangsang listrik dengan frekuensi berbeda. Hasilnya:\nFrekuensi 1 kali/detik: kontraksi tunggal terpisah, tegangan relatif 1\nFrekuensi 10 kali/detik: kontraksi saling menumpuk, tegangan relatif 2,5\nFrekuensi 50 kali/detik: kontraksi menyatu dan bertahan, tegangan relatif 4\nKeadaan pada frekuensi 50 kali/detik dan penjelasannya adalah ....",
+      "opsi": [
+        "tetanus fisiologis, karena otot tidak sempat relaksasi antarrangsang",
+        "kram, karena ion kalsium di dalam serabut otot habis terpakai seluruhnya",
+        "tetanus penyakit, karena racun Clostridium tetani masuk ke serabut otot",
+        "rigor, karena seluruh ATP di dalam serabut otot langsung habis terpakai"
+      ],
+      "kunci": 0,
+      "pembahasan": "Rangsang yang datang sangat cepat beruntun membuat kontraksi berikutnya dimulai sebelum otot sempat relaksasi, sehingga tegangan menumpuk menjadi satu kontraksi kuat yang bertahan. Keadaan ini disebut tetanus fisiologis dan merupakan kerja otot normal. Tetanus penyakit disebabkan racun bakteri, sedangkan rigor terjadi setelah kematian ketika ATP habis."
+    },
+    {
+      "id": "15f-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Cacing tanah bergerak dengan rangka hidrostatik. Jika dinding tubuhnya robek lebar sehingga banyak cairan rongga tubuh keluar, kemampuan geraknya akan ....",
+      "opsi": [
+        "tetap normal, karena otot melekat pada rangka kitin di luar tubuh",
+        "meningkat, karena tubuh yang lebih ringan mudah ditarik otot",
+        "terganggu, karena otot tidak lagi mempunyai cairan yang dapat ditekan",
+        "tetap normal, karena gerak cacing hanya diatur oleh sistem saraf"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada rangka hidrostatik, otot melingkar dan otot memanjang bergantian menekan cairan di rongga tubuh; cairan itulah yang berfungsi sebagai penyangga. Tanpa cairan yang cukup, kontraksi otot tidak menghasilkan perubahan bentuk tubuh yang efektif sehingga gerak terganggu. Cacing tanah tidak memiliki rangka kitin, dan saraf saja tidak dapat menggerakkan tubuh tanpa penyangga."
+    },
+    {
+      "id": "15f-37",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang mekanisme kontraksi otot rangka berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Asetilkolin dilepaskan oleh retikulum sarkoplasma ke dalam sarkoplasma.",
+        "Ion Ca²⁺ berikatan dengan troponin sehingga tropomiosin bergeser dan sisi ikat aktin terbuka.",
+        "Pada kayuhan kuat, kepala miosin menarik filamen aktin menjauhi garis M.",
+        "ATP diperlukan agar kepala miosin dapat terlepas dari aktin."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah: asetilkolin dilepas ujung saraf motorik di sambungan saraf-otot, sedangkan retikulum sarkoplasma melepas Ca²⁺. Pernyataan (2) benar sesuai urutan kontraksi. Pernyataan (3) salah karena aktin ditarik ke arah garis M sehingga sarkomer memendek. Pernyataan (4) benar; tanpa ATP kepala miosin tetap menempel, seperti pada rigor mortis. Jadi yang benar (2) dan (4)."
+    },
+    {
+      "id": "15f-38",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang gangguan sistem gerak berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Ankilosis adalah robeknya ligamen akibat gerakan memutar yang mendadak.",
+        "Hipertrofi otot pada manusia terutama terjadi karena jumlah serabut otot bertambah banyak.",
+        "Tetanus disebabkan oleh karat besi yang menempel pada paku.",
+        "Rakitis terjadi karena kekurangan vitamin D sehingga matriks tulang tidak mengapur sempurna."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena yang dijelaskan adalah terkilir; ankilosis adalah menyatunya permukaan sendi sehingga sendi kaku. Pernyataan (2) salah karena hipertrofi terjadi akibat serabut otot menebal, bukan bertambah jumlahnya. Pernyataan (3) salah karena tetanus disebabkan racun bakteri Clostridium tetani, bukan karat. Pernyataan (4) benar. Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "15f-39",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Pegal yang muncul satu sampai dua hari setelah olahraga berat terutama disebabkan oleh robekan kecil pada serabut otot.",
+      "alasan": "Asam laktat tertimbun di dalam otot selama beberapa hari setelah olahraga berat.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: pegal yang tertunda lebih banyak disebabkan robekan kecil pada serabut otot. Alasan salah karena asam laktat sudah dibersihkan dari otot dalam waktu sekitar satu jam setelah olahraga, sebagian diubah kembali menjadi glukosa di hati. Karena alasannya salah, hubungan sebab akibat tidak perlu dinilai."
+    },
+    {
+      "id": "15f-40",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Otot dada (pektoralis) burung dapat mencapai 15 sampai 25% berat tubuhnya.",
+      "alasan": "Tulang burung berongga sehingga ringan.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: otot pektoralis yang besar diperlukan untuk mengepakkan sayap. Alasan juga benar: tulang burung berongga dan ringan. Namun ringannya tulang tidak menjelaskan mengapa otot dadanya besar; keduanya adalah dua adaptasi terbang yang terpisah. Jadi keduanya benar tetapi tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "15f-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tulang paha dan tulang pipih tengkorak terbentuk melalui jalan osifikasi yang berbeda. Pasangan yang tepat adalah ....",
+      "opsi": [
+        "tulang paha: osifikasi intramembran; tengkorak: osifikasi endokondral",
+        "keduanya melalui osifikasi endokondral dari cetakan tulang rawan",
+        "keduanya melalui osifikasi intramembran dari lembaran jaringan ikat",
+        "tulang paha: osifikasi endokondral; tengkorak: osifikasi intramembran"
+      ],
+      "kunci": 3,
+      "pembahasan": "Tulang pipa seperti tulang paha terbentuk lewat osifikasi endokondral: janin membuat cetakan tulang rawan yang berangsur diganti tulang keras. Tulang pipih tengkorak terbentuk lewat osifikasi intramembran, langsung dari lembaran jaringan ikat tanpa cetakan tulang rawan. Pilihan yang menyamakan keduanya mengabaikan perbedaan asal jaringan ini."
+    },
+    {
+      "id": "15f-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pak Darto menderita artritis reumatoid, sedangkan neneknya menderita osteoartritis. Perbedaan penyebab kedua penyakit sendi tersebut adalah ....",
+      "opsi": [
+        "reumatoid: imun menyerang membran sinovial; osteoartritis: tulang rawan sendi aus",
+        "reumatoid: tulang rawan sendi aus; osteoartritis: imun menyerang membran sinovial",
+        "reumatoid: kristal asam urat menumpuk; osteoartritis: permukaan sendi menyatu",
+        "reumatoid: ligamen robek; osteoartritis: ujung tulang keluar dari mangkuknya"
+      ],
+      "kunci": 0,
+      "pembahasan": "Artritis reumatoid adalah penyakit autoimun: sistem imun menyerang membran sinovial sehingga sendi meradang. Osteoartritis terjadi karena tulang rawan sendi aus akibat usia atau beban berlebih. Kristal asam urat menyebabkan gout, permukaan sendi yang menyatu disebut ankilosis, dan ligamen robek adalah terkilir."
+    },
+    {
+      "id": "15f-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Perhatikan empat tulang berikut: tulang pergelangan tangan (karpal), tulang belikat, ruas tulang belakang, dan tulang lengan atas (humerus). Menurut bentuknya, keempat tulang tersebut berturut-turut termasuk tulang ....",
+      "opsi": [
+        "pendek, pipa, pipih, dan tidak beraturan",
+        "pendek, pipih, tidak beraturan, dan pipa",
+        "pipih, pendek, tidak beraturan, dan pipa",
+        "tidak beraturan, pipih, pendek, dan pipa"
+      ],
+      "kunci": 1,
+      "pembahasan": "Tulang karpal berbentuk kira-kira kubus sehingga termasuk tulang pendek. Belikat tipis dan lebar sehingga termasuk tulang pipih. Ruas tulang belakang bentuknya rumit sehingga termasuk tulang tidak beraturan, dan humerus bulat memanjang berisi sumsum sehingga termasuk tulang pipa."
+    },
+    {
+      "id": "15f-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Serabut otot yang membrannya sudah dirusak (sehingga larutan dapat langsung masuk ke filamen) dimasukkan ke dalam tiga larutan:\nTabung 1: ATP + Ca²⁺ → serabut memendek, lalu tetap lentur\nTabung 2: ATP tanpa Ca²⁺ → serabut tidak memendek dan tetap lentur\nTabung 3: Ca²⁺ tanpa ATP (serabut sudah kehabisan ATP) → serabut tidak memendek, tetapi menjadi kaku\nKesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "ATP membuka sisi ikat aktin, sedangkan Ca²⁺ menjadi sumber energi kayuhan miosin",
+        "Ca²⁺ membuka sisi ikat aktin, sedangkan ATP diperlukan untuk kayuhan dan pelepasan miosin",
+        "Ca²⁺ cukup untuk membuat serabut memendek walaupun ATP sama sekali tidak tersedia",
+        "ATP membuat serabut kaku, sedangkan Ca²⁺ melepaskan miosin sehingga serabut lentur"
+      ],
+      "kunci": 1,
+      "pembahasan": "Tabung 2 menunjukkan bahwa tanpa Ca²⁺ tidak ada kontraksi walaupun ATP tersedia, karena tropomiosin masih menutup sisi ikat aktin. Tabung 3 menunjukkan bahwa tanpa ATP serabut tidak memendek dan kepala miosin tetap menempel pada aktin sehingga serabut kaku, seperti rigor mortis. Jadi Ca²⁺ berperan membuka sisi ikat, sedangkan ATP diperlukan untuk kayuhan dan pelepasan miosin; Ca²⁺ bukan sumber energi."
+    },
+    {
+      "id": "15f-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seseorang menahan beban 4 kg di telapak tangan yang berjarak 32 cm dari siku, dengan lengan bawah mendatar (g = 10 m/s², massa lengan bawah diabaikan). Pada orang pertama, biseps melekat 4 cm dari siku. Pada orang kedua, biseps melekat 5 cm dari siku. Gaya biseps orang kedua dan akibat letak insersio yang lebih jauh itu adalah ....",
+      "opsi": [
+        "256 N; tangan bergerak lebih pendek untuk tiap 1 cm pemendekan otot",
+        "256 N; tangan bergerak lebih jauh untuk tiap 1 cm pemendekan otot",
+        "400 N; tangan bergerak lebih jauh untuk tiap 1 cm pemendekan otot",
+        "320 N; letak insersio tidak memengaruhi besar gaya biseps"
+      ],
+      "kunci": 0,
+      "pembahasan": "Berat beban 4 × 10 = 40 N. Orang pertama: F × 4 = 40 × 32, jadi F = 320 N. Orang kedua: F × 5 = 40 × 32, jadi F = 256 N, lebih kecil. Namun tiap 1 cm pemendekan biseps menggerakkan tangan 32 ÷ 4 = 8 cm pada orang pertama dan hanya 32 ÷ 5 = 6,4 cm pada orang kedua. Angka 400 N muncul jika perbandingan jarak dibalik."
+    },
+    {
+      "id": "15f-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Pada usia 50 tahun, massa tulang Bu Prita 2,7 kg dan massa tulang Bu Quina 2,4 kg. Setelah menopause, keduanya kehilangan massa tulang 0,03 kg per tahun. Anggap risiko patah tulang akibat osteoporosis menjadi tinggi bila massa tulang di bawah 2,1 kg. Usia saat masing-masing mencapai batas itu dan kesimpulan yang tepat adalah ....",
+      "opsi": [
+        "Bu Prita 60 tahun, Bu Quina 70 tahun; massa tulang awal tidak memengaruhi osteoporosis",
+        "Bu Prita 70 tahun, Bu Quina 60 tahun; osteoporosis hanya ditentukan kadar estrogen",
+        "Bu Prita 80 tahun, Bu Quina 70 tahun; massa tulang puncak tinggi menunda osteoporosis",
+        "Bu Prita 70 tahun, Bu Quina 60 tahun; massa tulang puncak tinggi menunda osteoporosis"
+      ],
+      "kunci": 3,
+      "pembahasan": "Bu Prita: (2,7 − 2,1) ÷ 0,03 = 20 tahun, jadi usia 70 tahun. Bu Quina: (2,4 − 2,1) ÷ 0,03 = 10 tahun, jadi usia 60 tahun. Dengan laju penurunan yang sama, orang yang massa tulangnya lebih tinggi butuh waktu lebih lama untuk mencapai batas rawan. Karena itu menabung massa tulang sejak remaja, sebelum puncaknya sekitar usia 25 sampai 30 tahun, sangat penting."
+    },
+    {
+      "id": "15f-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Penderita miastenia gravis memiliki antibodi yang merusak reseptor asetilkolin pada sarkolema. Dokter memberinya obat yang menghambat enzim pengurai asetilkolin di sambungan saraf-otot, dan kekuatan ototnya membaik sementara. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "obat itu membentuk reseptor asetilkolin baru sehingga kerusakan sembuh permanen",
+        "obat itu menambah pelepasan Ca²⁺ langsung dari retikulum tanpa memerlukan impuls",
+        "asetilkolin bertahan lebih lama sehingga reseptor yang tersisa lebih sering teraktifkan",
+        "asetilkolin yang tertimbun memperbaiki antibodi sehingga antibodi berhenti menyerang"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada miastenia gravis, reseptor asetilkolin berkurang sehingga impuls saraf kurang mampu memicu kontraksi. Jika enzim pengurainya dihambat, asetilkolin bertahan lebih lama di celah sambungan dan lebih sering menempel pada reseptor yang masih tersisa, sehingga kontraksi membaik. Obat ini tidak membentuk reseptor baru dan tidak menghentikan serangan autoimun, sehingga perbaikannya hanya sementara."
+    },
+    {
+      "id": "15f-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Tikus muda dipelihara selama 8 minggu dengan perlakuan berikut, lalu kepadatan tulangnya diukur.\nP: pakan cukup kalsium, terkena sinar UV, tanpa suplemen vitamin D → normal\nQ: pakan cukup kalsium, tanpa sinar UV, tanpa suplemen vitamin D → rendah\nR: pakan cukup kalsium, tanpa sinar UV, diberi suplemen vitamin D → normal\nS: pakan rendah kalsium, terkena sinar UV, tanpa suplemen vitamin D → rendah\nKesimpulan yang didukung data adalah ....",
+      "opsi": [
+        "vitamin D dapat menggantikan peran sinar UV, tetapi tidak dapat menggantikan kalsium pakan",
+        "sinar UV menambah kalsium langsung ke tulang, sehingga vitamin D tidak diperlukan",
+        "kalsium pakan sudah cukup untuk tulang normal walaupun tanpa vitamin D",
+        "suplemen vitamin D menurunkan kepadatan tulang bila tikus tidak terkena sinar"
+      ],
+      "kunci": 0,
+      "pembahasan": "Membandingkan Q dan R: tanpa sinar UV, tulang hanya normal bila diberi vitamin D, jadi vitamin D menggantikan peran UV (kulit membuat vitamin D saat terkena UV-B). Membandingkan P dan S: walaupun ada UV, tulang tetap rendah bila kalsium pakan kurang, jadi kalsium tetap harus tersedia. Pilihan bahwa kalsium saja sudah cukup dibantah oleh Q, yang cukup kalsium tetapi tulangnya rendah."
+    },
+    {
+      "id": "15f-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Seorang astronot dewasa tinggal 6 bulan di stasiun luar angkasa dalam keadaan hampir tanpa gravitasi, sehingga tulang dan otot kakinya jarang menahan berat tubuh. Pernyataan yang benar tentang perubahan yang mungkin terjadi adalah ....",
+      "pernyataan": [
+        "Massa tulang kakinya cenderung berkurang karena perombakan oleh osteoklas melebihi pembentukan oleh osteoblas.",
+        "Otot betisnya cenderung mengalami atrofi.",
+        "Jumlah kalsium yang dilepas dari tulang ke darah cenderung meningkat.",
+        "Tinggi badannya bertambah permanen karena cakra epifisisnya kembali aktif."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar: tulang adalah jaringan hidup yang terus dibongkar dan dibangun ulang, dan tanpa beban mekanis pembongkaran lebih dominan. Pernyataan (2) benar karena otot yang lama tidak dipakai mengecil (atrofi). Pernyataan (3) benar karena mineral dari tulang yang dirombak masuk ke darah. Pernyataan (4) salah karena cakra epifisis orang dewasa sudah mengeras seluruhnya, sehingga tulang pipa tidak dapat memanjang lagi. Jadi (1), (2), dan (3) benar."
+    },
+    {
+      "id": "15f-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Otot binaragawan membesar terutama karena jumlah serabut ototnya bertambah melalui pembelahan sel.",
+      "alasan": "Setiap sel otot rangka hanya memiliki satu inti di tengah sehingga mudah membelah.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: pada manusia, otot membesar terutama karena tiap serabut menebal dan miofibrilnya bertambah (hipertrofi), bukan karena jumlah serabutnya bertambah. Alasan juga salah karena sel otot rangka memiliki banyak inti di tepi sel; inti tunggal di tengah adalah ciri otot polos. Jadi pernyataan dan alasan keduanya salah."
+    }
+  ]
+}

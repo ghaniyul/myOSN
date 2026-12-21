@@ -1,0 +1,670 @@
+{
+  "id": "16c",
+  "judul": "Pola Hereditas (Hukum Mendel)",
+  "soal": [
+    {
+      "id": "16c-01",
+      "level": "OSK",
+      "teks": "Tanaman ercis tinggi heterozigot (Tt) disilangkan sesamanya dan menghasilkan 400 tanaman F2. Jumlah tanaman pendek yang diharapkan adalah ...",
+      "opsi": [
+        "300",
+        "200",
+        "100",
+        "0"
+      ],
+      "kunci": 2,
+      "pembahasan": "Tt × Tt menghasilkan genotipe TT : Tt : tt = 1 : 2 : 1, dengan fenotipe tinggi : pendek = 3 : 1. Tanaman pendek (tt) = 1/4 × 400 = 100. Angka 300 adalah jumlah tanaman tinggi, sedangkan 200 adalah jumlah tanaman heterozigot Tt."
+    },
+    {
+      "id": "16c-02",
+      "level": "OSK",
+      "teks": "Seekor marmut berambut hitam (sifat dominan) disilangkan dengan marmut berambut putih (resesif). Keturunannya terdiri atas 11 ekor hitam dan 10 ekor putih. Kesimpulan yang tepat tentang marmut hitam tersebut adalah ...",
+      "opsi": [
+        "heterozigot, karena perbandingan keturunannya mendekati 1 : 1",
+        "homozigot dominan, karena sebagian besar keturunannya hitam",
+        "homozigot resesif, karena ada keturunan berambut putih",
+        "heterozigot, karena perbandingan keturunannya mendekati 3 : 1"
+      ],
+      "kunci": 0,
+      "pembahasan": "Persilangan dengan homozigot resesif disebut uji silang. Induk putih (hh) hanya memberi gamet h, sehingga fenotipe keturunan mencerminkan gamet induk hitam. Keturunan hitam : putih ≈ 1 : 1 berarti induk hitam menghasilkan gamet H dan h sama banyak, jadi genotipenya Hh. Jika induk hitam homozigot (HH), semua keturunannya akan hitam."
+    },
+    {
+      "id": "16c-03",
+      "level": "OSK",
+      "teks": "Pada bunga pukul empat (Mirabilis jalapa), alel merah (M) dominan tidak penuh terhadap alel putih (m), sehingga tanaman heterozigot berbunga merah muda. Persilangan tanaman berbunga merah dengan tanaman berbunga merah muda menghasilkan keturunan berbunga merah muda sebanyak ...",
+      "opsi": [
+        "25%",
+        "75%",
+        "100%",
+        "50%"
+      ],
+      "kunci": 3,
+      "pembahasan": "Merah (MM) × merah muda (Mm) menghasilkan MM dan Mm dengan perbandingan 1 : 1. Karena bersifat intermediet, Mm tampak merah muda, sehingga keturunan merah muda 50% dan merah 50%. Tidak ada keturunan putih karena induk merah selalu memberi alel M."
+    },
+    {
+      "id": "16c-04",
+      "level": "OSK",
+      "teks": "Banyaknya macam gamet yang dapat dibentuk oleh individu bergenotipe AaBBCc (ketiga gen terletak pada kromosom berbeda) adalah ...",
+      "opsi": [
+        "8",
+        "4",
+        "6",
+        "3"
+      ],
+      "kunci": 1,
+      "pembahasan": "Jumlah macam gamet = 2ⁿ, dengan n = jumlah pasangan gen yang heterozigot. Pada AaBBCc, yang heterozigot hanya Aa dan Cc, sedangkan BB homozigot dan selalu memberi B. Jadi macam gametnya 2² = 4, yaitu ABC, ABc, aBC, dan aBc."
+    },
+    {
+      "id": "16c-05",
+      "level": "OSK",
+      "teks": "Hukum Mendel I menyatakan bahwa pasangan alel memisah saat pembentukan gamet. Peristiwa di dalam sel yang menjadi dasar hukum ini adalah ...",
+      "opsi": [
+        "berpisahnya kromatid saudara pada anafase mitosis",
+        "berpisahnya kromosom homolog pada anafase I meiosis",
+        "replikasi DNA pada fase S interfase",
+        "peleburan inti sperma dan ovum saat fertilisasi"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dua alel suatu gen terletak pada lokus yang sama di sepasang kromosom homolog. Saat anafase I meiosis, kromosom homolog berpisah ke sel yang berbeda, sehingga setiap gamet hanya membawa satu alel. Pemisahan kromatid saudara pada mitosis tidak memisahkan alel karena kedua kromatid membawa alel yang sama."
+    },
+    {
+      "id": "16c-06",
+      "level": "OSK",
+      "teks": "Ercis berbiji bulat kuning (BbKk) disilangkan sesamanya. Bulat (B) dominan terhadap keriput, dan kuning (K) dominan terhadap hijau. Dari 320 biji yang dihasilkan, jumlah biji bulat hijau yang diharapkan adalah ...",
+      "opsi": [
+        "180",
+        "20",
+        "120",
+        "60"
+      ],
+      "kunci": 3,
+      "pembahasan": "Persilangan dihibrid BbKk × BbKk menghasilkan perbandingan fenotipe 9 bulat kuning : 3 bulat hijau : 3 keriput kuning : 1 keriput hijau. Biji bulat hijau (B_kk) = 3/16 × 320 = 60. Angka 180 adalah jumlah bulat kuning (9/16), dan 20 adalah jumlah keriput hijau (1/16)."
+    },
+    {
+      "id": "16c-07",
+      "level": "OSP",
+      "teks": "Tanaman ercis berbiji bulat kuning disilangkan dengan tanaman berbiji keriput hijau (bbkk). Keturunannya terdiri atas 52 biji bulat kuning dan 49 biji bulat hijau, tanpa satu pun biji keriput. Genotipe tanaman bulat kuning tersebut adalah ...",
+      "opsi": [
+        "BBKk, homozigot untuk bentuk biji dan heterozigot untuk warna biji",
+        "BbKk, heterozigot untuk kedua sifat",
+        "BbKK, heterozigot untuk bentuk biji dan homozigot untuk warna biji",
+        "BBKK, homozigot untuk kedua sifat"
+      ],
+      "kunci": 0,
+      "pembahasan": "Ini uji silang, sehingga fenotipe keturunan mencerminkan gamet induk bulat kuning. Semua keturunan bulat berarti induk hanya memberi alel B (BB). Kuning : hijau ≈ 1 : 1 berarti induk memberi K dan k sama banyak (Kk). Jadi genotipenya BBKk; jika BbKk, akan muncul keturunan keriput dengan perbandingan 1 : 1 : 1 : 1."
+    },
+    {
+      "id": "16c-08",
+      "level": "OSP",
+      "teks": "Dua galur murni tanaman berbunga putih disilangkan dan menghasilkan F1 yang seluruhnya berbunga ungu. F1 disilangkan sesamanya, dan hasil F2 ditunjukkan grafik. Pola pewarisan warna bunga ini adalah ...",
+      "opsi": [
+        "epistasis dominan, dengan perbandingan F2 12 : 3 : 1",
+        "polimeri, dengan perbandingan F2 15 : 1",
+        "komplementer, dengan perbandingan F2 9 ungu : 7 putih",
+        "dominansi tidak penuh, dengan perbandingan F2 1 : 2 : 1"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jumlah F2 = 357 + 283 = 640, sehingga 357/640 × 16 ≈ 8,9 dan 283/640 × 16 ≈ 7,1, mendekati 9 : 7. Pola ini terjadi bila dua gen dominan harus hadir bersama (C_P_) agar warna ungu muncul; kekurangan salah satunya menghasilkan putih. Itulah sebabnya dua galur putih (CCpp dan ccPP) dapat menghasilkan F1 ungu (CcPp).",
+      "gambar": {
+        "file": "16c-08.png",
+        "alt": "Diagram batang F2: 357 tanaman berbunga ungu dan 283 tanaman berbunga putih"
+      }
+    },
+    {
+      "id": "16c-09",
+      "level": "OSP",
+      "teks": "Warna merah biji gandum dikendalikan dua gen polimeri, M₁ dan M₂. Biji berwarna merah jika memiliki minimal satu alel dominan, dan putih jika bergenotipe m₁m₁m₂m₂. Gandum M₁m₁M₂m₂ disilangkan sesamanya dan menghasilkan 480 biji. Jumlah biji putih yang diharapkan adalah ...",
+      "opsi": [
+        "120",
+        "90",
+        "0",
+        "30"
+      ],
+      "kunci": 3,
+      "pembahasan": "Peluang m₁m₁ = 1/4 dan peluang m₂m₂ = 1/4, sehingga peluang biji putih = 1/4 × 1/4 = 1/16. Jumlahnya 1/16 × 480 = 30 biji, sedangkan 450 biji lainnya merah dengan intensitas berbeda-beda (perbandingan 15 : 1). Angka 120 didapat jika keliru memakai rasio monohibrid 1/4."
+    },
+    {
+      "id": "16c-10",
+      "level": "OSP",
+      "teks": "Individu AaBbCc disilangkan dengan sesamanya. Ketiga gen terletak pada kromosom berbeda dan setiap alel dominan bersifat dominan penuh. Peluang keturunan yang menunjukkan fenotipe dominan untuk ketiga sifat adalah ...",
+      "opsi": [
+        "9/64",
+        "27/64",
+        "9/16",
+        "1/64"
+      ],
+      "kunci": 1,
+      "pembahasan": "Untuk setiap pasangan gen, misalnya Aa × Aa, peluang fenotipe dominan adalah 3/4. Karena ketiga gen diwariskan bebas, peluang dominan untuk ketiganya = 3/4 × 3/4 × 3/4 = 27/64. Angka 1/64 adalah peluang resesif untuk ketiga sifat (aabbcc), sedangkan 9/16 hanya memperhitungkan dua sifat."
+    },
+    {
+      "id": "16c-11",
+      "level": "OSP",
+      "teks": "Pada tikus, alel Aʸ (kuning) dominan terhadap a (kelabu), tetapi tikus bergenotipe AʸAʸ mati sebelum lahir. Dua tikus kuning disilangkan dan lahir 12 anak. Jumlah anak kuning yang diharapkan adalah ...",
+      "opsi": [
+        "9",
+        "6",
+        "8",
+        "12"
+      ],
+      "kunci": 2,
+      "pembahasan": "Tikus kuning yang hidup pasti heterozigot (Aʸa). Aʸa × Aʸa menghasilkan AʸAʸ : Aʸa : aa = 1 : 2 : 1, tetapi AʸAʸ mati, sehingga yang lahir hanya kuning : kelabu = 2 : 1. Anak kuning = 2/3 × 12 = 8. Angka 9 berasal dari rasio 3 : 1 yang mengabaikan gen letal."
+    },
+    {
+      "id": "16c-12",
+      "level": "OSP",
+      "teks": "Tanaman AaBb hasil persilangan AABB × aabb diuji silang dengan aabb. Ternyata keturunannya hanya terdiri atas dua fenotipe, yaitu fenotipe AB dan fenotipe ab, dengan perbandingan 1 : 1. Penjelasan yang paling tepat adalah ...",
+      "opsi": [
+        "gen A dan gen B terletak berdekatan pada kromosom yang sama dan tertaut sempurna tanpa pindah silang",
+        "gen A dan gen B terletak pada kromosom berbeda sehingga memisah secara bebas saat meiosis dan pembentukan gamet",
+        "gen A dan gen B mengalami pindah silang dengan frekuensi 50%",
+        "gen A bersifat epistasis dominan sehingga menutupi ekspresi gen B"
+      ],
+      "kunci": 0,
+      "pembahasan": "Jika gen A dan gen B berada pada kromosom berbeda, uji silang AaBb menghasilkan empat fenotipe dengan perbandingan 1 : 1 : 1 : 1. Munculnya hanya fenotipe AB dan ab menunjukkan bahwa alel A dan alel B selalu terbawa bersama dalam kromosom dari induk AABB, begitu juga a dan b. Keadaan ini disebut pautan sempurna. Pindah silang 50% justru memberikan hasil yang sama dengan asortasi bebas."
+    },
+    {
+      "id": "16c-13",
+      "level": "OSN",
+      "teks": "Bentuk jengger ayam ditentukan dua gen: R_P_ = walnut, R_pp = rose (mawar), rrP_ = pea (biji), dan rrpp = single (bilah). Ayam berjengger walnut disilangkan dengan ayam berjengger rose bergenotipe Rrpp. Keturunannya: walnut 30, rose 29, pea 10, dan single 11. Genotipe ayam walnut tersebut adalah ...",
+      "opsi": [
+        "RrPp, heterozigot untuk kedua gen",
+        "RRPp, homozigot untuk gen R dan heterozigot untuk gen P",
+        "RrPP, heterozigot untuk gen R dan homozigot untuk gen P",
+        "RRPP, homozigot untuk kedua gen"
+      ],
+      "kunci": 0,
+      "pembahasan": "Hasil 30 : 29 : 10 : 11 mendekati 3 : 3 : 1 : 1. Munculnya pea dan single (rr) berarti induk walnut membawa alel r, sehingga Rr; munculnya rose dan single (pp) berarti induk walnut membawa p, sehingga Pp. Uji: RrPp × Rrpp memberi R_ = 3/4 dan P_ = 1/2, sehingga walnut 3/8, rose 3/8, pea 1/8, dan single 1/8. RRPp tidak dapat menghasilkan pea maupun single."
+    },
+    {
+      "id": "16c-14",
+      "level": "OSN",
+      "teks": "Gen A dan gen B terletak pada kromosom yang sama dengan jarak 20 satuan peta (frekuensi rekombinasi 20%). Individu yang menerima kromosom berisi AB dari satu induk dan ab dari induk lainnya (AB/ab) diuji silang dengan ab/ab dan menghasilkan 800 keturunan. Jumlah keturunan berfenotipe A dan b (Aabb) yang diharapkan adalah ...",
+      "opsi": [
+        "160",
+        "200",
+        "80",
+        "320"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gamet rekombinan Ab dan aB terbentuk dengan total 20%, masing-masing 10%, sedangkan gamet parental AB dan ab masing-masing 40%. Pada uji silang, fenotipe keturunan sama dengan gamet induk heterozigot, sehingga keturunan Aabb = 10% × 800 = 80. Angka 160 adalah jumlah semua rekombinan (Ab dan aB), sedangkan 200 berasal dari anggapan gen memisah bebas (25%)."
+    },
+    {
+      "id": "16c-15",
+      "level": "OSN",
+      "teks": "Dari F2 persilangan Tt × Tt, diambil secara acak satu tanaman tinggi lalu diserbuki sendiri. Peluang biji pertama yang dihasilkannya tumbuh menjadi tanaman pendek adalah ...",
+      "opsi": [
+        "1/4",
+        "1/6",
+        "1/3",
+        "1/8"
+      ],
+      "kunci": 1,
+      "pembahasan": "Tanaman tinggi F2 bergenotipe TT atau Tt dengan perbandingan 1 : 2, sehingga peluang tanaman itu Tt adalah 2/3, bukan 1/2. Hanya Tt yang dapat menghasilkan keturunan pendek, dengan peluang 1/4 jika diserbuki sendiri. Jadi peluangnya 2/3 × 1/4 = 1/6. Jawaban 1/8 muncul jika peluang heterozigot keliru dianggap 1/2."
+    },
+    {
+      "id": "16c-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Susunan alel yang dimiliki suatu individu untuk sifat tertentu, misalnya Tt, disebut ....",
+      "opsi": [
+        "fenotipe",
+        "lokus",
+        "galur murni",
+        "genotipe"
+      ],
+      "kunci": 3,
+      "pembahasan": "Genotipe adalah susunan alel, misalnya TT, Tt, atau tt. Fenotipe adalah sifat yang tampak, misalnya tinggi atau pendek, sedangkan lokus adalah letak gen pada kromosom. Galur murni adalah individu homozigot, sehingga Tt yang heterozigot bukan galur murni."
+    },
+    {
+      "id": "16c-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Alasan utama Mendel mudah memperoleh galur murni dari tanaman kacang ercis adalah ....",
+      "opsi": [
+        "bunganya berukuran besar dan mencolok",
+        "bunganya menyerbuk sendiri secara alami",
+        "tanamannya berumur sangat panjang",
+        "setiap tanaman menghasilkan sedikit biji"
+      ],
+      "kunci": 1,
+      "pembahasan": "Mahkota bunga ercis membungkus benang sari dan putik, sehingga bunga menyerbuk sendiri. Penyerbukan sendiri berulang-ulang menghasilkan keturunan homozigot (galur murni). Ercis justru berumur pendek dan menghasilkan banyak biji, dua hal yang juga memudahkan percobaan."
+    },
+    {
+      "id": "16c-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Tanaman galur murni bergenotipe TTkk akan menghasilkan gamet sebanyak ....",
+      "opsi": [
+        "1 macam, yaitu Tk",
+        "2 macam, yaitu T dan k",
+        "2 macam, yaitu TT dan kk",
+        "4 macam, yaitu TK, Tk, tK, tk"
+      ],
+      "kunci": 0,
+      "pembahasan": "Setiap gamet membawa satu alel dari setiap gen. Karena kedua gen homozigot, alel yang tersedia hanya T dan k, sehingga semua gamet bergenotipe Tk. Rumus 2ⁿ memberi 2⁰ = 1 macam karena tidak ada gen heterozigot. Gamet T saja atau k saja keliru karena setiap gamet harus membawa satu alel untuk setiap gen."
+    },
+    {
+      "id": "16c-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Persilangan antara individu berfenotipe dominan dengan individu homozigot resesif untuk mengetahui genotipe individu dominan tersebut disebut ....",
+      "opsi": [
+        "persilangan resiprok",
+        "persilangan monohibrid F2",
+        "uji silang",
+        "persilangan dihibrid F2"
+      ],
+      "kunci": 2,
+      "pembahasan": "Uji silang (testcross) memakai induk homozigot resesif yang hanya memberi alel resesif, sehingga fenotipe keturunan langsung menunjukkan gamet individu yang diuji. Persilangan resiprok adalah persilangan yang jenis kelamin induknya ditukar, bukan cara menentukan genotipe."
+    },
+    {
+      "id": "16c-20",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang hubungan alel dan gen berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Alel dominan selalu lebih sering ditemukan di populasi.",
+        "Alel resesif hilang ketika berada pada individu heterozigot.",
+        "Epistasis terjadi antara dua alel dari satu gen yang sama.",
+        "Pada dominansi tidak penuh, rasio fenotipe F2 sama dengan rasio genotipenya."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah: dominan hanya berarti tampak pada heterozigot; polidaktili disebabkan alel dominan tetapi jarang. Pernyataan (2) salah karena alel resesif tetap utuh di heterozigot dan dapat muncul lagi pada F2. Pernyataan (3) salah karena epistasis terjadi antara dua gen berbeda; penutupan antaralel satu gen disebut dominansi. Pernyataan (4) benar: heterozigot punya fenotipe sendiri, sehingga F2 menjadi 1 : 2 : 1 baik genotipe maupun fenotipe."
+    },
+    {
+      "id": "16c-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Belalang betina memiliki 24 kromosom (22A + XX). Belalang memakai sistem penentuan jenis kelamin XO. Jumlah kromosom sel tubuh belalang jantan adalah ....",
+      "opsi": [
+        "24",
+        "23",
+        "22",
+        "12"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada sistem XO, jantan hanya memiliki satu kromosom X dan tidak memiliki Y, sehingga susunannya 22A + X = 23 kromosom. Jumlah 24 berlaku untuk betina, sedangkan 12 adalah jumlah kromosom sel telur."
+    },
+    {
+      "id": "16c-22",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Persilangan resiprok untuk gen yang terletak pada autosom memberikan hasil keturunan yang sama.",
+      "alasan": "Gen autosom diwariskan dengan cara yang sama baik melalui induk jantan maupun induk betina.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: ♀TT × ♂tt dan ♀tt × ♂TT sama-sama menghasilkan F1 Tt. Alasan benar dan menjelaskan pernyataan, karena autosom terdapat berpasangan pada kedua jenis kelamin sehingga setiap induk menyumbang satu alel dengan cara yang sama. Hasil resiprok bisa berbeda hanya untuk gen yang terletak pada kromosom kelamin."
+    },
+    {
+      "id": "16c-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Lebah ratu memiliki 32 kromosom. Lebah jantan berkembang dari telur yang tidak dibuahi. Jumlah kromosom sel tubuh lebah jantan adalah ....",
+      "opsi": [
+        "32",
+        "48",
+        "8",
+        "16"
+      ],
+      "kunci": 3,
+      "pembahasan": "Sel telur lebah ratu bersifat haploid, berisi 16 kromosom. Lebah jantan berkembang dari telur yang tidak dibuahi (partenogenesis), sehingga tetap haploid dengan 16 kromosom. Lebah betina berasal dari telur yang dibuahi, sehingga diploid dengan 32 kromosom."
+    },
+    {
+      "id": "16c-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ayam memakai sistem penentuan jenis kelamin ZW. Induk yang menentukan jenis kelamin anak ayam adalah ....",
+      "opsi": [
+        "induk jantan, karena spermanya membawa Z atau W",
+        "induk jantan, karena spermanya membawa X atau Y",
+        "induk betina, karena sel telur membawa Z atau W",
+        "kedua induk sama-sama membawa Z atau W"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada sistem ZW, betina bersifat heterogametik (ZW) sehingga sel telurnya dapat membawa Z atau W, sedangkan jantan ZZ hanya menghasilkan sperma Z. Jadi sel telur yang menentukan jenis kelamin. Sistem XY dengan sperma sebagai penentu berlaku pada manusia, bukan burung."
+    },
+    {
+      "id": "16c-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada anjing labrador, anjing bergenotipe ee selalu berbulu kuning apa pun alel gen B-nya. Fenotipe anjing eeBB, eeBb, dan eebb berturut-turut adalah ....",
+      "opsi": [
+        "kuning, kuning, dan kuning",
+        "hitam, hitam, dan cokelat",
+        "kuning, kuning, dan cokelat",
+        "hitam, cokelat, dan kuning"
+      ],
+      "kunci": 0,
+      "pembahasan": "Homozigot resesif ee bersifat epistasis terhadap gen B, sehingga warna hitam (B_) atau cokelat (bb) tidak muncul pada bulu. Ketiga anjing itu berbulu kuning. Jawaban hitam, hitam, cokelat muncul jika pengaruh gen E diabaikan."
+    },
+    {
+      "id": "16c-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang pautan dan pindah silang berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Gen-gen yang terletak pada kromosom yang sama cenderung diwariskan bersama.",
+        "Pautan sempurna menghasilkan banyak keturunan rekombinan.",
+        "Nilai pindah silang 1% setara dengan jarak 1 centimorgan.",
+        "Pindah silang yang menghasilkan rekombinan terjadi antara kromatid saudara."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar: itulah yang disebut pautan. Pernyataan (2) salah karena pada pautan sempurna tidak ada keturunan rekombinan sama sekali. Pernyataan (3) benar: 1% NPS = 1 satuan peta = 1 cM. Pernyataan (4) salah karena rekombinan dihasilkan oleh pindah silang antara kromatid bukan saudara dari kromosom homolog; kromatid saudara membawa alel yang sama."
+    },
+    {
+      "id": "16c-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Individu AaBbCc disilangkan dengan individu aabbcc. Ketiga gen terletak pada kromosom berbeda. Peluang keturunan bergenotipe aabbcc adalah ....",
+      "opsi": [
+        "1/8",
+        "1/64",
+        "1/16",
+        "1/4"
+      ],
+      "kunci": 0,
+      "pembahasan": "Untuk setiap gen, misalnya Aa × aa, peluang keturunan aa adalah 1/2. Karena ketiga gen berpisah bebas, peluangnya 1/2 × 1/2 × 1/2 = 1/8. Angka 1/64 adalah peluang aabbcc pada persilangan AaBbCc × AaBbCc, yang memakai 1/4 untuk setiap gen."
+    },
+    {
+      "id": "16c-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Pada lalat buah, individu bergenotipe XXY berjenis kelamin betina.",
+      "alasan": "Jenis kelamin lalat buah ditentukan oleh ada atau tidaknya gen SRY pada kromosom Y.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: lalat buah XXY adalah betina. Alasan salah karena jenis kelamin lalat buah ditentukan oleh nisbah jumlah kromosom X terhadap set autosom, sehingga lalat XO justru jantan. Gen SRY pada kromosom Y adalah penentu jenis kelamin pada manusia, sehingga manusia XXY berjenis kelamin laki-laki."
+    },
+    {
+      "id": "16c-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ayam berjengger ros (RRpp) disilangkan dengan ayam berjengger biji (rrPP). F1 yang berjengger walnut disilangkan sesamanya dan menghasilkan 160 anak ayam. Jumlah anak ayam berjengger bilah (rrpp) yang diharapkan adalah ....",
+      "opsi": [
+        "30",
+        "90",
+        "10",
+        "40"
+      ],
+      "kunci": 2,
+      "pembahasan": "F1 bergenotipe RrPp. Persilangan RrPp × RrPp menghasilkan 9 walnut : 3 ros : 3 biji : 1 bilah. Jengger bilah = 1/16 × 160 = 10. Angka 90 adalah jumlah walnut (9/16), dan 30 adalah jumlah ros atau biji (3/16)."
+    },
+    {
+      "id": "16c-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Mendel memperoleh F2 berupa 705 tanaman berbunga ungu dan 224 tanaman berbunga putih. Uji chi-kuadrat dilakukan terhadap rasio harapan 3 : 1, dengan nilai χ² tabel (derajat bebas 1, taraf 5%) sebesar 3,84. Nilai χ² hitung dan kesimpulannya adalah ....",
+      "opsi": [
+        "sekitar 0,39; data menyimpang dari rasio 3 : 1",
+        "sekitar 8,25; data menyimpang dari 3 : 1",
+        "sekitar 3,15; data sesuai rasio 3 : 1",
+        "sekitar 0,39; data sesuai rasio 3 : 1"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jumlah total 929, sehingga harapannya ungu 3/4 × 929 = 696,75 dan putih 232,25. χ² = (705 − 696,75)² ÷ 696,75 + (224 − 232,25)² ÷ 232,25 ≈ 0,10 + 0,29 = 0,39. Nilai ini lebih kecil dari 3,84, sehingga penyimpangan hanya kebetulan dan data sesuai rasio 3 : 1. Angka 8,25 adalah selisih data dan harapan, bukan nilai χ²."
+    },
+    {
+      "id": "16c-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Warna bulu tikus ditentukan dua gen. Alel C diperlukan untuk membentuk pigmen; tikus cc selalu albino apa pun alel gen A-nya. Tikus CcAa disilangkan sesamanya dan lahir 64 anak. Jumlah anak albino yang diharapkan adalah ....",
+      "opsi": [
+        "12",
+        "16",
+        "4",
+        "28"
+      ],
+      "kunci": 1,
+      "pembahasan": "Ini epistasis resesif dengan rasio 9 : 3 : 4. Tikus albino adalah semua yang bergenotipe cc, yaitu 1/4 dari keturunan (cc A_ ditambah cc aa = 3/16 + 1/16 = 4/16). Jumlahnya 1/4 × 64 = 16. Angka 4 didapat jika hanya ccaa yang dianggap albino, dan 28 berasal dari rasio 7/16 pada pola komplementer."
+    },
+    {
+      "id": "16c-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada sekam gandum, alel H (hitam) bersifat epistasis dominan terhadap alel K (kuning); tanaman hhkk bersekam putih. Tanaman HhKk diuji silang dengan hhkk. Perbandingan fenotipe keturunannya adalah ....",
+      "opsi": [
+        "1 hitam : 1 kuning : 2 putih",
+        "12 hitam : 3 kuning : 1 putih",
+        "2 hitam : 1 kuning : 1 putih",
+        "1 hitam : 2 kuning : 1 putih"
+      ],
+      "kunci": 2,
+      "pembahasan": "Uji silang HhKk × hhkk menghasilkan HhKk, Hhkk, hhKk, dan hhkk dengan perbandingan 1 : 1 : 1 : 1. Dua genotipe pertama memiliki H sehingga hitam, hhKk kuning, dan hhkk putih, jadi rasionya 2 : 1 : 1. Rasio 12 : 3 : 1 adalah hasil F2 (HhKk × HhKk), bukan uji silang."
+    },
+    {
+      "id": "16c-33",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Pada bunga Linaria maroccana, gen A membentuk antosianin dan gen B membuat plasma bersifat basa. Bunga ungu jika A_B_, merah jika A_bb, dan putih jika tidak ada alel A. Perhatikan pernyataan berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Pengaruh gen B dapat terlihat walaupun tanaman tidak memiliki alel A.",
+        "Tanaman bergenotipe aaBB berbunga putih.",
+        "Persilangan AaBb × AaBb menghasilkan rasio F2 9 ungu : 7 putih.",
+        "Tanaman bergenotipe AAbb berbunga merah."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena pengaruh gen B tersembunyi (kriptomeri) dan baru tampak jika ada antosianin dari alel A. Pernyataan (2) benar: tanpa alel A tidak ada antosianin, sehingga putih. Pernyataan (3) salah karena rasionya 9 ungu : 3 merah : 4 putih. Pernyataan (4) benar: ada antosianin tetapi plasma tidak basa, sehingga merah."
+    },
+    {
+      "id": "16c-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Hasil uji silang menunjukkan nilai pindah silang antara gen A dengan B = 18%, gen A dengan C = 6%, serta gen B dengan C = 12%. Susunan ketiga gen pada kromosom adalah ....",
+      "opsi": [
+        "C di tengah, dengan jarak A ke C 6 cM dan C ke B 12 cM",
+        "B di tengah, dengan jarak A ke B 18 cM dan B ke C 12 cM",
+        "A di tengah, dengan jarak A ke C 6 cM dan A ke B 18 cM",
+        "C di tengah, dengan jarak A ke C 12 cM dan C ke B 6 cM"
+      ],
+      "kunci": 0,
+      "pembahasan": "Jarak terbesar (gen A dengan B, 18 cM) menunjukkan kedua gen yang paling ujung. Karena 6 + 12 = 18, gen C terletak di antara gen A dengan gen B, dengan jarak A ke C 6 cM dan C ke B 12 cM. Pilihan terakhir menukar kedua jarak sehingga tidak sesuai data."
+    },
+    {
+      "id": "16c-35",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Nilai pindah silang antara dua gen tertaut dapat mencapai 60% jika jarak kedua gen sangat jauh.",
+      "alasan": "Gen yang sangat berjauhan pada satu kromosom menghasilkan keturunan rekombinan hampir sama banyak dengan gen yang tidak tertaut.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena nilai pindah silang selalu kurang dari 50%; gen yang sangat berjauhan hanya mendekati 50%. Alasan benar: pada jarak yang sangat jauh, pindah silang terjadi hampir di setiap meiosis sehingga rekombinan mendekati 50%, sama seperti gen yang memisah bebas."
+    },
+    {
+      "id": "16c-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tanaman AaBb diuji silang dengan aabb dan menghasilkan keturunan:\nAaBb 148\nAabb 342\naaBb 358\naabb 152\nNilai pindah silang dan susunan alel pada tanaman AaBb tersebut adalah ....",
+      "opsi": [
+        "70%, dengan susunan cis (AB/ab)",
+        "30%, dengan susunan trans (Ab/aB)",
+        "30%, dengan susunan cis (AB/ab)",
+        "15%, dengan susunan trans (Ab/aB)"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kelas terbanyak (Aabb dan aaBb) adalah kelas parental, sehingga tanaman itu menerima kromosom Ab dan aB (susunan trans). Kelas rekombinannya AaBb dan aabb: (148 + 152) ÷ 1.000 × 100% = 30%. Jawaban cis keliru karena menganggap AaBb dan aabb sebagai kelas parental, padahal jumlahnya paling sedikit."
+    },
+    {
+      "id": "16c-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Warna biji gandum dikendalikan dua gen polimeri, M₁ dan M₂, yang bersifat aditif: makin banyak alel dominan, makin merah warnanya. Gandum M₁m₁M₂m₂ diserbuki sendiri dan menghasilkan 480 biji. Jumlah biji yang memiliki tepat dua alel dominan adalah ....",
+      "opsi": [
+        "120",
+        "30",
+        "270",
+        "180"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dari 16 kombinasi, jumlah kombinasi dengan 0, 1, 2, 3, dan 4 alel dominan adalah 1, 4, 6, 4, dan 1. Biji dengan tepat dua alel dominan = 6/16 × 480 = 180. Angka 120 adalah jumlah biji dengan tepat satu atau tepat tiga alel dominan (4/16), sedangkan 270 berasal dari rasio 9/16."
+    },
+    {
+      "id": "16c-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada tikus, alel Aʸ (kuning) dominan terhadap a (kelabu) dan AʸAʸ mati sebelum lahir. Gen lain, B (bulu panjang), dominan terhadap b (bulu pendek) dan terletak pada kromosom berbeda. Dua tikus AʸaBb disilangkan dan lahir 120 anak. Jumlah anak kuning berbulu pendek yang diharapkan adalah ....",
+      "opsi": [
+        "10",
+        "30",
+        "60",
+        "20"
+      ],
+      "kunci": 3,
+      "pembahasan": "Di antara anak yang lahir, kuning (Aʸa) berpeluang 2/3 dan kelabu (aa) 1/3 karena AʸAʸ mati. Bulu pendek (bb) berpeluang 1/4. Anak kuning berbulu pendek = 2/3 × 1/4 × 120 = 20. Rasio lengkapnya 6 : 2 : 3 : 1 dengan jumlah 12, sehingga 10 adalah kelabu pendek, 30 kelabu panjang, dan 60 kuning panjang."
+    },
+    {
+      "id": "16c-39",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Individu AaBbCc (ketiga gen pada kromosom berbeda, dominan penuh) diserbuki sendiri. Perhatikan pernyataan berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Individu tersebut membentuk 8 macam gamet.",
+        "Diagram Punnett persilangan itu memiliki 64 kotak.",
+        "Keturunannya memiliki 27 macam genotipe.",
+        "Keturunannya memiliki 27 macam fenotipe."
+      ],
+      "kunci": 0,
+      "pembahasan": "Dengan n = 3 pasang gen heterozigot: (1) benar, macam gamet = 2³ = 8; (2) benar, jumlah kotak = 4³ = 64; (3) benar, macam genotipe = 3³ = 27. Pernyataan (4) salah karena dengan dominansi penuh macam fenotipenya hanya 2³ = 8, dengan rasio 27 : 9 : 9 : 9 : 3 : 3 : 3 : 1. Angka 27 adalah bagian rasio, bukan jumlah macam fenotipe."
+    },
+    {
+      "id": "16c-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada manusia, gagal berpisah saat oogenesis dapat menghasilkan sel telur yang tidak membawa kromosom kelamin. Jika sel telur seperti itu dibuahi sperma X dan sperma Y, susunan kromosom kelamin zigot dan nasibnya adalah ....",
+      "opsi": [
+        "XO menjadi laki-laki, YO menjadi perempuan",
+        "XO menjadi perempuan, YO tidak dapat bertahan hidup",
+        "XO menjadi perempuan, YO menjadi laki-laki",
+        "XO menjadi laki-laki, YO tidak dapat bertahan hidup"
+      ],
+      "kunci": 1,
+      "pembahasan": "Zigot XO tidak memiliki kromosom Y beserta gen SRY, sehingga berkembang menjadi perempuan (sindrom Turner). Zigot YO tidak memiliki kromosom X yang membawa banyak gen penting, sehingga tidak dapat bertahan hidup. XO menjadi jantan hanya berlaku pada lalat buah dan belalang, bukan manusia."
+    },
+    {
+      "id": "16c-41",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Interaksi gen komplementer pada persilangan dihibrid menghasilkan rasio fenotipe F2 9 : 7.",
+      "alasan": "Jumlah angka perbandingan F2 pada setiap penyimpangan semu dihibrid tetap 16.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: hanya C_P_ (9/16) yang menampakkan sifat, sedangkan sisanya (7/16) tidak. Alasan juga benar, karena gen-gen tetap memisah bebas sehingga kotak Punnett tetap 16. Namun jumlah 16 berlaku untuk semua penyimpangan semu (9 : 3 : 4, 12 : 3 : 1, 15 : 1) dan tidak menjelaskan mengapa rasionya 9 : 7; penyebabnya adalah kedua alel dominan harus hadir bersama."
+    },
+    {
+      "id": "16c-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sifat albino ditentukan alel resesif a. Sepasang suami istri yang sama-sama bergenotipe Aa merencanakan 3 anak. Peluang tepat 2 anak normal dan 1 anak albino adalah ....",
+      "opsi": [
+        "27/64",
+        "9/64",
+        "9/16",
+        "3/16"
+      ],
+      "kunci": 0,
+      "pembahasan": "Peluang anak normal 3/4 dan albino 1/4. Anak albino dapat lahir sebagai anak pertama, kedua, atau ketiga, sehingga ada 3 urutan. Peluangnya 3 × (3/4)² × 1/4 = 27/64. Angka 9/64 adalah peluang satu urutan tertentu saja, misalnya normal, normal, lalu albino."
+    },
+    {
+      "id": "16c-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tanaman F1 bergenotipe AaBb (kedua gen pada kromosom berbeda, dominan penuh) disilangkan balik dengan induk dominannya yang bergenotipe AABB. Perbandingan genotipe dan fenotipe keturunannya adalah ....",
+      "opsi": [
+        "genotipe 1 : 1 : 1 : 1, fenotipe 1 : 1 : 1 : 1",
+        "genotipe 9 : 3 : 3 : 1, fenotipe seragam",
+        "genotipe 1 : 1 : 1 : 1, fenotipe seragam",
+        "genotipe 1 : 2 : 1, fenotipe 3 : 1"
+      ],
+      "kunci": 2,
+      "pembahasan": "AABB hanya memberi gamet AB, sedangkan AaBb memberi AB, Ab, aB, dan ab sama banyak. Keturunannya AABB, AABb, AaBB, dan AaBb dengan perbandingan 1 : 1 : 1 : 1. Semuanya memiliki alel A serta alel B, sehingga fenotipenya seragam dominan. Fenotipe 1 : 1 : 1 : 1 hanya muncul pada silang balik dengan induk resesif (uji silang)."
+    },
+    {
+      "id": "16c-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Tanaman AaBbCc yang menerima kromosom ABC dari satu induk dan abc dari induk lainnya diuji silang dengan aabbcc. Fenotipe keturunan (ditulis sesuai gamet induk heterozigot):\nABC 365\nabc 355\naBC 42\nAbc 38\nABc 92\nabC 88\nAbC 10\naBc 10\nGen yang terletak di tengah dan jarak peta antara gen A dengan gen C adalah ....",
+      "opsi": [
+        "gen B, jarak A ke C 26 cM",
+        "gen B, jarak A ke C 30 cM",
+        "gen A, jarak A ke C 10 cM",
+        "gen C, jarak A ke C 20 cM"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kelas paling sedikit (AbC dan aBc) adalah pindah silang ganda; dibandingkan kelas parental ABC dan abc, hanya gen B yang bertukar, sehingga B di tengah. Jarak A ke B = (42 + 38 + 10 + 10) ÷ 1.000 = 10%, dan B ke C = (92 + 88 + 10 + 10) ÷ 1.000 = 20%, sehingga A ke C = 30 cM. Angka 26 cM didapat jika pindah silang ganda diabaikan, padahal setiap kelas pindah silang ganda mengandung dua pindah silang di antara gen A dengan gen C."
+    },
+    {
+      "id": "16c-45",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Pada anjing labrador, E_B_ berbulu hitam, E_bb cokelat, dan ee kuning. Anjing EeBb disilangkan dengan anjing eebb. Perhatikan pernyataan berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Peluang keturunan berbulu hitam adalah 25%.",
+        "Peluang keturunan berbulu cokelat adalah 25%.",
+        "Peluang keturunan berbulu kuning adalah 50%.",
+        "Dua anak kuning dari persilangan ini jika disilangkan sesamanya hanya menghasilkan anak kuning."
+      ],
+      "kunci": 4,
+      "pembahasan": "Keturunannya EeBb (hitam), Eebb (cokelat), eeBb (kuning), dan eebb (kuning) dengan perbandingan 1 : 1 : 1 : 1. Jadi (1) benar 25% hitam, (2) benar 25% cokelat, dan (3) benar 50% kuning. Pernyataan (4) juga benar karena semua anak kuning bergenotipe ee, sehingga ee × ee hanya menghasilkan ee yang berbulu kuning apa pun alel B-nya."
+    },
+    {
+      "id": "16c-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Tanaman AaBb (kedua gen pada kromosom berbeda, dominan penuh) diserbuki sendiri. Dari keturunan yang berfenotipe dominan untuk kedua sifat, diambil satu tanaman secara acak. Peluang tanaman itu homozigot untuk kedua gen adalah ....",
+      "opsi": [
+        "1/16",
+        "4/9",
+        "1/9",
+        "1/3"
+      ],
+      "kunci": 2,
+      "pembahasan": "Keturunan berfenotipe dominan ganda (A_B_) berjumlah 9 dari 16 kotak, dan hanya 1 di antaranya AABB. Karena tanaman yang diambil sudah pasti A_B_, peluangnya 1/9, bukan 1/16. Angka 4/9 adalah peluang tanaman itu heterozigot untuk kedua gen (AaBb), sedangkan 1/3 adalah peluang homozigot untuk satu gen saja."
+    },
+    {
+      "id": "16c-47",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Lebah jantan menghasilkan sperma melalui meiosis sehingga spermanya memiliki 8 kromosom.",
+      "alasan": "Lebah jantan berkembang dari telur yang dibuahi sehingga bersifat diploid.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: lebah jantan haploid (16 kromosom) dan membentuk sperma melalui pembelahan tanpa reduksi, sehingga spermanya tetap berisi 16 kromosom. Alasan juga salah karena lebah jantan berkembang dari telur yang tidak dibuahi (partenogenesis); yang berasal dari telur dibuahi adalah lebah betina yang diploid."
+    },
+    {
+      "id": "16c-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Tanaman AaBb hasil persilangan AABB × aabb diuji silang dengan aabb dan menghasilkan 400 keturunan: AaBb 120, Aabb 80, aaBb 85, dan aabb 115. Diketahui χ² tabel (derajat bebas 3, taraf 5%) = 7,81. Nilai χ² terhadap rasio 1 : 1 : 1 : 1 dan kesimpulan yang tepat adalah ....",
+      "opsi": [
+        "12,5; kedua gen memisah bebas karena keempat kelas muncul",
+        "3,1; kedua gen memisah bebas sesuai rasio 1 : 1 : 1 : 1",
+        "12,5; kedua gen tertaut sempurna tanpa ada pindah silang",
+        "12,5; kedua gen kemungkinan tertaut dengan NPS sekitar 41%"
+      ],
+      "kunci": 3,
+      "pembahasan": "Harapan tiap kelas 100, sehingga χ² = (20² + 20² + 15² + 15²) ÷ 100 = 12,5, lebih besar dari 7,81: data menyimpang dari pemisahan bebas. Kelas parental (AaBb dan aabb) lebih banyak daripada rekombinan, tanda gen tertaut, dengan NPS = (80 + 85) ÷ 400 = 41,25%. Pautan sempurna tidak mungkin karena kelas rekombinan tetap muncul; angka 3,1 didapat jika jumlah kuadrat keliru dibagi 400."
+    },
+    {
+      "id": "16c-49",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seekor lebah ratu bergenotipe Aa kawin dengan lebah jantan bergenotipe A. Genotipe anak lebah jantan dan anak lebah betina yang mungkin terbentuk adalah ....",
+      "opsi": [
+        "jantan A atau a; betina AA atau Aa",
+        "jantan AA atau Aa; betina A atau a",
+        "jantan selalu A; betina AA atau Aa",
+        "jantan A atau a; betina selalu Aa"
+      ],
+      "kunci": 0,
+      "pembahasan": "Anak jantan berasal dari telur yang tidak dibuahi, sehingga hanya membawa satu alel dari ratu: A atau a. Anak betina berasal dari telur (A atau a) yang dibuahi sperma jantan. Lebah jantan haploid sehingga semua spermanya membawa A, dan anak betinanya AA atau Aa. Jantan yang selalu A keliru karena anak jantan tidak menerima gen dari ayah."
+    },
+    {
+      "id": "16c-50",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Pada gandum, alel H (sekam hitam) epistasis terhadap alel K (sekam kuning), dan tanaman hhkk bersekam putih. Persilangan F1 sesamanya menghasilkan F2 berupa 240 tanaman hitam, 60 kuning, dan 20 putih. Satu tanaman kuning dari F2 diserbuki sendiri dan menghasilkan keturunan kuning dan putih dengan perbandingan 3 : 1. Pola pewarisan dan genotipe tanaman kuning itu adalah ....",
+      "opsi": [
+        "epistasis dominan; hhKK (homozigot)",
+        "epistasis resesif; Hhkk (heterozigot)",
+        "epistasis dominan; hhKk (heterozigot)",
+        "polimeri; hhKk (heterozigot)"
+      ],
+      "kunci": 2,
+      "pembahasan": "Perbandingan 240 : 60 : 20 = 12 : 3 : 1 adalah ciri epistasis dominan. Tanaman kuning tidak memiliki H, sehingga genotipenya hhK_. Karena keturunannya memisah menjadi kuning dan putih 3 : 1, tanaman itu heterozigot hhKk; tanaman hhKK hanya menghasilkan keturunan kuning. Hhkk keliru karena tanaman yang memiliki H bersekam hitam."
+    }
+  ]
+}

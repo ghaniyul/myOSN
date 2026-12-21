@@ -1,0 +1,674 @@
+{
+  "id": "15a",
+  "judul": "Sistem Pencernaan",
+  "soal": [
+    {
+      "id": "15a-01",
+      "level": "OSK",
+      "teks": "Label sebungkus biskuit menuliskan kandungan per sajian: karbohidrat 30 g, protein 5 g, dan lemak 8 g. Jika 1 g karbohidrat dan 1 g protein masing-masing menghasilkan 4 kkal, sedangkan 1 g lemak menghasilkan 9 kkal, energi satu sajian biskuit adalah ...",
+      "opsi": [
+        "172 kkal",
+        "192 kkal",
+        "212 kkal",
+        "387 kkal"
+      ],
+      "kunci": 2,
+      "pembahasan": "Energi = 4 × 30 + 4 × 5 + 9 × 8 = 120 + 20 + 72 = 212 kkal. Hasil 172 kkal muncul jika semua zat dikalikan 4, padahal lemak menghasilkan 9 kkal per gram. Hasil 192 kkal muncul jika protein lupa dihitung, dan 387 kkal jika semua zat dikalikan 9."
+    },
+    {
+      "id": "15a-02",
+      "level": "OSK",
+      "teks": "Sebuah sampel makanan diuji dengan tiga pereaksi. Hasilnya:\nditetesi lugol: biru kehitaman;\nditambah Benedict lalu dipanaskan: tetap biru;\nditambah biuret: ungu.\nSampel tersebut mengandung ...",
+      "opsi": [
+        "amilum dan protein, tetapi tidak mengandung gula pereduksi",
+        "glukosa dan protein, tetapi tidak mengandung amilum",
+        "amilum dan glukosa, tetapi tidak mengandung protein",
+        "lemak dan protein, tetapi tidak mengandung amilum maupun gula pereduksi"
+      ],
+      "kunci": 0,
+      "pembahasan": "Lugol yang berubah biru kehitaman menandakan amilum, dan biuret yang berubah ungu menandakan protein. Benedict yang tetap biru setelah dipanaskan berarti tidak ada gula pereduksi seperti glukosa. Lemak diuji dengan kertas buram atau Sudan III, yang tidak dilakukan di sini, sehingga keberadaan lemak tidak dapat disimpulkan."
+    },
+    {
+      "id": "15a-03",
+      "level": "OSK",
+      "teks": "Pada gigi susu, setiap setengah rahang (kanan atau kiri, atas atau bawah) berisi 2 gigi seri, 1 gigi taring, dan 2 geraham, tanpa geraham depan. Jumlah seluruh gigi susu seorang anak adalah ...",
+      "opsi": [
+        "10 buah",
+        "20 buah",
+        "32 buah",
+        "16 buah"
+      ],
+      "kunci": 1,
+      "pembahasan": "Setiap setengah rahang berisi 2 + 1 + 2 = 5 gigi. Mulut memiliki empat bagian setengah rahang (kanan atas, kiri atas, kanan bawah, kiri bawah), sehingga jumlahnya 5 × 4 = 20 gigi. Angka 10 muncul jika hanya rahang atas yang dihitung, sedangkan 32 adalah jumlah gigi tetap orang dewasa yang memiliki geraham depan dan lebih banyak geraham belakang."
+    },
+    {
+      "id": "15a-04",
+      "level": "OSK",
+      "teks": "Penderita penyakit seliak mengalami kerusakan vili pada dinding usus halus sehingga permukaannya menjadi rata. Akibat langsung yang paling mungkin dialami penderita adalah ...",
+      "opsi": [
+        "pencernaan protein di lambung terhenti karena pepsin tidak terbentuk",
+        "gerak peristaltik kerongkongan berhenti sehingga makanan sulit ditelan",
+        "empedu tidak dapat dibentuk di hati sehingga lemak tidak teremulsi di usus halus",
+        "penyerapan sari makanan berkurang karena luas permukaan penyerapan menurun"
+      ],
+      "kunci": 3,
+      "pembahasan": "Vili dan mikrovili memperluas permukaan usus halus berlipat-lipat sehingga sari makanan terserap cepat. Jika vili rusak dan permukaan menjadi rata, luas permukaan penyerapan turun drastis sehingga penderita mudah kekurangan gizi dan diare. Lambung, kerongkongan, dan hati tidak bergantung pada vili usus halus untuk menjalankan tugasnya."
+    },
+    {
+      "id": "15a-05",
+      "level": "OSK",
+      "teks": "Seorang pasien yang kantong empedunya diangkat melalui operasi disarankan dokter mengurangi makanan berlemak tinggi. Alasan yang paling tepat adalah ...",
+      "opsi": [
+        "kantong empedu adalah satu-satunya penghasil enzim lipase pencerna lemak",
+        "kantong empedu berfungsi menyerap lemak dari usus ke dalam darah",
+        "empedu diperlukan untuk mengubah protein makanan menjadi asam amino",
+        "empedu tidak lagi dapat dilepas sekaligus dalam jumlah besar saat makan"
+      ],
+      "kunci": 3,
+      "pembahasan": "Empedu dibuat di hati, lalu disimpan dan dipekatkan di kantong empedu, dan dikeluarkan ke duodenum ketika makanan berlemak datang. Empedu mengemulsikan lemak menjadi butiran kecil sehingga lipase pankreas bekerja lebih efektif. Tanpa kantong empedu, empedu tetap dibuat tetapi mengalir sedikit demi sedikit, sehingga lemak dalam jumlah besar sulit dicerna. Lipase dihasilkan pankreas, bukan kantong empedu."
+    },
+    {
+      "id": "15a-06",
+      "level": "OSK",
+      "teks": "Seekor sapi memakan rumput. Urutan perjalanan rumput yang benar sejak pertama kali ditelan sampai menuju usus halus adalah ...",
+      "opsi": [
+        "rumen → omasum → mulut (dikunyah ulang) → retikulum → abomasum",
+        "rumen → retikulum → mulut (dikunyah ulang) → omasum → abomasum",
+        "abomasum → omasum → retikulum → rumen → mulut (dikunyah ulang)",
+        "retikulum → rumen → abomasum → mulut (dikunyah ulang) → omasum"
+      ],
+      "kunci": 1,
+      "pembahasan": "Rumput yang ditelan masuk rumen dan retikulum, tempat mikroba mulai mencerna selulosa. Gumpalan dari retikulum dikembalikan ke mulut untuk dikunyah ulang (memamah biak), lalu ditelan menuju omasum yang menyerap air, kemudian abomasum yang menghasilkan asam dan enzim seperti lambung manusia. Setelah itu makanan masuk usus halus."
+    },
+    {
+      "id": "15a-07",
+      "level": "OSP",
+      "teks": "Kimus yang sangat asam dari lambung masuk ke duodenum. Urutan peristiwa yang paling tepat setelah itu adalah ...",
+      "opsi": [
+        "dinding duodenum melepas sekretin → pankreas mengeluarkan getah kaya bikarbonat → kimus menjadi kurang asam sehingga enzim pankreas bekerja",
+        "dinding lambung melepas gastrin → pankreas mengeluarkan HCl tambahan → kimus makin asam sehingga pepsin dapat terus bekerja di duodenum",
+        "dinding duodenum melepas sekretin → lambung menambah sekresi HCl → kimus makin asam sehingga tripsin aktif",
+        "pankreas melepas insulin → hati mengeluarkan empedu yang asam → kimus menjadi netral"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kimus asam merangsang dinding duodenum melepas hormon sekretin. Sekretin dibawa darah ke pankreas dan merangsang pengeluaran getah kaya NaHCO₃ yang menetralkan asam, karena enzim pankreas seperti tripsin dan lipase bekerja pada suasana sedikit basa. Gastrin dihasilkan lambung dan merangsang sekresi HCl, sedangkan sekretin justru menghambat sekresi asam lambung."
+    },
+    {
+      "id": "15a-08",
+      "level": "OSP",
+      "teks": "Grafik berikut menunjukkan aktivitas tiga enzim pencernaan manusia pada berbagai pH.\nPerhatikan pernyataan berikut.\n(1) Enzim P kemungkinan adalah pepsin.\n(2) Enzim Q yang ikut tertelan bersama makanan akan berhenti bekerja setelah bercampur getah lambung.\n(3) Enzim R bekerja paling baik di usus halus.\n(4) Pada pH 5, ketiga enzim bekerja sama cepat.\nPernyataan yang benar adalah ...",
+      "opsi": [
+        "(1) dan (3)",
+        "(2) dan (4)",
+        "(1), (2), dan (3)",
+        "(2), (3), dan (4)"
+      ],
+      "kunci": 2,
+      "pembahasan": "Enzim P paling aktif sekitar pH 2, sesuai pepsin di lambung yang asam. Enzim Q paling aktif sekitar pH 7 seperti amilase ludah; di lambung (pH sekitar 2) aktivitasnya hampir nol. Enzim R paling aktif sekitar pH 8, sesuai lingkungan usus halus yang sedikit basa, seperti tripsin. Pada pH 5 aktivitas ketiganya rendah dan tidak sama (Q sekitar 10%, P dan R hampir nol), jadi pernyataan (4) salah.",
+      "gambar": {
+        "file": "15a-08.png",
+        "alt": "Grafik aktivitas relatif enzim P, Q, dan R terhadap pH 0 sampai 12; puncak P di pH 2, Q di sekitar pH 7, R di pH 8"
+      }
+    },
+    {
+      "id": "15a-09",
+      "level": "OSP",
+      "teks": "Empat tabung berisi larutan amilum dan ludah diperlakukan sebagai berikut selama 20 menit:\nI: disimpan pada 37 °C;\nII: disimpan dalam es (0 °C);\nIII: ludah dididihkan dulu, lalu disimpan pada 37 °C;\nIV: ditambah HCl, lalu disimpan pada 37 °C.\nUji lugol: tabung I kuning kecokelatan, tabung II, III, dan IV biru kehitaman. Tabung II dan III kemudian dipindahkan ke suhu 37 °C selama 20 menit lagi dan diuji lugol kembali. Hasil yang paling mungkin adalah ...",
+      "opsi": [
+        "Tabung II dan III sama-sama menjadi kuning kecokelatan",
+        "Tabung II menjadi kuning kecokelatan, sedangkan tabung III tetap biru kehitaman",
+        "Tabung II tetap biru kehitaman, sedangkan tabung III menjadi kuning kecokelatan",
+        "Tabung II dan III sama-sama tetap biru kehitaman"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada suhu rendah amilase hanya menjadi tidak aktif sementara; setelah dihangatkan ke 37 °C enzim kembali bekerja dan mencerna amilum, sehingga lugol tidak lagi biru kehitaman. Pendidihan merusak struktur enzim (denaturasi) secara permanen, sehingga amilum di tabung III tetap utuh. Tabung IV gagal karena amilase ludah tidak bekerja pada pH asam."
+    },
+    {
+      "id": "15a-10",
+      "level": "OSP",
+      "teks": "Seseorang baru saja menghabiskan sepiring nasi. Satu jam kemudian, kadar glukosa diukur di beberapa pembuluh. Kadar glukosa tertinggi kemungkinan besar ditemukan pada ...",
+      "opsi": [
+        "vena hepatika yang membawa darah dari hati ke vena kava",
+        "arteri hepatika yang membawa darah dari aorta ke hati",
+        "pembuluh kil (limfa) pada vili usus halus yang menyerap sari makanan",
+        "vena porta hepatika yang membawa darah dari usus ke hati"
+      ],
+      "kunci": 3,
+      "pembahasan": "Glukosa hasil pencernaan diserap kapiler darah di vili, lalu seluruhnya dibawa vena porta hepatika menuju hati sebelum masuk peredaran umum. Di hati sebagian glukosa disimpan sebagai glikogen dengan bantuan insulin, sehingga kadar glukosa di vena hepatika lebih rendah. Arteri hepatika membawa darah dari peredaran umum, sedangkan pembuluh kil terutama mengangkut lemak."
+    },
+    {
+      "id": "15a-11",
+      "level": "OSP",
+      "teks": "Seorang guru dewasa bermassa 72 kg dengan tinggi badan 160 cm. Indeks massa tubuh (IMT) = massa (kg) ÷ [tinggi (m)]². Jika batas atas IMT normal yang dipakai adalah 25,0, berapa kilogram setidaknya massa tubuh yang perlu diturunkan agar IMT-nya masuk batas normal?",
+      "opsi": [
+        "3,1 kg",
+        "5,0 kg",
+        "8,0 kg",
+        "11,0 kg"
+      ],
+      "kunci": 2,
+      "pembahasan": "IMT sekarang = 72 ÷ 1,60² = 72 ÷ 2,56 ≈ 28,1. Agar IMT = 25,0, massa maksimum = 25,0 × 2,56 = 64 kg, sehingga massa yang perlu diturunkan 72 − 64 = 8,0 kg. Angka 3,1 kg muncul jika selisih IMT (28,1 − 25,0) langsung dianggap kilogram, dan 5,0 kg jika selisih itu hanya dikalikan 1,6 tanpa dikuadratkan."
+    },
+    {
+      "id": "15a-12",
+      "level": "OSP",
+      "teks": "Seorang pasien mengeluh kulit dan bagian putih matanya berwarna kuning, urinenya berwarna gelap seperti teh, dan fesesnya pucat seperti dempul. Penjelasan yang paling tepat adalah ...",
+      "opsi": [
+        "saluran empedu tersumbat sehingga bilirubin tidak sampai ke usus dan menumpuk dalam darah",
+        "lambung menghasilkan asam berlebihan sehingga dindingnya luka dan darah masuk ke feses",
+        "usus besar menyerap terlalu banyak air sehingga feses mengeras dan urine menjadi pekat",
+        "pankreas berhenti menghasilkan insulin sehingga gula darah naik dan terbuang ke urine"
+      ],
+      "kunci": 0,
+      "pembahasan": "Bilirubin dari perombakan hemoglobin dibuang hati melalui empedu ke usus, dan di usus memberi warna cokelat pada feses. Jika saluran empedu tersumbat, misalnya oleh batu empedu, bilirubin kembali ke darah sehingga kulit dan mata kuning, sebagian dibuang ginjal sehingga urine gelap, dan feses menjadi pucat. Gangguan lambung, usus besar, atau insulin tidak menimbulkan kombinasi gejala ini."
+    },
+    {
+      "id": "15a-13",
+      "level": "OSN",
+      "teks": "Sapi tidak menghasilkan enzim selulase. Mikroba di rumen mencerna selulosa menjadi asam lemak yang diserap sapi sebagai sumber energi. Mikroba yang terbawa ke abomasum dan usus halus juga dicerna sebagai sumber protein. Seekor sapi diberi antibiotik spektrum luas dosis tinggi melalui mulut selama beberapa hari. Akibat yang paling mungkin adalah ...",
+      "opsi": [
+        "Pencernaan selulosa meningkat karena abomasum mengambil alih tugas mikroba",
+        "Hanya pencernaan protein yang terganggu, sedangkan pencernaan selulosa tetap normal karena dilakukan enzim sapi sendiri",
+        "Tidak ada pengaruh karena antibiotik hanya membunuh bakteri penyebab penyakit",
+        "Pencernaan selulosa menurun dan pasokan protein dari mikroba juga berkurang, sehingga sapi kekurangan energi dan protein"
+      ],
+      "kunci": 3,
+      "pembahasan": "Antibiotik spektrum luas membunuh sebagian besar bakteri rumen, termasuk bakteri pencerna selulosa yang bermanfaat. Akibatnya selulosa rumput tidak terurai menjadi asam lemak sumber energi, dan massa mikroba yang biasanya dicerna di abomasum sebagai protein juga berkurang. Sapi tidak dapat menggantikan peran ini karena tidak memiliki selulase sendiri."
+    },
+    {
+      "id": "15a-14",
+      "level": "OSN",
+      "teks": "Grafik berikut menunjukkan persentase tiga zat makanan (X, Y, dan Z) yang belum tercerna di sepanjang saluran pencernaan orang sehat.\nJika saluran pankreas seseorang tersumbat total sehingga getah pankreas tidak dapat masuk ke duodenum, perubahan grafik yang paling mungkin adalah ...",
+      "opsi": [
+        "Kurva X tidak lagi turun di mulut karena semua amilase pencerna karbohidrat dihasilkan pankreas",
+        "Kurva Z jauh lebih sedikit turun di duodenum dan usus halus karena lipase terutama berasal dari pankreas",
+        "Kurva Y mulai turun di mulut karena ludah menghasilkan enzim pengganti kerja tripsin pankreas",
+        "Kurva Y tidak lagi turun di lambung karena pepsin juga merupakan enzim dari getah pankreas"
+      ],
+      "kunci": 1,
+      "pembahasan": "Zat X mulai dicerna di mulut, jadi X adalah karbohidrat (amilase ludah); Y mulai dicerna di lambung, jadi Y adalah protein (pepsin); Z hampir tidak dicerna sebelum duodenum, jadi Z adalah lemak. Pencernaan karbohidrat di mulut dan protein di lambung tidak bergantung pada pankreas, sehingga penurunan di kedua tempat itu tetap ada, dan sebagian pencernaan X dan Y masih dibantu enzim dinding usus halus. Sebaliknya, lipase hampir seluruhnya berasal dari getah pankreas, sehingga pencernaan lemak paling terganggu dan banyak lemak keluar bersama feses.",
+      "gambar": {
+        "file": "15a-14.png",
+        "alt": "Grafik tiga garis X, Y, Z persentase zat belum tercerna dari mulut, kerongkongan, lambung, duodenum, sampai jejunum dan ileum"
+      }
+    },
+    {
+      "id": "15a-15",
+      "level": "OSN",
+      "teks": "Dua orang dewasa meminum larutan berisi 50 g laktosa setelah berpuasa. Kadar glukosa darah diukur sebelum dan 30 menit sesudahnya.\nOrang P: glukosa darah naik 35 mg/dL, tanpa keluhan.\nOrang Q: glukosa darah naik 5 mg/dL; 2 jam kemudian perutnya kembung dan diare.\nPenjelasan yang paling tepat untuk orang Q adalah ...",
+      "opsi": [
+        "Q kekurangan insulin sehingga glukosa hasil penguraian laktosa tidak dapat masuk dari usus ke darah",
+        "Q menyerap laktosa terlalu cepat sehingga glukosa darah langsung habis dipakai sel otot dan hati",
+        "Q kekurangan laktase sehingga laktosa tidak diserap, lalu difermentasi bakteri usus besar menjadi gas dan menarik air",
+        "Q kekurangan enzim amilase ludah sehingga laktosa tidak dapat dicerna di mulut dan membusuk di lambung"
+      ],
+      "kunci": 2,
+      "pembahasan": "Laktosa harus diuraikan laktase di usus halus menjadi glukosa dan galaktosa sebelum diserap, sehingga kenaikan glukosa darah menjadi penanda laktosa telah dicerna. Pada Q glukosa hampir tidak naik, artinya laktosa tidak diuraikan dan terus ke usus besar, tempat bakteri memfermentasinya menghasilkan gas, sementara laktosa yang tersisa menarik air sehingga terjadi diare. Kekurangan insulin justru membuat glukosa darah naik tinggi, bukan rendah, dan amilase menguraikan amilum, bukan laktosa."
+    },
+    {
+      "id": "15a-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang anak sulit melihat ketika hari mulai gelap, dan kulitnya tampak kering. Vitamin yang paling mungkin kurang dalam makanannya adalah ....",
+      "opsi": [
+        "vitamin A",
+        "vitamin C",
+        "vitamin D",
+        "vitamin K"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kekurangan vitamin A (retinol) menyebabkan rabun senja (buta ayam), kulit kering, dan xeroftalmia. Kekurangan vitamin C menyebabkan skorbut, vitamin D menyebabkan rakitis, dan vitamin K membuat darah sukar membeku."
+    },
+    {
+      "id": "15a-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Di sebuah daerah pegunungan banyak warga mengalami pembengkakan kelenjar di leher (gondok). Untuk mencegahnya, pemerintah menganjurkan penggunaan garam yang mengandung ....",
+      "opsi": [
+        "kalsium",
+        "zat besi",
+        "fluor",
+        "iodium"
+      ],
+      "kunci": 3,
+      "pembahasan": "Iodium adalah bahan pembuat hormon tiroksin. Kekurangan iodium membuat kelenjar tiroid membesar (gondok) dan pada anak dapat menyebabkan kretinisme, sehingga dianjurkan garam beryodium. Kalsium untuk tulang, zat besi untuk hemoglobin, dan fluor untuk menguatkan email gigi."
+    },
+    {
+      "id": "15a-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Enzim laktase di usus halus memecah laktosa dari susu. Hasil pemecahan laktosa adalah ....",
+      "opsi": [
+        "glukosa dan fruktosa",
+        "glukosa dan glukosa",
+        "glukosa dan galaktosa",
+        "galaktosa dan fruktosa"
+      ],
+      "kunci": 2,
+      "pembahasan": "Laktase menghidrolisis laktosa menjadi glukosa dan galaktosa. Glukosa dan fruktosa adalah hasil pemecahan sukrosa oleh sukrase, sedangkan dua molekul glukosa adalah hasil pemecahan maltosa oleh maltase."
+    },
+    {
+      "id": "15a-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sampel makanan dicampur air lalu ditetesi Sudan III dan dikocok. Setelah didiamkan, terbentuk lapisan berwarna merah jingga di bagian atas. Sampel tersebut mengandung ....",
+      "opsi": [
+        "lemak",
+        "protein",
+        "amilum",
+        "glukosa"
+      ],
+      "kunci": 0,
+      "pembahasan": "Sudan III adalah pewarna yang larut dalam lemak, sehingga lapisan lemak yang mengapung di atas air berwarna merah jingga. Protein diuji dengan biuret (ungu), amilum dengan lugol (biru kehitaman), dan glukosa dengan Benedict (merah bata setelah dipanaskan)."
+    },
+    {
+      "id": "15a-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Rumus gigi tetap orang dewasa pada setengah rahang atas dan setengah rahang bawah sama, yaitu 3 geraham besar (M), 2 geraham kecil (P), 1 taring (C), dan 2 gigi seri (I). Jumlah seluruh geraham kecil orang dewasa adalah ....",
+      "opsi": [
+        "4 buah",
+        "12 buah",
+        "8 buah",
+        "20 buah"
+      ],
+      "kunci": 2,
+      "pembahasan": "Setiap setengah rahang memiliki 2 geraham kecil, dan mulut terdiri atas 4 setengah rahang (kanan atas, kiri atas, kanan bawah, kiri bawah), jadi 2 × 4 = 8 buah. Jawaban 12 adalah jumlah geraham besar (3 × 4), dan 20 adalah jumlah semua geraham besar dan kecil."
+    },
+    {
+      "id": "15a-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Lambung menghasilkan asam klorida (HCl). Peran HCl yang tepat adalah ....",
+      "opsi": [
+        "memotong protein menjadi asam amino tanpa bantuan enzim",
+        "mengaktifkan pepsinogen menjadi pepsin dan membunuh kuman",
+        "mengemulsikan lemak menjadi butiran yang sangat halus",
+        "mengubah amilum menjadi maltosa di dalam lambung"
+      ],
+      "kunci": 1,
+      "pembahasan": "HCl mengubah pepsinogen menjadi pepsin yang aktif, membuat suasana lambung asam (pH 1,5 sampai 3), dan membunuh kuman yang ikut tertelan. HCl bukan enzim, jadi yang memotong ikatan peptida protein adalah pepsin. Emulsi lemak dilakukan oleh garam empedu di usus halus."
+    },
+    {
+      "id": "15a-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Asam lemak dan gliserol hasil pencernaan lemak diserap oleh sel vili, dirakit ulang, lalu masuk ke ....",
+      "opsi": [
+        "kapiler darah lalu langsung ke vena porta",
+        "dinding usus besar bersama air dan garam",
+        "kantong empedu untuk disimpan sementara",
+        "pembuluh kil (lakteal) di dalam vili"
+      ],
+      "kunci": 3,
+      "pembahasan": "Lemak yang dirakit ulang menjadi kilomikron masuk ke pembuluh kil (lakteal), lalu ke pembuluh limfa dan baru masuk darah di vena dekat tulang selangka. Glukosa dan asam amino yang masuk kapiler darah dan vena porta. Kantong empedu menyimpan empedu, bukan lemak hasil pencernaan."
+    },
+    {
+      "id": "15a-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang balita bertubuh kurus tetapi perutnya buncit, wajahnya sembap, kakinya bengkak, dan rambutnya kemerahan serta mudah dicabut. Penyebab utama keadaan ini adalah ....",
+      "opsi": [
+        "kelebihan asupan lemak",
+        "kelebihan asupan karbohidrat",
+        "kekurangan protein yang berat",
+        "kekurangan vitamin C"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gejala tersebut khas kwashiorkor, yaitu kekurangan protein berat. Kadar albumin darah rendah sehingga cairan merembes ke jaringan dan rongga perut, menimbulkan bengkak dan perut buncit. Perut buncit di sini bukan tanda kelebihan makan, dan kekurangan vitamin C menyebabkan skorbut."
+    },
+    {
+      "id": "15a-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang anak mengalami diare dengan buang air besar cair lebih dari lima kali sehari. Tindakan yang paling tepat adalah ....",
+      "opsi": [
+        "memberinya oralit dan tetap memberinya makan",
+        "menghentikan semua makanan dan minuman",
+        "memberinya minuman yang sangat manis",
+        "hanya memberinya obat tanpa minuman"
+      ],
+      "kunci": 0,
+      "pembahasan": "Bahaya utama diare adalah dehidrasi karena tubuh kehilangan banyak air dan garam. Oralit mengganti cairan dan garam, dan penderita tetap perlu makan. Menghentikan minum justru memperparah dehidrasi, sedangkan minuman yang terlalu manis kurang efektif menyerap air."
+    },
+    {
+      "id": "15a-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang siswa jarang makan sayur dan buah serta jarang minum air. Ia sering sulit buang air besar dan fesesnya keras. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "kelebihan serat sehingga usus besar tidak mampu menyerap air",
+        "kurang protein sehingga otot usus besar berhenti bergerak",
+        "kurang serat dan air sehingga feses lambat bergerak dan terlalu kering",
+        "kelebihan air sehingga feses menggumpal di dalam usus besar"
+      ],
+      "kunci": 2,
+      "pembahasan": "Keadaan ini disebut konstipasi. Serat menambah volume feses dan mempercepat gerak usus; tanpa serat dan air yang cukup, feses lama tertahan di usus besar sehingga terlalu banyak air diserap dan feses mengeras. Serat justru mencegah konstipasi, jadi pilihan kelebihan serat terbalik."
+    },
+    {
+      "id": "15a-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang enzim dan zat pencernaan berikut.\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Ptialin di mulut mengubah amilum menjadi maltosa.",
+        "Pepsin di lambung mengubah protein menjadi pepton.",
+        "Lipase pankreas mengubah lemak menjadi asam lemak dan gliserol.",
+        "Empedu mengandung enzim yang mengubah lemak menjadi asam lemak."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena ptialin (amilase ludah) memecah amilum menjadi maltosa. Pernyataan (2) benar karena pepsin memecah protein menjadi pepton. Pernyataan (3) benar karena lipase pankreas memecah lemak teremulsi menjadi asam lemak dan gliserol. Pernyataan (4) salah karena empedu tidak mengandung enzim pencerna; garam empedu hanya mengemulsikan lemak."
+    },
+    {
+      "id": "15a-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan peristiwa pencernaan berikut.\nPernyataan yang tepat tentang jenis pencernaannya adalah ....",
+      "pernyataan": [
+        "Gigi mengunyah nasi termasuk pencernaan mekanik.",
+        "Empedu mengemulsikan lemak termasuk pencernaan kimiawi.",
+        "Lambung meremas makanan menjadi kimus termasuk pencernaan mekanik.",
+        "Maltase memecah maltosa menjadi glukosa termasuk pencernaan mekanik."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena mengunyah hanya memotong makanan tanpa mengubah zatnya. Pernyataan (2) salah karena emulsi lemak oleh empedu hanya memecah gumpalan lemak menjadi butiran kecil tanpa memutus ikatan kimianya, jadi tergolong mekanik. Pernyataan (3) benar karena remasan otot lambung juga mekanik. Pernyataan (4) salah karena maltase adalah enzim yang menghidrolisis maltosa, jadi tergolong pencernaan kimiawi."
+    },
+    {
+      "id": "15a-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Makanan tetap dapat sampai ke lambung walaupun seseorang menelan sambil berbaring.",
+      "alasan": "Makanan didorong menuju lambung oleh gerak peristaltik dinding kerongkongan.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: makanan tetap sampai ke lambung walaupun tubuh berbaring, bahkan astronaut tetap bisa menelan. Alasan benar: otot melingkar dan memanjang kerongkongan berkontraksi bergantian membentuk gelombang peristaltik. Alasan menjelaskan pernyataan, karena dorongan peristaltik itulah yang membuat makanan tidak bergantung pada gaya berat."
+    },
+    {
+      "id": "15a-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Hati dan pankreas termasuk bagian dari saluran pencernaan.",
+      "alasan": "Hati dan pankreas menghasilkan getah yang dialirkan ke usus halus.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah: hati dan pankreas adalah kelenjar pencernaan, dan makanan tidak pernah melewati keduanya. Alasan benar: hati menghasilkan empedu dan pankreas menghasilkan getah pankreas, yang keduanya dialirkan ke duodenum."
+    },
+    {
+      "id": "15a-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Label sekotak susu menuliskan kandungan per sajian: karbohidrat 15 g, protein 6 g, dan lemak 4 g. Dengan nilai energi 4 kkal/g untuk karbohidrat dan protein serta 9 kkal/g untuk lemak, persentase energi yang berasal dari lemak adalah ....",
+      "opsi": [
+        "16%",
+        "36%",
+        "20%",
+        "30%"
+      ],
+      "kunci": 3,
+      "pembahasan": "Energi karbohidrat = 15 × 4 = 60 kkal, protein = 6 × 4 = 24 kkal, dan lemak = 4 × 9 = 36 kkal, sehingga total 120 kkal. Persentase energi dari lemak = 36 ÷ 120 × 100% = 30%. Angka 16% muncul jika memakai perbandingan massa (4 g dari 25 g), dan 20% adalah persentase energi protein."
+    },
+    {
+      "id": "15a-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Empat sampel diuji dengan pereaksi berikut.\nSampel P: lugol cokelat, Benedict merah bata, biuret biru muda\nSampel Q: lugol biru kehitaman, Benedict biru, biuret biru muda\nSampel R: lugol cokelat, Benedict biru, biuret ungu\nSampel S: lugol cokelat, Benedict biru, biuret biru muda, Sudan III merah jingga\nPasangan sampel dan bahan yang paling sesuai adalah ....",
+      "opsi": [
+        "P larutan glukosa, Q tepung tapioka, R putih telur, S minyak goreng",
+        "P tepung tapioka, Q larutan glukosa, R minyak goreng, S putih telur",
+        "P larutan glukosa, Q putih telur, R tepung tapioka, S minyak goreng",
+        "P putih telur, Q tepung tapioka, R larutan glukosa, S minyak goreng"
+      ],
+      "kunci": 0,
+      "pembahasan": "P hanya positif Benedict, jadi berisi gula pereduksi seperti glukosa. Q hanya positif lugol, jadi berisi amilum seperti tepung tapioka. R hanya positif biuret, jadi berisi protein seperti putih telur. S hanya positif Sudan III, jadi berisi lemak seperti minyak goreng."
+    },
+    {
+      "id": "15a-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Larutan X diuji: dengan lugol tetap cokelat kekuningan dan dengan Benedict tetap biru. Larutan X lalu dididihkan bersama sedikit asam, dinetralkan, dan diuji Benedict lagi; kali ini terbentuk endapan merah bata. Larutan X kemungkinan besar berisi ....",
+      "opsi": [
+        "glukosa",
+        "sukrosa",
+        "amilum",
+        "maltosa"
+      ],
+      "kunci": 1,
+      "pembahasan": "Sukrosa bukan gula pereduksi sehingga uji Benedict awalnya negatif. Setelah dididihkan dengan asam, sukrosa terurai menjadi glukosa dan fruktosa yang mereduksi Benedict menjadi merah bata. Glukosa dan maltosa adalah gula pereduksi sehingga uji Benedict awalnya sudah positif, sedangkan amilum akan memberi warna biru kehitaman dengan lugol."
+    },
+    {
+      "id": "15a-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada seorang pasien, tripsinogen sudah berubah menjadi tripsin aktif ketika masih berada di dalam pankreas. Akibat yang paling mungkin adalah ....",
+      "opsi": [
+        "protein di lambung tidak dapat dicerna oleh enzim pepsin",
+        "pencernaan protein makin baik tanpa dampak bagi pankreas",
+        "lemak tidak teremulsi karena empedu berhenti dihasilkan",
+        "jaringan pankreas tercerna sendiri sehingga meradang berat"
+      ],
+      "kunci": 3,
+      "pembahasan": "Tripsin memotong protein, termasuk protein penyusun sel pankreas sendiri. Karena itu tripsin dikeluarkan dalam bentuk tidak aktif (tripsinogen) dan baru diaktifkan oleh enterokinase di usus halus. Jika aktif terlalu dini, pankreas tercerna sendiri dan terjadi radang berat (pankreatitis). Pepsin di lambung dan empedu dari hati tidak bergantung pada tripsin."
+    },
+    {
+      "id": "15a-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Setelah seseorang makan gorengan yang berlemak, kantong empedunya berkontraksi dan mengeluarkan empedu ke duodenum. Hormon yang memicu peristiwa ini dan tempat pembuatannya adalah ....",
+      "opsi": [
+        "gastrin, dibuat oleh sel dinding lambung",
+        "sekretin, dibuat oleh sel kelenjar pankreas",
+        "kolesistokinin, dibuat oleh dinding duodenum",
+        "kolesistokinin, dibuat oleh sel-sel hati"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kolesistokinin (CCK) dibuat dinding duodenum ketika lemak dan protein masuk duodenum. Hormon ini membuat kantong empedu berkontraksi dan pankreas mengeluarkan enzim. Gastrin merangsang sekresi HCl di lambung, sedangkan sekretin dibuat dinding duodenum (bukan pankreas) dan merangsang getah kaya bikarbonat."
+    },
+    {
+      "id": "15a-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dalam sebuah model sederhana, luas dinding dalam usus halus tanpa lipatan adalah 0,5 m². Lipatan dinding memperluas permukaan 3 kali, vili memperluas lagi 10 kali, dan mikrovili memperluas lagi 20 kali. Luas permukaan penyerapan menurut model ini adalah ....",
+      "opsi": [
+        "300 m²",
+        "16,5 m²",
+        "15 m²",
+        "600 m²"
+      ],
+      "kunci": 0,
+      "pembahasan": "Perluasan bertingkat dikalikan, bukan dijumlahkan: 0,5 m² × 3 × 10 × 20 = 300 m². Jawaban 16,5 m² muncul jika faktornya dijumlahkan (3 + 10 + 20 = 33, lalu × 0,5), sedangkan 600 m² lupa mengalikan dengan luas awal 0,5 m². Luas yang sangat besar ini membuat penyerapan sari makanan berlangsung efisien."
+    },
+    {
+      "id": "15a-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Saluran empedu seorang pasien tersumbat batu selama berbulan-bulan. Selain sulit mencerna lemak, pasien itu mudah mengalami perdarahan yang lama berhenti. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "penyerapan vitamin K terganggu karena vitamin ini larut dalam lemak",
+        "penyerapan vitamin C terganggu karena vitamin ini larut dalam lemak",
+        "kadar zat besi naik sehingga darah menjadi lebih encer dari biasanya",
+        "kalsium tertahan di kantong empedu sehingga darah tidak dapat membeku"
+      ],
+      "kunci": 0,
+      "pembahasan": "Tanpa empedu, lemak tidak teremulsi dan penyerapannya terganggu, termasuk vitamin yang larut dalam lemak (A, D, E, K). Vitamin K diperlukan dalam pembentukan faktor pembekuan darah, sehingga kekurangannya membuat darah sukar membeku. Vitamin C larut dalam air, jadi penyerapannya tidak bergantung pada empedu."
+    },
+    {
+      "id": "15a-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Oralit berisi campuran garam dan gula dalam takaran tertentu. Gula dalam oralit membantu mengatasi dehidrasi karena ....",
+      "opsi": [
+        "glukosa memberi energi sehingga usus berhenti mengeluarkan cairan",
+        "glukosa membunuh kuman penyebab diare di dalam usus besar",
+        "glukosa diserap bersama natrium, lalu air ikut masuk mengikuti garam",
+        "glukosa menutup pori dinding usus sehingga air tidak keluar"
+      ],
+      "kunci": 2,
+      "pembahasan": "Dinding usus memiliki protein pengangkut yang memindahkan glukosa bersama natrium ke dalam sel. Garam yang terserap menarik air, sehingga cairan tubuh pulih lebih cepat. Karena itu oralit yang terlalu manis atau terlalu asin malah kurang efektif; glukosa tidak membunuh kuman dan tidak menutup pori dinding usus."
+    },
+    {
+      "id": "15a-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Hepatitis A dan hepatitis B sama-sama menyerang hati, tetapi cara penularannya berbeda. Pasangan upaya pencegahan yang paling tepat adalah ....",
+      "opsi": [
+        "hepatitis A: tidak berbagi jarum suntik; hepatitis B: air minum dan makanan bersih",
+        "hepatitis A: air minum dan makanan bersih; hepatitis B: tidak berbagi jarum suntik",
+        "hepatitis A: mengurangi makanan berlemak; hepatitis B: menghindari makanan asam",
+        "hepatitis A: menggosok gigi teratur; hepatitis B: makan sayur setiap hari"
+      ],
+      "kunci": 1,
+      "pembahasan": "Virus hepatitis A (dan E) menular lewat makanan dan air yang tercemar, sehingga dicegah dengan air dan makanan bersih serta mencuci tangan. Virus hepatitis B (dan C) menular lewat darah dan cairan tubuh, sehingga dicegah dengan tidak berbagi jarum suntik atau alat yang terkena darah. Pilihan yang menukar keduanya membalik jalur penularannya."
+    },
+    {
+      "id": "15a-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Saat anak sapi menyusu, alur esofagus di dinding retikulum menutup menjadi saluran sehingga susu langsung mengalir ke abomasum. Manfaat utama mekanisme ini adalah ....",
+      "opsi": [
+        "susu diubah menjadi selulosa oleh mikroba agar mudah disimpan di rumen",
+        "susu dikunyah ulang di mulut agar lemaknya teremulsi dengan sempurna",
+        "susu diserap langsung di retikulum sehingga tidak perlu dicerna lagi",
+        "susu tidak difermentasi mikroba rumen dan dapat dicerna enzim di abomasum"
+      ],
+      "kunci": 3,
+      "pembahasan": "Abomasum adalah lambung sejati yang menghasilkan enzim, termasuk renin dan pepsin yang mencerna protein susu. Jika susu masuk rumen, gizinya akan difermentasi mikroba sehingga sebagian terbuang menjadi gas dan asam lemak. Susu tidak dikunyah ulang dan tidak diserap di retikulum."
+    },
+    {
+      "id": "15a-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang penyerapan sari makanan berikut.\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Asam amino diserap ke dalam pembuluh kil pada vili.",
+        "Glukosa diserap ke kapiler darah vili lalu dibawa vena porta ke hati.",
+        "Darah dari usus halus langsung menuju jantung tanpa melewati hati.",
+        "Vitamin A dan asam lemak diangkut melalui pembuluh kil."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena asam amino masuk kapiler darah, bukan pembuluh kil. Pernyataan (2) benar karena glukosa masuk kapiler vili lalu vena porta hepatika menuju hati. Pernyataan (3) salah karena darah dari usus lebih dulu melewati hati lewat vena porta. Pernyataan (4) benar karena zat yang larut dalam lemak, termasuk vitamin A dan asam lemak, masuk pembuluh kil."
+    },
+    {
+      "id": "15a-41",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang gangguan gizi berikut.\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Bengkak pada kwashiorkor terjadi karena kadar albumin darah rendah.",
+        "Marasmus terjadi karena kekurangan energi dan protein dalam waktu lama.",
+        "Pada obesitas, kelebihan energi disimpan sebagai trigliserida di jaringan lemak.",
+        "Pada marasmus, tubuh membakar cadangan lemak lalu protein otot untuk energi."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena albumin yang rendah membuat cairan merembes dari pembuluh ke jaringan. Pernyataan (2) benar karena marasmus adalah kekurangan energi dan protein sekaligus dalam waktu lama. Pernyataan (3) benar karena kelebihan energi disimpan sebagai trigliserida di jaringan adiposa. Pernyataan (4) benar karena saat kekurangan energi tubuh membongkar lemak lalu otot, sehingga penderita sangat kurus. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "15a-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Serat makanan hampir tidak menyumbang energi bagi tubuh manusia.",
+      "alasan": "Serat makanan menambah volume feses dan mempercepat gerak usus.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: serat seperti selulosa tidak dapat dicerna enzim manusia sehingga tidak menyumbang energi berarti. Alasan juga benar: serat menambah volume feses dan mempercepat gerak usus. Namun alasan tidak menjelaskan pernyataan, karena penyebab serat tidak menghasilkan energi adalah tidak adanya enzim selulase pada manusia."
+    },
+    {
+      "id": "15a-43",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Pepsin bekerja paling baik di dalam lambung yang sangat asam.",
+      "alasan": "HCl adalah enzim yang memotong ikatan peptida pada protein.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: pepsin memiliki pH optimum yang rendah, sesuai dengan pH lambung sekitar 1,5 sampai 3. Alasan salah: HCl bukan enzim; HCl mengaktifkan pepsinogen dan membuka lipatan protein, sedangkan yang memotong ikatan peptida adalah pepsin."
+    },
+    {
+      "id": "15a-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Kubus putih telur rebus yang sama besar dimasukkan ke lima tabung dan disimpan selama 24 jam. Persentase kubus yang tercerna:\nTabung 1: pepsin + HCl, 37 °C, 90%\nTabung 2: pepsin + air (pH 7), 37 °C, 5%\nTabung 3: pepsin yang dididihkan + HCl, 37 °C, 3%\nTabung 4: HCl saja, 37 °C, 4%\nTabung 5: pepsin + HCl, 5 °C, 20%\nPasangan tabung yang paling tepat untuk membuktikan bahwa yang mencerna protein adalah pepsin, bukan HCl, adalah ....",
+      "opsi": [
+        "tabung 1 dan tabung 2",
+        "tabung 1 dan tabung 4",
+        "tabung 1 dan tabung 5",
+        "tabung 2 dan tabung 3"
+      ],
+      "kunci": 1,
+      "pembahasan": "Tabung 1 dan 4 hanya berbeda pada ada atau tidaknya pepsin, dengan HCl, suhu, dan waktu yang sama. Karena tabung 1 mencerna 90% sedangkan tabung 4 hanya 4%, yang mencerna protein adalah pepsin. Pasangan 1 dan 2 menguji pengaruh pH, pasangan 1 dan 5 menguji pengaruh suhu, sedangkan tabung 2 dan 3 berbeda dua variabel sekaligus."
+    },
+    {
+      "id": "15a-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang remaja setiap hari mengonsumsi 300 g karbohidrat, 70 g protein, dan 60 g lemak, sedangkan energi yang ia gunakan 2.470 kkal per hari. Jika kekurangan energi seluruhnya ditutup dengan membakar lemak tubuh (9 kkal/g), massa lemak tubuh yang terbakar selama 30 hari adalah ....",
+      "opsi": [
+        "3,4 kg",
+        "1,5 kg",
+        "0,05 kg",
+        "13,5 kg"
+      ],
+      "kunci": 1,
+      "pembahasan": "Energi asupan = 300 × 4 + 70 × 4 + 60 × 9 = 1.200 + 280 + 540 = 2.020 kkal. Kekurangan energi = 2.470 − 2.020 = 450 kkal per hari, sehingga selama 30 hari 13.500 kkal. Massa lemak = 13.500 ÷ 9 = 1.500 g = 1,5 kg. Jawaban 3,4 kg muncul jika dibagi 4, dan 0,05 kg hanya untuk satu hari."
+    },
+    {
+      "id": "15a-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sapi dan kuda sama-sama memakan rumput. Kuda memfermentasi selulosa di sekum yang besar, sesudah usus halus, sedangkan sapi memfermentasinya di rumen. Untuk mendapatkan gizi yang sama, kuda perlu makan lebih banyak. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "kuda tidak memiliki mikroba sama sekali sehingga selulosa keluar tanpa difermentasi",
+        "protein mikroba kuda dibentuk sesudah usus halus sehingga banyak terbuang bersama feses",
+        "lambung kuda menghasilkan enzim selulase yang lebih lemah daripada selulase sapi",
+        "kuda tidak memiliki usus halus sehingga semua zat diserap di usus besar saja"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada sapi, mikroba rumen ikut terbawa ke abomasum dan usus halus sehingga dicerna menjadi sumber protein. Pada kuda, mikroba dan hasil fermentasi terbentuk di sekum setelah melewati usus halus, tempat utama pencernaan enzim dan penyerapan, sehingga protein mikroba sebagian besar terbuang. Kuda tetap memiliki mikroba di sekum dan tidak menghasilkan selulase sendiri."
+    },
+    {
+      "id": "15a-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Larutan uji dimasukkan ke potongan usus halus hewan percobaan, lalu volume air yang diserap diukur.\nLarutan 1: glukosa + NaCl, 10 mL/jam\nLarutan 2: glukosa tanpa natrium, 2 mL/jam\nLarutan 3: NaCl tanpa glukosa, 4 mL/jam\nKesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "penyerapan air hanya bergantung pada glukosa, tidak pada natrium",
+        "natrium menghambat penyerapan glukosa sehingga air tertahan",
+        "garam dan gula diserap terpisah tanpa saling memengaruhi",
+        "glukosa dan natrium saling membantu penyerapan, dan air ikut terserap"
+      ],
+      "kunci": 3,
+      "pembahasan": "Penyerapan air paling besar jika glukosa dan natrium ada bersama (10 mL/jam), lebih besar daripada jumlah keduanya secara terpisah (2 + 4 = 6 mL/jam). Hal ini sesuai dengan protein pengangkut yang memindahkan glukosa bersama natrium, lalu air mengikuti zat terlarut. Prinsip ini menjadi dasar pembuatan oralit."
+    },
+    {
+      "id": "15a-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Pada tahun 1902, Bayliss dan Starling memutus semua saraf yang menuju sepotong usus halus anjing. Saat asam dimasukkan ke usus itu, pankreas tetap mengeluarkan getahnya. Ekstrak dinding usus yang dicampur asam lalu disuntikkan ke pembuluh darah juga membuat pankreas mengeluarkan getah. Kesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "dinding usus melepas zat kimia yang dibawa darah dan merangsang pankreas",
+        "pankreas dirangsang oleh saraf yang tidak ikut terputus dari usus",
+        "asam lambung masuk ke pankreas melalui darah lalu melarutkan getahnya",
+        "pankreas mengeluarkan getah terus-menerus tanpa pengaturan apa pun"
+      ],
+      "kunci": 0,
+      "pembahasan": "Karena sekresi pankreas tetap terjadi setelah semua saraf diputus, rangsangnya tidak lewat saraf. Ekstrak dinding usus yang disuntikkan ke darah memberikan efek yang sama, berarti dinding usus membuat zat kimia yang dibawa darah ke pankreas. Zat itu kemudian dinamai sekretin, hormon pertama yang ditemukan. Jika pankreas mengeluarkan getah tanpa pengaturan, ekstrak usus tidak akan menghasilkan perubahan."
+    },
+    {
+      "id": "15a-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Tiga enzim pencernaan (P, Q, dan R) diuji di laboratorium dengan hasil berikut.\nEnzim P: mencerna amilum pada pH 7, tidak mencerna pada pH 2.\nEnzim Q: mencerna putih telur pada pH 2, tidak mencerna pada pH 8.\nEnzim R: mencerna putih telur pada pH 8 hanya setelah ditambah enterokinase, dan tidak mencerna pada pH 2.\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Enzim P kemungkinan pepsin karena aktif pada pH 7.",
+        "Enzim Q bekerja paling baik di dalam duodenum.",
+        "Enzim R dihasilkan oleh kelenjar di dinding lambung.",
+        "Enzim R kemungkinan tripsin yang disekresikan dalam bentuk tidak aktif."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena P mencerna amilum pada pH netral, jadi P adalah amilase (ptialin atau amilase pankreas), sedangkan pepsin mencerna protein. Pernyataan (2) salah karena Q mencerna protein pada pH 2, ciri pepsin yang bekerja di lambung, sedangkan duodenum bersuasana basa. Pernyataan (3) salah karena R aktif setelah enterokinase dan bekerja pada pH basa, ciri tripsin dari pankreas. Pernyataan (4) benar karena tripsin disekresikan sebagai tripsinogen dan diaktifkan enterokinase."
+    },
+    {
+      "id": "15a-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Kelinci yang dicegah memakan kembali feses lunaknya akan memperoleh protein mikroba lebih banyak.",
+      "alasan": "Fermentasi selulosa pada kelinci terjadi di rumen, sebelum makanan mencapai lambung sejati.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: protein mikroba kelinci terbentuk di sekum dan keluar bersama feses lunak, sehingga kelinci yang dicegah memakannya kembali justru kehilangan protein itu. Alasan juga salah: kelinci tidak memiliki rumen; fermentasinya terjadi di sekum yang letaknya sesudah usus halus."
+    }
+  ]
+}

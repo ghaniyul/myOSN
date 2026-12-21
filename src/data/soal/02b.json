@@ -1,0 +1,670 @@
+{
+  "id": "02b",
+  "judul": "Reaksi Kimia, Asam Basa Garam, dan Zat Aditif",
+  "soal": [
+    {
+      "id": "02b-01",
+      "level": "OSK",
+      "teks": "Perhatikan peristiwa berikut.\n(1) lilin meleleh ketika dinyalakan\n(2) kertas terbakar menjadi abu\n(3) susu basi berbau asam\n(4) garam larut dalam air\nPeristiwa yang merupakan perubahan kimia adalah ....",
+      "opsi": [
+        "(1) dan (4)",
+        "(1) dan (2)",
+        "(3) dan (4)",
+        "(2) dan (3)"
+      ],
+      "kunci": 3,
+      "pembahasan": "Perubahan kimia menghasilkan zat baru dengan sifat berbeda. Kertas terbakar menghasilkan abu, CO₂, dan uap air, sedangkan susu basi menghasilkan asam laktat. Lilin meleleh dan garam larut hanya mengubah wujud atau keadaan zat tanpa membentuk zat baru, sehingga termasuk perubahan fisika."
+    },
+    {
+      "id": "02b-02",
+      "level": "OSK",
+      "teks": "Pembakaran gas propana dituliskan dengan persamaan reaksi:\nC₃H₈ + a O₂ → b CO₂ + c H₂O\nNilai a, b, dan c agar persamaan setara berturut-turut adalah ....",
+      "opsi": [
+        "5, 3, dan 4",
+        "7, 3, dan 4",
+        "4, 3, dan 4",
+        "5, 3, dan 8"
+      ],
+      "kunci": 0,
+      "pembahasan": "Setarakan C dulu: 3 atom C di kiri sehingga b = 3. Setarakan H: 8 atom H sehingga c = 4 (karena tiap H₂O memuat 2 H). Atom O di kanan = 3 × 2 + 4 × 1 = 10, sehingga a = 10/2 = 5. Nilai c = 8 muncul karena lupa bahwa satu molekul air memuat dua atom H."
+    },
+    {
+      "id": "02b-03",
+      "level": "OSK",
+      "teks": "Sebanyak 2,4 g pita magnesium dibakar di udara terbuka dan menghasilkan 4,0 g magnesium oksida. Pernyataan yang benar adalah ....",
+      "opsi": [
+        "hukum kekekalan massa tidak berlaku karena massa hasil bertambah",
+        "massa oksigen yang bereaksi 6,4 g",
+        "massa oksigen yang bereaksi 1,6 g dan hukum kekekalan massa tetap berlaku",
+        "massa bertambah karena magnesium menyerap kalor dari api"
+      ],
+      "kunci": 2,
+      "pembahasan": "Magnesium bereaksi dengan oksigen dari udara, jadi massa pereaksi adalah massa Mg ditambah O₂. Massa oksigen = 4,0 − 2,4 = 1,6 g. Massa total sebelum dan sesudah reaksi tetap sama, hanya oksigen dari udara tidak ikut ditimbang di awal. Kalor tidak memiliki massa sehingga tidak dapat menambah massa zat."
+    },
+    {
+      "id": "02b-04",
+      "level": "OSK",
+      "teks": "Tiga larutan diuji dengan kertas lakmus.\nLarutan P: lakmus merah tetap merah, lakmus biru menjadi merah.\nLarutan Q: lakmus merah menjadi biru, lakmus biru tetap biru.\nLarutan R: kedua lakmus tidak berubah warna.\nLarutan P, Q, dan R berturut-turut yang mungkin adalah ....",
+      "opsi": [
+        "air sabun, cuka, larutan gula",
+        "cuka, air sabun, larutan gula",
+        "air jeruk, larutan gula, air kapur",
+        "larutan garam dapur, air kapur, cuka"
+      ],
+      "kunci": 1,
+      "pembahasan": "P memerahkan lakmus biru sehingga bersifat asam (cuka). Q membirukan lakmus merah sehingga bersifat basa (air sabun). R tidak mengubah kedua lakmus sehingga netral (larutan gula). Air kapur bersifat basa, jadi tidak cocok untuk R yang netral."
+    },
+    {
+      "id": "02b-05",
+      "level": "OSK",
+      "teks": "Makanan yang dikunyah halus lebih cepat dicerna daripada makanan yang langsung ditelan dalam potongan besar. Faktor laju reaksi yang paling tepat menjelaskan hal ini adalah ....",
+      "opsi": [
+        "suhu makanan naik karena dikunyah",
+        "konsentrasi enzim pencernaan bertambah",
+        "energi aktivasi reaksi pencernaan menjadi lebih kecil",
+        "luas permukaan sentuh makanan dengan enzim pencernaan bertambah"
+      ],
+      "kunci": 3,
+      "pembahasan": "Mengunyah memecah makanan menjadi potongan kecil sehingga total luas permukaannya bertambah. Semakin luas permukaan, semakin banyak tumbukan antara molekul makanan dan enzim, sehingga reaksi lebih cepat. Mengunyah tidak menambah jumlah enzim dan tidak mengubah energi aktivasi; penurunan energi aktivasi adalah peran enzim itu sendiri."
+    },
+    {
+      "id": "02b-06",
+      "level": "OSK",
+      "teks": "Label minuman kemasan memuat komposisi: air, gula, natrium benzoat, tartrazin (CI 19140), aspartam, dan perisa jeruk. Pasangan zat aditif dan fungsinya yang benar adalah ....",
+      "opsi": [
+        "natrium benzoat sebagai pengawet",
+        "tartrazin sebagai pemanis",
+        "aspartam sebagai pengawet",
+        "perisa jeruk sebagai pewarna"
+      ],
+      "kunci": 0,
+      "pembahasan": "Natrium benzoat menghambat pertumbuhan mikroorganisme sehingga berfungsi sebagai pengawet. Tartrazin adalah pewarna sintetis kuning (kode CI menunjukkan zat warna). Aspartam adalah pemanis buatan, dan perisa berfungsi memberi aroma serta rasa, bukan warna."
+    },
+    {
+      "id": "02b-07",
+      "level": "OSP",
+      "teks": "Sebanyak 10 g batu kapur (CaCO₃) direaksikan dengan asam klorida berlebih:\nCaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂\nJika Ar Ca = 40, C = 12, O = 16, massa gas CO₂ yang dihasilkan adalah ....",
+      "opsi": [
+        "2,2 g",
+        "8,8 g",
+        "4,4 g",
+        "44 g"
+      ],
+      "kunci": 2,
+      "pembahasan": "Mr CaCO₃ = 40 + 12 + 3 × 16 = 100, sehingga 10 g CaCO₃ = 0,1 mol. Perbandingan koefisien CaCO₃ : CO₂ = 1 : 1, jadi CO₂ yang terbentuk 0,1 mol. Mr CO₂ = 44, sehingga massanya 0,1 × 44 = 4,4 g. Jawaban 8,8 g muncul jika koefisien HCl (2) keliru dipakai untuk CO₂."
+    },
+    {
+      "id": "02b-08",
+      "level": "OSP",
+      "teks": "Perbandingan massa hidrogen dan oksigen dalam air adalah 1 : 8. Sebanyak 10 g gas hidrogen direaksikan dengan 64 g gas oksigen. Hasil reaksinya adalah ....",
+      "opsi": [
+        "74 g air tanpa sisa pereaksi",
+        "72 g air dan sisa 2 g oksigen",
+        "72 g air dan sisa 2 g hidrogen",
+        "90 g air dan sisa 16 g oksigen"
+      ],
+      "kunci": 2,
+      "pembahasan": "Untuk 64 g oksigen diperlukan 64/8 = 8 g hidrogen. Hidrogen tersedia 10 g, jadi oksigen habis dan hidrogen tersisa 10 − 8 = 2 g. Air yang terbentuk 8 + 64 = 72 g. Jawaban 74 g air mengabaikan hukum perbandingan tetap (Proust): hidrogen dan oksigen hanya bergabung dengan perbandingan massa 1 : 8, sehingga pereaksi yang berlebih akan bersisa."
+    },
+    {
+      "id": "02b-09",
+      "level": "OSP",
+      "teks": "Deret keaktifan logam: K, Ba, Ca, Na, Mg, Al, Zn, Fe, Ni, Sn, Pb, (H), Cu, Hg, Ag, Pt, Au.\nPerhatikan percobaan berikut.\n(1) paku besi dicelupkan ke larutan CuSO₄\n(2) kawat tembaga dicelupkan ke larutan FeSO₄\n(3) logam seng dimasukkan ke larutan HCl\n(4) logam perak dimasukkan ke larutan HCl\nPercobaan yang menghasilkan reaksi adalah ....",
+      "opsi": [
+        "(1) dan (3)",
+        "(2) dan (4)",
+        "(1) dan (2)",
+        "(3) dan (4)"
+      ],
+      "kunci": 0,
+      "pembahasan": "Logam yang terletak di sebelah kiri dapat mendesak ion logam di sebelah kanannya. Fe di kiri Cu sehingga mendesak Cu dari CuSO₄, dan Zn di kiri H sehingga bereaksi dengan HCl melepaskan gas H₂. Cu di kanan Fe tidak dapat mendesak Fe, dan Ag di kanan H tidak bereaksi dengan HCl."
+    },
+    {
+      "id": "02b-10",
+      "level": "OSP",
+      "teks": "Kurva I pada gambar menunjukkan volume CO₂ yang dihasilkan ketika 2 g kepingan marmer direaksikan dengan HCl berlebih pada suhu kamar. Percobaan diulang dengan 2 g serbuk marmer, sedangkan HCl dan suhunya sama. Kurva yang sesuai untuk percobaan kedua adalah ....",
+      "opsi": [
+        "kurva I",
+        "kurva III",
+        "kurva IV",
+        "kurva II"
+      ],
+      "kunci": 3,
+      "pembahasan": "Serbuk memiliki luas permukaan lebih besar sehingga reaksi lebih cepat, terlihat dari kurva yang lebih curam di awal. Massa marmer sama dan HCl berlebih, sehingga jumlah CO₂ akhir tetap sama, yaitu 60 mL. Kurva II memenuhi keduanya. Kurva IV memang curam, tetapi volume akhirnya dua kali lipat, yang hanya mungkin jika massa marmer juga dua kali lipat.",
+      "gambar": {
+        "file": "02b-10.png",
+        "alt": "Grafik volume CO₂ terhadap waktu untuk empat kurva: I naik perlahan menuju 60 mL, II naik cepat menuju 60 mL, III naik perlahan menuju 30 mL, IV naik cepat menuju 120 mL"
+      }
+    },
+    {
+      "id": "02b-11",
+      "level": "OSP",
+      "teks": "Sebanyak 20 mL larutan NaOH 0,1 M dinetralkan dengan larutan H₂SO₄ 0,05 M:\n2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O\nVolume larutan H₂SO₄ yang diperlukan adalah ....",
+      "opsi": [
+        "40 mL",
+        "20 mL",
+        "10 mL",
+        "80 mL"
+      ],
+      "kunci": 1,
+      "pembahasan": "Mol NaOH = 20 mL × 0,1 M = 2 mmol. Menurut koefisien, H₂SO₄ yang diperlukan setengahnya, yaitu 1 mmol. Volume H₂SO₄ = 1 mmol ÷ 0,05 M = 20 mL. Jawaban 40 mL muncul jika perbandingan 1 : 1 dipakai, lupa bahwa satu molekul H₂SO₄ melepaskan dua ion H⁺."
+    },
+    {
+      "id": "02b-12",
+      "level": "OSP",
+      "teks": "Air hujan di suatu kota industri memiliki pH 4, sedangkan air sumur di desa memiliki pH 6. Dibandingkan air sumur, konsentrasi ion H⁺ dalam air hujan tersebut ....",
+      "opsi": [
+        "100 kali lebih besar",
+        "2 kali lebih besar",
+        "1,5 kali lebih besar",
+        "100 kali lebih kecil"
+      ],
+      "kunci": 0,
+      "pembahasan": "Skala pH bersifat logaritmik: penurunan pH sebesar 1 berarti konsentrasi H⁺ naik 10 kali. Selisih pH 6 − 4 = 2, sehingga konsentrasi H⁺ naik 10² = 100 kali. Angka 2 kali dan 1,5 kali muncul dari membandingkan angka pH secara langsung. Semakin kecil pH, semakin asam, jadi konsentrasinya lebih besar, bukan lebih kecil."
+    },
+    {
+      "id": "02b-13",
+      "level": "OSN",
+      "teks": "Tiga larutan garam X, Y, dan Z dengan konsentrasi sama diuji dengan lakmus. Larutan X memerahkan lakmus biru, larutan Y tidak mengubah warna kedua lakmus, dan larutan Z membirukan lakmus merah. Garam yang tersedia adalah NH₄Cl, NaCl, dan Na₂CO₃. Pasangan yang benar adalah ....",
+      "opsi": [
+        "X = Na₂CO₃, Y = NaCl, Z = NH₄Cl",
+        "X = NaCl, Y = NH₄Cl, Z = Na₂CO₃",
+        "X = NH₄Cl, Y = NaCl, Z = Na₂CO₃",
+        "X = NH₄Cl, Y = Na₂CO₃, Z = NaCl"
+      ],
+      "kunci": 2,
+      "pembahasan": "Sifat larutan garam ditentukan oleh asam dan basa pembentuknya. NH₄Cl berasal dari basa lemah (NH₃) dan asam kuat (HCl), sehingga larutannya asam. NaCl berasal dari asam kuat dan basa kuat, sehingga netral. Na₂CO₃ berasal dari basa kuat (NaOH) dan asam lemah (H₂CO₃), sehingga larutannya basa. Anggapan bahwa semua garam netral adalah miskonsepsi."
+    },
+    {
+      "id": "02b-14",
+      "level": "OSN",
+      "teks": "Sebanyak 5,4 g aluminium (Ar Al = 27) dimasukkan ke dalam larutan yang mengandung 0,3 mol HCl:\n2Al + 6HCl → 2AlCl₃ + 3H₂\nVolume gas hidrogen yang dihasilkan pada keadaan standar (1 mol gas = 22,4 L) adalah ....",
+      "opsi": [
+        "6,72 L",
+        "3,36 L",
+        "2,24 L",
+        "4,48 L"
+      ],
+      "kunci": 1,
+      "pembahasan": "Mol Al = 5,4/27 = 0,2 mol, yang memerlukan 0,6 mol HCl. HCl hanya 0,3 mol, jadi HCl adalah pereaksi pembatas. H₂ = (3/6) × 0,3 = 0,15 mol, dan volumenya 0,15 × 22,4 = 3,36 L. Jawaban 6,72 L muncul jika perhitungan berdasarkan Al (0,3 mol H₂), padahal Al tidak habis bereaksi."
+    },
+    {
+      "id": "02b-15",
+      "level": "OSN",
+      "teks": "Seorang siswa melarutkan amonium nitrat ke dalam 50 g air bersuhu 25 °C di dalam gelas plastik. Setelah semua larut, suhu larutan menjadi 18 °C. Jika kalor jenis larutan dianggap sama dengan air (4,2 J/g°C) dan pertukaran kalor dengan udara diabaikan, kesimpulan yang tepat adalah ....",
+      "opsi": [
+        "proses pelarutan bersifat eksoterm dan melepas kalor sekitar 1.470 J ke air",
+        "proses pelarutan bersifat endoterm dan menyerap kalor sekitar 3.780 J dari air",
+        "proses pelarutan bersifat endoterm dan melepas dingin sekitar 1.470 J ke air",
+        "proses pelarutan bersifat endoterm dan menyerap kalor sekitar 1.470 J dari air"
+      ],
+      "kunci": 3,
+      "pembahasan": "Suhu air (lingkungan) turun, berarti kalor berpindah dari air ke zat yang melarut, sehingga prosesnya endoterm. Kalor yang diserap Q = m × c × ΔT = 50 × 4,2 × 7 = 1.470 J. Nilai 3.780 J muncul jika memakai suhu akhir 18 °C sebagai ΔT. Dingin bukan bentuk energi yang dapat dilepaskan; yang berpindah selalu kalor."
+    },
+    {
+      "id": "02b-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dina mengamati dua gelas.\nGelas I: air dipanaskan sampai mendidih sehingga muncul banyak gelembung.\nGelas II: tablet effervescent dimasukkan ke air, muncul gelembung, dan gelas terasa dingin.\nPernyataan yang tepat adalah ....",
+      "opsi": [
+        "keduanya perubahan kimia karena sama-sama menghasilkan gelembung",
+        "gelas I perubahan fisika, gelas II perubahan kimia yang endoterm",
+        "gelas I perubahan kimia, gelas II perubahan fisika yang eksoterm",
+        "gelas I perubahan fisika, gelas II perubahan kimia yang eksoterm"
+      ],
+      "kunci": 1,
+      "pembahasan": "Gelembung pada air mendidih adalah uap air, zat yang sama dengan airnya, jadi gelas I perubahan fisika. Effervescent menghasilkan gas CO₂ (zat baru) dan menyerap kalor dari lingkungan sehingga gelas terasa dingin, jadi gelas II reaksi kimia endoterm. Munculnya gelembung saja tidak membuktikan reaksi kimia, dan gelas yang terasa dingin menandakan endoterm, bukan eksoterm."
+    },
+    {
+      "id": "02b-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Jumlah atom oksigen dalam 2Ca(NO₃)₂ adalah ....",
+      "opsi": [
+        "6",
+        "16",
+        "3",
+        "12"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dalam satu Ca(NO₃)₂ terdapat 2 gugus NO₃, sehingga atom O = 2 × 3 = 6. Koefisien 2 mengalikan seluruh rumus, jadi O = 2 × 6 = 12. Jawaban 6 lupa mengalikan koefisien, sedangkan 16 adalah jumlah atom N dan O sekaligus."
+    },
+    {
+      "id": "02b-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pembakaran sempurna etanol dituliskan:\nC₂H₅OH + x O₂ → 2CO₂ + 3H₂O\nAgar persamaan setara, nilai x adalah ....",
+      "opsi": [
+        "3",
+        "6",
+        "7",
+        "2"
+      ],
+      "kunci": 0,
+      "pembahasan": "Atom O di ruas kanan = 2 × 2 + 3 × 1 = 7. Di ruas kiri, etanol sudah menyumbang 1 atom O, jadi O₂ harus menyumbang 6 atom, berarti x = 6/2 = 3. Jawaban 7 atau 6 muncul jika atom O di dalam etanol lupa dihitung atau koefisien tidak dibagi 2."
+    },
+    {
+      "id": "02b-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebanyak 4,2 g soda kue dimasukkan ke dalam labu berisi cuka berlebih, lalu labu segera ditutup rapat. Massa labu beserta isinya 154,2 g. Setelah reaksi selesai, tutup dibuka sebentar sehingga gas keluar, lalu labu ditimbang lagi dan massanya 152,0 g. Massa gas CO₂ yang terbentuk adalah ....",
+      "opsi": [
+        "4,2 g",
+        "0 g karena massa selalu kekal",
+        "2,2 g",
+        "1,1 g"
+      ],
+      "kunci": 2,
+      "pembahasan": "Selama labu tertutup, massa tetap 154,2 g sesuai hukum Lavoisier. Setelah tutup dibuka, gas CO₂ lepas sehingga massa berkurang 154,2 − 152,0 = 2,2 g, yaitu massa CO₂. Massa tidak tetap setelah dibuka karena sistemnya menjadi terbuka, dan 4,2 g adalah massa soda kue, bukan massa gasnya."
+    },
+    {
+      "id": "02b-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Makanan yang disimpan di dalam kulkas lebih lambat membusuk daripada di suhu ruang. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "suhu rendah memperbesar luas permukaan sentuh makanan dengan udara",
+        "suhu rendah menaikkan energi aktivasi reaksi pembusukan makanan",
+        "suhu rendah mengurangi jumlah tumbukan efektif pada reaksi pembusukan",
+        "suhu rendah menghentikan seluruh reaksi kimia di dalam makanan"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada suhu rendah, partikel bergerak lebih lambat sehingga lebih sedikit tumbukan yang energinya melampaui energi aktivasi, akibatnya laju pembusukan turun. Energi aktivasi adalah sifat reaksi yang tidak berubah karena suhu, dan reaksi tetap berjalan pelan, tidak berhenti sama sekali."
+    },
+    {
+      "id": "02b-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Asam yang terdapat pada gigitan semut dan dipakai untuk menggumpalkan getah karet (lateks) adalah ....",
+      "opsi": [
+        "asam format",
+        "asam asetat",
+        "asam laktat",
+        "asam sitrat"
+      ],
+      "kunci": 0,
+      "pembahasan": "Asam format (HCOOH) disebut juga asam semut dan dipakai sebagai penggumpal lateks. Asam asetat ada pada cuka, asam laktat pada yoghurt dan otot yang lelah, sedangkan asam sitrat pada jeruk."
+    },
+    {
+      "id": "02b-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Obat maag tertentu mengandung aluminium hidroksida yang menetralkan asam lambung (HCl). Persamaan reaksi setara yang benar adalah ....",
+      "opsi": [
+        "Al(OH)₃ + HCl → AlCl₃ + H₂O",
+        "Al(OH)₃ + 3HCl → AlCl₃ + 3H₂",
+        "2Al(OH)₃ + 3HCl → Al₂Cl₃ + 3H₂O",
+        "Al(OH)₃ + 3HCl → AlCl₃ + 3H₂O"
+      ],
+      "kunci": 3,
+      "pembahasan": "Netralisasi menghasilkan garam dan air. Ion Al³⁺ memerlukan 3 ion Cl⁻ sehingga dibutuhkan 3HCl, dan 3 ion OH⁻ bergabung dengan 3 ion H⁺ menjadi 3H₂O. Persamaan tanpa koefisien 3 tidak setara, dan netralisasi tidak menghasilkan gas H₂."
+    },
+    {
+      "id": "02b-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Garam yang dipakai untuk menjernihkan air karena dapat menggumpalkan kotoran adalah ....",
+      "opsi": [
+        "terusi, CuSO₄·5H₂O",
+        "tawas, KAl(SO₄)₂·12H₂O",
+        "gips, CaSO₄·2H₂O",
+        "sendawa, KNO₃"
+      ],
+      "kunci": 1,
+      "pembahasan": "Tawas menggumpalkan partikel kotoran sehingga mengendap dan air menjadi jernih. Terusi dipakai sebagai fungisida dan pembasmi lumut, gips untuk penyangga patah tulang dan penggumpal tahu, sedangkan sendawa untuk pupuk dan bahan mesiu."
+    },
+    {
+      "id": "02b-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ekstrak kunyit diteteskan ke dalam larutan X dan warnanya berubah dari kuning menjadi merah kecokelatan. Larutan X yang mungkin adalah ....",
+      "opsi": [
+        "air kapur",
+        "air jeruk",
+        "cuka makan",
+        "larutan gula"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kurkumin pada kunyit berwarna kuning dalam asam dan netral, tetapi merah kecokelatan dalam basa. Air kapur, Ca(OH)₂, bersifat basa. Air jeruk dan cuka bersifat asam, sedangkan larutan gula netral, jadi ketiganya tetap membuat kunyit berwarna kuning."
+    },
+    {
+      "id": "02b-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Bakso yang teksturnya sangat kenyal, membal ketika dijatuhkan, dan awet berhari-hari patut dicurigai mengandung ....",
+      "opsi": [
+        "rhodamin B",
+        "boraks",
+        "methanyl yellow",
+        "natrium benzoat"
+      ],
+      "kunci": 1,
+      "pembahasan": "Boraks membuat bakso, kerupuk, dan lontong sangat kenyal dan membal, dan bahan ini dilarang untuk pangan. Rhodamin B dan methanyl yellow adalah pewarna tekstil yang mengubah warna, bukan tekstur. Natrium benzoat adalah pengawet yang diizinkan dalam batas aman dan tidak membuat makanan membal."
+    },
+    {
+      "id": "02b-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang keselamatan kerja di laboratorium berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Asam pekat diencerkan dengan menuangkan asam sedikit demi sedikit ke dalam air.",
+        "Bau suatu zat dicium dengan menghirup langsung uap dari mulut tabung.",
+        "Mulut tabung reaksi yang sedang dipanaskan tidak diarahkan ke diri sendiri atau orang lain.",
+        "Kulit yang terkena asam segera diolesi basa kuat seperti NaOH agar cepat netral."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena pengenceran asam pekat melepas banyak kalor, sehingga asam dituangkan ke air agar tidak memercik. Pernyataan (2) salah, bau dicium dengan mengibaskan uap ke arah hidung. Pernyataan (3) benar karena isi tabung bisa menyembur saat dipanaskan. Pernyataan (4) salah, kulit dibilas dengan air mengalir sekitar 15 menit karena basa kuat justru melukai kulit. Jadi (1) dan (3) benar."
+    },
+    {
+      "id": "02b-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang basa berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Larutan basa mengubah kertas lakmus biru menjadi merah.",
+        "Larutan basa terasa licin ketika menyentuh kulit.",
+        "Semua basa larut dengan baik di dalam air.",
+        "Larutan basa dapat menghantarkan arus listrik."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah, basa mengubah lakmus merah menjadi biru, sedangkan lakmus biru tetap biru. Pernyataan (2) benar karena basa bereaksi dengan minyak kulit membentuk sabun. Pernyataan (3) salah, Mg(OH)₂ dan Al(OH)₃ adalah basa yang sukar larut, dan hanya basa yang larut disebut alkali. Pernyataan (4) benar karena larutan basa mengandung ion sehingga bersifat elektrolit. Jadi (2) dan (4) benar."
+    },
+    {
+      "id": "02b-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Abu sisa kertas yang dibakar di udara terbuka massanya lebih kecil daripada massa kertas semula.",
+      "alasan": "Sebagian massa kertas musnah dan berubah menjadi energi panas dan cahaya saat terbakar.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar, abu memang lebih ringan daripada kertas. Alasan salah karena massa tidak musnah: atom karbon dan hidrogen dari kertas berubah menjadi gas CO₂ dan uap air yang lepas ke udara sehingga tidak ikut tertimbang. Jika dibakar dalam wadah tertutup, massa total tetap."
+    },
+    {
+      "id": "02b-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Alkohol (etanol) termasuk zat adiktif yang bersifat depresan.",
+      "alasan": "Minuman beralkohol dibuat melalui proses fermentasi gula oleh ragi.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena alkohol menekan kerja sistem saraf pusat dan dapat menimbulkan ketergantungan. Alasan juga benar, ragi mengubah gula menjadi etanol dan CO₂. Namun cara pembuatan alkohol tidak menjelaskan mengapa alkohol bersifat depresan, jadi keduanya tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "02b-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Jumlah molekul yang terdapat dalam 4,4 g gas CO₂ adalah .... (Ar C = 12, O = 16, bilangan Avogadro 6,02 × 10²³)",
+      "opsi": [
+        "6,02 × 10²³",
+        "2,65 × 10²⁴",
+        "6,02 × 10²²",
+        "1,37 × 10²²"
+      ],
+      "kunci": 2,
+      "pembahasan": "Mr CO₂ = 12 + 2 × 16 = 44, jadi n = 4,4 / 44 = 0,1 mol. Jumlah molekul = 0,1 × 6,02 × 10²³ = 6,02 × 10²². Jawaban 2,65 × 10²⁴ muncul karena massa langsung dikalikan bilangan Avogadro tanpa dibagi Mr, sedangkan 6,02 × 10²³ adalah jumlah partikel dalam 1 mol."
+    },
+    {
+      "id": "02b-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada suhu dan tekanan yang sama, 10 L gas nitrogen bereaksi tepat habis dengan gas hidrogen:\nN₂(g) + 3H₂(g) → 2NH₃(g)\nVolume gas hidrogen yang diperlukan dan volume amonia yang terbentuk berturut-turut adalah ....",
+      "opsi": [
+        "30 L dan 40 L",
+        "10 L dan 20 L",
+        "3 L dan 2 L",
+        "30 L dan 20 L"
+      ],
+      "kunci": 3,
+      "pembahasan": "Menurut hukum Gay-Lussac, perbandingan volume gas sama dengan perbandingan koefisien, yaitu 1 : 3 : 2. Jadi H₂ = 3 × 10 = 30 L dan NH₃ = 2 × 10 = 20 L. Jawaban 3 L dan 2 L hanya menyalin koefisien tanpa mengalikannya dengan volume N₂."
+    },
+    {
+      "id": "02b-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebanyak 9,2 g etanol dibakar sempurna:\nC₂H₅OH + 3O₂ → 2CO₂ + 3H₂O\nJika Ar C = 12, H = 1, dan O = 16, massa CO₂ yang dihasilkan adalah ....",
+      "opsi": [
+        "8,8 g",
+        "26,4 g",
+        "4,4 g",
+        "17,6 g"
+      ],
+      "kunci": 3,
+      "pembahasan": "Mr C₂H₅OH = 2(12) + 6(1) + 16 = 46, sehingga n = 9,2 / 46 = 0,2 mol. Perbandingan koefisien etanol : CO₂ = 1 : 2, jadi CO₂ = 0,4 mol = 0,4 × 44 = 17,6 g. Jawaban 8,8 g lupa mengalikan dengan koefisien 2, sedangkan 26,4 g memakai koefisien H₂O."
+    },
+    {
+      "id": "02b-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Suatu larutan diuji dengan beberapa indikator dan hasilnya sebagai berikut.\nMetil oranye (trayek 3,1 sampai 4,4; merah ke kuning): kuning\nMetil merah (trayek 4,2 sampai 6,3; merah ke kuning): kuning\nBromtimol biru (trayek 6,0 sampai 7,6; kuning ke biru): hijau\nFenolftalein (trayek 8,3 sampai 10,0; tidak berwarna ke merah muda): tidak berwarna\nPerkiraan pH larutan tersebut adalah ....",
+      "opsi": [
+        "4,4 sampai 6,0",
+        "7,6 sampai 8,3",
+        "6,3 sampai 7,6",
+        "6,0 sampai 6,3"
+      ],
+      "kunci": 2,
+      "pembahasan": "Metil oranye kuning berarti pH ≥ 4,4, metil merah kuning berarti pH ≥ 6,3, bromtimol biru hijau berarti pH di dalam trayeknya (6,0 sampai 7,6), dan fenolftalein tidak berwarna berarti pH ≤ 8,3. Irisan semuanya adalah 6,3 sampai 7,6. Rentang 6,0 sampai 6,3 salah karena pada pH itu metil merah masih berada di dalam trayek dan belum kuning penuh."
+    },
+    {
+      "id": "02b-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebanyak 25 mL larutan HCl tepat dinetralkan oleh 10 mL larutan Ca(OH)₂ 0,05 M:\nCa(OH)₂ + 2HCl → CaCl₂ + 2H₂O\nKonsentrasi larutan HCl tersebut adalah ....",
+      "opsi": [
+        "0,02 M",
+        "0,04 M",
+        "0,125 M",
+        "0,01 M"
+      ],
+      "kunci": 1,
+      "pembahasan": "Mol Ca(OH)₂ = 0,05 × 0,010 = 0,0005 mol, dan setiap Ca(OH)₂ melepas 2 OH⁻, jadi mol OH⁻ = 0,001 mol. Saat netral mol H⁺ = mol OH⁻ = 0,001 mol, sehingga M HCl = 0,001 / 0,025 = 0,04 M. Jawaban 0,02 M lupa bahwa Ca(OH)₂ bervalensi 2."
+    },
+    {
+      "id": "02b-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "ADI siklamat adalah 11 mg per kg berat badan. Sebotol minuman mengandung 100 mg siklamat. Jumlah botol maksimum per hari yang masih aman bagi anak bermassa 40 kg adalah ....",
+      "opsi": [
+        "4 botol",
+        "5 botol",
+        "2 botol",
+        "44 botol"
+      ],
+      "kunci": 0,
+      "pembahasan": "Batas harian = 11 × 40 = 440 mg. Jumlah botol = 440 / 100 = 4,4, jadi paling banyak 4 botol utuh. Pembulatan ke atas menjadi 5 botol melewati batas aman, sedangkan 44 botol lupa membagi dengan kadar per botol."
+    },
+    {
+      "id": "02b-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang petani memakai pupuk ZA, (NH₄)₂SO₄, terus-menerus selama bertahun-tahun sehingga tanahnya menjadi asam. Penjelasan dan cara mengatasi yang tepat adalah ....",
+      "opsi": [
+        "ZA berasal dari asam lemah dan basa kuat sehingga bersifat asam; tanah diberi kapur pertanian",
+        "ZA berasal dari asam kuat dan basa lemah sehingga bersifat asam; tanah diberi kapur pertanian",
+        "ZA berasal dari asam kuat dan basa lemah sehingga bersifat asam; tanah diberi pupuk ZA lagi",
+        "ZA berasal dari asam kuat dan basa kuat sehingga netral; tanah menjadi asam karena air hujan"
+      ],
+      "kunci": 1,
+      "pembahasan": "ZA terbentuk dari H₂SO₄ (asam kuat) dan NH₄OH (basa lemah), sehingga larutannya bersifat asam dan lama-lama mengasamkan tanah. Tanah asam dinetralkan dengan kapur pertanian yang bersifat basa. Menambah ZA justru membuat tanah makin asam, dan ZA tidak berasal dari basa kuat."
+    },
+    {
+      "id": "02b-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebanyak 1 g logam seng direaksikan dengan larutan HCl berlebih. Waktu sampai gelembung gas berhenti dicatat sebagai berikut.\nPercobaan I: lempeng, HCl 1 M, 25 °C, 120 s\nPercobaan II: serbuk, HCl 1 M, 25 °C, 40 s\nPercobaan III: lempeng, HCl 2 M, 25 °C, 70 s\nPercobaan IV: lempeng, HCl 1 M, 35 °C, 60 s\nKesimpulan yang tepat dari data tersebut adalah ....",
+      "opsi": [
+        "kenaikan suhu 10 °C mempercepat reaksi sekitar dua kali",
+        "konsentrasi HCl tidak berpengaruh terhadap laju reaksi",
+        "luas permukaan memberi pengaruh paling kecil terhadap laju",
+        "volume gas H₂ pada percobaan II paling banyak karena paling cepat"
+      ],
+      "kunci": 0,
+      "pembahasan": "Percobaan I dan IV hanya berbeda suhu: dari 25 °C ke 35 °C waktunya turun dari 120 s menjadi 60 s, jadi laju naik sekitar dua kali. Percobaan I dan III menunjukkan konsentrasi berpengaruh, dan percobaan II (serbuk) justru paling cepat sehingga luas permukaan berpengaruh paling besar. Massa seng sama dan HCl berlebih, jadi volume H₂ total sama pada semua percobaan."
+    },
+    {
+      "id": "02b-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pemutih pakaian (NaOCl) tidak boleh dicampur dengan pembersih porselen yang mengandung HCl:\nNaOCl + 2HCl → NaCl + H₂O + Cl₂\nJika 7,45 g NaOCl (Mr = 74,5) bereaksi dengan HCl berlebih, gas yang terbentuk pada keadaan standar (1 mol gas = 22,4 L) adalah ....",
+      "opsi": [
+        "gas klorin yang beracun sebanyak 4,48 L",
+        "gas hidrogen yang mudah terbakar sebanyak 2,24 L",
+        "gas oksigen yang tidak berbahaya sebanyak 1,12 L",
+        "gas klorin yang beracun sebanyak 2,24 L"
+      ],
+      "kunci": 3,
+      "pembahasan": "n NaOCl = 7,45 / 74,5 = 0,1 mol, dan perbandingan koefisien NaOCl : Cl₂ = 1 : 1, jadi Cl₂ = 0,1 mol = 0,1 × 22,4 = 2,24 L. Gas klorin beracun bagi saluran pernapasan. Volume 4,48 L muncul jika koefisien HCl yang dipakai, dan reaksi ini tidak menghasilkan H₂ maupun O₂."
+    },
+    {
+      "id": "02b-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Nitrogen dan oksigen dapat membentuk dua senyawa. Pada senyawa I, 7 g nitrogen bergabung dengan 8 g oksigen. Pada senyawa II, 7 g nitrogen bergabung dengan 16 g oksigen. Perbandingan massa oksigen pada kedua senyawa dan hukum yang dibuktikan adalah ....",
+      "opsi": [
+        "1 : 2, hukum perbandingan volume (Gay-Lussac)",
+        "2 : 1, hukum perbandingan tetap (Proust)",
+        "1 : 2, hukum perbandingan berganda (Dalton)",
+        "7 : 8, hukum kekekalan massa (Lavoisier)"
+      ],
+      "kunci": 2,
+      "pembahasan": "Untuk massa nitrogen yang sama (7 g), massa oksigennya 8 g dan 16 g, berbanding 1 : 2 yang merupakan bilangan bulat sederhana. Itulah hukum perbandingan berganda Dalton (contohnya NO dan NO₂). Hukum Gay-Lussac membahas volume gas, bukan massa, sedangkan hukum Proust berlaku untuk satu senyawa saja."
+    },
+    {
+      "id": "02b-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Seorang siswa menambahkan 1 g serbuk MnO₂ ke dalam larutan H₂O₂ sehingga gas oksigen terbentuk jauh lebih cepat. Setelah reaksi selesai, MnO₂ disaring, dikeringkan, dan ditimbang. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Massa MnO₂ setelah reaksi jauh berkurang karena ikut habis bereaksi.",
+        "Volume total gas oksigen menjadi lebih banyak daripada tanpa MnO₂.",
+        "MnO₂ menaikkan energi aktivasi reaksi penguraian H₂O₂.",
+        "MnO₂ hasil saringan dapat dipakai lagi untuk mempercepat penguraian H₂O₂ yang baru."
+      ],
+      "kunci": 3,
+      "pembahasan": "MnO₂ berperan sebagai katalis. Pernyataan (1) salah karena katalis terbentuk kembali di akhir reaksi sehingga massanya tetap sekitar 1 g. Pernyataan (2) salah karena katalis hanya mempercepat, tidak menambah jumlah hasil. Pernyataan (3) salah karena katalis justru menurunkan energi aktivasi. Pernyataan (4) benar karena katalis tidak habis. Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "02b-41",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang larutan HCl 0,1 M dan larutan CH₃COOH 0,1 M berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "HCl terionisasi sempurna, sedangkan CH₃COOH hanya terionisasi sebagian.",
+        "pH larutan HCl lebih kecil daripada pH larutan CH₃COOH.",
+        "Kedua larutan mengubah kertas lakmus biru menjadi merah.",
+        "Pada uji elektrolit, lampu menyala lebih terang dengan larutan HCl."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena HCl asam kuat dan CH₃COOH asam lemah. Pernyataan (2) benar karena pada konsentrasi sama HCl menghasilkan ion H⁺ lebih banyak sehingga pH-nya lebih kecil. Pernyataan (3) benar karena keduanya asam. Pernyataan (4) benar karena larutan HCl mengandung lebih banyak ion sehingga daya hantarnya lebih besar. Semua pernyataan benar."
+    },
+    {
+      "id": "02b-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Asam sulfat pekat diencerkan dengan cara menuangkan air sedikit demi sedikit ke dalam asam.",
+      "alasan": "Pengenceran asam sulfat pekat melepaskan kalor dalam jumlah besar.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah, yang benar asam pekat dituangkan sedikit demi sedikit ke dalam air. Alasan benar, pengenceran asam sulfat sangat eksoterm. Justru karena kalornya besar, air yang dituangkan ke asam dapat langsung mendidih dan memercikkan asam, sehingga cara pada pernyataan berbahaya."
+    },
+    {
+      "id": "02b-43",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Rasa nyeri akibat sengatan lebah dapat dikurangi dengan mengoleskan larutan soda kue.",
+      "alasan": "Larutan soda kue bersifat basa lemah sehingga dapat menetralkan bisa lebah yang bersifat asam.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar, soda kue (NaHCO₃) dipakai sebagai pertolongan pertama sengatan lebah ringan. Alasan benar, NaHCO₃ terbentuk dari asam lemah dan basa kuat sehingga larutannya basa lemah. Netralisasi bisa lebah yang asam inilah yang mengurangi nyeri, jadi alasan menjelaskan pernyataan."
+    },
+    {
+      "id": "02b-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah gelas kimia berisi HCl berlebih dan 5,0 g sampel batu kapur yang tidak murni ditimbang bersama dalam keadaan terbuka. Massa sebelum reaksi 205,00 g dan setelah reaksi selesai 203,24 g. Pengotor tidak bereaksi dengan HCl.\nCaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂\nJika Ar Ca = 40, C = 12, O = 16, kadar CaCO₃ dalam sampel adalah ....",
+      "opsi": [
+        "35,2%",
+        "40%",
+        "80%",
+        "64%"
+      ],
+      "kunci": 2,
+      "pembahasan": "Massa berkurang karena CO₂ lepas: 205,00 − 203,24 = 1,76 g = 1,76 / 44 = 0,04 mol. Perbandingan CaCO₃ : CO₂ = 1 : 1, jadi CaCO₃ = 0,04 × 100 = 4,0 g dan kadarnya 4,0 / 5,0 × 100% = 80%. Jawaban 35,2% keliru karena membandingkan massa CO₂ langsung dengan massa sampel."
+    },
+    {
+      "id": "02b-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebanyak 100 mL larutan HCl 0,1 M dicampur dengan 100 mL larutan NaOH 0,08 M. Kedua zat terionisasi sempurna. pH larutan campuran adalah ....",
+      "opsi": [
+        "1",
+        "7",
+        "12",
+        "2"
+      ],
+      "kunci": 3,
+      "pembahasan": "Mol H⁺ = 0,1 × 0,1 = 0,010 mol dan mol OH⁻ = 0,08 × 0,1 = 0,008 mol, jadi tersisa H⁺ 0,002 mol dalam 200 mL. [H⁺] = 0,002 / 0,2 = 0,01 M = 10⁻² M sehingga pH = 2. pH 7 hanya tercapai jika mol asam dan basa tepat sama, sedangkan pH 1 lupa memperhitungkan penetralan dan pengenceran."
+    },
+    {
+      "id": "02b-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebanyak 10 mL gas hidrokarbon CₓHᵧ dibakar sempurna dan memerlukan tepat 50 mL gas oksigen serta menghasilkan 30 mL gas CO₂. Semua volume diukur pada suhu dan tekanan yang sama. Rumus hidrokarbon tersebut adalah ....",
+      "opsi": [
+        "C₃H₈",
+        "C₃H₆",
+        "C₂H₆",
+        "C₃H₄"
+      ],
+      "kunci": 0,
+      "pembahasan": "Perbandingan volume CₓHᵧ : O₂ : CO₂ = 10 : 50 : 30 = 1 : 5 : 3, jadi x = 3. Atom O: 5 × 2 = 3 × 2 + jumlah O dalam H₂O, sehingga H₂O = 4 dan y = 8. Rumusnya C₃H₈. Pada C₃H₆ oksigen yang diperlukan hanya 4,5 bagian dan pada C₃H₄ hanya 4 bagian, tidak cocok dengan data."
+    },
+    {
+      "id": "02b-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebanyak 50 mL larutan HCl 1 M dicampur dengan 50 mL larutan NaOH 1 M dalam gelas plastik. Suhu naik dari 27,0 °C menjadi 33,5 °C. Massa jenis larutan 1 g/mL, kalor jenisnya 4,2 J/g°C, dan kalor yang diserap gelas diabaikan. Kalor reaksi untuk setiap 1 mol air yang terbentuk adalah ....",
+      "opsi": [
+        "2,73 kJ dilepas (eksoterm)",
+        "54,6 kJ dilepas (eksoterm)",
+        "54,6 kJ diserap (endoterm)",
+        "27,3 kJ dilepas (eksoterm)"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kalor yang diterima larutan Q = 100 g × 4,2 × 6,5 = 2.730 J. Mol air yang terbentuk = mol HCl = 1 × 0,05 = 0,05 mol, jadi kalor per mol = 2.730 / 0,05 = 54.600 J = 54,6 kJ. Suhu naik berarti kalor dilepas ke larutan (eksoterm). Jawaban 2,73 kJ belum dibagi jumlah mol, dan 27,3 kJ memakai massa 50 g saja."
+    },
+    {
+      "id": "02b-48",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Logam P, Q, dan R diuji sebagai berikut.\nLogam P dicelupkan ke larutan Q(NO₃)₂: terbentuk endapan logam Q.\nLogam R dicelupkan ke larutan P(NO₃)₂: tidak ada perubahan.\nLogam R dicelupkan ke larutan Q(NO₃)₂: terbentuk endapan logam Q.\nLogam Q dimasukkan ke HCl encer: tidak ada gas.\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Urutan keaktifan dari yang paling aktif adalah P, R, Q.",
+        "Logam Q dapat mendesak ion R dari larutan garamnya.",
+        "Logam Q terletak di sebelah kanan H pada deret keaktifan.",
+        "Larutan Q(NO₃)₂ aman disimpan dalam wadah dari logam R."
+      ],
+      "kunci": 1,
+      "pembahasan": "P mendesak Q, jadi P lebih aktif dari Q. R tidak mendesak P, jadi P lebih aktif dari R. R mendesak Q, jadi R lebih aktif dari Q. Urutannya P, R, Q sehingga (1) benar. Pernyataan (2) salah karena Q kurang aktif daripada R. Pernyataan (3) benar karena Q tidak bereaksi dengan asam encer. Pernyataan (4) salah karena R mendesak ion Q sehingga wadah R akan rusak. Jadi (1) dan (3) benar."
+    },
+    {
+      "id": "02b-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Sebuah labu berisi cuka ditutup balon yang berisi soda kue, lalu ditimbang (massa m₁). Soda kue kemudian dijatuhkan ke dalam cuka sehingga balon mengembang, lalu labu ditimbang lagi (m₂). Terakhir balon dilepas dan labu ditimbang (m₃). Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Selama balon terpasang, massa zat di dalam sistem sebelum dan sesudah reaksi tetap sama.",
+        "Nilai m₂ dapat terbaca sedikit lebih kecil daripada m₁ karena balon yang mengembang mendapat gaya apung dari udara.",
+        "Nilai m₃ lebih kecil daripada m₂ karena gas CO₂ lepas ke udara.",
+        "Reaksi ini eksoterm sehingga labu terasa hangat."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena sistem tertutup sehingga hukum Lavoisier berlaku. Pernyataan (2) benar, balon yang membesar memindahkan lebih banyak udara sehingga gaya apungnya bertambah dan timbangan bisa terbaca sedikit lebih kecil walaupun massa zatnya tetap. Pernyataan (3) benar karena setelah balon dilepas sistem menjadi terbuka. Pernyataan (4) salah, reaksi soda kue dengan cuka endoterm sehingga labu terasa dingin. Jadi (1), (2), dan (3) benar."
+    },
+    {
+      "id": "02b-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Larutan natrium asetat (CH₃COONa) bersifat asam.",
+      "alasan": "Natrium asetat terbentuk dari asam kuat dan basa lemah.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah, larutan natrium asetat bersifat basa (pH > 7). Alasan juga salah karena natrium asetat terbentuk dari asam lemah (CH₃COOH) dan basa kuat (NaOH). Garam dari asam lemah dan basa kuat bersifat basa, jadi pernyataan dan alasan keduanya salah."
+    }
+  ]
+}

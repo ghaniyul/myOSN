@@ -1,0 +1,674 @@
+{
+  "id": "11g",
+  "judul": "Plantae",
+  "soal": [
+    {
+      "id": "11g-01",
+      "level": "OSK",
+      "teks": "Pada tumbuhan lumut daun terlihat bagian hijau berbentuk seperti batang dan daun kecil. Di atasnya tumbuh tangkai (seta) dengan kotak spora (kapsul) di ujungnya.\nBagian tumbuhan lumut yang sel-selnya diploid (2n) adalah ...",
+      "opsi": [
+        "seta dan kapsul",
+        "bagian hijau berbentuk batang dan daun",
+        "rizoid",
+        "protonema"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada lumut, tumbuhan hijau yang tampak adalah gametofit yang haploid, termasuk rizoid dan protonema yang tumbuh dari spora. Seta dan kapsul adalah sporofit yang tumbuh dari zigot, sehingga diploid. Sporofit lumut menumpang hidup pada gametofit di bawahnya."
+    },
+    {
+      "id": "11g-02",
+      "level": "OSK",
+      "teks": "Di sisi bawah daun tumbuhan paku sering terlihat bintik-bintik cokelat yang tersusun teratur.\nBintik-bintik tersebut adalah ...",
+      "opsi": [
+        "telur serangga yang menempel pada daun",
+        "gejala penyakit akibat serangan jamur",
+        "sorus, yaitu kumpulan sporangium penghasil spora",
+        "protalium yang tumbuh di bawah daun"
+      ],
+      "kunci": 2,
+      "pembahasan": "Bintik cokelat teratur di bawah daun paku adalah sorus, kumpulan sporangium tempat spora dibentuk melalui meiosis. Letak dan bentuk sorus bahkan dipakai untuk mengenali jenis paku. Protalium adalah gametofit kecil yang hidup bebas di tanah, bukan di daun."
+    },
+    {
+      "id": "11g-03",
+      "level": "OSK",
+      "teks": "Melinjo (Gnetum gnemon) menghasilkan biji yang diolah menjadi emping. Bagian merah di luar biji sering dikira buah.\nAlasan melinjo digolongkan ke Gymnospermae adalah ...",
+      "opsi": [
+        "Bakal bijinya tidak dibungkus bakal buah sehingga tidak membentuk buah sejati",
+        "Melinjo berkembang biak dengan spora seperti tumbuhan paku",
+        "Melinjo tidak memiliki pembuluh angkut",
+        "Daun melinjo berbentuk jarum seperti pinus"
+      ],
+      "kunci": 0,
+      "pembahasan": "Ciri utama Gymnospermae adalah bakal biji yang terbuka, tidak terbungkus bakal buah, sehingga tidak ada buah sejati. Lapisan merah melinjo berasal dari integumen dan selubung bakal biji. Melinjo berbiji dan berpembuluh, serta daunnya lebar, bukan jarum."
+    },
+    {
+      "id": "11g-04",
+      "level": "OSK",
+      "teks": "Tumbuhan X memiliki bunga dengan 6 helai tenda bunga, daun bertulang sejajar, dan akar serabut.\nTumbuhan X paling mungkin satu kelas dengan ...",
+      "opsi": [
+        "kacang tanah",
+        "mangga",
+        "kembang sepatu",
+        "padi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Bagian bunga berkelipatan tiga, tulang daun sejajar, dan akar serabut adalah ciri monokotil. Padi termasuk monokotil (Poaceae). Kacang tanah, mangga, dan kembang sepatu adalah dikotil dengan tulang daun menyirip atau menjari, akar tunggang, dan bagian bunga berkelipatan 4 atau 5."
+    },
+    {
+      "id": "11g-05",
+      "level": "OSK",
+      "teks": "Daging dan air kelapa merupakan jaringan endosperm. Endosperm pada tumbuhan berbunga terbentuk dari peleburan satu sel sperma dengan dua inti kutub.\nPloidi sel endosperm kelapa adalah ...",
+      "opsi": [
+        "n",
+        "2n",
+        "4n",
+        "3n"
+      ],
+      "kunci": 3,
+      "pembahasan": "Sel sperma dan setiap inti kutub masing-masing haploid (n). Peleburan satu sperma dengan dua inti kutub menghasilkan n + n + n = 3n. Embrio yang berasal dari sperma dan sel telur barulah 2n. Endosperm haploid hanya dijumpai pada Gymnospermae."
+    },
+    {
+      "id": "11g-06",
+      "level": "OSK",
+      "teks": "Tumbuhan lumut hampir selalu ditemukan di tempat lembap seperti batu di tepi sungai dan tembok yang teduh.\nAlasan yang paling tepat adalah ...",
+      "opsi": [
+        "Sperma lumut berflagel harus berenang dalam air ke arkegonium, dan tubuhnya belum memiliki pembuluh angkut",
+        "Lumut tidak dapat berfotosintesis di tempat terang",
+        "Lumut memperoleh makanan dengan menyerap zat organik dari batu yang lembap karena belum mampu membuat makanan sendiri",
+        "Akar lumut yang panjang hanya dapat tumbuh di tanah basah"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pembuahan lumut memerlukan lapisan air karena spermatozoid berflagel harus berenang ke arkegonium. Lumut juga belum memiliki xilem dan floem, sehingga air hanya berpindah dari sel ke sel secara difusi dan osmosis. Lumut tetap berfotosintesis dan hanya memiliki rizoid, bukan akar sejati."
+    },
+    {
+      "id": "11g-07",
+      "level": "OSP",
+      "teks": "Gambar berikut menunjukkan siklus hidup tumbuhan paku. Huruf P sampai T menandai proses yang terjadi di antara dua tahap.\nMeiosis dan pembuahan berturut-turut terjadi pada proses ...",
+      "opsi": [
+        "Q dan S",
+        "R dan T",
+        "P dan R",
+        "P dan S"
+      ],
+      "kunci": 3,
+      "pembahasan": "Meiosis terjadi ketika sporofit (tumbuhan paku dewasa) membentuk spora di dalam sporangium, yaitu proses P. Pembuahan adalah peleburan sperma dan sel telur menjadi zigot, yaitu proses S. Proses Q dan T adalah pertumbuhan dengan mitosis, sedangkan R adalah pembentukan gamet oleh protalium yang juga melalui mitosis karena protalium sudah haploid.",
+      "gambar": {
+        "file": "11g-07.png",
+        "alt": "Diagram siklus hidup paku berbentuk lingkaran: tumbuhan paku dewasa, proses P, spora, proses Q, protalium, proses R, sperma dan sel telur, proses S, zigot, proses T, kembali ke tumbuhan paku dewasa."
+      }
+    },
+    {
+      "id": "11g-08",
+      "level": "OSP",
+      "teks": "Suatu tumbuhan paku menghasilkan dua macam spora: spora kecil yang tumbuh menjadi gametofit jantan dan spora besar yang tumbuh menjadi gametofit betina.\nTipe paku tersebut beserta contohnya adalah ...",
+      "opsi": [
+        "homospora; Lycopodium dan suplir (Adiantum)",
+        "heterospora; Lycopodium dan paku ekor kuda (Equisetum)",
+        "heterospora; Selaginella dan semanggi (Marsilea)",
+        "paku peralihan; Selaginella dan paku sarang burung"
+      ],
+      "kunci": 2,
+      "pembahasan": "Paku yang menghasilkan mikrospora dan makrospora disebut heterospora, contohnya Selaginella, Marsilea, Azolla, dan Salvinia. Lycopodium dan suplir homospora, sedangkan Equisetum disebut paku peralihan karena sporanya sama bentuk tetapi ada yang jantan dan betina. Paku sarang burung juga homospora."
+    },
+    {
+      "id": "11g-09",
+      "level": "OSP",
+      "teks": "Padi memiliki jumlah kromosom 2n = 24.\nJumlah kromosom pada sel endosperm, sel telur, dan sel embrio padi berturut-turut adalah ...",
+      "opsi": [
+        "24, 12, dan 24",
+        "36, 12, dan 24",
+        "36, 24, dan 12",
+        "12, 12, dan 24"
+      ],
+      "kunci": 1,
+      "pembahasan": "Satu set kromosom padi (n) = 12. Endosperm 3n = 36, sel telur n = 12, dan embrio 2n = 24 karena berasal dari peleburan sel telur dan sperma. Pengecoh 24 untuk endosperm muncul jika endosperm dianggap diploid seperti jaringan tubuh lainnya."
+    },
+    {
+      "id": "11g-10",
+      "level": "OSP",
+      "teks": "Pada suatu bunga, 10 sel induk mikrospora dan 10 sel induk makrospora mengalami meiosis secara normal, lalu semua gametofitnya berkembang sempurna.\nJumlah maksimum sel sperma dan sel telur yang dapat terbentuk adalah ...",
+      "opsi": [
+        "40 sel sperma dan 40 sel telur",
+        "80 sel sperma dan 10 sel telur",
+        "40 sel sperma dan 10 sel telur",
+        "80 sel sperma dan 40 sel telur"
+      ],
+      "kunci": 1,
+      "pembahasan": "Setiap sel induk mikrospora menghasilkan 4 mikrospora, masing-masing menjadi serbuk sari dengan 2 sel sperma, jadi 10 × 4 × 2 = 80 sperma. Setiap sel induk makrospora menghasilkan 4 makrospora, tetapi 3 mati dan hanya 1 yang membentuk kantong embrio berisi 1 sel telur, jadi 10 sel telur. Pengecoh 40 sel telur muncul jika keempat makrospora dianggap bertahan."
+    },
+    {
+      "id": "11g-11",
+      "level": "OSP",
+      "teks": "Gambar berikut menunjukkan sayatan melintang batang dua tumbuhan berbunga. Bulatan hijau menunjukkan berkas pengangkut.\nBatang yang dapat terus membesar dan membentuk lingkaran tahun di daerah bermusim, beserta alasannya, adalah ...",
+      "opsi": [
+        "Batang X, karena berkas pengangkutnya tersebar sehingga dapat tumbuh ke segala arah",
+        "Batang Y, karena berkas pengangkutnya teratur melingkar dengan kambium di antara xilem dan floem",
+        "Batang Y, karena berkas pengangkutnya tidak memiliki xilem",
+        "Batang X, karena jumlah berkas pengangkutnya lebih banyak"
+      ],
+      "kunci": 1,
+      "pembahasan": "Berkas pengangkut yang teratur melingkar adalah ciri batang dikotil dengan tipe kolateral terbuka, yaitu ada kambium di antara xilem dan floem. Kambium membentuk sel-sel baru sehingga batang membesar dan membentuk lingkaran tahun. Batang X dengan berkas tersebar adalah monokotil yang tidak berkambium, sehingga banyaknya berkas tidak membuatnya membesar.",
+      "gambar": {
+        "file": "11g-11.png",
+        "alt": "Dua sayatan melintang batang. Batang X: berkas pengangkut tersebar di seluruh penampang. Batang Y: berkas pengangkut tersusun dalam satu lingkaran."
+      }
+    },
+    {
+      "id": "11g-12",
+      "level": "OSP",
+      "teks": "Pinus memiliki jumlah kromosom 2n = 24.\nJumlah kromosom sel endosperm biji pinus dan alasannya adalah ...",
+      "opsi": [
+        "36, karena endosperm terbentuk dari pembuahan ganda",
+        "24, karena endosperm terbentuk dari pembuahan sel telur",
+        "12, karena endosperm pinus adalah jaringan gametofit betina haploid yang terbentuk sebelum pembuahan",
+        "36, karena endosperm berasal dari satu sperma dan dua inti kutub seperti pada biji jagung dan padi"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gymnospermae mengalami pembuahan tunggal: satu sperma membuahi sel telur menjadi embrio 2n. Cadangan makanan bijinya adalah jaringan gametofit betina yang haploid, jadi berisi 12 kromosom. Pembuahan ganda dengan endosperm 3n hanya terjadi pada Angiospermae."
+    },
+    {
+      "id": "11g-13",
+      "level": "OSN",
+      "teks": "Spora suatu tumbuhan paku disemai pada tiga wadah selama 8 minggu.\nWadah 1: tanah lembap dan permukaannya sering tergenang lapisan air tipis: tumbuh protalium, lalu muncul paku muda.\nWadah 2: tanah kering: spora tidak berkecambah.\nWadah 3: udara lembap, tanah lembap tetapi permukaannya tidak pernah tergenang air: tumbuh protalium, tetapi tidak muncul paku muda.\nKesimpulan yang paling didukung data adalah ...",
+      "opsi": [
+        "Protalium di wadah 3 belum menghasilkan gamet karena kekurangan cahaya, sehingga paku muda tidak dapat terbentuk",
+        "Paku muda tumbuh langsung dari spora jika air cukup banyak",
+        "Lapisan air diperlukan agar spora dapat melebur menjadi zigot, sehingga di wadah 3 spora hanya tumbuh menjadi protalium",
+        "Perkecambahan spora membutuhkan kelembapan, sedangkan pembentukan sporofit membutuhkan lapisan air untuk perpindahan sperma ke arkegonium"
+      ],
+      "kunci": 3,
+      "pembahasan": "Wadah 2 menunjukkan spora memerlukan kelembapan untuk berkecambah menjadi protalium. Wadah 3 menunjukkan protalium dapat tumbuh tanpa genangan, tetapi paku muda (sporofit) tidak terbentuk. Sporofit berasal dari zigot, dan pembuahan memerlukan air agar spermatozoid berflagel berenang ke arkegonium. Spora tidak melebur dan tidak langsung tumbuh menjadi paku muda; data juga tidak menyebut perbedaan cahaya."
+    },
+    {
+      "id": "11g-14",
+      "level": "OSN",
+      "teks": "Perhatikan kunci determinasi berikut.\n1a. Memiliki pembuluh angkut ..... ke 2\n1b. Tidak memiliki pembuluh angkut ..... Bryophyta\n2a. Berkembang biak dengan spora ..... Pteridophyta\n2b. Berkembang biak dengan biji ..... ke 3\n3a. Bakal biji terbuka pada sisik runjung, tidak berbunga ..... Gymnospermae\n3b. Berbunga, bakal biji di dalam bakal buah ..... Angiospermae\nCemara laut (Casuarina equisetifolia) memiliki ranting hijau beruas yang mirip daun jarum dan struktur bulat berkayu mirip runjung. Pengamatan teliti menunjukkan ia memiliki bunga kecil dan setiap biji berkembang di dalam bakal buah yang matang menjadi buah kecil bersayap.\nCemara laut termasuk kelompok ...",
+      "opsi": [
+        "Angiospermae, karena pada kuplet 3 bijinya berkembang di dalam bakal buah",
+        "Gymnospermae, karena daunnya mirip jarum dan memiliki struktur mirip runjung",
+        "Pteridophyta, karena rantingnya beruas seperti paku ekor kuda",
+        "Gymnospermae, karena bunganya kecil dan tidak berwarna mencolok"
+      ],
+      "kunci": 0,
+      "pembahasan": "Cemara laut berpembuluh (1a) dan berbiji (2b). Pada kuplet 3, kuncinya adalah letak bakal biji: bakal bijinya terlindung dalam bakal buah dan ia berbunga, sehingga masuk Angiospermae (3b). Ranting beruas dan struktur mirip runjung hanyalah kemiripan bentuk; struktur bulat berkayu itu sebenarnya kumpulan buah kecil yang terlindung daun pelindung berkayu, bukan runjung berisi bakal biji terbuka. Ukuran atau warna bunga tidak dipakai dalam kunci ini."
+    },
+    {
+      "id": "11g-15",
+      "level": "OSN",
+      "teks": "Rafflesia arnoldii hidup sebagai parasit pada akar dan batang tumbuhan merambat Tetrastigma. Rafflesia tidak memiliki daun, batang, dan akar yang tampak, serta tidak berklorofil, tetapi menghasilkan bunga raksasa yang kemudian membentuk buah berisi biji.\nPenggolongan Rafflesia yang paling tepat beserta alasannya adalah ...",
+      "opsi": [
+        "Fungi, karena heterotrof dan tidak memiliki klorofil",
+        "Plantae (Angiospermae), karena membentuk bunga dan biji di dalam buah; hilangnya klorofil adalah adaptasi terhadap cara hidup parasit",
+        "Protista, karena tidak memiliki akar, batang, dan daun sejati",
+        "Plantae, karena tidak dapat berpindah tempat dan hidup menempel pada tumbuhan lain seperti tumbuhan epifit pada umumnya"
+      ],
+      "kunci": 1,
+      "pembahasan": "Klasifikasi Rafflesia didasarkan pada struktur reproduksinya: bunga sejati serta bakal biji di dalam bakal buah yang menjadi buah adalah ciri Angiospermae. Ketiadaan klorofil dan organ vegetatif yang tampak merupakan adaptasi hidup sebagai parasit, bukan tanda bahwa ia jamur atau protista. Alasan tidak dapat berpindah tempat termasuk dasar artifisial karena jamur dan banyak hewan laut juga hidup menetap."
+    },
+    {
+      "id": "11g-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Tumbuhan disebut juga Embryophyta. Nama ini diberikan karena ....",
+      "opsi": [
+        "zigotnya berkembang menjadi embrio yang dilindungi dan diberi makan jaringan induk",
+        "tubuhnya selalu tersusun atas akar, batang, dan daun sejati sejak masih embrio",
+        "semua anggotanya berkembang biak dengan biji yang berisi embrio dan cadangan makanan",
+        "embrionya hidup bebas di air sampai dewasa, terlepas dari jaringan tumbuhan induk"
+      ],
+      "kunci": 0,
+      "pembahasan": "Ciri khas tumbuhan adalah zigot berkembang menjadi embrio yang tetap dilindungi dan diberi makan oleh jaringan induk, termasuk pada lumut dan paku. Lumut belum memiliki akar, batang, dan daun sejati, sedangkan lumut dan paku tidak berbiji, jadi kedua pengecoh itu tidak berlaku untuk semua tumbuhan."
+    },
+    {
+      "id": "11g-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Spora lumut daun yang jatuh di tempat lembap berkecambah membentuk benang hijau bercabang yang mirip ganggang. Dari benang itu kemudian tumbuh tumbuhan lumut.\nBenang hijau tersebut disebut ....",
+      "opsi": [
+        "protalium",
+        "protonema",
+        "rizoid",
+        "gemma"
+      ],
+      "kunci": 1,
+      "pembahasan": "Spora lumut berkecambah menjadi protonema, benang hijau mirip ganggang, sebelum tumbuh menjadi tumbuhan lumut (gametofit). Protalium adalah gametofit tumbuhan paku, rizoid adalah struktur mirip akar, dan gemma adalah kuncup vegetatif lumut hati."
+    },
+    {
+      "id": "11g-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada permukaan talus Marchantia polymorpha terdapat struktur seperti mangkuk kecil berisi kuncup-kuncup hijau.\nFungsi struktur tersebut adalah ....",
+      "opsi": [
+        "tempat anteridium yang menghasilkan sperma",
+        "tempat sporangium yang menghasilkan spora",
+        "tempat gemma untuk perkembangbiakan vegetatif",
+        "tempat rizoid menyerap air dari dalam tanah"
+      ],
+      "kunci": 2,
+      "pembahasan": "Mangkuk kecil itu adalah piala tunas yang berisi gemma, kuncup kecil yang dapat tumbuh menjadi Marchantia baru tanpa pembuahan. Anteridium Marchantia terdapat pada payung cakram (anteridiofor), sporangium terdapat pada sporofit, dan rizoid berada di sisi bawah talus."
+    },
+    {
+      "id": "11g-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Daun paku yang di sisi bawahnya terdapat kumpulan sporangium (sorus) disebut ....",
+      "opsi": [
+        "tropofil",
+        "mikrofil",
+        "protalium",
+        "sporofil"
+      ],
+      "kunci": 3,
+      "pembahasan": "Sporofil adalah daun fertil yang menghasilkan spora. Tropofil adalah daun mandul untuk fotosintesis, mikrofil adalah daun kecil satu urat, dan protalium adalah gametofit paku, bukan daun."
+    },
+    {
+      "id": "11g-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang siswa menemukan tumbuhan paku dengan batang beruas-ruas, berongga, dan terasa kasar karena mengandung silika. Daunnya kecil dan tersusun melingkar pada buku-buku batang.\nTumbuhan paku tersebut termasuk kelas ....",
+      "opsi": [
+        "Psilophyta",
+        "Lycophyta",
+        "Sphenophyta",
+        "Pterophyta"
+      ],
+      "kunci": 2,
+      "pembahasan": "Batang beruas, berongga, mengandung silika, dan daun kecil melingkar di buku adalah ciri paku ekor kuda (Equisetum), kelas Sphenophyta. Psilophyta tidak berdaun sejati, Lycophyta berdaun mikrofil yang tersusun rapat, dan Pterophyta berdaun makrofil besar."
+    },
+    {
+      "id": "11g-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Strobilus jantan Pinus merkusii melepaskan jutaan serbuk sari bersayap.\nCara penyerbukan yang sesuai dengan ciri tersebut adalah ....",
+      "opsi": [
+        "penyerbukan dengan bantuan angin (anemogami)",
+        "penyerbukan dengan bantuan serangga (entomogami)",
+        "penyerbukan dengan bantuan air (hidrogami)",
+        "penyerbukan dengan bantuan kelelawar (kiropterogami)"
+      ],
+      "kunci": 0,
+      "pembahasan": "Serbuk sari yang sangat banyak, ringan, dan bersayap adalah adaptasi penyerbukan oleh angin. Runjung pinus tidak berwarna mencolok dan tidak menghasilkan nektar, sehingga tidak menarik serangga atau kelelawar, dan pinus tumbuh di darat tanpa memerlukan air untuk penyerbukan."
+    },
+    {
+      "id": "11g-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Cemara laut (Casuarina equisetifolia) di pantai tampak berdaun jarum dan memiliki struktur mirip runjung.\nGolongan cemara laut yang tepat adalah ....",
+      "opsi": [
+        "Gymnospermae, karena daunnya berbentuk jarum seperti daun tusam",
+        "Angiospermae, karena struktur mirip runjungnya sebenarnya buah majemuk",
+        "Gymnospermae, karena bijinya terletak terbuka pada sisik runjung",
+        "Pteridophyta, karena batangnya beruas seperti paku ekor kuda"
+      ],
+      "kunci": 1,
+      "pembahasan": "Cemara laut adalah tumbuhan berbunga. Daun jarumnya sebenarnya ranting hijau beruas dan runjungnya adalah buah majemuk, jadi bijinya terbungkus. Nama cemara dan bentuk jarum menyesatkan, sedangkan paku tidak menghasilkan biji maupun buah."
+    },
+    {
+      "id": "11g-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Petani di Asia sudah lama memelihara paku air Azolla di sawah sebagai pupuk hijau.\nAlasan Azolla dapat menyuburkan sawah adalah ....",
+      "opsi": [
+        "akarnya mengeluarkan fosfat dalam jumlah besar ke dalam lumpur sawah",
+        "daunnya menutupi air sehingga padi tidak perlu lagi berfotosintesis",
+        "sporanya menjadi makanan langsung bagi akar padi di sekitar petak sawah",
+        "di rongga daunnya hidup sianobakteri Anabaena yang mengikat nitrogen udara"
+      ],
+      "kunci": 3,
+      "pembahasan": "Azolla bersimbiosis dengan sianobakteri Anabaena azollae yang mengikat nitrogen dari udara, sehingga Azolla menambah nitrogen ke sawah saat membusuk. Azolla tidak menghasilkan fosfat, padi tetap berfotosintesis sendiri, dan akar padi tidak memakan spora."
+    },
+    {
+      "id": "11g-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada tanaman jagung, bunga jantan di puncak batang hanya memiliki benang sari, sedangkan bunga betina di ketiak daun hanya memiliki putik.\nBunga jagung jantan termasuk ....",
+      "opsi": [
+        "bunga sempurna dan lengkap",
+        "bunga lengkap",
+        "bunga tidak sempurna",
+        "bunga hermafrodit"
+      ],
+      "kunci": 2,
+      "pembahasan": "Bunga tidak sempurna hanya memiliki salah satu alat kelamin, benang sari saja atau putik saja. Bunga sempurna (hermafrodit) memiliki keduanya dalam satu bunga, dan bunga lengkap memiliki kelopak, mahkota, benang sari, serta putik."
+    },
+    {
+      "id": "11g-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Lumut gambut Sphagnum dapat menyerap air hingga sekitar 20 kali berat keringnya, sehingga dipakai sebagai media tanam anggrek.\nMassa air maksimum yang dapat diserap 50 g Sphagnum kering adalah ....",
+      "opsi": [
+        "1.000 g",
+        "2,5 g",
+        "1.050 g",
+        "500 g"
+      ],
+      "kunci": 0,
+      "pembahasan": "Massa air = 20 × 50 g = 1.000 g. Angka 2,5 g muncul jika 50 dibagi 20, sedangkan 1.050 g adalah massa Sphagnum basah (lumut ditambah air), bukan massa air yang diserap."
+    },
+    {
+      "id": "11g-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang tumbuhan lumut berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Lumut belum memiliki akar, batang, dan daun sejati.",
+        "Generasi lumut yang dominan adalah sporofit.",
+        "Pembuahan lumut memerlukan air agar spermatozoid dapat berenang ke arkegonium.",
+        "Lumut sudah memiliki pembuluh xilem dan floem sejati."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar, bagian mirip akar pada lumut disebut rizoid. Pernyataan (2) salah karena generasi dominan lumut adalah gametofit, yaitu tumbuhan lumut hijau yang kita lihat. Pernyataan (3) benar. Pernyataan (4) salah karena lumut tidak berpembuluh; air berpindah antarsel dengan difusi dan osmosis."
+    },
+    {
+      "id": "11g-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang tanaman mangga (dikotil) berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Berkas pengangkut pada batangnya tersebar tidak teratur.",
+        "Bagian-bagian bunganya berjumlah empat, lima, atau kelipatannya.",
+        "Tulang daunnya sejajar dan daunnya berpelepah.",
+        "Batangnya berkambium sehingga dapat terus membesar."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena berkas pengangkut dikotil tersusun teratur melingkar. Pernyataan (2) benar, bunga dikotil berkelipatan 4 atau 5. Pernyataan (3) salah karena daun dikotil bertulang menyirip atau menjari. Pernyataan (4) benar, kambium di antara xilem dan floem membuat batang dikotil membesar."
+    },
+    {
+      "id": "11g-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Pohon pinus dapat tumbuh di bukit yang kering, sedangkan lumut umumnya hanya tumbuh di tempat lembap.",
+      "alasan": "Pembuahan pada pinus memerlukan lapisan air agar sperma dapat berenang ke sel telur.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena pinus berpembuluh, berkutikula, dan pembuahannya tidak lagi bergantung pada air. Alasan salah karena pada tumbuhan berbiji sperma diantarkan oleh serbuk sari dan buluh serbuk sari, sehingga tidak perlu berenang. Yang masih memerlukan air untuk pembuahan adalah lumut dan paku."
+    },
+    {
+      "id": "11g-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Tangkai dan kapsul yang tumbuh di atas tumbuhan lumut adalah bunga lumut.",
+      "alasan": "Sporofit lumut dapat membuat makanan sendiri dalam jumlah cukup sehingga hidup bebas dari gametofit.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena lumut tidak berbunga; tangkai (seta) dan kapsul adalah sporofit yang menghasilkan spora. Alasan juga salah karena sporofit lumut tidak cukup berfotosintesis untuk dirinya sendiri dan menumpang makanan pada gametofit di bawahnya."
+    },
+    {
+      "id": "11g-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Di dalam bakal biji, satu sel induk makrospora bermeiosis menjadi empat makrospora, lalu tiga di antaranya mati. Inti makrospora yang bertahan membelah secara mitosis tiga kali.\nIsi kantong embrio matang yang terbentuk adalah ....",
+      "opsi": [
+        "8 inti yang tersusun dalam 8 sel",
+        "8 inti yang tersusun dalam 7 sel",
+        "4 inti yang tersusun dalam 4 sel",
+        "6 inti yang tersusun dalam 7 sel"
+      ],
+      "kunci": 1,
+      "pembahasan": "Tiga kali mitosis menghasilkan 2 × 2 × 2 = 8 inti. Inti-inti itu tersusun menjadi 7 sel: 1 sel telur, 2 sinergid, 3 antipoda, dan 1 sel pusat yang berisi 2 inti kutub. Jawaban 8 sel keliru karena dua inti kutub berada dalam satu sel, dan 4 inti hanya menghitung hasil meiosis."
+    },
+    {
+      "id": "11g-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Suatu tumbuhan paku memiliki jumlah kromosom 2n = 60.\nJumlah kromosom pada sel protalium, sel spora, dan sel daun sporofil berturut-turut adalah ....",
+      "opsi": [
+        "60, 30, dan 60",
+        "30, 60, dan 60",
+        "60, 60, dan 30",
+        "30, 30, dan 60"
+      ],
+      "kunci": 3,
+      "pembahasan": "Protalium adalah gametofit (n = 30) dan spora dihasilkan melalui meiosis sehingga juga haploid (n = 30). Daun sporofil adalah bagian sporofit yang diploid (2n = 60). Pengecoh lain tertukar antara generasi gametofit dan sporofit."
+    },
+    {
+      "id": "11g-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Perhatikan ciri empat tumbuhan berikut.\nP: berpembuluh, berkembang biak dengan spora, daun muda menggulung\nQ: tidak berpembuluh, memiliki rizoid, sporofit menumpang pada gametofit\nR: berpembuluh, berbiji, bakal biji terletak pada sisik runjung\nS: berpembuluh, berbiji, bakal biji di dalam bakal buah\nTumbuhan yang berturut-turut termasuk Gymnospermae dan Pteridophyta adalah ....",
+      "opsi": [
+        "R dan P",
+        "S dan P",
+        "R dan Q",
+        "P dan R"
+      ],
+      "kunci": 0,
+      "pembahasan": "R berbiji dengan bakal biji terbuka pada sisik runjung, jadi Gymnospermae. P berpembuluh tetapi berspora dan daun mudanya menggulung, jadi Pteridophyta. Q adalah lumut dan S adalah Angiospermae, sedangkan P dan R adalah urutan yang terbalik."
+    },
+    {
+      "id": "11g-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah buah semangka berisi 300 biji yang masing-masing terbentuk melalui pembuahan ganda.\nJumlah minimal serbuk sari dan sel sperma yang terlibat adalah ....",
+      "opsi": [
+        "150 serbuk sari dan 300 sel sperma",
+        "300 serbuk sari dan 300 sel sperma",
+        "300 serbuk sari dan 600 sel sperma",
+        "600 serbuk sari dan 1.200 sel sperma"
+      ],
+      "kunci": 2,
+      "pembahasan": "Setiap bakal biji dibuahi oleh satu serbuk sari yang membawa dua sel sperma: satu membuahi sel telur, satu lagi melebur dengan dua inti kutub. Jadi 300 biji memerlukan 300 serbuk sari dan 2 × 300 = 600 sel sperma. Jawaban 300 sel sperma lupa bahwa pembuahan ganda memakai dua sperma."
+    },
+    {
+      "id": "11g-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Spora paku ekor kuda (Equisetum) berukuran dan berbentuk sama, tetapi sebagian tumbuh menjadi protalium jantan dan sebagian lagi menjadi protalium betina.\nTipe paku ini dan alasannya adalah ....",
+      "opsi": [
+        "homospora, karena sporanya sama dan protaliumnya biseksual",
+        "heterospora, karena sporanya terdiri atas dua ukuran berbeda",
+        "peralihan, karena sporanya sama tetapi protaliumnya uniseksual",
+        "heterospora, karena protaliumnya ada yang jantan dan betina"
+      ],
+      "kunci": 2,
+      "pembahasan": "Paku peralihan menghasilkan spora yang sama bentuk dan ukurannya, tetapi protaliumnya uniseksual, seperti Equisetum. Homospora menghasilkan protalium biseksual, sedangkan heterospora menghasilkan mikrospora dan makrospora yang ukurannya berbeda."
+    },
+    {
+      "id": "11g-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pakis haji (Cycas rumphii) sering dikira tumbuhan paku karena daunnya majemuk menyirip dan daun mudanya menggulung.\nCiri yang menunjukkan bahwa pakis haji termasuk Gymnospermae adalah ....",
+      "opsi": [
+        "daunnya majemuk menyirip dan tersusun di puncak batang",
+        "bijinya terbentuk pada daun buah tanpa dibungkus bakal buah",
+        "terdapat sorus berisi sporangium di sisi bawah daunnya",
+        "gametofitnya berupa protalium kecil yang hidup bebas"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pakis haji menghasilkan biji yang terletak terbuka pada daun buah, ciri utama Gymnospermae. Daun majemuk di puncak batang memang dimiliki Cycas, tetapi tidak membedakannya dari paku tiang. Sorus dan protalium yang hidup bebas adalah ciri tumbuhan paku."
+    },
+    {
+      "id": "11g-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Saat biji jagung berkecambah, pucuknya dilindungi selubung dan akar lembaganya juga dilindungi selubung.\nNama kedua selubung tersebut dan kelas jagung adalah ....",
+      "opsi": [
+        "koleoriza dan koleoptil; monokotil",
+        "kotiledon dan radikula; dikotil",
+        "koleoptil dan koleoriza; dikotil",
+        "koleoptil dan koleoriza; monokotil"
+      ],
+      "kunci": 3,
+      "pembahasan": "Selubung pelindung pucuk disebut koleoptil dan selubung pelindung akar lembaga disebut koleoriza. Keduanya khas biji monokotil seperti jagung, sedangkan dikotil tidak memilikinya. Pengecoh pertama menukar fungsi kedua selubung."
+    },
+    {
+      "id": "11g-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Perhatikan data dua tumbuhan berikut.\nTumbuhan X: pembuahan tunggal, endosperm haploid sudah terbentuk sebelum pembuahan, jarak penyerbukan ke pembuahan lebih dari satu tahun\nTumbuhan Y: pembuahan ganda, endosperm triploid, jarak penyerbukan ke pembuahan beberapa jam\nTumbuhan X dan Y berturut-turut adalah ....",
+      "opsi": [
+        "Pinus merkusii dan padi",
+        "padi dan Pinus merkusii",
+        "Selaginella dan melinjo",
+        "semanggi dan Cycas rumphii"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pembuahan tunggal, endosperm haploid dari gametofit betina, dan jarak penyerbukan yang lama adalah ciri Gymnospermae seperti Pinus. Pembuahan ganda dengan endosperm triploid dan jarak singkat adalah ciri Angiospermae seperti padi. Selaginella dan semanggi adalah paku yang tidak berbiji, sedangkan melinjo dan Cycas adalah Gymnospermae."
+    },
+    {
+      "id": "11g-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Ketika berpindah dari air ke darat, tumbuhan menghadapi beberapa masalah.\nPasangan masalah dan adaptasi tumbuhan yang tepat adalah ....",
+      "opsi": [
+        "kekeringan: stomata yang selalu terbuka",
+        "sinar UV: biji yang bersayap tipis",
+        "pembuahan tanpa air: kutikula berlilin",
+        "gravitasi: pembuluh berdinding lignin"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dinding lignin membuat pembuluh angkut kuat sehingga tubuh dapat tegak melawan gravitasi sekaligus mengangkut air. Stomata yang selalu terbuka justru menambah penguapan, biji bersayap adalah alat penyebaran, dan kutikula berlilin menahan penguapan, bukan membantu pembuahan."
+    },
+    {
+      "id": "11g-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Daging buah tomat berkembang dari dinding bakal buah, sedangkan bijinya berisi embrio dan endosperm.\nPloidi sel daging buah, sel endosperm, dan sel embrio tomat berturut-turut adalah ....",
+      "opsi": [
+        "3n, 3n, dan 2n",
+        "2n, 3n, dan 2n",
+        "2n, 2n, dan 3n",
+        "n, 3n, dan 2n"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dinding bakal buah adalah jaringan tumbuhan induk (sporofit) sehingga diploid. Endosperm berasal dari satu sperma dan dua inti kutub sehingga triploid, sedangkan embrio berasal dari sperma dan sel telur sehingga diploid. Daging buah tidak berasal dari pembuahan, jadi tidak triploid maupun haploid."
+    },
+    {
+      "id": "11g-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang metagenesis tumbuhan paku berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Protalium bersifat haploid dan menghasilkan gamet melalui mitosis.",
+        "Meiosis terjadi di dalam sporangium pada sorus.",
+        "Zigot tumbuh menjadi tumbuhan paku muda di atas protalium.",
+        "Sperma paku dapat mencapai sel telur tanpa air karena dibawa angin."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar, protalium adalah gametofit haploid sehingga gametnya cukup dibentuk dengan mitosis. Pernyataan (2) benar, sporofit membentuk spora melalui meiosis di sporangium. Pernyataan (3) benar, sporofit muda tumbuh dari zigot di protalium lalu hidup mandiri. Pernyataan (4) salah karena spermatozoid paku harus berenang dalam air."
+    },
+    {
+      "id": "11g-41",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan perbandingan lumut dan paku berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Pada lumut dan paku, generasi gametofit lebih besar daripada sporofit.",
+        "Sporofit paku menumpang makanan pada gametofitnya seumur hidup.",
+        "Spora lumut dan spora paku sama-sama berkecambah menjadi protalium.",
+        "Pada lumut dan paku, meiosis terjadi di dalam sporangium."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena gametofit hanya dominan pada lumut, sedangkan paku didominasi sporofit. Pernyataan (2) salah karena yang menumpang adalah sporofit lumut; sporofit paku hidup bebas dan berpembuluh. Pernyataan (3) salah karena spora lumut berkecambah menjadi protonema. Pernyataan (4) benar, pada keduanya spora dibentuk melalui meiosis di sporangium."
+    },
+    {
+      "id": "11g-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Pada Angiospermae, jarak waktu antara penyerbukan dan pembuahan umumnya jauh lebih singkat daripada pada Pinus.",
+      "alasan": "Pembuluh kayu Angiospermae memiliki trakea sehingga pengangkutan air lebih cepat.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: pada Angiospermae jaraknya hitungan jam sampai hari, sedangkan pada Pinus bisa lebih dari satu tahun. Alasan juga benar, Angiospermae memiliki trakea. Namun kecepatan pengangkutan air di batang tidak menentukan cepatnya pembuahan, jadi keduanya tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "11g-43",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Semanggi (Marsilea crenata) termasuk tumbuhan paku homospora.",
+      "alasan": "Semanggi menghasilkan mikrospora yang tumbuh menjadi gametofit jantan dan makrospora yang tumbuh menjadi gametofit betina.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena semanggi termasuk paku heterospora, bukan homospora. Alasan benar dan justru menjelaskan mengapa semanggi heterospora: sporanya terdiri atas dua macam dengan ukuran berbeda yang tumbuh menjadi gametofit berbeda jenis kelamin."
+    },
+    {
+      "id": "11g-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Jagung memiliki jumlah kromosom 2n = 20. Di dalam kantong embrio, sel pusat berisi dua inti kutub yang belum melebur.\nJumlah kromosom total di dalam sel pusat sebelum pembuahan dan di dalam sel endosperm pertama setelah pembuahan berturut-turut adalah ....",
+      "opsi": [
+        "20 dan 30",
+        "10 dan 30",
+        "20 dan 40",
+        "10 dan 20"
+      ],
+      "kunci": 0,
+      "pembahasan": "Setiap inti kutub haploid berisi 10 kromosom, sehingga sel pusat yang berisi dua inti kutub memuat 2 × 10 = 20 kromosom. Setelah satu sperma (10 kromosom) masuk dan melebur, sel endosperm pertama berisi 30 kromosom (3n). Jawaban 10 dan 30 keliru karena menghitung satu inti kutub saja, bukan seluruh isi sel pusat."
+    },
+    {
+      "id": "11g-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang siswa mendeskripsikan empat tumbuhan berbunga yang ia temukan.\nDeskripsi yang pasti keliru karena mencampurkan ciri monokotil dan dikotil adalah ....",
+      "opsi": [
+        "akar serabut, berkas pengangkut tersebar, dan bunga berbagian tiga",
+        "akar tunggang, batang berkambium, dan daun bertulang menyirip",
+        "daun bertulang sejajar, biji berkoleoptil, dan bunga berbagian lima",
+        "biji berkeping dua, serbuk sari tiga alur, dan bunga berbagian lima"
+      ],
+      "kunci": 2,
+      "pembahasan": "Daun bertulang sejajar dan biji berkoleoptil adalah ciri monokotil, sedangkan bunga berbagian lima adalah ciri dikotil, jadi deskripsi itu janggal. Deskripsi lain konsisten: akar serabut, berkas tersebar, dan bunga berbagian tiga semuanya monokotil, sedangkan dua deskripsi lainnya semuanya ciri dikotil."
+    },
+    {
+      "id": "11g-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Hasil panen padi pada empat petak sawah dengan tanah yang sama adalah sebagai berikut.\nTanpa Azolla, tanpa urea: 3,0 ton/ha\nDengan Azolla, tanpa urea: 4,2 ton/ha\nTanpa Azolla, dengan urea: 4,5 ton/ha\nDengan Azolla dan urea: 4,8 ton/ha\nKesimpulan yang paling didukung data adalah ....",
+      "opsi": [
+        "Azolla hanya menaikkan hasil 1,2%, jauh lebih kecil daripada urea, sehingga tidak bermanfaat",
+        "Azolla menaikkan hasil 40%, mendekati kenaikan 50% oleh urea, berkat Anabaena yang mengikat nitrogen",
+        "Azolla menaikkan hasil 40% karena paku air itu berfotosintesis lalu memberikan gulanya kepada padi",
+        "Azolla dan urea bersama menaikkan hasil 90%, yaitu jumlah kenaikan masing-masing perlakuan"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kenaikan oleh Azolla = (4,2 − 3,0) ÷ 3,0 × 100% = 40% dan oleh urea = (4,5 − 3,0) ÷ 3,0 × 100% = 50%, sehingga Azolla dapat menggantikan sebagian besar pupuk nitrogen berkat sianobakteri Anabaena. Angka 1,2 adalah selisih dalam ton/ha, bukan persen. Gabungan keduanya hanya menaikkan (4,8 − 3,0) ÷ 3,0 × 100% = 60%, bukan 90%, dan Azolla tidak memberi gula kepada padi."
+    },
+    {
+      "id": "11g-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Peneliti menyemai spora Selaginella pada tiga wadah lembap yang terpisah.\nWadah P: hanya mikrospora\nWadah Q: hanya makrospora\nWadah R: campuran mikrospora dan makrospora\nSporofit muda diharapkan hanya muncul pada wadah ....",
+      "opsi": [
+        "P dan R, karena mikrospora tumbuh menjadi gametofit yang membawa sel telur",
+        "Q dan R, karena makrospora dapat membuahi dirinya sendiri tanpa sperma",
+        "P, Q, dan R, karena setiap spora Selaginella menghasilkan protalium biseksual",
+        "R saja, karena sperma dan sel telur berasal dari gametofit yang berbeda"
+      ],
+      "kunci": 3,
+      "pembahasan": "Selaginella heterospora: mikrospora tumbuh menjadi gametofit jantan penghasil sperma dan makrospora tumbuh menjadi gametofit betina penghasil sel telur. Zigot hanya terbentuk jika keduanya ada, yaitu di wadah R. Protalium biseksual adalah ciri paku homospora, dan mikrospora tidak menghasilkan sel telur."
+    },
+    {
+      "id": "11g-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Pada suatu bakal biji tumbuhan berbunga, sperma pertama berhasil membuahi sel telur, tetapi sperma kedua gagal melebur dengan inti kutub.\nAkibat yang paling mungkin terjadi adalah ....",
+      "opsi": [
+        "embrio diploid terbentuk tetapi tanpa endosperm, sehingga biji kekurangan cadangan makanan",
+        "endosperm haploid tetap terbentuk dari sel pusat, sama seperti endosperm biji pinus",
+        "embrio menjadi triploid karena sel telur menerima juga inti sperma yang kedua",
+        "biji tetap berkembang normal karena cadangan makanannya dibentuk oleh sinergid"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada Angiospermae endosperm hanya terbentuk setelah sperma kedua melebur dengan dua inti kutub. Jika peleburan itu gagal, embrio diploid tetap terbentuk tetapi tidak memiliki jaringan cadangan makanan, sehingga biji biasanya gagal berkembang. Endosperm haploid yang terbentuk sebelum pembuahan hanya ada pada Gymnospermae, dan sinergid tidak membentuk cadangan makanan."
+    },
+    {
+      "id": "11g-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang ploidi sel pada berbagai tumbuhan berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Sel pada \"daun\" tumbuhan lumut daun bersifat haploid.",
+        "Sel protalium tumbuhan paku bersifat haploid.",
+        "Sel endosperm biji pakis haji bersifat haploid.",
+        "Sel vegetatif di dalam serbuk sari kembang sepatu bersifat haploid."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena tumbuhan lumut hijau adalah gametofit (n). Pernyataan (2) benar karena protalium adalah gametofit paku (n). Pernyataan (3) benar karena endosperm Gymnospermae adalah jaringan gametofit betina yang haploid. Pernyataan (4) benar karena serbuk sari berasal dari mikrospora hasil meiosis. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "11g-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Jumlah kromosom sel endosperm jagung sama dengan 1,5 kali jumlah kromosom sel daunnya.",
+      "alasan": "Endosperm jagung terbentuk dari peleburan satu sel sperma haploid dengan sel pusat yang berisi dua inti kutub haploid.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: sel daun diploid (2n) dan endosperm triploid (3n), sehingga 3n ÷ 2n = 1,5. Alasan benar karena endosperm berasal dari n + n + n. Alasan menjelaskan pernyataan, sebab peleburan tiga set kromosom itulah yang membuat endosperm berisi 1,5 kali kromosom sel daun."
+    }
+  ]
+}

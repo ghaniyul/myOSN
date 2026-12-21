@@ -1,0 +1,674 @@
+{
+  "id": "13b",
+  "judul": "Pencemaran Lingkungan",
+  "soal": [
+    {
+      "id": "13b-01",
+      "level": "OSK",
+      "teks": "Sebuah pabrik tahu membuang limbah cair yang kaya zat organik ke sungai. Perubahan kualitas air sungai di bagian hilir pembuangan yang paling mungkin adalah ....",
+      "opsi": [
+        "BOD menurun dan oksigen terlarut meningkat",
+        "BOD meningkat dan oksigen terlarut menurun",
+        "BOD dan oksigen terlarut sama-sama meningkat",
+        "BOD dan oksigen terlarut sama-sama menurun"
+      ],
+      "kunci": 1,
+      "pembahasan": "Zat organik dalam limbah diuraikan oleh bakteri aerob yang menggunakan oksigen terlarut. Makin banyak zat organik, makin besar kebutuhan oksigen biologis (BOD), sehingga oksigen terlarut dalam air berkurang. Karena itu BOD dan oksigen terlarut berubah berlawanan arah."
+    },
+    {
+      "id": "13b-02",
+      "level": "OSK",
+      "teks": "Seorang siswa meneliti hewan kecil di dua sungai. Sungai X banyak dihuni larva capung, larva lalat batu (Plecoptera), dan larva lalat sehari, sedangkan sungai Y didominasi cacing Tubifex dan larva nyamuk. Kesimpulan yang tepat adalah ....",
+      "opsi": [
+        "Sungai Y lebih bersih karena dihuni lebih sedikit jenis hewan pemakan limbah",
+        "Kedua sungai sama bersihnya karena sama-sama masih dihuni hewan air yang hidup dan berkembang biak",
+        "Sungai X lebih tercemar karena larva serangga memakan limbah",
+        "Sungai X lebih bersih karena dihuni hewan yang memerlukan banyak oksigen terlarut"
+      ],
+      "kunci": 3,
+      "pembahasan": "Larva Plecoptera, lalat sehari, dan capung peka terhadap pencemaran karena memerlukan air jernih kaya oksigen, sehingga menjadi indikator air bersih. Cacing Tubifex dan larva nyamuk tertentu tahan terhadap kadar oksigen rendah, sehingga melimpah di air tercemar zat organik. Jumlah jenis yang sedikit justru menunjukkan lingkungan yang tertekan."
+    },
+    {
+      "id": "13b-03",
+      "level": "OSK",
+      "teks": "Seorang pengemudi tertidur di dalam mobil yang mesinnya menyala di garasi tertutup dan mengalami keracunan. Gas buangan yang paling berbahaya dalam kejadian ini dan alasannya adalah ....",
+      "opsi": [
+        "karbon monoksida (CO), karena berikatan sangat kuat dengan hemoglobin sehingga darah kekurangan oksigen",
+        "karbon dioksida (CO₂), karena bereaksi dengan air di paru-paru membentuk asam yang merusak alveolus",
+        "uap air, karena membuat udara di garasi terlalu lembap sehingga paru-paru terisi air",
+        "nitrogen (N₂), karena menghalangi pengikatan oksigen oleh hemoglobin di dalam darah"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pembakaran tidak sempurna bensin menghasilkan CO yang tidak berwarna dan tidak berbau. CO berikatan dengan hemoglobin sekitar 200 kali lebih kuat daripada oksigen, sehingga darah tidak dapat mengangkut oksigen. CO₂ dan N₂ tidak berikatan seperti itu dengan hemoglobin, dan uap air tidak menyebabkan keracunan."
+    },
+    {
+      "id": "13b-04",
+      "level": "OSK",
+      "teks": "Hujan asam dapat merusak bangunan, mengasamkan danau, dan merusak daun tumbuhan. Gas pencemar yang menjadi penyebab utama hujan asam adalah ....",
+      "opsi": [
+        "karbon monoksida (CO) dan metana (CH₄)",
+        "klorofluorokarbon (CFC) dan ozon (O₃)",
+        "sulfur dioksida (SO₂) dan nitrogen oksida (NOₓ)",
+        "oksigen (O₂) dan nitrogen (N₂) dari udara bebas"
+      ],
+      "kunci": 2,
+      "pembahasan": "SO₂ dari pembakaran batu bara dan NOₓ dari kendaraan bereaksi dengan air dan oksigen di atmosfer membentuk asam sulfat dan asam nitrat, sehingga pH hujan turun di bawah sekitar 5,6. CO dan CH₄ tidak membentuk asam kuat, sedangkan CFC terkait dengan penipisan ozon, bukan hujan asam."
+    },
+    {
+      "id": "13b-05",
+      "level": "OSK",
+      "teks": "Benda berikut yang termasuk limbah bahan berbahaya dan beracun (B3) sehingga tidak boleh dibuang bersama sampah rumah tangga biasa adalah ....",
+      "opsi": [
+        "baterai bekas",
+        "kulit pisang",
+        "kardus bekas",
+        "botol kaca bekas sirup"
+      ],
+      "kunci": 0,
+      "pembahasan": "Baterai bekas mengandung logam berat seperti merkuri, kadmium, atau timbal yang dapat mencemari tanah dan air, sehingga termasuk limbah B3. Kulit pisang adalah sampah organik yang dapat dikomposkan, sedangkan kardus dan botol kaca adalah sampah anorganik yang dapat didaur ulang."
+    },
+    {
+      "id": "13b-06",
+      "level": "OSK",
+      "teks": "Penggunaan CFC (klorofluorokarbon) pada lemari es dan penyemprot aerosol lama telah dibatasi di seluruh dunia. Alasan utama pembatasan tersebut adalah ....",
+      "opsi": [
+        "CFC bereaksi dengan uap air membentuk hujan asam yang merusak hutan dan bangunan",
+        "CFC mengikat oksigen di udara sehingga kadar oksigen di permukaan bumi menurun",
+        "CFC merusak lapisan ozon di stratosfer sehingga lebih banyak sinar UV sampai ke bumi",
+        "CFC larut dalam air hujan sehingga air sungai dan danau menjadi keruh dan beracun"
+      ],
+      "kunci": 2,
+      "pembahasan": "Di stratosfer, sinar ultraviolet memecah CFC dan melepaskan atom klorin yang merusak banyak molekul ozon. Lapisan ozon yang menipis meloloskan lebih banyak sinar UV, yang dapat meningkatkan risiko kanker kulit dan katarak. CFC tidak menyebabkan hujan asam dan tidak mengurangi oksigen udara secara berarti."
+    },
+    {
+      "id": "13b-07",
+      "level": "OSP",
+      "teks": "Grafik berikut menunjukkan kadar DDT di dalam air dan tubuh makhluk hidup pada suatu rantai makanan di danau. Kadar DDT pada burung pemakan ikan dibandingkan dengan zooplankton dan alasan terjadinya peningkatan tersebut adalah ....",
+      "opsi": [
+        "625 kali; DDT larut dalam air sehingga mudah dikeluarkan bersama urin",
+        "25 kali; DDT larut dalam lemak dan sukar diuraikan sehingga menumpuk di jaringan tubuh",
+        "62,5 kali; burung menyerap DDT langsung dari udara",
+        "625 kali; DDT larut dalam lemak dan sukar diuraikan sehingga menumpuk di jaringan tubuh"
+      ],
+      "kunci": 3,
+      "pembahasan": "Perbandingannya 25 ÷ 0,04 = 625 kali. DDT larut dalam lemak, tidak mudah diuraikan, dan sulit dikeluarkan tubuh, sehingga tertimbun di jaringan lemak. Setiap pemangsa memakan banyak mangsa, sehingga DDT terkumpul makin pekat pada tingkat trofik lebih tinggi (biomagnifikasi). Jika DDT larut air dan mudah dikeluarkan, peningkatan seperti ini tidak akan terjadi.",
+      "gambar": {
+        "file": "13b-07.png",
+        "alt": "Diagram batang skala logaritmik kadar DDT: air 0,00005 ppm, zooplankton 0,04 ppm, ikan kecil 0,5 ppm, ikan besar 2 ppm, burung pemakan ikan 25 ppm"
+      }
+    },
+    {
+      "id": "13b-08",
+      "level": "OSP",
+      "teks": "Perhatikan peristiwa berikut.\n(1) Ganggang tumbuh sangat cepat dan menutupi permukaan danau.\n(2) Pupuk dari sawah terbawa air hujan ke danau.\n(3) Kadar oksigen terlarut turun sehingga ikan mati.\n(4) Ganggang mati dan diuraikan oleh bakteri aerob.\nUrutan peristiwa eutrofikasi yang benar adalah ....",
+      "opsi": [
+        "(1) → (2) → (3) → (4)",
+        "(2) → (1) → (4) → (3)",
+        "(2) → (4) → (1) → (3)",
+        "(2) → (1) → (3) → (4)"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pupuk kaya nitrat dan fosfat masuk ke danau, lalu ganggang tumbuh meledak karena kelebihan nutrien. Ganggang yang menutupi permukaan menghalangi cahaya, banyak yang mati, kemudian bakteri aerob menguraikannya sambil menghabiskan oksigen terlarut, sehingga ikan mati. Ikan mati karena oksigen dihabiskan oleh penguraian, bukan sebelum ganggang mati."
+    },
+    {
+      "id": "13b-09",
+      "level": "OSP",
+      "teks": "Grafik berikut menunjukkan kadar oksigen terlarut di sepanjang sungai yang menerima limbah organik dari sebuah pipa. Titik yang kemungkinan besar memiliki cacing Tubifex paling melimpah dan larva Plecoptera paling sedikit adalah ....",
+      "opsi": [
+        "P, karena titik itu paling dekat dengan pipa sehingga limbah organiknya paling pekat",
+        "R, karena di sana oksigen terlarut sedang naik kembali sehingga cocok bagi semua hewan",
+        "S, karena oksigen terlarut sudah pulih sehingga Tubifex berkembang",
+        "Q, karena di sana penguraian limbah oleh bakteri telah menghabiskan oksigen terlarut paling banyak"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kadar oksigen terendah terdapat di titik Q. Oksigen tidak langsung habis di dekat pipa karena bakteri memerlukan waktu untuk menguraikan limbah, sementara air terus mengalir ke hilir. Tubifex tahan oksigen rendah sehingga melimpah di Q, sedangkan larva Plecoptera memerlukan oksigen tinggi. Di S oksigen hampir pulih, sehingga hewan peka mulai kembali.",
+      "gambar": {
+        "file": "13b-09.png",
+        "alt": "Grafik oksigen terlarut sepanjang sungai: 8 mg/L di hulu pipa limbah, turun hingga minimum 2 mg/L sekitar 4 km di hilir, lalu naik kembali; titik P, Q, R, dan S ditandai di sepanjang kurva"
+      }
+    },
+    {
+      "id": "13b-10",
+      "level": "OSP",
+      "teks": "Pada tahun 1950-an, penduduk di sekitar Teluk Minamata, Jepang, mengalami kerusakan saraf, kesemutan, dan gangguan bicara setelah bertahun-tahun memakan ikan dari teluk tersebut. Penyebab tragedi ini adalah ....",
+      "opsi": [
+        "merkuri dari limbah pabrik yang berubah menjadi metil merkuri dan menumpuk di tubuh ikan",
+        "tumpahan minyak dari kapal tanker yang menutupi permukaan teluk dan meracuni ikan",
+        "ledakan populasi ganggang beracun akibat pupuk pertanian yang masuk ke teluk",
+        "radiasi nuklir dari pembangkit listrik yang mencemari air laut dan ikan"
+      ],
+      "kunci": 0,
+      "pembahasan": "Sebuah pabrik kimia membuang limbah mengandung merkuri ke teluk. Di lingkungan perairan merkuri diubah menjadi metil merkuri yang larut dalam lemak, lalu mengalami biomagnifikasi melalui plankton dan ikan. Penduduk yang banyak memakan ikan menimbun metil merkuri yang merusak sistem saraf, yang kemudian dikenal sebagai penyakit Minamata."
+    },
+    {
+      "id": "13b-11",
+      "level": "OSP",
+      "teks": "Pernyataan yang tepat tentang terjadinya efek rumah kaca adalah ....",
+      "opsi": [
+        "Gas rumah kaca memantulkan seluruh sinar matahari yang datang kembali ke luar angkasa sebelum mencapai bumi",
+        "Gas rumah kaca menyerap sinar ultraviolet matahari sehingga lapisan ozon menebal dan memerangkap panas",
+        "Gas rumah kaca menyerap inframerah yang dipancarkan permukaan bumi, lalu memancarkan sebagian kembali ke bumi",
+        "Lubang ozon memasukkan lebih banyak panas matahari dan menahan panas itu tetap di dekat permukaan bumi"
+      ],
+      "kunci": 2,
+      "pembahasan": "Cahaya matahari sebagian besar menembus atmosfer dan memanaskan permukaan bumi. Permukaan yang hangat memancarkan radiasi inframerah (gelombang panjang) yang diserap CO₂, metana, dan uap air, lalu dipancarkan kembali sebagian ke bumi sehingga suhu bertahan hangat. Penambahan gas rumah kaca memperkuat efek ini. Penipisan ozon adalah masalah yang berbeda dan bukan penyebab utama pemanasan global."
+    },
+    {
+      "id": "13b-12",
+      "level": "OSP",
+      "teks": "Intensitas bunyi mesin di sebuah pabrik mencapai 90 dB, sedangkan percakapan biasa sekitar 60 dB. Setiap kenaikan 10 dB berarti intensitas bunyi menjadi 10 kali lipat. Intensitas bunyi mesin pabrik dibandingkan percakapan biasa adalah ....",
+      "opsi": [
+        "30 kali",
+        "1.000 kali",
+        "3 kali",
+        "1,5 kali"
+      ],
+      "kunci": 1,
+      "pembahasan": "Selisih taraf intensitas 90 − 60 = 30 dB, yaitu tiga kali kenaikan 10 dB. Intensitasnya menjadi 10 × 10 × 10 = 1.000 kali. Jawaban 1,5 kali diperoleh dari 90 ÷ 60, padahal skala desibel bersifat logaritmik, bukan linear. Paparan bunyi sekitar 85 dB atau lebih dalam waktu lama dapat merusak pendengaran."
+    },
+    {
+      "id": "13b-13",
+      "level": "OSN",
+      "teks": "Dua danau, X dan Y, menerima hujan asam dalam jumlah yang sama selama bertahun-tahun. Dasar danau X berupa batu kapur (CaCO₃), sedangkan dasar danau Y berupa batuan granit. Sekarang pH danau X tetap sekitar 7,0, sedangkan pH danau Y turun menjadi 4,5 dan banyak ikan mati. Penjelasan dan perbandingan kadar ion H⁺ yang benar adalah ....",
+      "opsi": [
+        "batu kapur di danau X menetralkan asam; kadar H⁺ danau Y sekitar 316 kali danau X",
+        "batu kapur di danau X menetralkan asam; kadar H⁺ danau Y sekitar 2,5 kali danau X",
+        "granit di danau Y menghasilkan asam sendiri; kadar H⁺ danau Y sekitar 25 kali danau X",
+        "danau X menerima lebih sedikit hujan; kadar H⁺ danau Y sekitar 316 kali danau X"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kalsium karbonat bereaksi dengan asam sehingga menetralkan ion H⁺, maka danau X tahan terhadap hujan asam, sedangkan granit hampir tidak menetralkan asam. Setiap penurunan pH sebesar 1 berarti H⁺ naik 10 kali, sehingga selisih 2,5 satuan pH berarti 10 pangkat 2,5 ≈ 316 kali. Angka 2,5 kali berasal dari kekeliruan menganggap skala pH linear, dan soal menyatakan kedua danau menerima hujan asam yang sama."
+    },
+    {
+      "id": "13b-14",
+      "level": "OSN",
+      "teks": "Untuk mengukur BOD, sampel air limbah diencerkan 10 kali dengan air yang kaya oksigen. Oksigen terlarut hasil pengenceran mula-mula 8,0 mg/L, dan setelah disimpan di tempat gelap pada suhu 20 °C selama 5 hari menjadi 3,0 mg/L. Batas BOD limbah yang boleh dibuang ke sungai misalnya 30 mg/L. Nilai BOD limbah dan kesimpulannya adalah ....",
+      "opsi": [
+        "5 mg/L; limbah memenuhi batas dan aman dibuang",
+        "0,5 mg/L; limbah memenuhi batas dan aman dibuang",
+        "50 mg/L; limbah memenuhi batas karena oksigennya belum habis",
+        "50 mg/L; limbah belum memenuhi batas dan perlu diolah dulu"
+      ],
+      "kunci": 3,
+      "pembahasan": "Oksigen yang dipakai mikroorganisme selama 5 hari = 8,0 − 3,0 = 5,0 mg/L pada sampel encer. Karena sampel diencerkan 10 kali, BOD limbah asli = 5,0 × 10 = 50 mg/L, melebihi batas 30 mg/L. Jawaban 5 mg/L lupa memperhitungkan pengenceran. Disimpan di tempat gelap agar ganggang tidak menghasilkan oksigen melalui fotosintesis."
+    },
+    {
+      "id": "13b-15",
+      "level": "OSN",
+      "teks": "Peneliti mengukur kadar SO₂ di udara dan menghitung jumlah jenis lumut kerak pada batang pohon di beberapa jarak dari pusat kota industri.\nJarak 0 km: SO₂ 120 µg/m³, 0 jenis\nJarak 2 km: SO₂ 85 µg/m³, 1 jenis\nJarak 5 km: SO₂ 50 µg/m³, 4 jenis\nJarak 10 km: SO₂ 20 µg/m³, 9 jenis\nJarak 20 km: SO₂ 8 µg/m³, 14 jenis\nDi laboratorium, lumut kerak yang dipaparkan pada gas SO₂ menunjukkan kerusakan klorofil pada alga simbionnya. Kesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "Lumut kerak menyerap SO₂ sehingga kadar SO₂ rendah di tempat yang banyak lumut keraknya",
+        "SO₂ menyuburkan lumut kerak karena menyediakan unsur belerang yang diperlukan alga simbionnya untuk tumbuh",
+        "Lumut kerak peka terhadap SO₂ sehingga jumlah jenisnya dapat digunakan sebagai indikator kualitas udara",
+        "Jumlah jenis lumut kerak tidak berhubungan dengan pencemaran udara"
+      ],
+      "kunci": 2,
+      "pembahasan": "Data menunjukkan makin tinggi kadar SO₂, makin sedikit jenis lumut kerak. Percobaan laboratorium membuktikan arah sebab akibatnya: SO₂ merusak klorofil alga simbion sehingga lumut kerak mati. Karena itu lumut kerak menjadi bioindikator pencemaran udara. Pernyataan bahwa lumut kerak yang menurunkan SO₂ membalik sebab dan akibat, karena kadar SO₂ ditentukan oleh jarak dari sumber pencemar."
+    },
+    {
+      "id": "13b-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebagian hutan di lereng gunung terbakar. Sepuluh tahun kemudian, kawasan itu kembali ditumbuhi pepohonan dan berbagai hewan kembali menghuninya. Kemampuan ekosistem yang ditunjukkan peristiwa ini adalah ....",
+      "opsi": [
+        "daya tahan, yaitu kemampuan tetap stabil saat diganggu",
+        "daya dukung, yaitu jumlah individu terbanyak yang dapat ditampung",
+        "suksesi primer, yaitu pembentukan komunitas di lahan tanpa tanah",
+        "daya lenting, yaitu kemampuan pulih setelah rusak"
+      ],
+      "kunci": 3,
+      "pembahasan": "Daya lenting (resiliensi) adalah kemampuan ekosistem pulih setelah rusak, seperti hutan yang tumbuh kembali setelah terbakar. Daya tahan (resistensi) berarti tetap stabil saat diganggu, padahal hutan ini sempat rusak. Pemulihan bekas kebakaran juga termasuk suksesi sekunder, bukan primer, karena tanahnya masih ada."
+    },
+    {
+      "id": "13b-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pupuk nitrogen bermanfaat bagi tanaman padi di sawah, tetapi pupuk yang hanyut ke danau disebut polutan. Alasan yang paling tepat adalah ....",
+      "opsi": [
+        "pupuk berubah menjadi zat beracun begitu bercampur dengan air",
+        "zat itu berada di tempat yang salah dan jumlahnya melebihi normal",
+        "semua zat buatan pabrik termasuk polutan di mana pun berada",
+        "pupuk di danau tidak dapat dimanfaatkan oleh makhluk hidup apa pun"
+      ],
+      "kunci": 1,
+      "pembahasan": "Suatu zat menjadi polutan bila jumlahnya melebihi normal, berada di tempat yang salah, atau hadir pada waktu yang salah. Pupuk di danau tidak berubah menjadi racun, tetapi justru dimanfaatkan alga sehingga terjadi ledakan alga dan eutrofikasi. Karena itu anggapan bahwa pupuk di danau tidak dimanfaatkan makhluk hidup juga keliru."
+    },
+    {
+      "id": "13b-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Burung laut yang bulunya terkena tumpahan minyak sering mati. Penyebab utamanya adalah ....",
+      "opsi": [
+        "bulu kehilangan daya tahan air sehingga burung kedinginan dan tenggelam",
+        "minyak menjadi makanan yang terlalu kaya energi bagi tubuh burung",
+        "minyak membuat bulu bertambah ringan sehingga burung terbawa angin",
+        "minyak menghasilkan oksigen berlebihan di sekitar tubuh burung"
+      ],
+      "kunci": 0,
+      "pembahasan": "Bulu burung laut biasanya kedap air dan menahan udara yang menjaga tubuh tetap hangat serta mengapung. Minyak merusak susunan bulu sehingga air meresap, burung kedinginan, dan mudah tenggelam. Minyak justru membuat bulu berat dan lengket, serta tidak menghasilkan oksigen."
+    },
+    {
+      "id": "13b-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Eceng gondok yang masuk ke sebuah danau tumbuh sangat cepat dan menutupi sebagian besar permukaan air. Dampak yang paling mungkin terhadap tumbuhan air asli yang hidup di bawahnya adalah ....",
+      "opsi": [
+        "tumbuhan air asli tumbuh lebih subur karena terlindung",
+        "tumbuhan air asli mendapat oksigen tambahan dari eceng gondok",
+        "tumbuhan air asli mati karena cahaya matahari terhalang",
+        "tumbuhan air asli tidak terpengaruh karena hidup di bawah air"
+      ],
+      "kunci": 2,
+      "pembahasan": "Eceng gondok adalah spesies asing invasif yang menutupi permukaan air sehingga cahaya tidak sampai ke bawah. Tumbuhan air asli tidak dapat berfotosintesis dan akhirnya mati. Tumbuhan di bawah air justru sangat bergantung pada cahaya yang menembus permukaan, sehingga tidak mungkin tidak terpengaruh."
+    },
+    {
+      "id": "13b-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kantong kresek dan plastik pembungkus umumnya dibuat dari plastik dengan kode daur ulang ....",
+      "opsi": [
+        "1 (PET)",
+        "4 (LDPE)",
+        "3 (PVC)",
+        "6 (PS)"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kantong kresek dan plastik pembungkus terbuat dari LDPE yang berkode 4. Kode 1 (PET) dipakai untuk botol air mineral, kode 3 (PVC) untuk pipa, dan kode 6 (PS) untuk styrofoam. Mengenali kode membantu memilah plastik sebelum didaur ulang."
+    },
+    {
+      "id": "13b-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Rina memakai toples bekas selai sebagai wadah bumbu dapur tanpa mengolahnya terlebih dahulu. Tindakan Rina termasuk ....",
+      "opsi": [
+        "recycle",
+        "reduce",
+        "replant",
+        "reuse"
+      ],
+      "kunci": 3,
+      "pembahasan": "Reuse berarti memakai ulang barang tanpa diolah, seperti toples bekas yang langsung dipakai sebagai wadah bumbu. Recycle berarti mengolah limbah menjadi produk baru, misalnya plastik dilebur menjadi bijih plastik. Reduce berarti mengurangi pemakaian sejak awal, sedangkan replant berarti menanam kembali."
+    },
+    {
+      "id": "13b-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kotoran sapi dimasukkan ke dalam tangki tertutup rapat (digester) sehingga dihasilkan gas yang dapat dipakai untuk kompor. Gas utama yang dihasilkan dan kondisi prosesnya adalah ....",
+      "opsi": [
+        "metana (CH₄), diuraikan secara aerob",
+        "oksigen (O₂), diuraikan secara anaerob",
+        "metana (CH₄), diuraikan secara anaerob",
+        "karbon monoksida (CO), diuraikan secara aerob"
+      ],
+      "kunci": 2,
+      "pembahasan": "Di dalam digester yang tertutup rapat tidak ada oksigen, sehingga bakteri dan arkea metanogen menguraikan bahan organik secara anaerob dan menghasilkan gas yang sebagian besar metana. Penguraian aerob terjadi pada pengomposan dan tidak menghasilkan metana. Oksigen tidak dihasilkan dari penguraian."
+    },
+    {
+      "id": "13b-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Hasil pengukuran kebisingan di halaman sebuah sekolah di tepi jalan raya adalah 68 dB. Baku tingkat kebisingan untuk sekolah adalah 55 dB. Kesimpulan yang tepat adalah ....",
+      "opsi": [
+        "kebisingan melampaui baku mutu sehingga perlu dikendalikan",
+        "kebisingan masih di bawah baku mutu sehingga tidak berbahaya",
+        "kebisingan baru dianggap mengganggu bila melebihi 120 dB",
+        "baku mutu tidak berlaku bila sumber bunyinya kendaraan"
+      ],
+      "kunci": 0,
+      "pembahasan": "Nilai 68 dB lebih besar daripada baku mutu sekolah 55 dB, sehingga kebisingan perlu dikendalikan, misalnya dengan pagar tanaman atau peredam. Kebisingan sudah mengganggu konsentrasi belajar jauh sebelum mencapai 120 dB. Baku mutu berlaku untuk semua sumber bunyi, termasuk kendaraan."
+    },
+    {
+      "id": "13b-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Partikulat PM2,5 dari asap kendaraan diesel dan kebakaran hutan dianggap lebih berbahaya bagi paru-paru daripada PM10. Alasannya adalah ....",
+      "opsi": [
+        "ukurannya lebih besar sehingga mudah menyumbat tenggorokan",
+        "partikel ini mengikat hemoglobin lebih kuat daripada oksigen",
+        "partikel ini merusak lapisan ozon di stratosfer secara langsung",
+        "ukurannya lebih kecil sehingga dapat masuk sampai ke alveolus"
+      ],
+      "kunci": 3,
+      "pembahasan": "Angka 2,5 menunjukkan diameter partikel sekitar 2,5 mikrometer atau lebih kecil. Partikel sekecil ini lolos dari saringan hidung dan saluran napas atas lalu masuk sampai alveolus, sehingga memicu ISPA, asma, dan penyakit jantung. Yang mengikat hemoglobin kuat adalah gas CO, bukan partikulat."
+    },
+    {
+      "id": "13b-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dibandingkan tempat pembuangan terbuka (open dumping), sanitary landfill lebih aman bagi lingkungan karena ....",
+      "opsi": [
+        "sampah dibakar setiap hari di tempat terbuka sampai habis tak bersisa",
+        "sampah dipadatkan di lubang kedap air, ditutup tanah, dan lindinya ditampung",
+        "sampah dibiarkan menumpuk tanpa ditutup supaya cepat kering terkena panas",
+        "sampah langsung diubah menjadi kompos tanpa perlu dipilah lebih dahulu"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada sanitary landfill, sampah ditimbun di lubang berlapis kedap air, dipadatkan, dan ditutup tanah setiap hari, sedangkan air lindi dan gas metana ditampung. Dengan begitu lindi tidak mencemari tanah dan air tanah. Pembakaran terbuka menghasilkan dioksin, dan sampah yang dibiarkan terbuka mengundang lalat serta bau."
+    },
+    {
+      "id": "13b-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang jenis limbah berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kulit buah dan sisa sayur termasuk limbah organik.",
+        "Lampu neon bekas termasuk limbah B3.",
+        "Kaleng minuman termasuk limbah anorganik yang dapat didaur ulang.",
+        "Oli bekas aman dibuang ke selokan karena akan terurai oleh air."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena kulit buah dan sisa sayur mudah diuraikan mikroorganisme. Pernyataan (2) benar karena lampu neon mengandung merkuri sehingga termasuk bahan berbahaya dan beracun. Pernyataan (3) benar karena kaleng adalah logam yang sulit terurai tetapi dapat dilebur ulang. Pernyataan (4) salah karena oli bekas termasuk limbah B3 yang mencemari air dan tidak terurai oleh air. Jadi yang benar (1), (2), dan (3)."
+    },
+    {
+      "id": "13b-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang eutrofikasi berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Eutrofikasi terjadi karena danau kekurangan nitrat dan fosfat.",
+        "Fosfat dari deterjen dan limbah rumah tangga dapat memicu ledakan alga.",
+        "Saat terjadi ledakan alga, kadar oksigen di dasar danau meningkat tajam.",
+        "Penguraian alga yang mati menghabiskan oksigen terlarut sehingga ikan dapat mati."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena eutrofikasi justru terjadi akibat kelebihan nitrat dan fosfat. Pernyataan (2) benar karena fosfat adalah hara yang memacu pertumbuhan alga. Pernyataan (3) salah karena alga yang menutupi permukaan menghalangi cahaya sehingga tumbuhan di dasar mati dan oksigen di dasar berkurang. Pernyataan (4) benar karena bakteri pengurai memakai banyak oksigen. Jadi yang benar (2) dan (4)."
+    },
+    {
+      "id": "13b-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Air panas bekas pendingin mesin pabrik yang dibuang ke sungai dapat membuat ikan kekurangan oksigen.",
+      "alasan": "Makin tinggi suhu air, makin sedikit oksigen yang dapat larut di dalamnya.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar karena pencemaran termal menurunkan kadar oksigen terlarut, sementara metabolisme ikan justru naik di air hangat. Alasan benar karena kelarutan gas dalam air berkurang ketika suhu naik. Turunnya kelarutan oksigen inilah yang menyebabkan ikan kekurangan oksigen, jadi keduanya berhubungan sebab akibat."
+    },
+    {
+      "id": "13b-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Air sumur yang jernih dan tidak berbau pasti aman diminum.",
+      "alasan": "Bakteri E. coli dari tinja dan merkuri tidak dapat dilihat dengan mata telanjang.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena air yang jernih tetap dapat tercemar, terutama bila sumur berjarak kurang dari 10 m dari tangki septik. Alasan benar karena bakteri dan merkuri terlarut memang tidak terlihat. Alasan ini justru menunjukkan bahwa kejernihan tidak menjamin air bebas pencemar."
+    },
+    {
+      "id": "13b-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Hasil pengukuran kualitas air tiga sungai:\nSungai P: DO 7 mg/L, BOD 1,5 mg/L\nSungai Q: DO 5 mg/L, BOD 2,8 mg/L\nSungai R: DO 3,5 mg/L, BOD 5 mg/L\nKetentuan kelas mutu air: kelas I DO ≥ 6 dan BOD ≤ 2; kelas II DO ≥ 4 dan BOD ≤ 3; kelas III DO ≥ 3 dan BOD ≤ 6 (semua dalam mg/L). Pasangan sungai dan kelasnya yang benar adalah ....",
+      "opsi": [
+        "P kelas II, Q kelas I, R kelas III",
+        "P kelas I, Q kelas III, R kelas II",
+        "P kelas I, Q kelas II, R kelas III",
+        "P kelas I, Q kelas I, R kelas II"
+      ],
+      "kunci": 2,
+      "pembahasan": "Sungai P memenuhi DO ≥ 6 dan BOD ≤ 2, jadi kelas I. Sungai Q memiliki DO 5 yang kurang dari 6, sehingga tidak masuk kelas I, tetapi memenuhi DO ≥ 4 dan BOD ≤ 3, jadi kelas II. Sungai R memiliki DO 3,5 dan BOD 5 sehingga hanya memenuhi kelas III. Kedua syarat DO dan BOD harus dipenuhi bersamaan."
+    },
+    {
+      "id": "13b-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Satu atom klorin yang dilepaskan CFC di stratosfer dapat merusak ribuan molekul ozon melalui reaksi Cl + O₃ → ClO + O₂ dan ClO + O → Cl + O₂. Hal ini terjadi karena ....",
+      "opsi": [
+        "atom klorin terbentuk kembali di akhir reaksi sehingga dapat bereaksi berulang kali",
+        "satu atom klorin bereaksi dengan ribuan molekul ozon sekaligus dalam satu reaksi",
+        "atom klorin membelah diri setiap kali bertemu dengan molekul ozon di stratosfer",
+        "ozon mengubah klorin menjadi CFC baru yang jumlahnya jauh lebih banyak"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada reaksi pertama klorin memecah ozon menjadi ClO, lalu pada reaksi kedua ClO melepaskan kembali atom Cl. Karena klorin terbentuk kembali, ia bertindak sebagai katalis dan dapat memecah ozon berulang kali. Satu reaksi hanya melibatkan satu molekul ozon, dan atom tidak dapat membelah diri."
+    },
+    {
+      "id": "13b-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Penduduk di sekitar sebuah pembangkit listrik tenaga batu bara mengeluhkan patung dan candi dari batu kapur yang cepat terkikis, serta daun tanaman yang rusak. Gas pencemar penyebabnya dan upaya yang paling tepat adalah ....",
+      "opsi": [
+        "CO; memasang alat penyerap belerang pada cerobong",
+        "SO₂; memasang alat penyerap belerang pada cerobong",
+        "CFC; mengganti bahan pendingin AC di permukiman",
+        "CH₄; menutup tempat pembuangan sampah terbuka"
+      ],
+      "kunci": 1,
+      "pembahasan": "Batu bara mengandung belerang yang terbakar menjadi SO₂, lalu bereaksi dengan air membentuk asam sulfat dalam hujan asam. Hujan asam mengikis batu kapur dan merusak daun. Alat penyerap belerang menahan SO₂ sebelum keluar cerobong. CO tidak membentuk asam, sedangkan CFC dan CH₄ masing-masing terkait penipisan ozon dan pemanasan global."
+    },
+    {
+      "id": "13b-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kadar merkuri pada fitoplankton di sebuah teluk 0,02 ppm. Pada rantai makanan fitoplankton → zooplankton → ikan kecil → ikan besar, kadar merkuri naik 10 kali pada setiap tingkat trofik. Jika batas aman merkuri pada ikan konsumsi 0,5 ppm, kadar merkuri ikan besar dan kesimpulannya adalah ....",
+      "opsi": [
+        "2 ppm; tidak aman dikonsumsi",
+        "0,2 ppm; aman dikonsumsi",
+        "0,08 ppm; aman dikonsumsi",
+        "20 ppm; tidak aman dikonsumsi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Ada tiga kali perpindahan dari fitoplankton ke ikan besar: 0,02 → 0,2 → 2 → 20 ppm. Nilai 20 ppm jauh di atas batas 0,5 ppm, sehingga ikan besar tidak aman dikonsumsi. Jawaban 2 ppm adalah kadar pada ikan kecil, sedangkan 0,08 ppm berasal dari kekeliruan menjumlahkan alih-alih mengalikan."
+    },
+    {
+      "id": "13b-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Larva Chironomus berwarna merah dan justru melimpah di dasar sungai yang tercemar berat limbah organik, sedangkan larva Plecoptera tidak ditemukan. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "tubuh larva Chironomus kaya hemoglobin yang mampu mengikat sedikit oksigen yang tersisa",
+        "warna merah berasal dari limbah organik yang menempel di permukaan tubuh larva",
+        "larva Chironomus berfotosintesis sehingga menghasilkan oksigen untuk dirinya sendiri",
+        "larva Chironomus memakan bakteri pengurai sehingga kadar oksigen di sekitarnya tetap tinggi"
+      ],
+      "kunci": 0,
+      "pembahasan": "Limbah organik yang diuraikan bakteri menghabiskan oksigen terlarut. Larva Chironomus memiliki hemoglobin yang membuatnya merah dan mampu mengikat oksigen walaupun kadarnya sangat rendah, sehingga dapat bertahan dan melimpah karena pesaingnya mati. Larva Plecoptera memerlukan oksigen tinggi sehingga hilang. Larva serangga tidak dapat berfotosintesis."
+    },
+    {
+      "id": "13b-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Hasil uji dua sampel limbah cair:\nLimbah X: BOD 120 mg/L, COD 150 mg/L\nLimbah Y: BOD 40 mg/L, COD 400 mg/L\nPernyataan yang paling tepat adalah ....",
+      "opsi": [
+        "limbah X lebih sukar diuraikan mikroorganisme daripada limbah Y",
+        "limbah Y lebih sedikit mengandung zat yang dapat dioksidasi kimia",
+        "limbah Y banyak mengandung zat yang sukar diuraikan mikroorganisme",
+        "limbah X dan Y sama-sama hampir tidak mengandung bahan organik"
+      ],
+      "kunci": 2,
+      "pembahasan": "COD mengukur semua bahan organik yang dapat dioksidasi secara kimia, sedangkan BOD hanya bagian yang dapat diuraikan mikroorganisme. Pada limbah Y, BOD hanya 40 dari COD 400, jadi sebagian besar bahannya sukar diuraikan mikroba. Pada limbah X, BOD 120 dari COD 150, sehingga sebagian besar mudah diuraikan. COD Y yang 400 mg/L menunjukkan kandungan zat teroksidasi kimia yang besar."
+    },
+    {
+      "id": "13b-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah sepeda motor menghasilkan taraf intensitas bunyi 80 dB pada jarak tertentu. Kenaikan 10 dB berarti intensitas menjadi 10 kali lipat. Jika dua sepeda motor yang identik berbunyi bersamaan pada jarak yang sama, taraf intensitas yang terukur sekitar ....",
+      "opsi": [
+        "160 dB",
+        "83 dB",
+        "90 dB",
+        "80 dB"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dua sumber identik membuat intensitas menjadi 2 kali lipat, bukan 10 kali. Karena skala desibel logaritmik, kenaikannya hanya 10 × log 2 ≈ 3 dB, sehingga hasilnya sekitar 83 dB. Nilai 160 dB diperoleh jika desibel dijumlahkan langsung, dan 90 dB baru tercapai jika intensitasnya 10 kali lipat, yaitu sepuluh sepeda motor."
+    },
+    {
+      "id": "13b-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada tahun ketika suhu permukaan laut naik di atas normal selama berminggu-minggu, banyak karang di perairan Indonesia berubah putih dan sebagian mati. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "air hangat melarutkan kerangka kapur karang sehingga warnanya pudar",
+        "karang tertutup tumpahan minyak yang menghalangi cahaya matahari",
+        "sinar ultraviolet dari lubang ozon membakar seluruh jaringan karang",
+        "karang mengusir alga zooxanthellae yang memberinya warna dan makanan"
+      ],
+      "kunci": 3,
+      "pembahasan": "Karang hidup bersimbiosis dengan alga zooxanthellae yang berfotosintesis dan memberinya warna serta makanan. Saat air terlalu hangat, karang mengusir alga itu sehingga tampak putih, dan bila panas berlangsung lama karang mati kelaparan. Peristiwa ini disebut pemutihan karang dan dipicu pemanasan laut, bukan minyak atau lubang ozon."
+    },
+    {
+      "id": "13b-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kompos dalam keranjang Takakura milik sebuah kelas berbau busuk, terasa basah, dan berlendir. Penyebab dan tindakan yang paling tepat adalah ....",
+      "opsi": [
+        "terlalu kering; siram dengan banyak air lalu tutup keranjang serapat mungkin",
+        "terlalu banyak bahan cokelat; tambahkan sisa daging dan minyak goreng bekas",
+        "terlalu basah dan kurang udara; tambahkan sekam atau serbuk gergaji lalu aduk",
+        "mikroba terlalu aktif; jemur keranjang di bawah terik matahari seharian"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pengomposan berlangsung secara aerob. Bau busuk dan lendir menandakan kompos terlalu basah sehingga udara tidak masuk dan penguraian berubah menjadi anaerob. Sekam atau serbuk gergaji menyerap air, dan pengadukan memasukkan udara kembali. Menambah air dan menutup rapat justru memperparah keadaan, sedangkan daging dan minyak menambah bau."
+    },
+    {
+      "id": "13b-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dalam model sederhana efek rumah kaca, setiap penggandaan kadar CO₂ menaikkan suhu kesetimbangan bumi sekitar 3 °C. Jika kadar CO₂ naik dari 280 ppm menjadi 1.120 ppm, kenaikan suhu kesetimbangan menurut model ini adalah sekitar ....",
+      "opsi": [
+        "6 °C",
+        "12 °C",
+        "9 °C",
+        "3 °C"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dari 280 ppm menjadi 560 ppm adalah penggandaan pertama, dan dari 560 ppm menjadi 1.120 ppm adalah penggandaan kedua. Dua kali penggandaan menaikkan suhu 2 × 3 = 6 °C. Jawaban 12 °C keliru karena menganggap kadar yang naik 4 kali berarti 4 kali penggandaan."
+    },
+    {
+      "id": "13b-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang polutan udara berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "NOₓ dari mesin kendaraan berperan dalam hujan asam dan kabut asap fotokimia.",
+        "CO₂ adalah penyebab utama penipisan lapisan ozon di stratosfer.",
+        "Timbal dari peleburan aki bekas dapat mengganggu perkembangan saraf anak.",
+        "Karbon monoksida berbahaya karena bereaksi dengan air hujan membentuk hujan asam."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena NOₓ membentuk asam nitrat dan ikut membentuk kabut asap fotokimia serta ozon permukaan. Pernyataan (2) salah karena penipisan ozon disebabkan CFC, sedangkan CO₂ adalah gas rumah kaca. Pernyataan (3) benar karena timbal mengganggu saraf dan kecerdasan anak. Pernyataan (4) salah karena bahaya CO adalah mengikat hemoglobin, bukan membentuk hujan asam. Jadi yang benar (1) dan (3)."
+    },
+    {
+      "id": "13b-41",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Data kualitas air sebuah sungai yang menerima limbah organik dari pipa di km 5:\nkm 0: DO 8,0 mg/L, BOD 1,5 mg/L\nkm 5: DO 7,5 mg/L, BOD 20 mg/L\nkm 10: DO 4,0 mg/L, BOD 13 mg/L\nkm 20: DO 2,5 mg/L, BOD 7 mg/L\nkm 30: DO 5,0 mg/L, BOD 4 mg/L\nkm 40: DO 6,5 mg/L, BOD 2,5 mg/L\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Oksigen terlarut paling rendah terdapat tepat di lokasi pipa limbah.",
+        "BOD di km 10 lebih tinggi daripada di km 5 karena limbah terus bertambah.",
+        "Air di km 40 sudah memenuhi syarat kelas I, yaitu DO minimal 6 mg/L dan BOD maksimal 2 mg/L.",
+        "Penurunan BOD dari km 5 ke km 30 menunjukkan bahan organik sedang diuraikan bakteri."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena DO terendah (2,5 mg/L) ada di km 20; bakteri memerlukan waktu untuk menguraikan limbah sementara air terus mengalir. Pernyataan (2) salah karena BOD di km 10 (13 mg/L) lebih rendah daripada di km 5 (20 mg/L). Pernyataan (3) salah karena BOD di km 40 masih 2,5 mg/L, melebihi batas 2 mg/L. Pernyataan (4) benar karena bahan organik berkurang saat diuraikan bakteri. Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "13b-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Lapisan ozon di stratosfer melindungi makhluk hidup dari sebagian besar sinar ultraviolet matahari.",
+      "alasan": "Ozon di stratosfer memantulkan seluruh cahaya tampak matahari kembali ke luar angkasa.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena ozon menyerap sebagian besar sinar ultraviolet sehingga mengurangi risiko kanker kulit, katarak, dan kerusakan fitoplankton. Alasan salah karena ozon tidak memantulkan cahaya tampak; cahaya tampak justru menembus atmosfer dan menerangi bumi. Perlindungan ozon terjadi melalui penyerapan ultraviolet."
+    },
+    {
+      "id": "13b-43",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Membakar sampah plastik di tempat terbuka berbahaya bagi kesehatan.",
+      "alasan": "Plastik memerlukan puluhan sampai ratusan tahun untuk hancur di alam.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena pembakaran terbuka bersuhu rendah menghasilkan dioksin, furan, partikulat, dan CO. Alasan juga benar karena plastik sangat lambat hancur. Namun lamanya plastik hancur tidak menjelaskan mengapa asap pembakarannya berbahaya, sehingga keduanya tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "13b-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah kolam ikan mengalami ledakan alga. Kadar oksigen terlarut diukur sepanjang hari:\nPukul 06.00: 1,5 mg/L\nPukul 10.00: 6,0 mg/L\nPukul 14.00: 14,0 mg/L\nPukul 18.00: 10,0 mg/L\nPukul 22.00: 5,0 mg/L\nPukul 02.00: 2,5 mg/L\nIkan di kolam itu ditemukan mati menjelang pagi. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "pada siang hari alga menghasilkan oksigen berlebihan yang baru meracuni ikan menjelang pagi",
+        "pada malam hari alga dan bakteri hanya berespirasi sehingga oksigen menipis menjelang pagi",
+        "suhu air menjelang pagi terlalu rendah sehingga ikan berhenti bernapas sama sekali",
+        "alga menyerap oksigen dari air pada siang hari untuk keperluan fotosintesisnya"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada siang hari alga berfotosintesis sehingga oksigen naik sampai 14 mg/L. Pada malam hari fotosintesis berhenti, sedangkan alga, bakteri, dan ikan tetap berespirasi, sehingga oksigen terus turun dan mencapai titik terendah 1,5 mg/L pukul 06.00. Kadar di bawah 2 mg/L mematikan banyak ikan. Fotosintesis menghasilkan oksigen, bukan menyerapnya."
+    },
+    {
+      "id": "13b-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Ikan kecil di sebuah danau mengandung DDT 0,5 ppm (0,5 mg DDT per kg ikan). Seekor ikan besar bermassa 8 kg telah memakan total 40 kg ikan kecil selama hidupnya, dan 80% DDT yang termakan tertimbun di tubuhnya karena sukar dikeluarkan. Kadar DDT di tubuh ikan besar itu adalah ....",
+      "opsi": [
+        "2,5 ppm",
+        "0,4 ppm",
+        "20 ppm",
+        "2 ppm"
+      ],
+      "kunci": 3,
+      "pembahasan": "DDT yang termakan = 0,5 mg/kg × 40 kg = 20 mg, dan yang tertimbun = 80% × 20 = 16 mg. Kadar dalam ikan besar = 16 mg ÷ 8 kg = 2 mg/kg = 2 ppm. Nilai 2,5 ppm diperoleh jika semua DDT dianggap tertimbun, sedangkan 20 ppm adalah jumlah DDT dalam mg yang belum dibagi massa ikan."
+    },
+    {
+      "id": "13b-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Produksi CFC dihentikan bertahap setelah Protokol Montreal (1987), tetapi lubang ozon di atas Antartika baru pulih perlahan dan diperkirakan memerlukan puluhan tahun lagi. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "CFC bertahan puluhan tahun di atmosfer dan klorinnya bekerja sebagai katalis berulang kali",
+        "ozon hanya dapat terbentuk kembali jika manusia menyemprotkan ozon buatan ke stratosfer",
+        "CO₂ yang terus bertambah di atmosfer langsung menguraikan ozon menjadi oksigen biasa",
+        "sinar ultraviolet yang masuk lewat lubang ozon membentuk CFC baru di stratosfer"
+      ],
+      "kunci": 0,
+      "pembahasan": "CFC sangat stabil sehingga molekul yang dilepas puluhan tahun lalu masih naik perlahan ke stratosfer dan bertahan lama di sana. Setiap atom klorin yang dilepaskan bertindak sebagai katalis yang memecah ozon berulang kali. Ozon terbentuk kembali secara alami oleh sinar ultraviolet, tetapi pemulihan baru terjadi setelah klorin di stratosfer berkurang."
+    },
+    {
+      "id": "13b-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Peneliti memelihara ikan dalam empat akuarium selama 7 hari.\nAkuarium 1: pH 7, tanpa aluminium: semua ikan hidup\nAkuarium 2: pH 7, diberi aluminium: semua ikan hidup\nAkuarium 3: pH 5, tanpa aluminium: semua ikan hidup\nAkuarium 4: pH 5, diberi aluminium: sebagian besar ikan mati\nDiketahui aluminium mudah larut dari tanah pada pH rendah. Kesimpulan yang paling tepat tentang kematian ikan di danau yang terkena hujan asam adalah ....",
+      "opsi": [
+        "ikan mati terutama karena pH 5 saja sudah cukup untuk membunuh ikan",
+        "aluminium bersifat mematikan bagi ikan pada pH berapa pun",
+        "ikan mati terutama karena aluminium yang larut ketika air menjadi asam",
+        "hujan asam tidak berpengaruh terhadap kematian ikan di danau"
+      ],
+      "kunci": 2,
+      "pembahasan": "Akuarium 3 menunjukkan pH 5 tanpa aluminium tidak mematikan, dan akuarium 2 menunjukkan aluminium pada pH 7 juga tidak mematikan. Ikan baru mati bila keduanya hadir bersama, yaitu ketika aluminium larut pada pH rendah. Di danau, hujan asam melarutkan aluminium dari tanah sehingga secara tidak langsung membunuh ikan."
+    },
+    {
+      "id": "13b-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah danau dibagi dua dengan tirai plastik kedap air. Bagian A diberi karbon, nitrogen, dan fosfat, sedangkan bagian B hanya diberi karbon dan nitrogen dalam jumlah yang sama. Dalam beberapa minggu air bagian A berubah hijau pekat oleh ledakan alga, sedangkan bagian B tetap jernih. Kesimpulan dan kebijakan yang paling didukung data ini adalah ....",
+      "opsi": [
+        "nitrogen menjadi faktor pembatas, jadi pupuk nitrogen harus dilarang sepenuhnya",
+        "karbon menjadi faktor pembatas, jadi pembakaran bahan bakar harus dikurangi",
+        "tirai plastik memicu ledakan alga, jadi danau tidak boleh disekat dengan tirai",
+        "fosfat menjadi faktor pembatas, jadi fosfat dalam deterjen perlu dikurangi"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kedua bagian menerima karbon dan nitrogen yang sama, dan satu-satunya perbedaan adalah fosfat. Ledakan alga hanya terjadi di bagian yang diberi fosfat, jadi fosfat adalah faktor pembatas pertumbuhan alga di danau itu. Karena itu pengurangan fosfat dari deterjen dan limbah rumah tangga efektif mencegah eutrofikasi. Tirai ada di kedua bagian sehingga tidak dapat menjelaskan perbedaan hasil."
+    },
+    {
+      "id": "13b-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Data kadar merkuri di sebuah teluk yang menerima limbah pabrik:\nAir laut: 0,0001 ppm\nFitoplankton: 0,01 ppm\nIkan kecil pemakan plankton: 0,1 ppm\nIkan kakap (pemangsa): 1,0 ppm\nPernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kadar merkuri pada ikan kakap 10.000 kali kadar merkuri di air laut.",
+        "Merkuri menumpuk karena bentuk metil merkuri larut dalam lemak dan sukar dikeluarkan tubuh.",
+        "Penduduk yang sering memakan ikan kakap dari teluk ini lebih berisiko keracunan daripada yang memakan ikan kecil.",
+        "Air teluk ini dapat tetap tampak jernih walaupun tercemar merkuri."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena 1,0 ÷ 0,0001 = 10.000. Pernyataan (2) benar karena metil merkuri larut lemak dan tertimbun di jaringan, sehingga terjadi biomagnifikasi. Pernyataan (3) benar karena kadar pada kakap 10 kali kadar ikan kecil, seperti yang terjadi pada penyakit Minamata. Pernyataan (4) benar karena merkuri terlarut tidak terlihat mata. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "13b-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Penipisan lapisan ozon merupakan penyebab utama naiknya suhu rata-rata bumi.",
+      "alasan": "Lubang ozon meloloskan lebih banyak sinar inframerah matahari ke permukaan bumi.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena pemanasan global terutama disebabkan bertambahnya gas rumah kaca yang menahan inframerah dari permukaan bumi. Alasan juga salah karena lubang ozon meloloskan lebih banyak sinar ultraviolet, bukan inframerah. Keduanya masalah yang berbeda, walaupun CFC kebetulan berperan pada keduanya."
+    }
+  ]
+}

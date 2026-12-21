@@ -1,0 +1,455 @@
+{
+ "bab": {
+  "1": "Besaran, Satuan, dan Pengukuran",
+  "2": "Zat dan Kalor",
+  "3": "Energi",
+  "4": "Gerak dan Gaya",
+  "5": "Fluida",
+  "6": "Getaran, Gelombang, dan Bunyi",
+  "7": "Cahaya dan Optika",
+  "8": "Kelistrikan dan Kemagnetan",
+  "9": "Bumi dan Antariksa",
+  "10": "Makhluk Hidup dan Lingkungannya",
+  "11": "Keanekaragaman dan Pengelompokan Makhluk Hidup",
+  "12": "Organisasi Kehidupan",
+  "13": "Ekologi",
+  "14": "Struktur dan Fungsi Tumbuhan",
+  "15": "Sistem Organ Manusia dan Hewan",
+  "16": "Pewarisan Sifat",
+  "17": "Bioteknologi"
+ },
+ "course": [
+  {
+   "id": "01a",
+   "bab": 1,
+   "judul": "Besaran, Satuan, dan Pengukuran",
+   "mapel": "Fisika",
+   "file": "01a.html",
+   "sumber": "01a Besaran, Satuan, dan Pengukuran.html"
+  },
+  {
+   "id": "01b",
+   "bab": 1,
+   "judul": "Vektor",
+   "mapel": "Fisika",
+   "file": "01b.html",
+   "sumber": "01b Vektor.html"
+  },
+  {
+   "id": "02a",
+   "bab": 2,
+   "judul": "Zat dan Wujudnya, Atom, dan Campuran",
+   "mapel": "Kimia",
+   "file": "02a.html",
+   "sumber": "02a Zat dan Wujudnya, Atom, dan Campuran.html"
+  },
+  {
+   "id": "02b",
+   "bab": 2,
+   "judul": "Reaksi Kimia, Asam Basa Garam, dan Zat Aditif",
+   "mapel": "Kimia",
+   "file": "02b.html",
+   "sumber": "02b Reaksi Kimia, Asam Basa Garam, dan Zat Aditif.html"
+  },
+  {
+   "id": "02c",
+   "bab": 2,
+   "judul": "Suhu, Kalor, dan Pemuaian",
+   "mapel": "Fisika",
+   "file": "02c.html",
+   "sumber": "02c Suhu, Kalor, dan Pemuaian.html"
+  },
+  {
+   "id": "03a",
+   "bab": 3,
+   "judul": "Usaha dan Energi",
+   "mapel": "Fisika",
+   "file": "03a.html",
+   "sumber": "03a Usaha dan Energi.html"
+  },
+  {
+   "id": "03b",
+   "bab": 3,
+   "judul": "Metabolisme (Respirasi dan Fotosintesis)",
+   "mapel": "Biologi",
+   "file": "03b.html",
+   "sumber": "03b Metabolisme (Respirasi dan Fotosintesis).html"
+  },
+  {
+   "id": "04a",
+   "bab": 4,
+   "judul": "Gerak Lurus",
+   "mapel": "Fisika",
+   "file": "04a.html",
+   "sumber": "04a Gerak Lurus.html"
+  },
+  {
+   "id": "04b",
+   "bab": 4,
+   "judul": "Gerak Parabola",
+   "mapel": "Fisika",
+   "file": "04b.html",
+   "sumber": "04b Gerak Parabola.html"
+  },
+  {
+   "id": "04c",
+   "bab": 4,
+   "judul": "Gerak Melingkar",
+   "mapel": "Fisika",
+   "file": "04c.html",
+   "sumber": "04c Gerak Melingkar.html"
+  },
+  {
+   "id": "04d",
+   "bab": 4,
+   "judul": "Hukum Newton",
+   "mapel": "Fisika",
+   "file": "04d.html",
+   "sumber": "04d Hukum Newton.html"
+  },
+  {
+   "id": "04e",
+   "bab": 4,
+   "judul": "Pesawat Sederhana",
+   "mapel": "Fisika",
+   "file": "04e.html",
+   "sumber": "04e Pesawat Sederhana.html"
+  },
+  {
+   "id": "05a",
+   "bab": 5,
+   "judul": "Fluida",
+   "mapel": "Fisika",
+   "file": "05a.html",
+   "sumber": "05a Fluida.html"
+  },
+  {
+   "id": "06a",
+   "bab": 6,
+   "judul": "Getaran dan Pegas",
+   "mapel": "Fisika",
+   "file": "06a.html",
+   "sumber": "06a Getaran dan Pegas.html"
+  },
+  {
+   "id": "06b",
+   "bab": 6,
+   "judul": "Gelombang Mekanik",
+   "mapel": "Fisika",
+   "file": "06b.html",
+   "sumber": "06b Gelombang Mekanik.html"
+  },
+  {
+   "id": "06c",
+   "bab": 6,
+   "judul": "Bunyi",
+   "mapel": "Fisika",
+   "file": "06c.html",
+   "sumber": "06c Bunyi.html"
+  },
+  {
+   "id": "07a",
+   "bab": 7,
+   "judul": "Cermin, Lensa, dan Alat Optik",
+   "mapel": "Fisika",
+   "file": "07a.html",
+   "sumber": "07a Cermin, Lensa, dan Alat Optik.html"
+  },
+  {
+   "id": "07b",
+   "bab": 7,
+   "judul": "Optika Fisis",
+   "mapel": "Fisika",
+   "file": "07b.html",
+   "sumber": "07b Optika Fisis.html"
+  },
+  {
+   "id": "08a",
+   "bab": 8,
+   "judul": "Listrik Statis",
+   "mapel": "Fisika",
+   "file": "08a.html",
+   "sumber": "08a Listrik Statis.html"
+  },
+  {
+   "id": "08b",
+   "bab": 8,
+   "judul": "Listrik Dinamis",
+   "mapel": "Fisika",
+   "file": "08b.html",
+   "sumber": "08b Listrik Dinamis.html"
+  },
+  {
+   "id": "08c",
+   "bab": 8,
+   "judul": "Medan Magnet",
+   "mapel": "Fisika",
+   "file": "08c.html",
+   "sumber": "08c Medan Magnet.html"
+  },
+  {
+   "id": "08d",
+   "bab": 8,
+   "judul": "Induksi Elektromagnetik",
+   "mapel": "Fisika",
+   "file": "08d.html",
+   "sumber": "08d Induksi Elektromagnetik.html"
+  },
+  {
+   "id": "09a",
+   "bab": 9,
+   "judul": "Bumi dan Antariksa",
+   "mapel": "IPBA",
+   "file": "09a.html",
+   "sumber": "09a Bumi dan Antariksa.html"
+  },
+  {
+   "id": "09b",
+   "bab": 9,
+   "judul": "Gravitasi dan Gerak Planet",
+   "mapel": "IPBA",
+   "file": "09b.html",
+   "sumber": "09b Gravitasi dan Gerak Planet.html"
+  },
+  {
+   "id": "10a",
+   "bab": 10,
+   "judul": "Ruang Lingkup Biologi dan Ciri Makhluk Hidup",
+   "mapel": "Biologi",
+   "file": "10a.html",
+   "sumber": "10a Ruang Lingkup Biologi dan Ciri Makhluk Hidup.html"
+  },
+  {
+   "id": "11a",
+   "bab": 11,
+   "judul": "Keanekaragaman Hayati",
+   "mapel": "Biologi",
+   "file": "11a.html",
+   "sumber": "11a Keanekaragaman Hayati.html"
+  },
+  {
+   "id": "11b",
+   "bab": 11,
+   "judul": "Klasifikasi Makhluk Hidup",
+   "mapel": "Biologi",
+   "file": "11b.html",
+   "sumber": "11b Klasifikasi Makhluk Hidup.pptx"
+  },
+  {
+   "id": "11c",
+   "bab": 11,
+   "judul": "Virus",
+   "mapel": "Biologi",
+   "file": "11c.html",
+   "sumber": "11c Virus.html"
+  },
+  {
+   "id": "11d",
+   "bab": 11,
+   "judul": "Bakteri (Archaebacteria dan Eubacteria)",
+   "mapel": "Biologi",
+   "file": "11d.html",
+   "sumber": "11d Bakteri (Archaebacteria dan Eubacteria).html"
+  },
+  {
+   "id": "11e",
+   "bab": 11,
+   "judul": "Protista",
+   "mapel": "Biologi",
+   "file": "11e.html",
+   "sumber": "11e Protista.html"
+  },
+  {
+   "id": "11f",
+   "bab": 11,
+   "judul": "Jamur",
+   "mapel": "Biologi",
+   "file": "11f.html",
+   "sumber": "11f Jamur.html"
+  },
+  {
+   "id": "11g",
+   "bab": 11,
+   "judul": "Plantae",
+   "mapel": "Biologi",
+   "file": "11g.html",
+   "sumber": "11g Plantae.html"
+  },
+  {
+   "id": "11h",
+   "bab": 11,
+   "judul": "Animalia",
+   "mapel": "Biologi",
+   "file": "11h.html",
+   "sumber": "11h Animalia.html"
+  },
+  {
+   "id": "11i",
+   "bab": 11,
+   "judul": "Evolusi",
+   "mapel": "Biologi",
+   "file": "11i.html",
+   "sumber": "11i Evolusi.html"
+  },
+  {
+   "id": "12a",
+   "bab": 12,
+   "judul": "Sel",
+   "mapel": "Biologi",
+   "file": "12a.html",
+   "sumber": "12a Sel.html"
+  },
+  {
+   "id": "12b",
+   "bab": 12,
+   "judul": "Jaringan Hewan",
+   "mapel": "Biologi",
+   "file": "12b.html",
+   "sumber": "12b Jaringan Hewan.html"
+  },
+  {
+   "id": "13a",
+   "bab": 13,
+   "judul": "Ekosistem",
+   "mapel": "Biologi",
+   "file": "13a.html",
+   "sumber": "13a Ekosistem.html"
+  },
+  {
+   "id": "13b",
+   "bab": 13,
+   "judul": "Pencemaran Lingkungan",
+   "mapel": "Biologi",
+   "file": "13b.html",
+   "sumber": "13b Pencemaran Lingkungan.html"
+  },
+  {
+   "id": "14a",
+   "bab": 14,
+   "judul": "Jaringan dan Organ Tumbuhan",
+   "mapel": "Biologi",
+   "file": "14a.html",
+   "sumber": "14a Jaringan dan Organ Tumbuhan.html"
+  },
+  {
+   "id": "14b",
+   "bab": 14,
+   "judul": "Pertumbuhan dan Perkembangan",
+   "mapel": "Biologi",
+   "file": "14b.html",
+   "sumber": "14b Pertumbuhan dan Perkembangan.html"
+  },
+  {
+   "id": "15a",
+   "bab": 15,
+   "judul": "Sistem Pencernaan",
+   "mapel": "Biologi",
+   "file": "15a.html",
+   "sumber": "15a Sistem Pencernaan.html"
+  },
+  {
+   "id": "15b",
+   "bab": 15,
+   "judul": "Sistem Peredaran Darah",
+   "mapel": "Biologi",
+   "file": "15b.html",
+   "sumber": "15b Sistem Peredaran Darah.html"
+  },
+  {
+   "id": "15c",
+   "bab": 15,
+   "judul": "Sistem Pernapasan",
+   "mapel": "Biologi",
+   "file": "15c.html",
+   "sumber": "15c Sistem Pernapasan.html"
+  },
+  {
+   "id": "15d",
+   "bab": 15,
+   "judul": "Sistem Ekskresi",
+   "mapel": "Biologi",
+   "file": "15d.html",
+   "sumber": "15d Sistem Ekskresi.html"
+  },
+  {
+   "id": "15e",
+   "bab": 15,
+   "judul": "Sistem Koordinasi (Saraf, Hormon, Indera)",
+   "mapel": "Biologi",
+   "file": "15e.html",
+   "sumber": "15e Sistem Koordinasi (Saraf, Hormon, Indera).html"
+  },
+  {
+   "id": "15f",
+   "bab": 15,
+   "judul": "Sistem Gerak",
+   "mapel": "Biologi",
+   "file": "15f.html",
+   "sumber": "15f Sistem Gerak.html"
+  },
+  {
+   "id": "15g",
+   "bab": 15,
+   "judul": "Sistem Pertahanan Tubuh",
+   "mapel": "Biologi",
+   "file": "15g.html",
+   "sumber": "15g Sistem Pertahanan Tubuh.html"
+  },
+  {
+   "id": "15h",
+   "bab": 15,
+   "judul": "Sistem Reproduksi",
+   "mapel": "Biologi",
+   "file": "15h.html",
+   "sumber": "15h Sistem Reproduksi.html"
+  },
+  {
+   "id": "16a",
+   "bab": 16,
+   "judul": "Materi Genetik",
+   "mapel": "Biologi",
+   "file": "16a.html",
+   "sumber": "16a Materi Genetik.html"
+  },
+  {
+   "id": "16b",
+   "bab": 16,
+   "judul": "Pembelahan Sel",
+   "mapel": "Biologi",
+   "file": "16b.html",
+   "sumber": "16b Pembelahan Sel.html"
+  },
+  {
+   "id": "16c",
+   "bab": 16,
+   "judul": "Pola Hereditas (Hukum Mendel)",
+   "mapel": "Biologi",
+   "file": "16c.html",
+   "sumber": "16c Pola Hereditas (Hukum Mendel).html"
+  },
+  {
+   "id": "16d",
+   "bab": 16,
+   "judul": "Hereditas pada Manusia",
+   "mapel": "Biologi",
+   "file": "16d.html",
+   "sumber": "16d Hereditas pada Manusia.html"
+  },
+  {
+   "id": "16e",
+   "bab": 16,
+   "judul": "Mutasi",
+   "mapel": "Biologi",
+   "file": "16e.html",
+   "sumber": "16e Mutasi.html"
+  },
+  {
+   "id": "17a",
+   "bab": 17,
+   "judul": "Bioteknologi",
+   "mapel": "Biologi",
+   "file": "17a.html",
+   "sumber": "17a Bioteknologi.html"
+  }
+ ]
+}

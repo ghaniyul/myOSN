@@ -1,0 +1,670 @@
+{
+  "id": "07b",
+  "judul": "Optika Fisis",
+  "soal": [
+    {
+      "id": "07b-01",
+      "level": "OSK",
+      "teks": "Urutan gelombang elektromagnetik berikut dari frekuensi terkecil ke frekuensi terbesar adalah ....",
+      "opsi": [
+        "sinar-X, cahaya tampak, inframerah, gelombang radio",
+        "inframerah, gelombang radio, cahaya tampak, sinar-X",
+        "gelombang radio, inframerah, cahaya tampak, sinar-X",
+        "gelombang radio, cahaya tampak, inframerah, sinar-X"
+      ],
+      "kunci": 2,
+      "pembahasan": "Semua gelombang elektromagnetik merambat dengan kelajuan c di ruang hampa, sehingga frekuensi berbanding terbalik dengan panjang gelombang (c = λf). Gelombang radio memiliki panjang gelombang terbesar dan frekuensi terkecil, diikuti inframerah, cahaya tampak, lalu sinar-X. Inframerah memiliki frekuensi lebih kecil daripada cahaya tampak, bukan sebaliknya."
+    },
+    {
+      "id": "07b-02",
+      "level": "OSK",
+      "teks": "Seberkas cahaya kuning merambat dari udara masuk ke dalam kaca yang indeks biasnya 1,5. Di dalam kaca, perubahan yang dialami cahaya tersebut adalah ....",
+      "opsi": [
+        "cepat rambatnya berkurang, panjang gelombangnya tetap, frekuensinya berkurang",
+        "cepat rambatnya tetap, panjang gelombang dan frekuensinya berkurang",
+        "cepat rambat, panjang gelombang, dan frekuensinya berkurang",
+        "cepat rambat dan panjang gelombangnya berkurang, frekuensinya tetap"
+      ],
+      "kunci": 3,
+      "pembahasan": "Di dalam kaca, cahaya melambat menjadi v = c/n. Frekuensi ditentukan oleh sumber sehingga tetap, akibatnya panjang gelombang ikut mengecil menjadi λ/n. Karena warna ditentukan oleh frekuensi, cahaya kuning tetap tampak kuning di dalam kaca."
+    },
+    {
+      "id": "07b-03",
+      "level": "OSK",
+      "teks": "Seberkas cahaya putih dilewatkan pada sebuah prisma kaca sehingga terurai menjadi spektrum warna. Warna yang dibelokkan paling besar beserta penyebabnya adalah ....",
+      "opsi": [
+        "ungu, karena indeks bias kaca untuk cahaya ungu paling besar",
+        "merah, karena panjang gelombang cahaya merah paling besar",
+        "ungu, karena cahaya ungu merambat paling cepat di dalam kaca",
+        "merah, karena indeks bias kaca untuk cahaya merah paling besar"
+      ],
+      "kunci": 0,
+      "pembahasan": "Indeks bias kaca sedikit berbeda untuk tiap warna: paling besar untuk ungu dan paling kecil untuk merah. Makin besar indeks bias, makin besar pembelokannya, sehingga ungu dibelokkan paling jauh. Indeks bias yang besar justru berarti cahaya ungu paling lambat di dalam kaca."
+    },
+    {
+      "id": "07b-04",
+      "level": "OSK",
+      "teks": "Pada siang hari yang cerah langit tampak biru, sedangkan saat Matahari terbenam langit di dekat ufuk tampak jingga kemerahan. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "molekul udara menyerap cahaya merah pada siang hari dan menyerap cahaya biru pada sore hari",
+        "molekul udara menghamburkan cahaya biru jauh lebih kuat daripada cahaya merah, dan saat senja cahaya biru sudah banyak terhambur sepanjang lintasan yang panjang",
+        "lautan memantulkan warna birunya ke langit pada siang hari",
+        "Matahari memancarkan lebih banyak cahaya merah pada sore hari"
+      ],
+      "kunci": 1,
+      "pembahasan": "Hamburan cahaya oleh molekul udara jauh lebih kuat untuk panjang gelombang pendek, sehingga cahaya biru dihamburkan ke segala arah dan langit tampak biru. Saat senja, cahaya Matahari menempuh lapisan udara yang jauh lebih tebal, sehingga sebagian besar cahaya biru sudah terhambur dan yang tersisa dominan jingga dan merah. Warna cahaya yang dipancarkan Matahari tidak berubah antara siang dan sore."
+    },
+    {
+      "id": "07b-05",
+      "level": "OSK",
+      "teks": "Permukaan sebuah CD tampak berwarna pelangi ketika terkena cahaya lampu, dan gelembung sabun juga tampak berwarna-warni. Gejala yang menyebabkan warna pada CD dan pada gelembung sabun berturut-turut adalah ....",
+      "opsi": [
+        "interferensi lapisan tipis, dan dispersi oleh prisma",
+        "polarisasi, dan difraksi celah tunggal",
+        "dispersi oleh prisma, dan polarisasi",
+        "difraksi oleh alur yang rapat seperti kisi, dan interferensi lapisan tipis"
+      ],
+      "kunci": 3,
+      "pembahasan": "Alur data pada CD berjarak sekitar 1,6 mikrometer dan tersusun teratur, sehingga bekerja seperti kisi difraksi yang menguraikan cahaya putih. Warna gelembung sabun berasal dari interferensi cahaya yang dipantulkan permukaan luar dan dalam lapisan sabun yang sangat tipis. Keduanya bukan dispersi, karena tidak ada pembiasan oleh prisma."
+    },
+    {
+      "id": "07b-06",
+      "level": "OSK",
+      "teks": "Pada percobaan celah ganda Young, jarak antarcelah 0,25 mm dan layar diletakkan 1 m dari celah. Celah disinari cahaya dengan panjang gelombang 500 nm. Jarak antara dua garis terang yang berdekatan pada layar adalah ....",
+      "opsi": [
+        "0,5 mm",
+        "1 mm",
+        "2 mm",
+        "20 mm"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jarak dua terang berdekatan Δy = λL/d = (500 × 10⁻⁹ × 1)/(0,25 × 10⁻³) = 2 × 10⁻³ m = 2 mm. Nilai 1 mm adalah jarak terang pusat ke gelap pertama (setengah Δy). Kesalahan konversi nanometer dan milimeter sering membuat jawaban meleset 10 kali."
+    },
+    {
+      "id": "07b-07",
+      "level": "OSP",
+      "teks": "Pada percobaan Young, jarak antarcelah 0,5 mm dan jarak celah ke layar 2 m. Garis terang kedua terletak 4,8 mm dari terang pusat. Panjang gelombang cahaya yang digunakan dan jarak gelap pertama dari terang pusat adalah ....",
+      "opsi": [
+        "600 nm dan 2,4 mm",
+        "600 nm dan 1,2 mm",
+        "1.200 nm dan 1,2 mm",
+        "300 nm dan 0,6 mm"
+      ],
+      "kunci": 1,
+      "pembahasan": "Untuk terang ke-m berlaku yd/L = mλ, sehingga λ = (4,8 × 10⁻³ × 0,5 × 10⁻³)/(2 × 2) = 6 × 10⁻⁷ m = 600 nm. Jarak antarterang Δy = 4,8/2 = 2,4 mm, dan gelap pertama berada di setengahnya, yaitu 1,2 mm. Nilai 1.200 nm muncul jika orde m = 2 tidak dipakai sebagai pembagi."
+    },
+    {
+      "id": "07b-08",
+      "level": "OSP",
+      "teks": "Sebuah kisi difraksi memiliki 500 garis tiap milimeter dan disinari tegak lurus dengan cahaya berpanjang gelombang 600 nm. Banyaknya garis terang yang dapat diamati, termasuk terang pusat, adalah ....",
+      "opsi": [
+        "7",
+        "3",
+        "6",
+        "4"
+      ],
+      "kunci": 0,
+      "pembahasan": "Jarak antarcelah d = 1/500 mm = 2 × 10⁻⁶ m. Syarat terang d sin θ = mλ dengan sin θ ≤ 1 memberi m ≤ d/λ = 3,33, jadi orde tertinggi m = 3. Garis terang muncul di kedua sisi terang pusat, sehingga jumlahnya 3 + 3 + 1 = 7. Jawaban 3 hanya menghitung orde tertinggi di satu sisi."
+    },
+    {
+      "id": "07b-09",
+      "level": "OSP",
+      "teks": "Cahaya tak terpolarisasi dengan intensitas I₀ dilewatkan berturut-turut melalui dua polaroid yang sumbu transmisinya membentuk sudut 30°. Intensitas cahaya yang keluar dari polaroid kedua adalah ....",
+      "opsi": [
+        "3I₀/4",
+        "I₀/8",
+        "I₀/2",
+        "3I₀/8"
+      ],
+      "kunci": 3,
+      "pembahasan": "Polaroid pertama meneruskan setengah intensitas cahaya tak terpolarisasi: I₁ = ½I₀. Polaroid kedua mengikuti hukum Malus: I₂ = I₁ cos² 30° = ½I₀ × ¾ = 3I₀/8. Nilai 3I₀/4 muncul jika polaroid pertama dianggap meneruskan seluruh cahaya."
+    },
+    {
+      "id": "07b-10",
+      "level": "OSP",
+      "teks": "Seberkas cahaya dengan panjang gelombang 600 nm dilewatkan pada sebuah celah tunggal selebar 0,2 mm. Pola difraksi diamati pada layar yang berjarak 1,5 m dari celah. Lebar terang pusat pada layar adalah ....",
+      "opsi": [
+        "9 mm",
+        "4,5 mm",
+        "18 mm",
+        "0,9 mm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada celah tunggal, gelap pertama berada di y = λL/d = (600 × 10⁻⁹ × 1,5)/(0,2 × 10⁻³) = 4,5 × 10⁻³ m. Terang pusat terbentang dari gelap pertama di kiri sampai gelap pertama di kanan, sehingga lebarnya 2 × 4,5 = 9 mm. Nilai 4,5 mm hanya jarak dari pusat ke gelap pertama."
+    },
+    {
+      "id": "07b-11",
+      "level": "OSP",
+      "teks": "Gambar menunjukkan pola interferensi dan grafik intensitasnya pada layar dalam percobaan celah ganda. Jarak antarcelah 0,25 mm dan layar berada 1 m dari celah. Panjang gelombang cahaya yang digunakan adalah ....",
+      "opsi": [
+        "275 nm",
+        "1.100 nm",
+        "550 nm",
+        "440 nm"
+      ],
+      "kunci": 2,
+      "pembahasan": "Dari grafik, puncak-puncak terang berjarak 2,2 mm satu sama lain, jadi Δy = 2,2 mm. λ = Δy·d/L = (2,2 × 10⁻³ × 0,25 × 10⁻³)/1 = 5,5 × 10⁻⁷ m = 550 nm. Nilai 275 nm muncul jika jarak terang ke gelap terdekat (1,1 mm) dipakai sebagai Δy, sedangkan 1.100 nm muncul jika jarak terang pusat ke terang kedua dipakai.",
+      "gambar": {
+        "file": "07b-11.png",
+        "alt": "Pola terang-gelap pada layar dan grafik intensitas terhadap posisi y (mm); puncak terang berada di 0; ±2,2; ±4,4; dan ±6,6 mm dengan intensitas makin kecil ke tepi"
+      }
+    },
+    {
+      "id": "07b-12",
+      "level": "OSP",
+      "teks": "Lensa kamera (n = 1,52) dilapisi lapisan tipis MgF₂ (n = 1,4) agar cahaya 560 nm yang datang tegak lurus tidak dipantulkan. Gunakan petunjuk berikut.\n(1) Pantulan pada batas menuju medium berindeks bias lebih besar membalik fase gelombang.\n(2) Di dalam lapisan, panjang gelombang cahaya menjadi λ/n.\n(3) Cahaya yang dipantulkan permukaan bawah lapisan menempuh jarak tambahan 2t di dalam lapisan dibandingkan cahaya yang dipantulkan permukaan atas, dengan t tebal lapisan.\nTebal minimum lapisan MgF₂ adalah ....",
+      "opsi": [
+        "200 nm",
+        "100 nm",
+        "140 nm",
+        "50 nm"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pembalikan fase terjadi di kedua permukaan (udara ke MgF₂ dan MgF₂ ke kaca), sehingga efeknya saling meniadakan. Panjang gelombang di dalam lapisan 560 ÷ 1,4 = 400 nm. Agar kedua pantulan saling melemahkan, jarak tambahan 2t harus sama dengan setengah panjang gelombang di dalam lapisan: 2t = 200 nm, sehingga t = 100 nm. Nilai 140 nm muncul jika panjang gelombang tidak dibagi indeks bias lapisan, dan 200 nm muncul jika yang dipakai syarat saling menguatkan (2t = 400 nm)."
+    },
+    {
+      "id": "07b-13",
+      "level": "OSN",
+      "teks": "Diameter pupil mata seseorang pada malam hari 2,5 mm. Ia melihat sebuah mobil dari kejauhan; jarak kedua lampu depan mobil itu 1,5 m. Dengan memakai panjang gelombang 550 nm dan kriteria Rayleigh (sudut pisah terkecil = 1,22λ/D), jarak terjauh mobil agar kedua lampunya masih terlihat terpisah adalah sekitar ....",
+      "opsi": [
+        "6,8 km",
+        "5,6 km",
+        "2,8 km",
+        "11,2 km"
+      ],
+      "kunci": 1,
+      "pembahasan": "Sudut pisah terkecil θ = 1,22 × 550 × 10⁻⁹ / 2,5 × 10⁻³ ≈ 2,68 × 10⁻⁴ rad. Untuk sudut kecil, jarak pisah = jarak × θ, sehingga L = 1,5 / 2,68 × 10⁻⁴ ≈ 5.600 m = 5,6 km. Nilai 6,8 km muncul jika faktor 1,22 dilupakan. Lebih jauh dari batas ini, kedua lampu tampak menyatu karena difraksi di pupil."
+    },
+    {
+      "id": "07b-14",
+      "level": "OSN",
+      "teks": "Pada percobaan celah ganda dengan cahaya 600 nm, jarak antarterang pada layar 2 mm. Salah satu celah kemudian ditutup dengan lembaran mika tipis setebal 6 μm dengan indeks bias 1,5. Lembaran mika menambah lintasan optik cahaya dari celah itu sebesar (n − 1)t. Akibatnya, terang pusat bergeser sejauh ....",
+      "opsi": [
+        "10 mm ke arah sisi celah yang terbuka",
+        "30 mm ke arah sisi celah yang ditutup mika",
+        "5 mm ke arah sisi celah yang ditutup mika",
+        "10 mm ke arah sisi celah yang ditutup mika"
+      ],
+      "kunci": 3,
+      "pembahasan": "Tambahan lintasan optik (n − 1)t = 0,5 × 6 μm = 3 μm = 5λ, sehingga pola bergeser 5 pita, yaitu 5 × 2 mm = 10 mm. Terang pusat kini berada di titik yang lintasan geometrisnya dari celah bermika lebih pendek 3 μm untuk mengimbangi tambahan itu, yaitu di sisi celah yang ditutup. Nilai 30 mm muncul jika memakai nt (15 pita) dan bukan (n − 1)t."
+    },
+    {
+      "id": "07b-15",
+      "level": "OSN",
+      "teks": "Seberkas cahaya putih (400 nm sampai 700 nm) jatuh tegak lurus pada sebuah kisi. Pada layar, spektrum orde kedua dan orde ketiga ternyata saling bertumpuk sebagian. Panjang gelombang cahaya orde ketiga yang jatuh tepat di posisi cahaya merah 690 nm orde kedua adalah ....",
+      "opsi": [
+        "460 nm",
+        "1.035 nm",
+        "345 nm",
+        "230 nm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dua cahaya jatuh di posisi yang sama jika sudutnya sama, sehingga d sin θ bernilai sama: 2 × 690 = 3 × λ. Jadi λ = 460 nm, yaitu cahaya biru, dan masih berada dalam rentang cahaya tampak. Nilai 1.035 nm diperoleh jika perbandingan ordenya dibalik."
+    },
+    {
+      "id": "07b-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah stasiun radio FM memancarkan gelombang elektromagnetik berfrekuensi 100 MHz. Jika cepat rambat gelombang elektromagnetik 3 × 10⁸ m/s, panjang gelombang siaran tersebut adalah ....",
+      "opsi": [
+        "0,3 m",
+        "30 m",
+        "3,3 m",
+        "3 m"
+      ],
+      "kunci": 3,
+      "pembahasan": "λ = c/f = 3 × 10⁸ / (100 × 10⁶) = 3 m. Jawaban 30 m muncul jika 100 MHz keliru diubah menjadi 10⁷ Hz, sedangkan 0,3 m muncul jika diubah menjadi 10⁹ Hz."
+    },
+    {
+      "id": "07b-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah kisi difraksi memiliki 250 garis tiap milimeter. Jarak antarcelah pada kisi tersebut adalah ....",
+      "opsi": [
+        "4 × 10⁻³ m",
+        "4 × 10⁻⁶ m",
+        "2,5 × 10⁻⁴ m",
+        "4 × 10⁻⁹ m"
+      ],
+      "kunci": 1,
+      "pembahasan": "Jarak antarcelah d = 1/N = 1/250 mm = 0,004 mm = 4 × 10⁻⁶ m. Jawaban 4 × 10⁻³ m muncul jika 0,004 mm dianggap 0,004 m, sedangkan 2,5 × 10⁻⁴ m berasal dari kekeliruan menganggap d sebanding dengan N."
+    },
+    {
+      "id": "07b-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Cahaya tak terpolarisasi berintensitas I₀ dilewatkan melalui sebuah polarisator, lalu melalui analisator yang sumbu transmisinya membentuk sudut 45° terhadap sumbu polarisator. Intensitas cahaya yang keluar dari analisator adalah ....",
+      "opsi": [
+        "I₀/2",
+        "√2 I₀/4",
+        "I₀/4",
+        "3I₀/8"
+      ],
+      "kunci": 2,
+      "pembahasan": "Polarisator meneruskan setengahnya: I₁ = ½I₀. Hukum Malus: I₂ = I₁ cos² 45° = ½I₀ × ½ = I₀/4. Jawaban √2 I₀/4 muncul jika memakai cos 45° tanpa dikuadratkan, sedangkan I₀/2 muncul jika analisator dianggap tidak mengurangi intensitas."
+    },
+    {
+      "id": "07b-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seberkas cahaya dari udara mengenai permukaan sebuah bahan bening. Cahaya pantulnya terpolarisasi sempurna ketika sudut datangnya 60°. Indeks bias bahan tersebut adalah ....",
+      "opsi": [
+        "√3",
+        "½√3",
+        "½",
+        "2"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada sudut Brewster berlaku tan θ_B = n₂/n₁, jadi n = tan 60° = √3 ≈ 1,73. Jawaban ½√3 berasal dari memakai sin 60°, sedangkan ½ berasal dari memakai cos 60°."
+    },
+    {
+      "id": "07b-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah prisma tipis memiliki sudut pembias 6° dan indeks bias 1,5. Sudut deviasi minimum prisma tersebut adalah ....",
+      "opsi": [
+        "3°",
+        "9°",
+        "6°",
+        "4°"
+      ],
+      "kunci": 0,
+      "pembahasan": "Untuk prisma tipis, δ_m = (n − 1)β = (1,5 − 1) × 6° = 3°. Jawaban 9° muncul jika memakai n × β tanpa dikurangi 1, sedangkan 6° muncul jika deviasi disamakan dengan sudut pembias."
+    },
+    {
+      "id": "07b-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kacamata polaroid yang dipakai pemancing dapat mengurangi silau dari permukaan air. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "kacamata memantulkan kembali seluruh cahaya yang datang dari arah permukaan air",
+        "kacamata mengubah frekuensi cahaya pantulan menjadi frekuensi cahaya inframerah",
+        "cahaya pantulan air terpolarisasi mendatar, dan sumbu transmisi kacamata dibuat vertikal",
+        "kacamata mengurangi semua cahaya sama rata tanpa memilih arah getarannya"
+      ],
+      "kunci": 2,
+      "pembahasan": "Cahaya yang dipantulkan permukaan air sebagian besar terpolarisasi dengan getaran sejajar permukaan (mendatar). Dengan sumbu transmisi vertikal, polaroid menyerap getaran mendatar itu sehingga silau berkurang. Polaroid tidak memantulkan cahaya dan tidak mengubah frekuensinya; cahaya yang tidak lolos diserap."
+    },
+    {
+      "id": "07b-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Cahaya berpanjang gelombang 500 nm dilewatkan pada sebuah celah tunggal. Garis gelap pertama pola difraksinya teramati pada sudut 30° dari arah sinar datang. Lebar celah tersebut adalah ....",
+      "opsi": [
+        "0,5 μm",
+        "1 μm",
+        "2 μm",
+        "250 nm"
+      ],
+      "kunci": 1,
+      "pembahasan": "Syarat gelap celah tunggal: d sin θ = mλ. Untuk m = 1: d = λ/sin 30° = 500 nm / 0,5 = 1.000 nm = 1 μm. Jawaban 0,5 μm berasal dari mengalikan λ dengan sin θ, bukan membaginya."
+    },
+    {
+      "id": "07b-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah teleskop memiliki diameter bukaan 0,61 m dan dipakai mengamati cahaya berpanjang gelombang 500 nm. Berdasarkan kriteria Rayleigh, sudut pisah terkecil teleskop tersebut adalah ....",
+      "opsi": [
+        "8,2 × 10⁻⁷ rad",
+        "1,0 × 10⁻³ rad",
+        "2,0 × 10⁻⁶ rad",
+        "1,0 × 10⁻⁶ rad"
+      ],
+      "kunci": 3,
+      "pembahasan": "θ_m = 1,22 λ/D = 1,22 × 500 × 10⁻⁹ / 0,61 = 1,0 × 10⁻⁶ rad. Jawaban 8,2 × 10⁻⁷ rad muncul jika faktor 1,22 dilupakan, sedangkan 1,0 × 10⁻³ rad muncul jika nanometer keliru diubah menjadi 10⁻⁶ m."
+    },
+    {
+      "id": "07b-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Gejala optik yang membuktikan bahwa cahaya merupakan gelombang transversal adalah ....",
+      "opsi": [
+        "interferensi",
+        "difraksi",
+        "polarisasi",
+        "dispersi"
+      ],
+      "kunci": 2,
+      "pembahasan": "Polarisasi hanya mungkin terjadi pada gelombang transversal karena arah getarannya dapat dibatasi pada satu bidang. Interferensi dan difraksi membuktikan cahaya bersifat gelombang, tetapi gelombang longitudinal seperti bunyi juga dapat berinterferensi dan berdifraksi."
+    },
+    {
+      "id": "07b-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Bagian gelembung sabun yang hampir pecah sering tampak hitam pada cahaya pantul. Penyebabnya adalah ....",
+      "opsi": [
+        "lapisan sangat tebal sehingga seluruh cahaya terserap di dalamnya",
+        "lapisan sabun menjadi buram ketika tebalnya terus bertambah",
+        "cahaya dipantulkan sempurna di dalam lapisan sabun yang tipis",
+        "lapisan amat tipis sehingga dua berkas pantul berlawanan fase"
+      ],
+      "kunci": 3,
+      "pembahasan": "Bagian yang hampir pecah tebalnya jauh lebih kecil dari λ, sehingga selisih lintasan di dalam lapisan hampir nol. Yang tersisa hanya pembalikan fase pada pantulan permukaan atas, setara ½λ, sehingga kedua berkas pantul saling meniadakan dan bagian itu tampak gelap. Lapisan sabun tidak menyerap cahaya; justru karena sangat tipis bagian itu tampak hitam."
+    },
+    {
+      "id": "07b-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang gelombang elektromagnetik berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Semua gelombang elektromagnetik merambat dengan kelajuan yang sama di ruang hampa.",
+        "Sinar-X memiliki panjang gelombang lebih besar daripada gelombang radio.",
+        "Cahaya tampak berada pada rentang panjang gelombang sekitar 380 nm sampai 780 nm.",
+        "Gelombang elektromagnetik memerlukan medium untuk merambat."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar, semuanya merambat dengan kelajuan c = 3 × 10⁸ m/s di ruang hampa. Pernyataan (2) salah karena sinar-X memiliki panjang gelombang jauh lebih kecil daripada gelombang radio. Pernyataan (3) benar, dari ungu sekitar 380 nm sampai merah sekitar 780 nm. Pernyataan (4) salah karena gelombang elektromagnetik dapat merambat di ruang hampa, misalnya cahaya Matahari. Jadi yang benar (1) dan (3)."
+    },
+    {
+      "id": "07b-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Pada percobaan celah ganda Young, jarak antarpita terang yang berdekatan pada layar adalah Δy. Pernyataan yang benar tentang perubahan Δy adalah ....",
+      "pernyataan": [
+        "Jika jarak antarcelah dijadikan 2 kali, Δy menjadi 2 kali.",
+        "Jika jarak layar ke celah dijadikan 2 kali, Δy menjadi 2 kali.",
+        "Jika cahaya merah diganti cahaya hijau, Δy bertambah besar.",
+        "Jika seluruh percobaan dilakukan di dalam air, pita-pita menjadi lebih rapat."
+      ],
+      "kunci": 2,
+      "pembahasan": "Jarak antarpita Δy = λL/d. Pernyataan (1) salah karena d dijadikan 2 kali membuat Δy menjadi setengahnya. Pernyataan (2) benar karena Δy sebanding dengan L. Pernyataan (3) salah karena cahaya hijau memiliki λ lebih kecil sehingga Δy mengecil. Pernyataan (4) benar karena di dalam air λ menjadi λ/n sehingga pita merapat. Jadi yang benar (2) dan (4)."
+    },
+    {
+      "id": "07b-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Teleskop dengan diameter bukaan yang lebih besar dapat memisahkan dua bintang yang letaknya lebih berdekatan.",
+      "alasan": "Sudut pisah terkecil sebuah alat optik berbanding terbalik dengan diameter bukaannya.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: teleskop besar memiliki daya urai lebih baik. Alasan juga benar karena θ_m = 1,22 λ/D, jadi D besar memberi θ_m kecil. Sudut pisah yang kecil itulah yang membuat dua bintang rapat masih terlihat terpisah, sehingga alasan menjelaskan pernyataan."
+    },
+    {
+      "id": "07b-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Sebuah garis yang dilihat melalui kristal kalsit tampak menjadi dua garis.",
+      "alasan": "Kristal kalsit menyerap salah satu komponen getaran cahaya dan meneruskan komponen lainnya.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar, karena kalsit menunjukkan pembiasan ganda. Alasan salah: penyerapan selektif adalah cara kerja polaroid. Kalsit memiliki dua indeks bias sehingga sinar terbelah menjadi sinar biasa dan sinar luar biasa yang arah getarannya saling tegak lurus. Jadi pernyataan benar dan alasan salah."
+    },
+    {
+      "id": "07b-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Percobaan celah ganda dengan jarak antarcelah 0,3 mm dan jarak layar 1,2 m memakai cahaya yang panjang gelombangnya 600 nm di udara. Seluruh percobaan kemudian dipindahkan ke dalam air (n = 4/3). Jarak antarpita terang yang berdekatan di dalam air adalah ....",
+      "opsi": [
+        "2,4 mm",
+        "1,8 mm",
+        "3,2 mm",
+        "0,9 mm"
+      ],
+      "kunci": 1,
+      "pembahasan": "Di dalam air, λ_air = 600/(4/3) = 450 nm. Δy = λL/d = 450 × 10⁻⁹ × 1,2 / (0,3 × 10⁻³) = 1,8 × 10⁻³ m = 1,8 mm. Jawaban 2,4 mm adalah jarak antarpita di udara, sedangkan 3,2 mm muncul jika λ keliru dikalikan dengan n."
+    },
+    {
+      "id": "07b-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah kisi difraksi memiliki 250 garis tiap milimeter dan disinari tegak lurus dengan cahaya monokromatik. Terang orde kedua teramati pada sudut θ dengan sin θ = 0,3. Panjang gelombang cahaya tersebut dan orde tertinggi yang dapat diamati adalah ....",
+      "opsi": [
+        "600 nm dan orde ke-6",
+        "600 nm dan orde ke-7",
+        "1.200 nm dan orde ke-3",
+        "300 nm dan orde ke-13"
+      ],
+      "kunci": 0,
+      "pembahasan": "d = 1/250 mm = 4 × 10⁻⁶ m. λ = d sin θ / m = 4 × 10⁻⁶ × 0,3 / 2 = 6 × 10⁻⁷ m = 600 nm. Orde tertinggi: m ≤ d/λ = 4.000/600 = 6,67, jadi m = 6. Jawaban orde ke-7 muncul jika 6,67 dibulatkan ke atas, padahal orde ke-7 memerlukan sin θ > 1."
+    },
+    {
+      "id": "07b-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Lapisan minyak (n = 1,5) setebal 250 nm terapung di atas air (n = 1,33) dan disinari cahaya putih secara tegak lurus. Panjang gelombang cahaya tampak yang paling kuat dipantulkan oleh lapisan minyak adalah ....",
+      "opsi": [
+        "500 nm",
+        "750 nm",
+        "375 nm",
+        "1.500 nm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pembalikan fase hanya terjadi di permukaan atas (udara ke minyak), karena di bawahnya minyak ke air menuju indeks yang lebih kecil. Syarat terang pantul: 2nt = (m + ½)λ, dengan 2nt = 2 × 1,5 × 250 = 750 nm. Hasilnya λ = 1.500 nm, 500 nm, 300 nm, dan yang termasuk cahaya tampak hanya 500 nm. Jawaban 750 nm muncul jika pembalikan fase diabaikan."
+    },
+    {
+      "id": "07b-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada percobaan cincin Newton dengan cahaya pantul, lensa cembung berjari-jari kelengkungan 1,6 m diletakkan di atas kaca datar dan disinari cahaya 500 nm. Jari-jari cincin gelap ke-5 adalah ....",
+      "opsi": [
+        "1,9 mm",
+        "4,0 mm",
+        "1,0 mm",
+        "2,0 mm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Untuk cahaya pantul, cincin gelap ke-m memenuhi r² = mλR = 5 × 500 × 10⁻⁹ × 1,6 = 4 × 10⁻⁶ m², jadi r = 2 × 10⁻³ m = 2,0 mm. Jawaban 1,9 mm muncul jika memakai rumus cincin terang (m − ½)λR, sedangkan 4,0 mm muncul jika lupa menarik akar."
+    },
+    {
+      "id": "07b-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seberkas cahaya dari udara mengenai permukaan kaca dengan sudut datang 60°, dan ternyata cahaya pantulnya terpolarisasi sempurna. Indeks bias kaca dan sudut bias cahaya di dalam kaca adalah ....",
+      "opsi": [
+        "√3 dan 60°",
+        "⅓√3 dan 30°",
+        "√3 dan 30°",
+        "2 dan 30°"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada sudut Brewster, n = tan 60° = √3 dan sinar pantul tegak lurus sinar bias, sehingga sudut bias r = 90° − 60° = 30°. Pengecekan dengan hukum Snellius: sin 60° = √3 sin 30° benar. Jawaban √3 dan 60° keliru karena sudut bias tidak mungkin sama dengan sudut datang ketika cahaya masuk ke medium yang lebih rapat."
+    },
+    {
+      "id": "07b-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Cahaya tak terpolarisasi berintensitas 80 W/m² dilewatkan berturut-turut melalui tiga polaroid. Sumbu transmisi polaroid kedua membentuk sudut 60° terhadap polaroid pertama, dan sumbu polaroid ketiga membentuk sudut 30° terhadap polaroid kedua. Intensitas cahaya yang keluar dari polaroid ketiga adalah ....",
+      "opsi": [
+        "2,5 W/m²",
+        "7,5 W/m²",
+        "0 W/m²",
+        "30 W/m²"
+      ],
+      "kunci": 1,
+      "pembahasan": "I₁ = ½ × 80 = 40 W/m². I₂ = 40 × cos² 60° = 40 × ¼ = 10 W/m². I₃ = 10 × cos² 30° = 10 × ¾ = 7,5 W/m². Jawaban 0 W/m² muncul jika hanya melihat bahwa polaroid pertama dan ketiga bersilangan 90°, padahal polaroid tengah meloloskan sebagian cahaya."
+    },
+    {
+      "id": "07b-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah satelit pengamat Bumi mengorbit pada ketinggian 500 km dan kameranya memiliki diameter bukaan 0,5 m. Untuk cahaya 500 nm, jarak terkecil dua benda di permukaan Bumi yang masih dapat dibedakan kamera tersebut adalah ....",
+      "opsi": [
+        "0,50 m",
+        "61 m",
+        "1,22 m",
+        "0,61 m"
+      ],
+      "kunci": 3,
+      "pembahasan": "d_m = 1,22 λL/D = 1,22 × 500 × 10⁻⁹ × 5 × 10⁵ / 0,5 = 0,61 m. Jawaban 0,50 m muncul jika faktor 1,22 dilupakan, sedangkan 61 m muncul jika 500 km diubah menjadi 5 × 10⁷ m."
+    },
+    {
+      "id": "07b-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah prisma memiliki sudut pembias 60° dan indeks bias √3. Sudut deviasi minimum prisma tersebut adalah ....",
+      "opsi": [
+        "30°",
+        "43,9°",
+        "60°",
+        "120°"
+      ],
+      "kunci": 2,
+      "pembahasan": "Dari n = sin ½(δ_m + β) / sin ½β: sin ½(δ_m + 60°) = √3 × sin 30° = ½√3, jadi ½(δ_m + 60°) = 60° dan δ_m = 60°. Jawaban 43,9° berasal dari rumus prisma tipis (n − 1)β, yang tidak berlaku untuk sudut pembias sebesar 60°."
+    },
+    {
+      "id": "07b-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Cahaya 500 nm dilewatkan pada celah tunggal selebar 0,25 mm, dan pola difraksi diamati pada layar yang berjarak 1 m. Jarak garis gelap kedua dari terang pusat adalah ....",
+      "opsi": [
+        "4 mm",
+        "2 mm",
+        "5 mm",
+        "3 mm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Syarat gelap celah tunggal: yd/L = mλ, jadi y = mλL/d = 2 × 500 × 10⁻⁹ × 1 / (0,25 × 10⁻³) = 4 × 10⁻³ m = 4 mm. Jawaban 3 mm berasal dari memakai (m − ½), yaitu rumus gelap celah ganda, sedangkan 2 mm adalah jarak gelap pertama."
+    },
+    {
+      "id": "07b-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada percobaan Young, jarak antarcelah 0,5 mm, jarak layar 2 m, dan panjang gelombang cahaya 500 nm. Jarak antara garis gelap kedua dan garis terang keempat yang terletak pada sisi yang sama dari terang pusat adalah ....",
+      "opsi": [
+        "4 mm",
+        "5 mm",
+        "6 mm",
+        "11 mm"
+      ],
+      "kunci": 1,
+      "pembahasan": "Δy = λL/d = 500 × 10⁻⁹ × 2 / (0,5 × 10⁻³) = 2 mm. Gelap kedua berada di (2 − ½)Δy = 3 mm dan terang keempat di 4Δy = 8 mm, jadi jaraknya 8 − 3 = 5 mm. Jawaban 4 mm muncul jika gelap kedua dianggap di 2Δy, sedangkan 11 mm berasal dari menjumlahkan kedua posisi."
+    },
+    {
+      "id": "07b-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Sebuah kisi difraksi dengan 500 garis tiap milimeter disinari tegak lurus dengan cahaya 500 nm. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Terang orde pertama terletak pada sudut θ dengan sin θ = 0,25.",
+        "Orde tertinggi yang dapat diamati adalah orde ketiga.",
+        "Banyaknya garis terang yang teramati, termasuk terang pusat, adalah 7.",
+        "Jika cahayanya diganti cahaya merah 700 nm, sudut terang orde pertama menjadi lebih kecil."
+      ],
+      "kunci": 0,
+      "pembahasan": "d = 1/500 mm = 2 × 10⁻⁶ m. Pernyataan (1) benar: sin θ = λ/d = 500 × 10⁻⁹ / 2 × 10⁻⁶ = 0,25. Pernyataan (2) benar: d/λ = 4, tetapi orde ke-4 memerlukan sin θ = 1 (θ = 90°) sehingga tidak sampai ke layar; orde tertinggi 3. Pernyataan (3) benar: orde 1 sampai 3 di kedua sisi ditambah terang pusat, 2 × 3 + 1 = 7. Pernyataan (4) salah karena λ lebih besar memberi sin θ lebih besar. Jadi yang benar (1), (2), dan (3)."
+    },
+    {
+      "id": "07b-41",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang polarisasi cahaya berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Gelombang bunyi di udara juga dapat dipolarisasikan dengan polaroid.",
+        "Cahaya tak terpolarisasi yang melewati satu polaroid ideal tidak berkurang intensitasnya.",
+        "Pada sudut Brewster, sinar pantul dan sinar bias membentuk sudut 60°.",
+        "Dua polaroid bersilangan 90° tidak meneruskan cahaya, tetapi polaroid ketiga bersudut 45° yang disisipkan di antaranya membuat sebagian cahaya lolos."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena bunyi di udara adalah gelombang longitudinal yang tidak dapat dipolarisasikan. Pernyataan (2) salah karena polaroid ideal hanya meneruskan setengah intensitas cahaya tak terpolarisasi. Pernyataan (3) salah karena pada sudut Brewster sinar pantul tegak lurus sinar bias (90°). Pernyataan (4) benar: intensitas akhirnya ½I₀ × cos² 45° × cos² 45° = I₀/8. Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "07b-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Garis-garis terang yang dihasilkan kisi difraksi jauh lebih tajam daripada pita terang pada percobaan celah ganda.",
+      "alasan": "Syarat terang kisi difraksi memiliki bentuk yang sama dengan syarat terang celah ganda, yaitu d sin θ = mλ.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar, itulah sebabnya kisi dipakai di spektrometer. Alasan juga benar karena kedua syarat terang berbentuk d sin θ = mλ. Namun ketajaman garis kisi disebabkan oleh banyaknya celah yang ikut berinterferensi, bukan oleh bentuk rumus syarat terangnya. Jadi keduanya benar tetapi tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "07b-43",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Pusat pola cincin Newton yang diamati dari cahaya pantul tampak terang.",
+      "alasan": "Tebal lapisan udara di titik sentuh antara lensa dan kaca datar hampir nol.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah: pusat cincin Newton pada cahaya pantul tampak gelap. Alasan benar, karena lensa menyentuh kaca datar sehingga tebal lapisan udara di titik itu hampir nol. Dengan tebal nol, hanya pembalikan fase pada pantulan di kaca bawah yang tersisa, sehingga kedua berkas saling meniadakan. Jadi pernyataan salah dan alasan benar."
+    },
+    {
+      "id": "07b-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Lapisan air sabun (n = 4/3) di udara disinari cahaya putih secara tegak lurus. Pada cahaya pantul, panjang gelombang 600 nm dan 450 nm hilang (gelap), dan tidak ada panjang gelombang lain di antara keduanya yang ikut hilang. Tebal lapisan sabun tersebut adalah ....",
+      "opsi": [
+        "225 nm",
+        "675 nm",
+        "900 nm",
+        "1.350 nm"
+      ],
+      "kunci": 1,
+      "pembahasan": "Lapisan di udara mengalami satu pembalikan fase, sehingga syarat gelap pantul 2nt = mλ. Dua panjang gelombang gelap berurutan memenuhi m × 600 = (m + 1) × 450, sehingga m = 3 dan 2nt = 1.800 nm. Jadi t = 1.800 / (2 × 4/3) = 675 nm. Jawaban 900 nm muncul jika indeks bias lapisan dilupakan."
+    },
+    {
+      "id": "07b-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Celah ganda dengan jarak antarcelah 0,5 mm disinari sekaligus oleh cahaya 600 nm dan 450 nm. Layar berada 1 m dari celah. Jarak terdekat dari terang pusat ke tempat garis terang kedua warna itu pertama kali berimpit adalah ....",
+      "opsi": [
+        "3,6 mm",
+        "1,2 mm",
+        "0,9 mm",
+        "7,2 mm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Garis terang berimpit jika m₁ × 600 = m₂ × 450; pasangan terkecil m₁ = 3 dan m₂ = 4 (1.800 nm). Posisinya y = mλL/d = 1.800 × 10⁻⁹ × 1 / (0,5 × 10⁻³) = 3,6 × 10⁻³ m = 3,6 mm. Jawaban 1,2 mm dan 0,9 mm hanya jarak antarpita masing-masing warna, bukan tempat keduanya berimpit."
+    },
+    {
+      "id": "07b-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah teleskop berdiameter bukaan 24,4 cm dipakai mengamati bintang ganda pada panjang gelombang 500 nm. Mata pengamat hanya dapat membedakan dua titik yang sudut pisahnya paling kecil 3,0 × 10⁻⁴ rad. Agar daya urai teleskop dapat dimanfaatkan sepenuhnya oleh mata, perbesaran sudut teleskop paling kecil adalah ....",
+      "opsi": [
+        "12 kali",
+        "1.200 kali",
+        "120 kali",
+        "146 kali"
+      ],
+      "kunci": 2,
+      "pembahasan": "Sudut pisah terkecil teleskop θ_m = 1,22 × 500 × 10⁻⁹ / 0,244 = 2,5 × 10⁻⁶ rad. Teleskop harus memperbesar sudut itu sampai minimal 3,0 × 10⁻⁴ rad, jadi M = 3,0 × 10⁻⁴ / 2,5 × 10⁻⁶ = 120 kali. Jawaban 146 kali muncul jika faktor 1,22 dilupakan sehingga sudut pisah teleskop terlalu kecil."
+    },
+    {
+      "id": "07b-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah kisi difraksi akan dipakai untuk mengamati spektrum cahaya tampak 400 nm sampai 700 nm yang datang tegak lurus. Agar spektrum orde kedua masih teramati seluruhnya, banyaknya garis tiap milimeter pada kisi paling banyak sekitar ....",
+      "opsi": [
+        "1.250 garis/mm",
+        "1.429 garis/mm",
+        "357 garis/mm",
+        "714 garis/mm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Seluruh spektrum orde kedua teramati jika cahaya 700 nm orde kedua masih memiliki sin θ < 1, yaitu d > 2 × 700 nm = 1.400 nm. Jadi N = 1/d < 1/(1,4 × 10⁻³ mm) ≈ 714 garis/mm. Jawaban 1.250 garis/mm memakai 400 nm, padahal yang paling dahulu hilang adalah ujung merah karena sudutnya paling besar."
+    },
+    {
+      "id": "07b-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Silau cahaya Matahari yang dipantulkan permukaan danau (n = 4/3) dapat terpolarisasi sempurna. Silau itu terpolarisasi sempurna ketika Matahari berada pada ketinggian sekitar .... di atas cakrawala. (tan 53° ≈ 4/3)",
+      "opsi": [
+        "37°",
+        "53°",
+        "49°",
+        "45°"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pantulan terpolarisasi sempurna terjadi pada sudut Brewster: tan θ_B = 4/3, jadi θ_B ≈ 53° diukur dari garis normal (arah vertikal). Ketinggian Matahari diukur dari cakrawala, yaitu 90° − 53° = 37°. Jawaban 53° keliru karena sudut datang diukur dari normal, bukan dari permukaan danau."
+    },
+    {
+      "id": "07b-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Pada percobaan celah ganda, jarak antarcelah 0,4 mm dan layar berjarak 2 m dari celah. Jarak antarpita terang yang berdekatan terukur 3 mm. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Panjang gelombang cahaya yang dipakai 600 nm.",
+        "Garis gelap pertama berjarak 1,5 mm dari terang pusat.",
+        "Jika seluruh percobaan dipindahkan ke dalam air (n = 4/3), jarak antarpita terang menjadi 2,25 mm.",
+        "Jika layar dijauhkan menjadi 3 m dari celah, terang ketiga berjarak 13,5 mm dari terang pusat."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: λ = Δy d/L = 3 × 10⁻³ × 0,4 × 10⁻³ / 2 = 6 × 10⁻⁷ m = 600 nm. Pernyataan (2) benar karena gelap pertama berada di ½Δy = 1,5 mm. Pernyataan (3) benar: di air λ menjadi 450 nm sehingga Δy = 3 × 3/4 = 2,25 mm. Pernyataan (4) benar: Δy baru = 3 × 3/2 = 4,5 mm, jadi terang ketiga di 3 × 4,5 = 13,5 mm. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "07b-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Jika seluruh percobaan difraksi celah tunggal dipindahkan ke dalam air, lebar terang pusat pada layar bertambah.",
+      "alasan": "Frekuensi cahaya di dalam air lebih kecil daripada frekuensi cahaya di udara.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: di dalam air panjang gelombang menjadi λ/n, sehingga lebar terang pusat 2λL/d justru mengecil. Alasan juga salah karena frekuensi cahaya tidak berubah ketika berpindah medium; yang berubah adalah cepat rambat dan panjang gelombangnya. Jadi pernyataan dan alasan keduanya salah."
+    }
+  ]
+}

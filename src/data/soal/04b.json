@@ -1,0 +1,678 @@
+{
+  "id": "04b",
+  "judul": "Gerak Parabola",
+  "soal": [
+    {
+      "id": "04b-01",
+      "level": "OSK",
+      "teks": "Dari ketinggian yang sama dan pada saat yang sama, bola P dijatuhkan tanpa kecepatan awal, sedangkan bola Q yang massanya dua kali bola P dilempar mendatar. Jika hambatan udara diabaikan, pernyataan yang benar adalah ....",
+      "opsi": [
+        "Kedua bola menyentuh tanah bersamaan",
+        "Bola Q menyentuh tanah lebih dulu karena massanya lebih besar",
+        "Bola P menyentuh tanah lebih dulu karena lintasannya lebih pendek",
+        "Bola Q menyentuh tanah lebih akhir karena kecepatan mendatarnya memperlambat jatuhnya"
+      ],
+      "kunci": 0,
+      "pembahasan": "Gerak vertikal kedua bola sama: kecepatan awal vertikal nol dan percepatan g, tidak bergantung massa. Kecepatan mendatar bola Q tidak memengaruhi gerak vertikalnya karena kedua arah gerak saling bebas. Lintasan Q memang lebih panjang, tetapi waktu jatuh hanya ditentukan oleh gerak vertikal."
+    },
+    {
+      "id": "04b-02",
+      "level": "OSK",
+      "teks": "Sebuah bola menggelinding meninggalkan tepi tebing setinggi 20 m dengan kecepatan mendatar 15 m/s. Jika g = 10 m/s² dan hambatan udara diabaikan, bola mendarat pada jarak mendatar ... dari kaki tebing.",
+      "opsi": [
+        "20 m",
+        "60 m",
+        "30 m",
+        "15 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Waktu jatuh ditentukan oleh gerak vertikal: 20 = ½ × 10 × t², jadi t = 2 s. Jarak mendatar = 15 × 2 = 30 m. Jawaban 60 m muncul jika waktu dihitung tanpa faktor ½ sehingga t = 4 s."
+    },
+    {
+      "id": "04b-03",
+      "level": "OSK",
+      "teks": "Sebuah peluru ditembakkan miring dengan kecepatan awal v₀ dan sudut elevasi θ (0° < θ < 90°). Jika hambatan udara diabaikan, keadaan peluru di titik tertinggi adalah ....",
+      "opsi": [
+        "Kecepatannya nol dan percepatannya nol",
+        "Kecepatannya nol dan percepatannya g ke bawah",
+        "Kecepatannya v₀ cos θ arah mendatar dan percepatannya nol",
+        "Kecepatannya v₀ cos θ arah mendatar dan percepatannya g ke bawah"
+      ],
+      "kunci": 3,
+      "pembahasan": "Di titik tertinggi hanya komponen vertikal kecepatan yang nol; komponen mendatar v₀ cos θ tetap karena tidak ada gaya mendatar. Satu-satunya gaya adalah berat, sehingga percepatan tetap g ke bawah di sepanjang lintasan, termasuk di puncak."
+    },
+    {
+      "id": "04b-04",
+      "level": "OSK",
+      "teks": "Sebuah bola ditendang dari tanah dengan kecepatan 25 m/s dan sudut elevasi 53° (sin 53° = 0,8; cos 53° = 0,6). Jika g = 10 m/s² dan hambatan udara diabaikan, tinggi maksimum bola adalah ....",
+      "opsi": [
+        "20 m",
+        "31,25 m",
+        "11,25 m",
+        "40 m"
+      ],
+      "kunci": 0,
+      "pembahasan": "Komponen vertikal kecepatan awal = 25 × 0,8 = 20 m/s. Tinggi maksimum = vy² ÷ (2g) = 400 ÷ 20 = 20 m. Nilai 31,25 m diperoleh jika seluruh kecepatan 25 m/s dianggap vertikal, sedangkan 11,25 m diperoleh jika yang dipakai komponen mendatar 15 m/s."
+    },
+    {
+      "id": "04b-05",
+      "level": "OSK",
+      "teks": "Sebuah bola dilempar dari tanah datar dengan sudut elevasi 25° dan mendarat sejauh R. Jika hambatan udara diabaikan, bola yang dilempar dengan kelajuan awal yang sama juga akan mendarat sejauh R bila sudut elevasinya ....",
+      "opsi": [
+        "50°",
+        "75°",
+        "45°",
+        "65°"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jarak mendatar sebanding dengan sin 2θ, dan sin 2θ bernilai sama untuk dua sudut yang jumlahnya 90°. Pasangan 25° adalah 90° − 25° = 65°. Sudut 45° memberi jarak terjauh, bukan jarak yang sama, dan 50° adalah hasil keliru dari menggandakan sudut."
+    },
+    {
+      "id": "04b-06",
+      "level": "OSK",
+      "teks": "Sebuah kelereng dilontarkan dari lantai dengan kecepatan 10 m/s pada sudut elevasi 37° (sin 37° = 0,6; cos 37° = 0,8). Jika g = 10 m/s², jarak mendatar kelereng saat kembali menyentuh lantai adalah ....",
+      "opsi": [
+        "9,6 m",
+        "4,8 m",
+        "10 m",
+        "7,2 m"
+      ],
+      "kunci": 0,
+      "pembahasan": "Komponen kecepatan: vx = 10 × 0,8 = 8 m/s dan vy = 10 × 0,6 = 6 m/s. Waktu di udara = 2vy ÷ g = 1,2 s, sehingga jarak mendatar = 8 × 1,2 = 9,6 m. Nilai 4,8 m hanya jarak sampai titik puncak, dan 7,2 m muncul jika komponen vertikal yang dikalikan dengan waktu."
+    },
+    {
+      "id": "04b-07",
+      "level": "OSP",
+      "teks": "Pesawat pengirim bantuan terbang mendatar pada ketinggian 500 m dengan kecepatan 50 m/s. Paket harus jatuh tepat di sasaran di tanah. Jika g = 10 m/s² dan hambatan udara diabaikan, paket harus dilepas ketika pesawat masih berjarak mendatar ... sebelum sasaran.",
+      "opsi": [
+        "250 m",
+        "1.000 m",
+        "500 m",
+        "100 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Waktu jatuh paket: 500 = ½ × 10 × t², jadi t = 10 s. Saat dilepas, paket memiliki kecepatan mendatar sama dengan pesawat, 50 m/s, sehingga paket bergerak maju 50 × 10 = 500 m selama jatuh. Paket tidak jatuh tegak lurus dari titik pelepasan, karena kecepatan mendatarnya tetap."
+    },
+    {
+      "id": "04b-08",
+      "level": "OSP",
+      "teks": "Gambar berikut adalah foto stroboskop sebuah bola yang dilempar dari tanah. Selang waktu antara dua foto berurutan 0,2 s. Jika g = 10 m/s², kelajuan awal bola adalah ....",
+      "opsi": [
+        "10 m/s",
+        "6 m/s",
+        "8 m/s",
+        "14 m/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Jarak mendatar antarfoto tetap 1,2 m tiap 0,2 s, jadi vx = 6 m/s. Bola mencapai puncak pada foto keempat setelah awal, yaitu t = 0,8 s, sehingga vy = g × t = 8 m/s. Kelajuan awal = √(6² + 8²) = 10 m/s. Nilai 14 m/s muncul dari menjumlahkan komponen secara langsung, padahal komponen kecepatan dijumlahkan secara vektor.",
+      "gambar": {
+        "file": "04b-08.png",
+        "alt": "Titik-titik posisi bola setiap 0,2 s membentuk parabola dari x = 0 sampai 9,6 m, dengan jarak mendatar antartitik 1,2 m dan puncak 3,2 m pada x = 4,8 m"
+      }
+    },
+    {
+      "id": "04b-09",
+      "level": "OSP",
+      "teks": "Sebuah kelereng menggelinding dari tepi meja setinggi 1,25 m dan mendarat di lantai pada jarak mendatar 2 m dari kaki meja. Jika g = 10 m/s² dan hambatan udara diabaikan, kelajuan kelereng saat menyentuh lantai adalah ....",
+      "opsi": [
+        "9 m/s",
+        "5 m/s",
+        "√41 m/s",
+        "4 m/s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Waktu jatuh: 1,25 = 5t², jadi t = 0,5 s, sehingga vx = 2 ÷ 0,5 = 4 m/s. Saat menyentuh lantai vy = 10 × 0,5 = 5 m/s, sehingga kelajuannya √(4² + 5²) = √41 m/s. Nilai 9 m/s muncul dari menjumlahkan komponen secara aljabar, sedangkan 4 m/s dan 5 m/s masing-masing hanya satu komponen."
+    },
+    {
+      "id": "04b-10",
+      "level": "OSP",
+      "teks": "Sebuah bola ditendang dari tanah datar. Bola mencapai tinggi maksimum 10 m dan mendarat sejauh 40 m dari titik tendangan. Jika hambatan udara diabaikan, sudut elevasi tendangan adalah ....",
+      "opsi": [
+        "30°",
+        "60°",
+        "45°",
+        "14°"
+      ],
+      "kunci": 2,
+      "pembahasan": "Tinggi maksimum H = vy² ÷ (2g) dan jarak R = 2 vx vy ÷ g. Perbandingannya H/R = vy ÷ (4vx), sehingga tan θ = vy/vx = 4H/R = 4 × 10 ÷ 40 = 1, dan θ = 45°. Sudut sekitar 14° muncul jika tan θ dihitung langsung sebagai H/R = 0,25, seolah-olah puncak berada di ujung lintasan."
+    },
+    {
+      "id": "04b-11",
+      "level": "OSP",
+      "teks": "Sebuah batu dilempar miring dari tanah. Batu berada pada ketinggian 15 m tepat pada t = 1 s dan pada t = 3 s setelah dilempar. Jika g = 10 m/s² dan hambatan udara diabaikan, tinggi maksimum batu adalah ....",
+      "opsi": [
+        "15 m",
+        "20 m",
+        "25 m",
+        "30 m"
+      ],
+      "kunci": 1,
+      "pembahasan": "Gerak vertikal simetris terhadap puncak, sehingga puncak dicapai pada pertengahan t = 1 s dan t = 3 s, yaitu t = 2 s. Kecepatan vertikal awal = g × 2 = 20 m/s, dan tinggi maksimum = 20² ÷ 20 = 20 m. Cek: pada t = 1 s, y = 20 × 1 − 5 × 1² = 15 m, sesuai data."
+    },
+    {
+      "id": "04b-12",
+      "level": "OSP",
+      "teks": "Bola pingpong yang dipukul miring mengalami hambatan udara yang cukup besar. Dibandingkan dengan lintasan ideal tanpa hambatan udara dengan kecepatan awal yang sama, lintasan sebenarnya ....",
+      "opsi": [
+        "lebih pendek, tetapi bentuknya tetap simetris seperti parabola ideal",
+        "lebih pendek, dan bagian turunnya lebih curam daripada bagian naiknya",
+        "sama jauh, hanya titik puncaknya lebih rendah",
+        "lebih jauh karena bola berada lebih lama di udara"
+      ],
+      "kunci": 1,
+      "pembahasan": "Hambatan udara terus mengurangi kecepatan mendatar dan vertikal, sehingga puncak lebih rendah dan jarak tempuh lebih pendek. Karena kecepatan mendatar terus berkurang, setelah puncak bola maju lebih sedikit untuk setiap penurunan tinggi, sehingga bagian turunnya lebih curam. Lintasan tidak lagi simetris, jadi model parabola ideal tidak berlaku."
+    },
+    {
+      "id": "04b-13",
+      "level": "OSN",
+      "teks": "Sebuah meriam di puncak tebing setinggi 25 m menembakkan peluru dengan kecepatan 25 m/s dan sudut elevasi 53° (sin 53° = 0,8; cos 53° = 0,6) seperti pada gambar. Jika g = 10 m/s² dan hambatan udara diabaikan, peluru mendarat di tanah pada jarak mendatar ... dari kaki tebing.",
+      "opsi": [
+        "60 m",
+        "30 m",
+        "90 m",
+        "75 m"
+      ],
+      "kunci": 3,
+      "pembahasan": "Komponen kecepatan: vx = 15 m/s dan vy = 20 m/s. Ambil titik tembak sebagai acuan dan arah ke atas positif: −25 = 20t − 5t², atau t² − 4t − 5 = 0, sehingga t = 5 s. Jarak mendatar = 15 × 5 = 75 m. Nilai 60 m adalah jarak jika peluru mendarat setinggi titik tembak (t = 4 s), padahal peluru masih harus turun 25 m lagi.",
+      "gambar": {
+        "file": "04b-13.png",
+        "alt": "Meriam di puncak tebing setinggi 25 m menembakkan peluru 25 m/s dengan sudut 53° di atas horizontal; lintasan parabola berakhir di tanah pada jarak yang ditanyakan"
+      }
+    },
+    {
+      "id": "04b-14",
+      "level": "OSN",
+      "teks": "Sebuah bola kecil menggelinding mendatar dengan kelajuan 1,5 m/s dan meninggalkan anak tangga paling atas seperti pada gambar. Setiap anak tangga tingginya 20 cm dan lebarnya 20 cm. Anggap bola sebagai titik, g = 10 m/s², dan hambatan udara diabaikan. Bola pertama kali menyentuh anak tangga nomor ....",
+      "opsi": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "kunci": 1,
+      "pembahasan": "Bola mencapai kedalaman 0,2n m pada t = √(0,04n) s. Untuk n = 1: t = 0,2 s, x = 0,30 m, melewati ujung anak tangga 1 (0,2 m). Untuk n = 2: t ≈ 0,283 s, x ≈ 0,42 m, melewati ujung anak tangga 2 (0,4 m). Untuk n = 3: t ≈ 0,346 s, x ≈ 0,52 m, masih di atas anak tangga 3 yang terbentang dari 0,4 m sampai 0,6 m, jadi bola mendarat di anak tangga 3.",
+      "gambar": {
+        "file": "04b-14.png",
+        "alt": "Bola di tepi puncak tangga bergerak mendatar 1,5 m/s; tangga terdiri atas anak tangga bernomor 1 sampai 5, masing-masing tinggi 20 cm dan lebar 20 cm"
+      }
+    },
+    {
+      "id": "04b-15",
+      "level": "OSN",
+      "teks": "Sebuah pesawat terbang mendatar dengan kecepatan tetap 40 m/s. Pesawat menjatuhkan paket P, lalu 2 s kemudian menjatuhkan paket Q. Hambatan udara diabaikan, g = 10 m/s², dan kedua paket belum menyentuh tanah. Satu sekon setelah paket Q dijatuhkan, posisi paket P terhadap paket Q adalah ....",
+      "opsi": [
+        "80 m di depan Q pada ketinggian yang sama",
+        "40 m tepat di bawah Q",
+        "40 m di bawah dan 80 m di depan Q",
+        "20 m tepat di bawah Q"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kedua paket mempunyai kecepatan mendatar yang sama dengan pesawat, 40 m/s, sehingga keduanya selalu tepat di bawah pesawat dan tidak terpisah secara mendatar. Saat itu P sudah jatuh 3 s (turun ½ × 10 × 3² = 45 m) dan Q baru jatuh 1 s (turun 5 m). Jadi P berada 45 − 5 = 40 m tepat di bawah Q. Jarak mendatar 80 m hanya berlaku jika paket kehilangan kecepatan mendatarnya."
+    },
+    {
+      "id": "04b-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah bola ditendang dari tanah datar dengan kecepatan 20 m/s pada sudut elevasi 30°. Jika g = 10 m/s² dan hambatan udara diabaikan, lama bola berada di udara adalah ....",
+      "opsi": [
+        "1 s",
+        "4 s",
+        "2 s",
+        "3,5 s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Komponen tegak kecepatan awal v₀ᵧ = 20 × sin 30° = 10 m/s, sehingga waktu di udara T = 2v₀ᵧ ÷ g = 2 × 10 ÷ 10 = 2 s. Nilai 1 s hanyalah waktu naik ke puncak. Nilai 4 s muncul jika seluruh v₀ dipakai sebagai kecepatan tegak, dan 3,5 s jika yang dipakai komponen kosinus."
+    },
+    {
+      "id": "04b-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah peluru ditembakkan dengan kecepatan 25 m/s pada sudut elevasi 37° (sin 37° = 0,6; cos 37° = 0,8). Jika hambatan udara diabaikan, kelajuan peluru di titik tertinggi adalah ....",
+      "opsi": [
+        "20 m/s",
+        "0 m/s",
+        "15 m/s",
+        "25 m/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Di titik tertinggi komponen tegak kecepatan bernilai nol, tetapi komponen mendatarnya tetap v₀ cos θ = 25 × 0,8 = 20 m/s. Jadi kelajuan peluru di puncak 20 m/s. Peluru tidak diam di puncak, sedangkan 15 m/s adalah komponen tegak awal (25 × 0,6) yang justru sudah habis di puncak."
+    },
+    {
+      "id": "04b-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah batu dilempar mendatar dengan kecepatan 30 m/s dari puncak tebing setinggi 80 m. Jika g = 10 m/s² dan hambatan udara diabaikan, kelajuan batu saat menyentuh tanah adalah ....",
+      "opsi": [
+        "70 m/s",
+        "50 m/s",
+        "40 m/s",
+        "30 m/s"
+      ],
+      "kunci": 1,
+      "pembahasan": "Waktu jatuh t = √(2 × 80 ÷ 10) = 4 s, sehingga komponen tegak kecepatan saat menyentuh tanah vᵧ = 10 × 4 = 40 m/s. Komponen mendatar tetap 30 m/s, jadi v = √(30² + 40²) = 50 m/s. Nilai 70 m/s keliru karena kedua komponen dijumlahkan biasa, padahal keduanya saling tegak lurus."
+    },
+    {
+      "id": "04b-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Di lapangan datar, seorang atlet paling jauh dapat melempar bola sejauh 90 m. Jika g = 10 m/s² dan hambatan udara diabaikan, kelajuan lemparan atlet dan tinggi maksimum bola pada lemparan terjauh itu adalah ....",
+      "opsi": [
+        "30 m/s dan 22,5 m",
+        "30 m/s dan 45,0 m",
+        "45 m/s dan 22,5 m",
+        "15 m/s dan 22,5 m"
+      ],
+      "kunci": 0,
+      "pembahasan": "Lemparan terjauh terjadi pada sudut 45°, dengan R maks = v₀² ÷ g, sehingga 90 = v₀² ÷ 10 dan v₀ = 30 m/s. Tinggi maksimumnya H = v₀² sin² 45° ÷ 2g = 900 × ½ ÷ 20 = 22,5 m, sama dengan R maks ÷ 4. Nilai 45 m adalah setengah jarak mendatar, bukan tinggi lintasan."
+    },
+    {
+      "id": "04b-20",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Sebuah bola dilempar miring dari tanah datar dan hambatan udara diabaikan. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Komponen kecepatan mendatar bola tetap selama bola di udara.",
+        "Percepatan bola pada arah mendatar sama dengan g.",
+        "Waktu bola naik ke puncak sama dengan waktu bola turun ke tanah.",
+        "Arah percepatan bola selalu searah dengan arah kecepatannya."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena tidak ada gaya mendatar, sehingga gerak mendatar berupa GLB. Pernyataan (2) salah karena percepatan mendatar nol; g hanya bekerja tegak ke bawah. Pernyataan (3) benar karena lintasan simetris jika titik lempar dan titik mendarat sama tinggi. Pernyataan (4) salah: kecepatan menyinggung lintasan dan arahnya berubah terus, sedangkan percepatan selalu tegak ke bawah."
+    },
+    {
+      "id": "04b-21",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Sebuah kelereng menggelinding meninggalkan tepi meja setinggi h dengan kecepatan mendatar v, lalu mendarat sejauh x dari kaki meja. Hambatan udara diabaikan. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Jika v dijadikan dua kali semula, waktu jatuh kelereng menjadi dua kali semula.",
+        "Jika v dijadikan dua kali semula, jarak x menjadi dua kali semula.",
+        "Jika h dijadikan dua kali semula, jarak x menjadi dua kali semula.",
+        "Jika h dijadikan empat kali semula, waktu jatuh kelereng menjadi dua kali semula."
+      ],
+      "kunci": 2,
+      "pembahasan": "Waktu jatuh t = √(2h/g) hanya bergantung pada h, dan x = v × t. Pernyataan (1) salah karena v tidak memengaruhi waktu jatuh. Pernyataan (2) benar karena t tetap sehingga x sebanding dengan v. Pernyataan (3) salah karena t sebanding dengan √h, sehingga x hanya menjadi √2 kali. Pernyataan (4) benar karena √4 = 2."
+    },
+    {
+      "id": "04b-22",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Pada gerak parabola tanpa hambatan udara, kelajuan bola paling kecil terjadi di titik tertinggi.",
+      "alasan": "Di titik tertinggi komponen kecepatan tegak bola sama dengan nol, sedangkan komponen mendatarnya tetap.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: kelajuan v = √(vₓ² + vᵧ²) dengan vₓ tetap, sehingga v paling kecil ketika vᵧ paling kecil. Alasan benar karena di puncak vᵧ = 0, sedangkan vₓ tidak berubah selama gerak. Alasan menjelaskan pernyataan: di puncak hanya tersisa komponen mendatar, sehingga kelajuannya v₀ cos θ, nilai terkecil sepanjang lintasan."
+    },
+    {
+      "id": "04b-23",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Dengan kelajuan awal yang sama di tanah datar, bola yang dilempar pada sudut elevasi 60° mendarat lebih jauh daripada bola yang dilempar pada sudut 45°.",
+      "alasan": "Bola yang dilempar dengan sudut elevasi lebih besar berada lebih lama di udara.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah: jarak mendatar R = v₀² sin 2θ ÷ g paling besar pada 45°, sedangkan sin 120° ≈ 0,87 lebih kecil daripada sin 90° = 1. Alasan benar karena waktu di udara T = 2v₀ sin θ ÷ g bertambah jika θ bertambah. Namun pada sudut besar komponen mendatarnya kecil, sehingga waktu terbang yang lebih lama tidak menjamin jarak yang lebih jauh."
+    },
+    {
+      "id": "04b-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah peluru ditembakkan dari tanah dengan kecepatan 50 m/s pada sudut elevasi 53° (sin 53° = 0,8; cos 53° = 0,6; g = 10 m/s²). Jika hambatan udara diabaikan, posisi peluru (x; y) pada t = 2 s adalah ....",
+      "opsi": [
+        "(80 m; 40 m)",
+        "(60 m; 60 m)",
+        "(60 m; 80 m)",
+        "(100 m; 60 m)"
+      ],
+      "kunci": 1,
+      "pembahasan": "Komponen kecepatan awal: v₀ₓ = 50 × 0,6 = 30 m/s dan v₀ᵧ = 50 × 0,8 = 40 m/s. Posisi: x = 30 × 2 = 60 m dan y = 40 × 2 − ½ × 10 × 2² = 80 − 20 = 60 m. Pasangan (60 m; 80 m) melupakan pengaruh gravitasi, sedangkan (80 m; 40 m) tertukar memakai sin dan cos."
+    },
+    {
+      "id": "04b-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah bola ditendang dari tanah datar. Jika kelajuan awalnya dijadikan dua kali semula dengan sudut elevasi tetap dan hambatan udara diabaikan, maka jarak terjauh, tinggi maksimum, dan waktu di udara berturut-turut menjadi ....",
+      "opsi": [
+        "2 kali, 2 kali, dan 2 kali semula",
+        "4 kali, 2 kali, dan 2 kali semula",
+        "4 kali, 4 kali, dan 2 kali semula",
+        "4 kali, 4 kali, dan 4 kali semula"
+      ],
+      "kunci": 2,
+      "pembahasan": "Dari rumusnya, R = v₀² sin 2θ ÷ g dan H = v₀² sin² θ ÷ 2g sebanding dengan v₀², sehingga keduanya menjadi 2² = 4 kali. Waktu di udara T = 2v₀ sin θ ÷ g sebanding dengan v₀, sehingga hanya menjadi 2 kali. Kesalahan umum adalah menganggap semua besaran berubah dengan faktor yang sama."
+    },
+    {
+      "id": "04b-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang astronot melempar bola di Bumi (g = 10 m/s²) dan bola mendarat sejauh 8 m di tanah datar. Jika lemparan dengan kelajuan dan sudut yang sama dilakukan di Bulan (g = 1,6 m/s²), bola akan mendarat sejauh ....",
+      "opsi": [
+        "20 m",
+        "12,8 m",
+        "1,28 m",
+        "50 m"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jarak mendatar R = v₀² sin 2θ ÷ g berbanding terbalik dengan g. Dengan v₀ dan θ yang sama, R Bulan = 8 × (10 ÷ 1,6) = 8 × 6,25 = 50 m. Nilai 12,8 m dan 1,28 m muncul jika R dianggap sebanding dengan g, padahal gravitasi yang lebih kecil membuat bola lebih lama di udara."
+    },
+    {
+      "id": "04b-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah bola dilempar mendatar dengan kecepatan 20 m/s dari tempat yang tinggi. Jika g = 10 m/s² dan hambatan udara diabaikan, arah kecepatan bola membentuk sudut 45° di bawah garis mendatar setelah ....",
+      "opsi": [
+        "1 s",
+        "4 s",
+        "2 s",
+        "1,4 s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Arah kecepatan 45° di bawah garis mendatar berarti tan α = vᵧ ÷ vₓ = 1, sehingga vᵧ = vₓ = 20 m/s. Karena vᵧ = gt, diperoleh t = 20 ÷ 10 = 2 s. Nilai 1,4 s dan 4 s muncul dari salah memakai rumus jarak, padahal yang dibandingkan adalah komponen kecepatan."
+    },
+    {
+      "id": "04b-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah bola dilempar dari tanah datar dengan kelajuan 20 m/s pada sudut elevasi 30°. Jika hambatan udara diabaikan, kecepatan bola tepat sebelum mendarat adalah ....",
+      "opsi": [
+        "20 m/s, arahnya 60° di bawah garis mendatar",
+        "20 m/s, arahnya 30° di bawah garis mendatar",
+        "17 m/s, arahnya 30° di bawah garis mendatar",
+        "10 m/s, arahnya 90° di bawah garis mendatar"
+      ],
+      "kunci": 1,
+      "pembahasan": "Lintasan simetris jika titik lempar dan titik mendarat sama tinggi: komponen mendatar tetap 20 cos 30° ≈ 17,3 m/s dan komponen tegak kembali sebesar 10 m/s tetapi arahnya ke bawah. Jadi kelajuannya kembali 20 m/s dengan arah 30° di bawah garis mendatar. Nilai 17 m/s hanya komponen mendatarnya, dan 60° adalah sudut terhadap garis tegak."
+    },
+    {
+      "id": "04b-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang pemanah membidik tepat mendatar ke pusat sasaran yang berjarak 40 m. Anak panah melesat dengan kelajuan 50 m/s. Jika g = 10 m/s² dan hambatan udara diabaikan, anak panah mengenai papan di bawah pusat sasaran sejauh ....",
+      "opsi": [
+        "0,8 m",
+        "3,2 m",
+        "6,4 m",
+        "1,6 m"
+      ],
+      "kunci": 1,
+      "pembahasan": "Anak panah memerlukan t = 40 ÷ 50 = 0,8 s untuk mencapai papan. Selama itu anak panah jatuh ½gt² = ½ × 10 × 0,8² = 3,2 m. Nilai 6,4 m muncul jika faktor ½ dilupakan, sedangkan 0,8 m adalah waktu tempuhnya, bukan jarak jatuh."
+    },
+    {
+      "id": "04b-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Lintasan sebuah bola yang dilempar dari tanah datar memenuhi persamaan y = 0,75x − x²/80, dengan x dan y dalam meter. Jika g = 10 m/s² dan hambatan udara diabaikan, kelajuan awal bola dan jarak terjauhnya berturut-turut adalah ....",
+      "opsi": [
+        "20 m/s dan 60 m",
+        "25 m/s dan 80 m",
+        "20 m/s dan 80 m",
+        "25 m/s dan 60 m"
+      ],
+      "kunci": 3,
+      "pembahasan": "Bandingkan dengan y = x tan θ − gx² ÷ (2v₀² cos² θ). Dari tan θ = 0,75 diperoleh θ = 37° (cos θ = 0,8), dan dari 10 ÷ (2v₀² × 0,64) = 1/80 diperoleh v₀² = 625, jadi v₀ = 25 m/s. Bola mendarat saat y = 0: x(0,75 − x/80) = 0, sehingga x = 60 m. Nilai 20 m/s hanyalah komponen mendatar v₀ cos θ."
+    },
+    {
+      "id": "04b-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah bola dilempar dengan kecepatan 15 m/s pada sudut elevasi 53° (sin 53° = 0,8; cos 53° = 0,6) ke arah dinding tegak yang berjarak 18 m dari titik lempar. Jika g = 10 m/s² dan hambatan udara diabaikan, ketinggian bola saat mengenai dinding (diukur dari titik lempar) dan keadaan bola saat itu adalah ....",
+      "opsi": [
+        "4 m, bola sedang turun",
+        "4 m, bola sedang naik",
+        "7,2 m, bola tepat di puncak",
+        "24 m, bola sedang naik"
+      ],
+      "kunci": 0,
+      "pembahasan": "v₀ₓ = 9 m/s dan v₀ᵧ = 12 m/s. Bola mencapai dinding pada t = 18 ÷ 9 = 2 s, ketika y = 12 × 2 − 5 × 2² = 4 m. Pada saat itu vᵧ = 12 − 10 × 2 = −8 m/s; tanda negatif berarti bola sedang turun. Bola sudah melewati puncaknya (7,2 m) pada t = 1,2 s, sedangkan 24 m diperoleh jika gravitasi diabaikan."
+    },
+    {
+      "id": "04b-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dari tepi atap gedung, sebuah bola dilempar dengan kecepatan 25 m/s pada arah 37° di bawah garis mendatar (sin 37° = 0,6; cos 37° = 0,8). Bola menyentuh tanah 2 s kemudian. Jika g = 10 m/s² dan hambatan udara diabaikan, tinggi gedung dan jarak mendatar titik jatuh bola dari kaki gedung berturut-turut adalah ....",
+      "opsi": [
+        "20 m dan 40 m",
+        "50 m dan 50 m",
+        "30 m dan 40 m",
+        "50 m dan 40 m"
+      ],
+      "kunci": 3,
+      "pembahasan": "Komponen kecepatan awal: vₓ = 25 × 0,8 = 20 m/s mendatar dan vᵧ = 25 × 0,6 = 15 m/s ke bawah. Tinggi gedung h = 15 × 2 + ½ × 10 × 2² = 30 + 20 = 50 m, dan jarak mendatar x = 20 × 2 = 40 m. Nilai 20 m melupakan kecepatan awal ke bawah, sedangkan 50 m untuk jarak mendatar keliru karena memakai v₀ seluruhnya."
+    },
+    {
+      "id": "04b-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah troli bergerak di lantai mendatar dengan kecepatan tetap 4 m/s. Dari troli, sebuah bola ditembakkan tegak ke atas dengan kecepatan 10 m/s relatif terhadap troli. Jika g = 10 m/s² dan hambatan udara diabaikan, menurut pengamat yang diam di lantai, lintasan bola dan tempat bola jatuh adalah ....",
+      "opsi": [
+        "lurus tegak; bola jatuh di lantai 8 m di belakang troli itu",
+        "parabola; bola jatuh di lantai 8 m di belakang troli itu",
+        "lurus tegak; bola jatuh kembali ke troli yang berpindah 8 m",
+        "parabola; bola jatuh kembali ke troli yang sudah berpindah 8 m"
+      ],
+      "kunci": 3,
+      "pembahasan": "Bola membawa kecepatan mendatar troli 4 m/s, sehingga bagi pengamat di lantai bola bergerak parabola dengan vₓ = 4 m/s dan vᵧ = 10 m/s. Waktu di udara T = 2 × 10 ÷ 10 = 2 s; selama itu bola dan troli sama-sama berpindah 4 × 2 = 8 m, sehingga bola jatuh kembali ke troli. Anggapan bola tertinggal di belakang troli adalah miskonsepsi bahwa benda kehilangan kecepatan mendatarnya setelah lepas."
+    },
+    {
+      "id": "04b-34",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Sebuah bola ditendang dari tanah datar dengan kecepatan 20 m/s pada sudut elevasi 53° (sin 53° = 0,8; cos 53° = 0,6; g = 10 m/s²). Hambatan udara diabaikan. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Bola mencapai titik tertinggi 1,6 s setelah ditendang.",
+        "Tinggi maksimum bola adalah 12,8 m.",
+        "Bola mendarat sejauh 38,4 m dari titik tendangan.",
+        "Kelajuan bola di titik tertinggi adalah 16 m/s."
+      ],
+      "kunci": 0,
+      "pembahasan": "v₀ₓ = 12 m/s dan v₀ᵧ = 16 m/s. Pernyataan (1) benar: t puncak = 16 ÷ 10 = 1,6 s. Pernyataan (2) benar: H = 16² ÷ (2 × 10) = 12,8 m. Pernyataan (3) benar: T = 3,2 s sehingga R = 12 × 3,2 = 38,4 m. Pernyataan (4) salah karena di puncak hanya tersisa komponen mendatar, yaitu 12 m/s; 16 m/s adalah komponen tegak awal."
+    },
+    {
+      "id": "04b-35",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Sebuah pesawat terbang mendatar pada ketinggian 125 m dengan kecepatan 60 m/s dan menjatuhkan paket bantuan ke sasaran yang diam di tanah. Gunakan g = 10 m/s² dan abaikan hambatan udara. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Paket sampai di tanah 5 s setelah dilepas.",
+        "Paket harus dilepas ketika pesawat masih berjarak mendatar 300 m dari sasaran.",
+        "Saat menyentuh tanah, komponen kecepatan tegak paket adalah 50 m/s.",
+        "Selama jatuh, paket selalu berada tepat di bawah pesawat."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: t = √(2 × 125 ÷ 10) = 5 s. Pernyataan (2) benar: selama 5 s paket bergerak mendatar 60 × 5 = 300 m. Pernyataan (3) benar: vᵧ = 10 × 5 = 50 m/s. Pernyataan (4) benar karena paket membawa kecepatan mendatar pesawat yang tetap 60 m/s, sama dengan kecepatan pesawat, sehingga pilot melihat paket jatuh lurus di bawahnya."
+    },
+    {
+      "id": "04b-36",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Atlet tolak peluru yang melepas peluru dari ketinggian bahu memperoleh jarak terjauh dengan sudut lepas kurang dari 45°.",
+      "alasan": "Sudut lepas 45° selalu memberi jarak terjauh, berapa pun ketinggian titik lempar terhadap tanah.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: jika titik lempar lebih tinggi dari tanah, bola sudah memiliki waktu jatuh tambahan sehingga lebih menguntungkan diarahkan lebih mendatar; sudut terbaiknya memenuhi tan θ* = v₀ ÷ √(v₀² + 2gh) yang kurang dari 1. Alasan salah karena sudut 45° hanya terbaik jika titik lempar dan titik mendarat sama tinggi."
+    },
+    {
+      "id": "04b-37",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Dengan kelajuan awal yang sama di tanah datar, bola yang dilempar pada sudut elevasi 30° dan bola yang dilempar pada sudut 60° mendarat di titik yang sama.",
+      "alasan": "Tinggi maksimum bola yang dilempar pada sudut 60° tiga kali tinggi maksimum bola yang dilempar pada sudut 30°.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena R = v₀² sin 2θ ÷ g dan sin 60° = sin 120°. Alasan juga benar: H sebanding dengan sin² θ, dan sin² 60° ÷ sin² 30° = 0,75 ÷ 0,25 = 3. Namun alasan tidak menjelaskan pernyataan; jarak yang sama disebabkan kesetaraan sin 2θ untuk sudut θ dan (90° − θ), bukan oleh perbandingan tinggi maksimum."
+    },
+    {
+      "id": "04b-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah bola dilempar dari tanah dengan sudut elevasi 53° (sin 53° = 0,8; cos 53° = 0,6) dan mengenai dinding tegak tepat pada titik tertinggi lintasannya, yaitu 5 m di atas titik lempar. Jika g = 10 m/s² dan hambatan udara diabaikan, jarak mendatar titik lempar ke dinding adalah ....",
+      "opsi": [
+        "10 m",
+        "15 m",
+        "7,5 m",
+        "3,75 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Di titik tertinggi vᵧ = 0, sehingga v₀ᵧ = √(2gH) = √(2 × 10 × 5) = 10 m/s dan waktu naiknya 1 s. Dari v₀ᵧ = v₀ sin 53° diperoleh v₀ = 12,5 m/s dan v₀ₓ = 12,5 × 0,6 = 7,5 m/s, jadi jaraknya 7,5 × 1 = 7,5 m. Nilai 15 m adalah jarak mendarat seandainya tidak ada dinding, dan 3,75 m muncul jika bola dianggap bergerak lurus menurut arah lemparnya."
+    },
+    {
+      "id": "04b-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah batu dilempar mendatar dari puncak tebing setinggi 45 m dan menyentuh tanah dengan arah kecepatan 45° di bawah garis mendatar. Jika g = 10 m/s² dan hambatan udara diabaikan, kecepatan awal batu adalah ....",
+      "opsi": [
+        "15 m/s",
+        "45 m/s",
+        "21 m/s",
+        "30 m/s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Waktu jatuh t = √(2 × 45 ÷ 10) = 3 s, sehingga komponen tegak saat menyentuh tanah vᵧ = 10 × 3 = 30 m/s. Sudut 45° berarti vₓ = vᵧ, jadi kecepatan awal mendatarnya 30 m/s. Nilai 21 m/s muncul jika 30 m/s dibagi √2, padahal 30 m/s sudah merupakan komponen mendatar."
+    },
+    {
+      "id": "04b-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dalam praktikum, kelereng diluncurkan dari papan sehingga meninggalkan tepi meja secara mendatar. Tinggi meja 0,80 m. Bekas kelereng di kertas karbon diukur dari kaki meja dalam tiga kali percobaan: 1,58 m; 1,62 m; dan 1,60 m. Jika g = 10 m/s², kelajuan kelereng saat meninggalkan meja adalah ....",
+      "opsi": [
+        "4,0 m/s",
+        "2,0 m/s",
+        "5,7 m/s",
+        "8,0 m/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Jarak rata-rata x = (1,58 + 1,62 + 1,60) ÷ 3 = 1,60 m. Waktu jatuh t = √(2 × 0,80 ÷ 10) = 0,4 s, sehingga v₀ = 1,60 ÷ 0,4 = 4,0 m/s. Nilai 5,7 m/s muncul jika waktu jatuh dihitung √(h/g) tanpa angka 2."
+    },
+    {
+      "id": "04b-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang pemburu membidik tepat lurus ke arah buah kelapa yang tergantung tinggi di pohon. Tepat saat peluru keluar dari laras, kelapa terlepas dan jatuh bebas. Jika hambatan udara diabaikan dan peluru sampai di garis jatuh kelapa sebelum kelapa menyentuh tanah, maka peluru ....",
+      "opsi": [
+        "mengenai kelapa, karena keduanya turun sejauh sama dari garis bidik",
+        "lewat di atas kelapa, karena peluru bergerak lurus pada garis bidik",
+        "lewat di bawah kelapa, karena peluru turun lebih cepat dari kelapa",
+        "mengenai kelapa hanya bila peluru ditembakkan pada sudut 45°"
+      ],
+      "kunci": 0,
+      "pembahasan": "Tanpa gravitasi, peluru akan bergerak lurus dan tepat mengenai posisi awal kelapa. Gravitasi membuat peluru dan kelapa sama-sama turun sejauh ½gt² dari posisi tanpa gravitasinya dalam waktu yang sama, sehingga peluru tetap mengenai kelapa berapa pun sudut dan kelajuannya. Anggapan peluru lewat di atas kelapa melupakan bahwa peluru juga ikut jatuh."
+    },
+    {
+      "id": "04b-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah bola ditendang dengan kecepatan 25 m/s pada sudut elevasi 53° (sin 53° = 0,8; cos 53° = 0,6; g = 10 m/s²). Hambatan udara diabaikan. Kelajuan bola sama dengan 17 m/s pada saat ....",
+      "opsi": [
+        "t = 0,3 s dan t = 3,7 s",
+        "t = 1,2 s dan t = 2,8 s",
+        "t = 0,8 s dan t = 3,2 s",
+        "t = 2,0 s dan t = 4,0 s"
+      ],
+      "kunci": 1,
+      "pembahasan": "vₓ = 15 m/s tetap. Kelajuan 17 m/s berarti vᵧ² = 17² − 15² = 64, sehingga vᵧ = ±8 m/s. Dari vᵧ = 20 − 10t: vᵧ = +8 pada t = 1,2 s (naik) dan vᵧ = −8 pada t = 2,8 s (turun). Pasangan 0,3 s dan 3,7 s muncul jika 17 m/s dianggap sebagai komponen tegak saja."
+    },
+    {
+      "id": "04b-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Bola P dilempar mendatar dengan kelajuan v dari ketinggian h. Bola Q dilempar mendatar dengan kelajuan v/2 dari ketinggian 4h. Hambatan udara diabaikan. Perbandingan jarak mendatar titik jatuh P dan Q, masing-masing diukur dari titik tepat di bawah tempat lemparnya, adalah ....",
+      "opsi": [
+        "1 : 2",
+        "2 : 1",
+        "1 : 4",
+        "1 : 1"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jarak mendatar x = v √(2h/g). Untuk P: x = v √(2h/g). Untuk Q: waktu jatuhnya √(2 × 4h/g) = 2√(2h/g), sehingga x = (v/2) × 2√(2h/g) = v √(2h/g). Jadi perbandingannya 1 : 1. Pengecoh 1 : 2 muncul jika waktu jatuh dianggap sebanding dengan h, bukan dengan √h."
+    },
+    {
+      "id": "04b-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah bola dilempar mendatar dengan kecepatan 20 m/s dari puncak lereng yang miring 37° terhadap horizontal (sin 37° = 0,6; cos 37° = 0,8; tan 37° = 0,75). Bola mendarat di permukaan lereng. Jika g = 10 m/s² dan hambatan udara diabaikan, jarak titik lempar ke titik pendaratan, diukur sepanjang lereng, adalah ....",
+      "opsi": [
+        "60 m",
+        "45 m",
+        "75 m",
+        "100 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Bola mendarat di lereng ketika perbandingan jarak turun dan jarak mendatar sama dengan tan 37°: (½gt²) ÷ (v₀t) = 0,75, sehingga t = 2 × 20 × 0,75 ÷ 10 = 3 s. Saat itu x = 20 × 3 = 60 m dan y = ½ × 10 × 3² = 45 m, sehingga jarak sepanjang lereng √(60² + 45²) = 75 m (atau 60 ÷ 0,8). Nilai 60 m dan 45 m hanyalah komponen mendatar dan tegaknya."
+    },
+    {
+      "id": "04b-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Bola P dilempar mendatar dengan kecepatan 20 m/s dari puncak menara setinggi 80 m ke arah titik K di tanah yang berjarak 40 m dari kaki menara. Pada saat yang sama, bola Q dilempar tegak ke atas dari titik K. Jika g = 10 m/s² dan hambatan udara diabaikan, agar kedua bola bertumbukan di udara, kecepatan awal Q harus ....",
+      "opsi": [
+        "40 m/s",
+        "30 m/s",
+        "20 m/s",
+        "50 m/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Q tetap berada di atas titik K, sedangkan P mencapai garis tegak di atas K pada t = 40 ÷ 20 = 2 s. Saat itu ketinggian P = 80 − ½ × 10 × 2² = 60 m. Q harus berada di ketinggian yang sama: v × 2 − ½ × 10 × 2² = 60, sehingga v = 40 m/s. Cara lain: kedua bola sama-sama jatuh sejauh ½gt², jadi Q cukup menempuh 80 m dalam 2 s relatif terhadap P. Nilai 30 m/s muncul jika gravitasi pada Q dilupakan."
+    },
+    {
+      "id": "04b-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah bola dilempar dari tanah datar di sebuah planet tanpa atmosfer. Posisinya direkam setiap 0,5 s.\nt (s): 0; 0,5; 1,0; 1,5\nx (m): 0; 7,5; 15,0; 22,5\ny (m): 0; 9,5; 18,0; 25,5\nPercepatan gravitasi planet itu dan jarak mendatar bola saat kembali ke tanah berturut-turut adalah ....",
+      "opsi": [
+        "2 m/s² dan 300 m",
+        "4 m/s² dan 75 m",
+        "4 m/s² dan 150 m",
+        "10 m/s² dan 60 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pertambahan y tiap 0,5 s adalah 9,5; 8,5; 7,5 m, berkurang tetap 1 m. Pada GLBB, selisih ini sama dengan g × (Δt)², sehingga g = 1 ÷ 0,25 = 4 m/s². Dari y = v₀ᵧt − 2t² dan y(1) = 18 diperoleh v₀ᵧ = 20 m/s, sehingga waktu di udara T = 2 × 20 ÷ 4 = 10 s. Dengan vₓ = 15 m/s, R = 15 × 10 = 150 m. Nilai 75 m hanya sampai titik puncak, dan 10 m/s² keliru karena memakai gravitasi Bumi."
+    },
+    {
+      "id": "04b-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang atlet melempar bola dari ketinggian 3,2 m di atas tanah datar dengan kelajuan 6 m/s. Jika g = 10 m/s² dan hambatan udara diabaikan, dengan memilih sudut lempar terbaik, jarak mendatar terjauh yang dapat dicapai dan sudut terbaiknya adalah ....",
+      "opsi": [
+        "6,0 m, dengan sudut tepat 45°",
+        "6,0 m, dengan sudut kurang dari 45°",
+        "3,6 m, dengan sudut tepat 45°",
+        "5,6 m, dengan sudut lebih dari 45°"
+      ],
+      "kunci": 1,
+      "pembahasan": "Untuk titik lempar setinggi h, R maks = (v₀/g) √(v₀² + 2gh) = 0,6 × √(36 + 64) = 0,6 × 10 = 6,0 m, dengan tan θ* = v₀ ÷ √(v₀² + 2gh) = 6 ÷ 10 = 0,6 (θ* ≈ 31°). Lemparan 45° dari ketinggian itu hanya mencapai sekitar 5,6 m. Nilai 3,6 m adalah jarak terjauh jika bola dilempar dari tanah (v₀² ÷ g)."
+    },
+    {
+      "id": "04b-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah bola dilempar dengan kecepatan 20 m/s pada sudut elevasi 60°. Jika g = 10 m/s² dan hambatan udara diabaikan, jari-jari kelengkungan lintasan di titik tertinggi dan di titik lempar berturut-turut adalah ....",
+      "opsi": [
+        "10 m dan 80 m",
+        "10 m dan 40 m",
+        "40 m dan 40 m",
+        "20 m dan 80 m"
+      ],
+      "kunci": 0,
+      "pembahasan": "Jari-jari kelengkungan ρ = v² ÷ aₙ, dengan aₙ komponen percepatan yang tegak lurus kecepatan. Di puncak v = 20 cos 60° = 10 m/s dan aₙ = g, sehingga ρ = 100 ÷ 10 = 10 m. Di titik lempar v = 20 m/s dan aₙ = g cos 60° = 5 m/s², sehingga ρ = 400 ÷ 5 = 80 m. Nilai 40 m muncul jika seluruh g dianggap tegak lurus kecepatan di titik lempar."
+    },
+    {
+      "id": "04b-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Sebuah bola dilempar miring ke atas dari tepi tebing dan mendarat di tanah di bawah tebing. Hambatan udara diabaikan. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Di titik tertinggi, komponen percepatan yang tegak lurus kecepatan bola sama dengan nol.",
+        "Kelajuan bola saat menyentuh tanah bergantung pada besar sudut elevasi lemparan.",
+        "Di titik tertinggi, arah percepatan bola sejajar dengan arah kecepatannya.",
+        "Di titik tertinggi, arah percepatan bola tegak lurus terhadap arah kecepatannya."
+      ],
+      "kunci": 3,
+      "pembahasan": "Di titik tertinggi kecepatan bola mendatar, sedangkan percepatannya g tegak ke bawah. Pernyataan (1) salah karena seluruh g justru tegak lurus kecepatan di titik itu. Pernyataan (2) salah karena kelajuan saat menyentuh tanah √(v₀² + 2gh) tidak bergantung pada sudut. Pernyataan (3) salah dan pernyataan (4) benar karena arah mendatar dan arah tegak saling tegak lurus."
+    },
+    {
+      "id": "04b-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Dua bola yang dilempar bersamaan dari titik yang sama dengan kecepatan awal berbeda arah akan terpisah dengan jarak yang bertambah sebanding dengan kuadrat waktu.",
+      "alasan": "Selama di udara, kedua bola mengalami percepatan yang berbeda karena arah geraknya berbeda.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: kedua bola mengalami percepatan g yang sama, sehingga relatif satu sama lain keduanya bergerak lurus beraturan dan jaraknya bertambah sebanding dengan waktu (selisih kecepatan awal × t), bukan dengan kuadrat waktu. Alasan juga salah karena tanpa hambatan udara percepatan setiap benda yang dilempar adalah g ke bawah, tidak bergantung pada arah geraknya."
+    }
+  ]
+}

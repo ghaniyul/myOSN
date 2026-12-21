@@ -1,0 +1,674 @@
+{
+  "id": "15e",
+  "judul": "Sistem Koordinasi (Saraf, Hormon, Indera)",
+  "soal": [
+    {
+      "id": "15e-01",
+      "level": "OSK",
+      "teks": "Saat jari tanpa sengaja menyentuh setrika panas, tangan langsung tertarik sebelum rasa panas disadari. Hal ini dapat terjadi karena ...",
+      "opsi": [
+        "impuls diolah lebih dulu di otak besar sehingga kita dengan sengaja dan cepat menarik tangan",
+        "otot tangan dapat menerima rangsang panas secara langsung lalu berkontraksi tanpa melalui saraf",
+        "impuls diolah di sumsum tulang belakang dan langsung diteruskan ke otot tanpa menunggu otak",
+        "impuls dibawa oleh hormon adrenalin yang dilepas kelenjar adrenal melalui darah menuju otot"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gerak refleks melalui lengkung refleks: reseptor → neuron sensorik → neuron konektor di sumsum tulang belakang → neuron motorik → otot. Jalur ini lebih pendek daripada jalur ke otak besar sehingga respons terjadi sangat cepat. Rasa panas baru disadari setelah impuls juga sampai ke otak besar, sedikit lebih lambat. Hormon terlalu lambat untuk menghasilkan respons secepat ini."
+    },
+    {
+      "id": "15e-02",
+      "level": "OSK",
+      "teks": "Seseorang mengalami cedera di kepala bagian belakang bawah. Setelahnya ia sulit menjaga keseimbangan, langkahnya sempoyongan, dan gerakannya tidak terkoordinasi, tetapi ingatan dan kemampuan berbicaranya normal. Bagian otak yang paling mungkin terganggu adalah ...",
+      "opsi": [
+        "otak kecil (serebelum)",
+        "sumsum lanjutan (medula oblongata)",
+        "hipotalamus",
+        "lobus frontal otak besar"
+      ],
+      "kunci": 0,
+      "pembahasan": "Otak kecil terletak di bagian belakang bawah kepala dan berperan mengatur keseimbangan serta koordinasi gerak otot. Kerusakan otak kecil menyebabkan gerakan sempoyongan tanpa mengganggu ingatan dan bahasa yang diatur otak besar. Medula oblongata mengatur denyut jantung dan napas, sedangkan hipotalamus mengatur suhu tubuh dan rasa lapar."
+    },
+    {
+      "id": "15e-03",
+      "level": "OSK",
+      "teks": "Titik jauh mata seorang penderita miopi adalah 50 cm. Dengan rumus P = −1/PR (PR dalam meter), kekuatan lensa kacamata yang diperlukan agar ia dapat melihat benda jauh dengan jelas adalah ...",
+      "opsi": [
+        "+2 dioptri",
+        "−2 dioptri",
+        "−0,5 dioptri",
+        "−50 dioptri"
+      ],
+      "kunci": 1,
+      "pembahasan": "P = −1 ÷ PR = −1 ÷ 0,5 m = −2 dioptri. Tanda negatif menunjukkan lensa cekung, yang menyebarkan cahaya sehingga bayangan benda jauh jatuh tepat di retina, bukan di depannya. Nilai −0,5 dioptri muncul jika PR tidak dibalik, dan −50 dioptri jika jarak tidak diubah ke meter."
+    },
+    {
+      "id": "15e-04",
+      "level": "OSK",
+      "teks": "Setengah jam setelah makan siang yang banyak mengandung nasi, kadar glukosa darah seseorang naik. Hormon yang segera dilepaskan untuk menurunkan kadar glukosa darah dan kelenjar penghasilnya adalah ...",
+      "opsi": [
+        "glukagon dari pulau Langerhans pankreas",
+        "adrenalin dari kelenjar adrenal",
+        "tiroksin dari kelenjar tiroid",
+        "insulin dari pulau Langerhans pankreas"
+      ],
+      "kunci": 3,
+      "pembahasan": "Insulin dihasilkan sel beta pulau Langerhans pankreas ketika glukosa darah naik. Insulin membantu sel menyerap glukosa dan merangsang hati serta otot menyimpannya sebagai glikogen, sehingga glukosa darah turun. Glukagon dan adrenalin justru menaikkan glukosa darah, sedangkan tiroksin mengatur laju metabolisme."
+    },
+    {
+      "id": "15e-05",
+      "level": "OSK",
+      "teks": "Seorang siswa mendengar namanya dipanggil. Urutan bagian telinga yang dilalui getaran bunyi panggilan itu hingga diubah menjadi impuls saraf adalah ...",
+      "opsi": [
+        "gendang telinga → sanggurdi → landasan → martil → jendela oval → koklea",
+        "gendang telinga → martil → landasan → sanggurdi → koklea → jendela oval",
+        "jendela oval → gendang telinga → martil → landasan → sanggurdi → koklea",
+        "gendang telinga → martil → landasan → sanggurdi → jendela oval → koklea"
+      ],
+      "kunci": 3,
+      "pembahasan": "Getaran udara menggetarkan gendang telinga, lalu diteruskan dan diperkuat oleh tulang martil, landasan, dan sanggurdi. Sanggurdi menempel pada jendela oval sehingga getarannya menggerakkan cairan di dalam koklea, tempat sel-sel rambut mengubah getaran menjadi impuls saraf pendengaran. Martil menempel pada gendang telinga, sedangkan sanggurdi menempel pada jendela oval."
+    },
+    {
+      "id": "15e-06",
+      "level": "OSK",
+      "teks": "Seorang pengguna zat terlarang tampak sangat bersemangat, tidak mengantuk semalaman, denyut jantungnya cepat, dan pupil matanya melebar. Zat yang paling mungkin dipakai dan golongannya adalah ...",
+      "opsi": [
+        "morfin, golongan stimulan",
+        "amfetamin, golongan stimulan",
+        "alkohol, golongan stimulan",
+        "amfetamin, golongan depresan"
+      ],
+      "kunci": 1,
+      "pembahasan": "Stimulan seperti amfetamin dan kokain mempercepat kerja sistem saraf pusat, sehingga pemakainya terjaga, bersemangat berlebihan, dan denyut jantungnya cepat. Morfin dan alkohol tergolong depresan yang memperlambat kerja saraf dan menimbulkan kantuk. Ciri yang disebutkan tidak sesuai dengan golongan depresan."
+    },
+    {
+      "id": "15e-07",
+      "level": "OSP",
+      "teks": "Seorang siswa tiba-tiba dikejar anjing galak.\nPerhatikan respons tubuh berikut.\n(1) Pupil mata melebar.\n(2) Denyut jantung melambat.\n(3) Saluran bronkiolus melebar.\n(4) Gerak peristaltik usus dipercepat.\nRespons yang diatur saraf simpatik dalam keadaan tersebut adalah ...",
+      "opsi": [
+        "(1) dan (3)",
+        "(2) dan (4)",
+        "(1) dan (4)",
+        "(2) dan (3)"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dalam keadaan bahaya, saraf simpatik menyiapkan tubuh untuk melawan atau lari: pupil melebar, denyut jantung dipercepat, dan bronkiolus melebar agar lebih banyak udara masuk. Kegiatan pencernaan justru dihambat karena tidak diperlukan saat darurat. Denyut jantung yang melambat dan peristaltik usus yang dipercepat adalah kerja saraf parasimpatik saat tubuh santai."
+    },
+    {
+      "id": "15e-08",
+      "level": "OSP",
+      "teks": "Grafik berikut menunjukkan perubahan potensial membran sebuah akson ketika dirangsang.\nPergerakan ion yang terutama terjadi pada fase 1 dan fase 2 berturut-turut adalah ...",
+      "opsi": [
+        "fase 1: K⁺ masuk ke dalam akson; fase 2: Na⁺ keluar dari akson",
+        "fase 1: Na⁺ keluar dari akson; fase 2: K⁺ masuk ke dalam akson",
+        "fase 1: Na⁺ masuk ke dalam akson; fase 2: K⁺ keluar dari akson",
+        "fase 1: K⁺ keluar dari akson; fase 2: Na⁺ masuk ke dalam akson"
+      ],
+      "kunci": 2,
+      "pembahasan": "Fase 1 adalah depolarisasi: setelah ambang tercapai, kanal Na⁺ terbuka dan Na⁺ masuk sehingga bagian dalam akson menjadi positif. Fase 2 adalah repolarisasi: kanal Na⁺ menutup dan kanal K⁺ terbuka sehingga K⁺ keluar dan bagian dalam kembali negatif. Fase 3 (hiperpolarisasi) terjadi karena kanal K⁺ terlambat menutup, lalu potensial kembali ke keadaan istirahat (fase 4).",
+      "gambar": {
+        "file": "15e-08.png",
+        "alt": "Grafik potensial aksi: potensial istirahat −70 mV, naik melewati ambang −55 mV sampai +30 mV, lalu turun ke −80 mV; fase diberi nomor 1 sampai 4"
+      }
+    },
+    {
+      "id": "15e-09",
+      "level": "OSP",
+      "teks": "Titik dekat mata seorang kakek adalah 100 cm. Agar dapat membaca koran pada jarak 25 cm, berapakah kekuatan lensa kacamata yang diperlukan? Gunakan P = 1/sₙ − 1/PP dengan jarak dalam meter dan sₙ = 0,25 m.",
+      "opsi": [
+        "−3 dioptri",
+        "+3 dioptri",
+        "+4 dioptri",
+        "+1 dioptri"
+      ],
+      "kunci": 1,
+      "pembahasan": "P = 1 ÷ 0,25 − 1 ÷ 1,00 = 4 − 1 = +3 dioptri. Tanda positif berarti lensa cembung, yang membantu mata memfokuskan benda dekat. Nilai +4 dioptri muncul jika titik dekat kakek tidak diperhitungkan, dan +1 dioptri jika hanya suku 1/PP yang dipakai."
+    },
+    {
+      "id": "15e-10",
+      "level": "OSP",
+      "teks": "Saat baru masuk ke ruang bioskop yang gelap, seseorang hampir tidak dapat melihat apa pun. Beberapa menit kemudian ia mulai dapat melihat kursi-kursi, tetapi warnanya sulit dibedakan. Penjelasan yang paling tepat adalah ...",
+      "opsi": [
+        "Sel kerucut menjadi lebih peka dalam gelap sehingga warna justru lebih mudah dibedakan",
+        "Pupil menyempit perlahan di tempat gelap sehingga cahaya yang masuk berkurang dan warna memudar",
+        "Lensa mata menebal di tempat gelap sehingga bayangan kabur dan warna benda sulit dibedakan",
+        "Sel batang perlu waktu membentuk kembali rodopsin agar peka cahaya redup, dan sel batang tidak membedakan warna"
+      ],
+      "kunci": 3,
+      "pembahasan": "Di tempat terang, rodopsin (pigmen sel batang) banyak terurai, sehingga di tempat gelap perlu beberapa menit untuk membentuknya kembali; inilah adaptasi gelap. Sel batang sangat peka terhadap cahaya redup tetapi tidak dapat membedakan warna. Sel kerucut membedakan warna tetapi membutuhkan cahaya terang. Di tempat gelap pupil justru melebar."
+    },
+    {
+      "id": "15e-11",
+      "level": "OSP",
+      "teks": "Penduduk di suatu daerah pegunungan yang makanannya kurang mengandung yodium banyak menderita gondok. Rangkaian sebab-akibat yang paling tepat adalah ...",
+      "opsi": [
+        "yodium kurang → tiroksin berlebihan → umpan balik positif ke hipofisis → TSH meningkat → kelenjar tiroid membesar",
+        "yodium kurang → hipofisis kekurangan bahan → TSH menurun → tiroid berhenti bekerja → tiroid membengkak",
+        "yodium kurang → tiroksin sedikit → umpan balik negatif melemah → TSH meningkat → tiroid terus terangsang dan membesar",
+        "yodium kurang → insulin menurun → glukosa darah naik → tiroid menimbun glukosa → kelenjar tiroid membesar"
+      ],
+      "kunci": 2,
+      "pembahasan": "Yodium adalah bahan penyusun tiroksin. Jika yodium kurang, tiroksin yang dihasilkan sedikit, sehingga tiroksin tidak lagi menghambat hipotalamus dan hipofisis (umpan balik negatif). Hipofisis terus mengeluarkan TSH yang merangsang kelenjar tiroid, sehingga kelenjar ini membesar menjadi gondok. Kadar tiroksin pada penderita ini justru rendah, bukan berlebihan."
+    },
+    {
+      "id": "15e-12",
+      "level": "OSP",
+      "teks": "Dua anak berusia 10 tahun bertubuh jauh lebih pendek daripada teman sebayanya. Anak P memiliki proporsi tubuh dan kecerdasan normal. Anak Q mengalami keterbelakangan mental dan metabolisme yang lambat sejak bayi. Dugaan penyebab yang paling tepat adalah ...",
+      "opsi": [
+        "P kekurangan hormon pertumbuhan, sedangkan Q kekurangan tiroksin sejak lahir (kretinisme)",
+        "P kekurangan tiroksin sejak lahir, sedangkan Q kekurangan hormon pertumbuhan",
+        "P dan Q sama-sama kelebihan hormon pertumbuhan",
+        "P kekurangan insulin, sedangkan Q kekurangan adrenalin"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kekurangan hormon pertumbuhan (somatotropin) dari hipofisis pada masa anak menyebabkan kekerdilan dengan proporsi tubuh dan kecerdasan normal. Kekurangan tiroksin sejak lahir menyebabkan kretinisme, yaitu tubuh kerdil disertai keterbelakangan mental, karena tiroksin diperlukan untuk perkembangan otak dan mengatur metabolisme. Kelebihan hormon pertumbuhan pada masa anak justru menyebabkan gigantisme."
+    },
+    {
+      "id": "15e-13",
+      "level": "OSN",
+      "teks": "Tiga orang dewasa berpuasa semalam, lalu meminum larutan berisi 75 g glukosa. Kadar glukosa dan insulin darahnya diukur selama 3 jam, hasilnya seperti grafik berikut.\nInterpretasi yang paling tepat adalah ...",
+      "opsi": [
+        "Q kekurangan glukagon, sedangkan R kelebihan glukagon",
+        "R kekurangan produksi insulin, sedangkan sel-sel tubuh Q kurang peka terhadap insulin",
+        "Q dan R sama-sama kekurangan produksi insulin",
+        "Q kekurangan produksi insulin, sedangkan sel-sel tubuh R kurang peka terhadap insulin"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada orang P, insulin naik setelah minum glukosa dan glukosa darah kembali normal dalam 2 jam, jadi P normal. Pada Q insulin hampir tidak ada sehingga glukosa tetap tinggi; ini menunjukkan pankreas tidak menghasilkan insulin (seperti diabetes tipe 1). Pada R insulin justru jauh lebih tinggi daripada P, tetapi glukosa tetap tinggi, sehingga masalahnya adalah sel tubuh yang kurang menanggapi insulin (seperti diabetes tipe 2). Glukagon tidak diukur pada data ini, sehingga tidak dapat dijadikan dasar kesimpulan.",
+      "gambar": {
+        "file": "15e-13.png",
+        "alt": "Dua grafik: kadar glukosa darah dan kadar insulin darah orang P, Q, dan R selama 180 menit setelah minum glukosa"
+      }
+    },
+    {
+      "id": "15e-14",
+      "level": "OSN",
+      "teks": "Asetilkolin adalah neurotransmiter di sinapsis antara saraf motorik dan otot rangka. Setelah bekerja, asetilkolin segera diuraikan oleh enzim asetilkolinesterase.\nRacun X menghambat kerja asetilkolinesterase.\nRacun Y menempel pada reseptor asetilkolin di membran otot tanpa membukanya.\nAkibat yang paling mungkin dari keracunan X dan Y berturut-turut adalah ...",
+      "opsi": [
+        "X: otot lemas dan lumpuh; Y: otot berkedut dan kejang terus-menerus",
+        "X: otot berkedut dan kejang terus-menerus; Y: otot lemas dan lumpuh",
+        "X dan Y sama-sama menyebabkan otot kejang terus-menerus",
+        "X dan Y sama-sama tidak berpengaruh karena impuls tetap sampai di ujung akson"
+      ],
+      "kunci": 1,
+      "pembahasan": "Jika asetilkolinesterase dihambat (racun X, misalnya insektisida organofosfat), asetilkolin menumpuk di celah sinapsis dan terus merangsang otot, sehingga otot berkedut dan kejang; pada keracunan berat yang berlanjut, otot akhirnya kelelahan, termasuk otot pernapasan. Racun Y (seperti kurare) menutup reseptor sehingga asetilkolin tidak dapat merangsang membran otot; walaupun impuls sampai di ujung akson, otot tidak berkontraksi dan menjadi lumpuh layu. Sampainya impuls di ujung akson tidak cukup bila penyeberangan sinapsis terganggu."
+    },
+    {
+      "id": "15e-15",
+      "level": "OSN",
+      "teks": "Untuk mengukur kecepatan impuls saraf, dokter merangsang saraf lengan di dua titik dan mencatat waktu sampai otot tangan berkontraksi. Rangsangan di pergelangan tangan menghasilkan waktu 4,0 ms, sedangkan rangsangan di siku yang berjarak 25 cm lebih jauh menghasilkan waktu 9,0 ms. Pada seorang pasien penyakit yang merusak selubung mielin, waktunya 6,0 ms (pergelangan) dan 31,0 ms (siku). Kecepatan impuls pada orang normal dan pada pasien berturut-turut adalah ...",
+      "opsi": [
+        "27,8 m/s dan 8,1 m/s",
+        "5 m/s dan 1 m/s",
+        "50 m/s dan 10 m/s",
+        "10 m/s dan 50 m/s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Selisih waktu antara dua titik rangsang hanya disebabkan perjalanan impuls sepanjang 25 cm saraf, karena waktu penyeberangan sinapsis dan kontraksi otot sama untuk kedua titik. Orang normal: 0,25 m ÷ (9,0 − 4,0) ms = 0,25 m ÷ 0,005 s = 50 m/s. Pasien: 0,25 m ÷ (31,0 − 6,0) ms = 0,25 ÷ 0,025 = 10 m/s. Impuls pasien lebih lambat karena tanpa mielin impuls tidak lagi melompat dari satu nodus Ranvier ke nodus berikutnya. Nilai 27,8 m/s dan 8,1 m/s muncul jika waktu di siku dipakai langsung tanpa dikurangi waktu di pergelangan."
+    },
+    {
+      "id": "15e-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Neuron yang membawa impuls dari reseptor di kulit menuju sumsum tulang belakang dan otak disebut ....",
+      "opsi": [
+        "neuron motorik (eferen)",
+        "neuron sensorik (aferen)",
+        "interneuron (neuron konektor)",
+        "sel Schwann (sel glia)"
+      ],
+      "kunci": 1,
+      "pembahasan": "Neuron sensorik atau aferen membawa impuls dari reseptor (alat indra) menuju otak atau sumsum tulang belakang. Neuron motorik membawa impuls ke arah sebaliknya, yaitu ke efektor seperti otot. Interneuron menghubungkan neuron sensorik dan motorik di dalam sistem saraf pusat, sedangkan sel Schwann adalah sel glia pembentuk mielin, bukan neuron."
+    },
+    {
+      "id": "15e-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang pasien stroke memiliki mata yang sehat, tetapi tidak dapat melihat sebagian lapang pandangnya. Hasil pemindaian menunjukkan kerusakan pada salah satu lobus otak besar. Lobus yang paling mungkin rusak adalah ....",
+      "opsi": [
+        "lobus frontal (depan)",
+        "lobus temporal (bagian samping)",
+        "otak kecil (serebelum)",
+        "lobus oksipital (belakang)"
+      ],
+      "kunci": 3,
+      "pembahasan": "Mata hanya menangkap cahaya dan mengubahnya menjadi impuls; gambar yang kita sadari dibentuk di lobus oksipital di bagian belakang otak besar. Karena itu kerusakan lobus oksipital dapat membuat seseorang tidak melihat meskipun matanya sehat. Lobus frontal berperan dalam pertimbangan dan gerak sadar, sedangkan otak kecil mengatur keseimbangan dan koordinasi gerak."
+    },
+    {
+      "id": "15e-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dibandingkan dengan sistem saraf, ciri kerja sistem hormon adalah ....",
+      "opsi": [
+        "lebih lambat, efeknya lama, dan pesannya dibawa darah",
+        "lebih cepat, efeknya singkat, dan pesannya dibawa darah",
+        "lebih lambat, efeknya singkat, dan dibawa impuls listrik",
+        "lebih cepat, efeknya lama, dan dibawa neurotransmiter"
+      ],
+      "kunci": 0,
+      "pembahasan": "Hormon dilepas kelenjar endokrin langsung ke darah, sehingga pesannya sampai dalam hitungan detik sampai hari dan efeknya bertahan lama. Sistem saraf bekerja lewat impuls listrik dan neurotransmiter dalam hitungan milidetik dengan efek singkat. Jadi pesan yang dibawa darah selalu lebih lambat daripada impuls saraf."
+    },
+    {
+      "id": "15e-19",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang sistem saraf manusia berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Pada sumsum tulang belakang, bagian kelabu terletak di dalam dan bagian putih di luar.",
+        "Otak kecil merupakan pusat ingatan, bahasa, dan kecerdasan.",
+        "Sistem saraf tepi terdiri atas 12 pasang saraf kranial dan 31 pasang saraf spinal.",
+        "Setiap gerak refleks selalu diolah terlebih dahulu di otak besar."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar: berbeda dengan otak, bagian kelabu sumsum tulang belakang berbentuk kupu-kupu di dalam dan bagian putihnya di luar. Pernyataan (2) salah: otak kecil mengatur keseimbangan dan koordinasi gerak; ingatan dan bahasa diatur otak besar. Pernyataan (3) benar: saraf tepi terdiri atas 12 pasang saraf kranial dan 31 pasang saraf spinal. Pernyataan (4) salah: refleks spinal diolah di sumsum tulang belakang tanpa melewati otak besar. Jadi yang benar (1) dan (3)."
+    },
+    {
+      "id": "15e-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Setelah berolahraga lama tanpa makan, kadar glukosa darah seseorang mulai turun di bawah normal. Hormon yang dilepaskan untuk menaikkan kembali kadar glukosa darah dan cara kerjanya adalah ....",
+      "opsi": [
+        "insulin, mengubah glikogen di hati menjadi glukosa",
+        "glukagon, mengubah glukosa darah menjadi glikogen",
+        "glukagon, mengubah glikogen di hati menjadi glukosa",
+        "insulin, membuat sel otot menyerap glukosa dari darah"
+      ],
+      "kunci": 2,
+      "pembahasan": "Saat glukosa darah turun, sel α pulau Langerhans melepas glukagon yang merangsang hati mengubah cadangan glikogen menjadi glukosa, sehingga kadar glukosa darah naik kembali. Insulin bekerja sebaliknya: membuat sel menyerap glukosa dan menyimpannya sebagai glikogen, sehingga glukosa darah turun. Kedua hormon ini bekerja berlawanan dan diatur oleh umpan balik negatif."
+    },
+    {
+      "id": "15e-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang anak dapat melihat benda jauh dengan jelas, tetapi kesulitan membaca buku pada jarak baca normal karena bayangan benda dekat jatuh di belakang retina. Kelainan mata dan jenis lensa kacamata yang tepat adalah ....",
+      "opsi": [
+        "miopi (rabun jauh), lensa cekung (negatif)",
+        "hipermetropi, lensa cekung (negatif)",
+        "hipermetropi, lensa cembung (positif)",
+        "astigmatisme, lensa silindris"
+      ],
+      "kunci": 2,
+      "pembahasan": "Bayangan benda dekat yang jatuh di belakang retina adalah ciri hipermetropi (rabun dekat), karena bola mata terlalu pendek atau lensa terlalu pipih. Lensa cembung (positif) mengumpulkan cahaya lebih dahulu sehingga bayangan maju tepat di retina. Miopi justru kabur saat melihat jauh dan memakai lensa cekung, sedangkan astigmatisme membuat garis pada arah tertentu kabur."
+    },
+    {
+      "id": "15e-22",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Penderita miopi memerlukan kacamata berlensa cekung (negatif).",
+      "alasan": "Pada mata miopi, bayangan benda jauh jatuh di depan retina sehingga berkas cahaya perlu disebarkan terlebih dahulu.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: miopi dikoreksi dengan lensa cekung atau negatif. Alasan juga benar: pada miopi bola mata terlalu panjang atau lensa terlalu cembung, sehingga bayangan benda jauh jatuh di depan retina. Lensa cekung menyebarkan berkas cahaya sehingga bayangan mundur tepat di retina; jadi alasan menjelaskan pernyataan dan keduanya berhubungan sebab akibat."
+    },
+    {
+      "id": "15e-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Saat sedang pilek berat, makanan yang biasanya lezat terasa hambar. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "zat bau sulit mencapai sel pembau sehingga aroma makanan tidak tercium",
+        "kuncup pengecap di lidah berhenti bekerja selama tubuh terserang virus",
+        "lendir hidung menetralkan zat rasa manis, asin, dan asam di permukaan lidah",
+        "saraf pengecap di lidah hanya dapat bekerja jika hidung bernapas lancar"
+      ],
+      "kunci": 0,
+      "pembahasan": "Cita rasa makanan merupakan gabungan rasa dari lidah dan aroma dari hidung. Sel pembau berada di atap rongga hidung, dan zat bau harus larut dalam lendir untuk dapat dikenali; saat pilek, selaput yang bengkak dan lendir yang kental menghalanginya, sehingga hanya rasa dasar yang tersisa. Kuncup pengecap di lidah tetap bekerja, itulah sebabnya rasa asin atau manis masih bisa dibedakan."
+    },
+    {
+      "id": "15e-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Setelah berputar-putar cepat di tempat lalu berhenti, seseorang merasa pusing dan seolah-olah ruangan masih berputar. Bagian telinga yang terutama terlibat adalah ....",
+      "opsi": [
+        "koklea (rumah siput) di bagian telinga dalam",
+        "gendang telinga di bagian telinga tengah",
+        "tulang sanggurdi di bagian telinga tengah",
+        "saluran setengah lingkaran di telinga dalam"
+      ],
+      "kunci": 3,
+      "pembahasan": "Saluran setengah lingkaran di telinga dalam mendeteksi putaran kepala, sehingga berputar cepat lalu berhenti mengacaukan informasi keseimbangan dan menimbulkan pusing. Koklea berisi reseptor pendengaran, bukan keseimbangan. Gendang telinga dan tulang sanggurdi hanya meneruskan getaran bunyi."
+    },
+    {
+      "id": "15e-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Perhatikan zat-zat berikut: alkohol, kafein, dan LSD. Pasangan zat dan golongannya menurut efek pada sistem saraf yang tepat adalah ....",
+      "opsi": [
+        "alkohol stimulan, kafein depresan, LSD halusinogen",
+        "alkohol depresan, kafein stimulan, LSD halusinogen",
+        "alkohol depresan, kafein halusinogen, LSD stimulan",
+        "alkohol halusinogen, kafein stimulan, LSD depresan"
+      ],
+      "kunci": 1,
+      "pembahasan": "Alkohol menekan kerja sistem saraf pusat sehingga reaksi melambat dan mengantuk, jadi tergolong depresan. Kafein memacu kerja saraf pusat sehingga tergolong stimulan, meskipun legal. LSD mengacaukan persepsi sehingga pemakai melihat atau mendengar hal yang tidak ada, jadi tergolong halusinogen. Banyak orang mengira alkohol stimulan karena awalnya membuat orang banyak bicara, padahal itu terjadi karena kendali diri ditekan."
+    },
+    {
+      "id": "15e-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang mata manusia berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Sel batang peka terhadap cahaya redup dan tidak dapat membedakan warna.",
+        "Sel kerucut paling banyak terdapat di bintik kuning (fovea).",
+        "Bayangan benda pada retina bersifat nyata, terbalik, dan diperkecil.",
+        "Jumlah sel kerucut di retina lebih banyak daripada jumlah sel batang."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar: sel batang peka cahaya redup dan hanya memberi kesan hitam-putih. Pernyataan (2) benar: sel kerucut paling rapat di bintik kuning, sedangkan sel batang banyak di tepi retina. Pernyataan (3) benar: bayangan di retina nyata, terbalik, dan diperkecil, lalu otak membaliknya kembali. Pernyataan (4) salah: sel batang sekitar 120 juta, jauh lebih banyak daripada sel kerucut yang sekitar 6 juta. Jadi yang benar (1), (2), dan (3)."
+    },
+    {
+      "id": "15e-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Bagian retina tempat keluarnya saraf optik tidak menghasilkan penglihatan apa pun bagi benda yang bayangannya jatuh tepat di sana. Bagian ini disebut bintik buta karena ....",
+      "opsi": [
+        "hanya berisi sel kerucut yang perlu cahaya terang",
+        "hanya berisi sel batang yang tidak peka warna",
+        "tertutup lensa mata sehingga cahaya terhalang",
+        "tidak memiliki sel batang maupun sel kerucut"
+      ],
+      "kunci": 3,
+      "pembahasan": "Bintik buta adalah tempat saraf optik dan pembuluh darah keluar dari bola mata, sehingga tidak ada sel fotoreseptor sama sekali dan cahaya yang jatuh di sana tidak diubah menjadi impuls. Bagian yang paling banyak berisi sel kerucut adalah bintik kuning, sedangkan sel batang banyak di tepi retina. Lensa berada di depan dan meneruskan cahaya, tidak menutupi bagian retina tertentu."
+    },
+    {
+      "id": "15e-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Rasa manis hanya dapat dikecap oleh bagian ujung lidah.",
+      "alasan": "Setiap bagian lidah yang memiliki kuncup pengecap dapat merasakan kelima rasa dasar.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah: peta lidah yang membagi rasa per daerah ternyata keliru. Alasan benar: setiap bagian lidah yang memiliki kuncup pengecap dapat merasakan manis, asin, asam, pahit, dan umami. Jadi pernyataan salah dan alasan benar; alasan itu justru membantah pernyataan."
+    },
+    {
+      "id": "15e-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang pria berusia 40 tahun mendapati tangan, kaki, dan rahangnya terus membesar sehingga sepatu dan cincinnya tidak muat lagi. Kelainan dan penyebabnya adalah ....",
+      "opsi": [
+        "gigantisme, kelebihan hormon pertumbuhan saat dewasa",
+        "akromegali, kelebihan hormon pertumbuhan saat dewasa",
+        "kretinisme, kekurangan tiroksin sejak masih bayi",
+        "akromegali, kekurangan hormon pertumbuhan saat dewasa"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kelebihan hormon pertumbuhan (GH) dari hipofisis depan pada orang dewasa menyebabkan akromegali: tulang tidak dapat memanjang lagi, tetapi tulang tangan, kaki, dan rahang menebal dan membesar. Gigantisme juga akibat kelebihan GH, tetapi terjadi pada anak yang masih tumbuh sehingga tubuh menjadi sangat tinggi. Kretinisme akibat kekurangan tiroksin sejak lahir dan ditandai tubuh pendek serta keterbelakangan mental."
+    },
+    {
+      "id": "15e-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah akson dirangsang dengan tiga kekuatan rangsang berbeda, lalu impulsnya direkam.\nRangsang lemah: tidak muncul potensial aksi.\nRangsang sedang: muncul 10 potensial aksi per detik, masing-masing mencapai +30 mV.\nRangsang kuat: muncul 40 potensial aksi per detik, masing-masing mencapai +30 mV.\nKesimpulan yang tepat dari data tersebut adalah ....",
+      "opsi": [
+        "rangsang lebih kuat menghasilkan impuls yang lebih tinggi, sehingga terasa lebih kuat",
+        "rangsang lemah juga menghasilkan impuls, tetapi terlalu kecil untuk terekam alat",
+        "impuls di atas ambang selalu sama tinggi; kekuatan rangsang dikodekan lewat frekuensi",
+        "rangsang kuat membuat kanal K⁺ terus terbuka sehingga impuls muncul tanpa henti"
+      ],
+      "kunci": 2,
+      "pembahasan": "Data menunjukkan potensial aksi mengikuti hukum semua atau tidak sama sekali: rangsang di bawah ambang tidak menghasilkan impuls, sedangkan rangsang di atas ambang selalu menghasilkan impuls setinggi +30 mV. Perbedaan rangsang sedang dan kuat terlihat pada frekuensinya (10 dan 40 per detik), bukan pada tingginya. Rangsang lemah tidak menghasilkan impuls kecil, melainkan tidak menghasilkan impuls sama sekali."
+    },
+    {
+      "id": "15e-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Di sinapsis, impuls hanya dapat diteruskan dari ujung akson neuron pertama ke dendrit neuron berikutnya, tidak sebaliknya. Penyebabnya adalah ....",
+      "opsi": [
+        "neurotransmiter hanya dilepas ujung akson, dan reseptornya ada di sel berikutnya",
+        "celah sinapsis terlalu lebar untuk dilompati impuls listrik yang datang dari dendrit",
+        "dendrit tidak memiliki selubung mielin sehingga impuls tidak dapat merambat di sana",
+        "pompa Na⁺/K⁺ hanya terdapat pada membran ujung akson milik neuron yang pertama"
+      ],
+      "kunci": 0,
+      "pembahasan": "Impuls listrik tidak dapat melompati celah sinapsis dari arah mana pun, sehingga pesannya dibawa neurotransmiter. Neurotransmiter hanya disimpan dan dilepas dari ujung akson, sedangkan reseptor yang menangkapnya berada di membran sel berikutnya, sehingga arah penerusan pesan selalu satu arah. Pompa Na⁺/K⁺ terdapat di seluruh membran neuron, dan banyak bagian neuron yang tidak bermielin tetap dapat menghantarkan impuls."
+    },
+    {
+      "id": "15e-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang siswa mengalihkan pandangannya dari papan tulis di kejauhan ke buku di mejanya. Agar tulisan di buku tetap terlihat jelas, yang terjadi pada matanya adalah ....",
+      "opsi": [
+        "otot siliaris berkontraksi dan lensa menjadi lebih tebal (cembung)",
+        "otot siliaris relaksasi dan lensa menjadi lebih tebal (lebih cembung)",
+        "otot siliaris berkontraksi dan lensa menjadi lebih pipih",
+        "pupil melebar dan lensa bergeser mendekati retina"
+      ],
+      "kunci": 0,
+      "pembahasan": "Untuk benda dekat, otot siliaris berkontraksi sehingga ligamen penggantung lensa mengendur dan lensa yang elastis menebal (lebih cembung), sehingga cahaya lebih kuat dibiaskan dan bayangan tepat jatuh di retina. Kemampuan ini disebut akomodasi. Saat melihat benda jauh terjadi sebaliknya: otot siliaris relaksasi dan lensa memipih. Lensa mata tidak bergeser maju mundur seperti lensa kamera."
+    },
+    {
+      "id": "15e-33",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang kelainan sistem saraf berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Epilepsi dapat menular melalui air liur penderita saat kejang.",
+        "Parkinson berkaitan dengan rusaknya neuron penghasil dopamin di otak tengah.",
+        "Alzheimer terutama disebabkan oleh kekurangan vitamin B pada saraf tepi.",
+        "Stroke terjadi karena pembuluh darah otak tersumbat atau pecah sehingga neuron kekurangan oksigen."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah: epilepsi terjadi karena aktivitas listrik otak yang berlebihan dan tidak menular. Pernyataan (2) benar: Parkinson berkaitan dengan rusaknya neuron penghasil dopamin di substansia nigra, sehingga muncul tremor dan otot kaku. Pernyataan (3) salah: kekurangan vitamin B dapat menyebabkan neuritis, sedangkan Alzheimer terkait kematian neuron otak dan penumpukan plak amiloid. Pernyataan (4) benar. Jadi yang benar (2) dan (4)."
+    },
+    {
+      "id": "15e-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Ketika senter disorotkan ke mata, pupil langsung menyempit tanpa disadari. Pernyataan yang tepat tentang gerak ini adalah ....",
+      "opsi": [
+        "refleks spinal; pupil menyempit karena pengaruh saraf simpatik",
+        "gerak sadar; pupil menyempit karena perintah dari otak besar",
+        "refleks otak; pupil menyempit karena pengaruh saraf parasimpatik",
+        "refleks otak; pupil menyempit karena pengaruh saraf simpatik"
+      ],
+      "kunci": 2,
+      "pembahasan": "Refleks pupil terjadi otomatis dan pusatnya di otak (batang otak), sehingga disebut refleks otak, bukan refleks spinal. Penyempitan pupil diatur saraf parasimpatik, sedangkan saraf simpatik justru melebarkan pupil, misalnya saat takut atau di tempat gelap. Gerak ini tidak dikehendaki, sehingga bukan gerak sadar."
+    },
+    {
+      "id": "15e-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Akibat kecelakaan, sebagian neuron di sumsum tulang belakang yang menuju otot kaki kanan seseorang rusak. Ia masih dapat merasakan sentuhan dan rasa sakit di kaki kanannya, tetapi tidak dapat menggerakkannya sama sekali. Neuron yang paling mungkin rusak adalah ....",
+      "opsi": [
+        "neuron sensorik yang membawa impuls dari kulit kaki",
+        "neuron motorik yang membawa impuls ke otot kaki",
+        "reseptor di kulit kaki yang menerima rangsang",
+        "neuron di otak kecil pengatur keseimbangan tubuh"
+      ],
+      "kunci": 1,
+      "pembahasan": "Masih dapat merasakan sentuhan berarti reseptor, neuron sensorik, dan jalur ke otak masih utuh. Kaki tidak dapat digerakkan berarti impuls perintah tidak sampai ke otot, sehingga yang rusak adalah neuron motorik yang membawa impuls dari sumsum tulang belakang ke otot. Jika neuron sensorik atau reseptor yang rusak, penderita justru kehilangan rasa. Kerusakan otak kecil membuat gerak tidak terkoordinasi, bukan lumpuh total pada satu kaki."
+    },
+    {
+      "id": "15e-36",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Impuls pada akson bermielin merambat lebih cepat daripada impuls pada akson tanpa mielin.",
+      "alasan": "Selubung mielin pada saraf tepi dibentuk oleh sel Schwann.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: impuls pada akson tanpa mielin merambat sekitar 0,5 sampai 2 m/s, sedangkan pada akson bermielin dapat mencapai sekitar 120 m/s. Alasan juga benar: sel Schwann membentuk mielin di saraf tepi, sedangkan di otak dibentuk oleh oligodendrosit. Namun siapa pembentuk mielin tidak menjelaskan mengapa impuls lebih cepat; kecepatan itu disebabkan mielin yang menyekat akson sehingga impuls melompat dari celah ke celah. Jadi keduanya benar tetapi tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "15e-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Penderita diabetes melitus yang tubuhnya tidak memproduksi insulin harus mendapat insulin melalui suntikan, bukan diminum sebagai pil. Alasannya adalah ....",
+      "opsi": [
+        "insulin hanya dapat bekerja bila disuntikkan langsung ke pankreas",
+        "insulin yang diminum langsung diubah hati menjadi glukosa darah",
+        "insulin berukuran terlalu kecil sehingga lolos keluar lewat urine",
+        "insulin adalah protein yang akan dicerna enzim di saluran pencernaan"
+      ],
+      "kunci": 3,
+      "pembahasan": "Insulin adalah hormon protein. Jika diminum, insulin akan dipecah menjadi asam amino oleh enzim pencernaan protein di lambung dan usus, sehingga tidak lagi berfungsi sebagai hormon. Dengan suntikan, insulin langsung masuk ke cairan tubuh lalu dibawa darah ke sel sasaran di seluruh tubuh, bukan hanya ke pankreas. Insulin tidak diubah menjadi glukosa; insulin justru membantu sel menyerap glukosa."
+    },
+    {
+      "id": "15e-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Saat operasi pengangkatan sebagian kelenjar tiroid, kelenjar paratiroid seorang pasien ikut terangkat. Beberapa hari kemudian pasien mengalami kejang otot (tetani). Penjelasan yang tepat adalah ....",
+      "opsi": [
+        "kalsitonin berlebih sehingga kadar Ca²⁺ darah naik",
+        "parathormon hilang sehingga kadar Ca²⁺ darah turun",
+        "tiroksin berlebih sehingga laju metabolisme naik",
+        "parathormon berlebih sehingga kadar Ca²⁺ darah naik"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kelenjar paratiroid menempel pada tiroid dan menghasilkan parathormon yang menaikkan kadar Ca²⁺ darah. Jika paratiroid terangkat, parathormon hilang, kadar Ca²⁺ darah turun, dan saraf serta otot menjadi terlalu mudah terangsang sehingga timbul tetani. Kalsitonin justru menurunkan Ca²⁺, dan pengangkatan tiroid tidak menyebabkan tiroksin berlebih."
+    },
+    {
+      "id": "15e-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kokain bekerja di sinapsis jalur hadiah otak dengan menghambat penyerapan kembali dopamin ke ujung akson neuron pengirim. Akibat langsungnya adalah ....",
+      "opsi": [
+        "dopamin bertahan lebih lama di celah sinapsis sehingga sinyal menguat",
+        "dopamin tidak dapat dilepaskan sehingga neuron penerima tidak terangsang",
+        "reseptor dopamin rusak sehingga sinyal di neuron penerima melemah",
+        "dopamin diuraikan jauh lebih cepat sehingga rasa senang cepat menghilang"
+      ],
+      "kunci": 0,
+      "pembahasan": "Normalnya dopamin yang sudah bekerja segera diserap kembali ke ujung akson pengirim sehingga sinyalnya berhenti. Jika penyerapan kembali dihambat, dopamin menumpuk dan bertahan lama di celah sinapsis, sehingga reseptor neuron penerima terus terangsang dan sinyal rasa senang menjadi sangat kuat. Kokain tidak menghalangi pelepasan dopamin. Rangsangan berlebihan yang berulang inilah yang kemudian menimbulkan ketergantungan."
+    },
+    {
+      "id": "15e-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang hormon berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Insulin dihasilkan oleh sel β pulau Langerhans di pankreas.",
+        "Kortisol dari korteks adrenal menaikkan kadar glukosa darah saat stres jangka panjang.",
+        "Glukagon merangsang hati mengubah glikogen menjadi glukosa.",
+        "Hormon hanya memengaruhi sel sasaran yang memiliki reseptor yang cocok."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: insulin dibuat sel β, sedangkan glukagon dibuat sel α pulau Langerhans. Pernyataan (2) benar: kortisol dari korteks adrenal berperan dalam respons stres jangka panjang dan menaikkan glukosa darah. Pernyataan (3) benar: glukagon merangsang perombakan glikogen di hati menjadi glukosa. Pernyataan (4) benar: hormon beredar ke seluruh tubuh, tetapi hanya sel yang memiliki reseptornya yang menanggapi. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "15e-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang anak dapat melihat dengan baik pada siang hari, tetapi sangat sulit melihat saat senja. Dokter menyarankan ia lebih banyak makan wortel, sayuran hijau, dan hati. Penjelasan yang tepat adalah ....",
+      "opsi": [
+        "ia kekurangan vitamin A untuk membuat iodopsin pada sel batang",
+        "ia kekurangan vitamin C sehingga lensa matanya menjadi keruh",
+        "ia kekurangan sel kerucut sehingga tidak peka terhadap warna",
+        "ia kekurangan vitamin A untuk membuat rodopsin pada sel batang"
+      ],
+      "kunci": 3,
+      "pembahasan": "Penglihatan dalam cahaya redup bergantung pada sel batang yang mengandung pigmen rodopsin, dan pembuatan rodopsin memerlukan vitamin A. Kekurangan vitamin A menyebabkan rabun senja, sehingga dianjurkan makan wortel, sayuran hijau, dan hati yang kaya vitamin A atau provitamin A. Iodopsin adalah pigmen sel kerucut, bukan sel batang. Lensa yang keruh disebut katarak, dan kekurangan sel kerucut menyebabkan buta warna."
+    },
+    {
+      "id": "15e-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Pankreas termasuk kelenjar campuran, yaitu kelenjar eksokrin sekaligus endokrin.",
+      "alasan": "Seluruh jaringan pankreas menghasilkan hormon yang langsung dilepas ke dalam darah.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: sebagian besar jaringan pankreas membuat enzim pencernaan yang dialirkan lewat saluran ke usus (eksokrin), sedangkan pulau Langerhans membuat hormon (endokrin). Alasan salah karena hanya pulau Langerhans yang menghasilkan hormon insulin dan glukagon; sebagian besar jaringan lainnya menghasilkan enzim. Jadi pernyataan benar dan alasan salah."
+    },
+    {
+      "id": "15e-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang siswa kaget karena hampir tertabrak motor. Bahaya sudah lewat dalam 2 detik, tetapi jantungnya tetap berdebar kencang selama beberapa menit. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "saraf parasimpatik terus aktif sehingga denyut jantung tetap dipercepat",
+        "impuls saraf simpatik terus terpantul bolak-balik di dalam otot jantung",
+        "adrenalin masih beredar di darah, dan efek hormon bertahan lebih lama",
+        "otak besar masih memerintahkan jantung untuk berdebar secara sadar"
+      ],
+      "kunci": 2,
+      "pembahasan": "Saat kaget, saraf simpatik bekerja cepat dan medula adrenal melepas adrenalin ke darah. Impuls saraf berhenti segera setelah bahaya lewat, tetapi adrenalin yang sudah beredar perlu waktu untuk diuraikan, sehingga efeknya bertahan beberapa menit; inilah perbedaan kerja hormon dan saraf. Saraf parasimpatik justru memperlambat denyut jantung, dan denyut jantung tidak dapat diatur secara sadar."
+    },
+    {
+      "id": "15e-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Ouabain adalah racun yang menghambat pompa Na⁺/K⁺ pada membran neuron tanpa mengganggu kanal-kanal ion. Jika sebuah neuron terpapar ouabain dalam waktu lama, yang paling mungkin terjadi adalah ....",
+      "opsi": [
+        "potensial aksi langsung hilang seketika karena kanal Na⁺ ikut tertutup rapat dan tidak dapat membuka",
+        "membran menjadi jauh lebih negatif sehingga neuron makin mudah dirangsang dan terus mengirim impuls",
+        "gradien Na⁺ dan K⁺ perlahan hilang, potensial istirahat mendekati nol, dan impuls tidak terbentuk",
+        "potensial aksi menjadi lebih tinggi karena Na⁺ menumpuk di luar sel dan masuk lebih deras"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pompa Na⁺/K⁺ terus mengeluarkan Na⁺ dan memasukkan K⁺ untuk menjaga perbedaan kadar ion. Tanpa pompa, Na⁺ yang bocor masuk dan K⁺ yang bocor keluar tidak lagi dikembalikan, sehingga perbedaan kadar perlahan menghilang dan potensial istirahat bergeser dari sekitar −70 mV menuju nol; akhirnya potensial aksi tidak dapat terbentuk. Kanal ion tidak terganggu, sehingga impuls tidak langsung hilang; beberapa impuls masih dapat terjadi karena setiap impuls hanya memindahkan sedikit ion. Na⁺ di luar justru makin berkurang, bukan menumpuk."
+    },
+    {
+      "id": "15e-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang korban kecelakaan mengalami cedera sumsum tulang belakang di daerah punggung atas. Ia tidak dapat merasakan sentuhan dan tidak dapat menggerakkan kedua kakinya dengan sengaja, tetapi saat lututnya diketuk, tungkainya tetap tersentak. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "neuron motorik ke otot kaki rusak, tetapi neuron sensorik dari kulit kaki masih utuh",
+        "otak kecil rusak sehingga gerak sadar hilang, tetapi refleks diatur oleh otak besar",
+        "reseptor di kulit kaki rusak, tetapi otot kaki masih dapat dikendalikan oleh otak",
+        "lengkung refleks lutut di sumsum pinggang utuh, tetapi jalurnya ke otak terputus"
+      ],
+      "kunci": 3,
+      "pembahasan": "Refleks lutut adalah refleks spinal yang lengkungnya (reseptor, neuron sensorik, interneuron, neuron motorik, otot) berada di sumsum tulang belakang bagian pinggang, di bawah tempat cedera, sehingga refleks tetap terjadi. Rasa sentuhan dan gerak sadar memerlukan jalur naik-turun antara bagian itu dan otak, yang terputus di punggung atas. Jika neuron motorik rusak, refleks justru hilang, dan refleks spinal tidak diatur otak besar."
+    },
+    {
+      "id": "15e-46",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Hasil pemeriksaan kadar TSH dan tiroksin dalam darah tiga pasien:\nPasien P: TSH tinggi, tiroksin rendah, kelenjar tiroid membesar.\nPasien Q: TSH rendah, tiroksin rendah.\nPasien R: TSH rendah, tiroksin tinggi.\nIngat bahwa hipofisis melepas TSH untuk merangsang tiroid, dan tiroksin menghambat pelepasan TSH. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Gangguan utama pasien P terletak pada hipofisis yang terlalu aktif.",
+        "Pasien Q kemungkinan besar menderita gondok akibat kekurangan iodium.",
+        "Kadar TSH pasien R rendah karena hipofisisnya rusak dan tidak mampu membuat TSH.",
+        "Jika kelenjar tiroid pasien Q normal, pemberian TSH akan menaikkan kadar tiroksinnya."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah: pada P tiroksin rendah sehingga rem umpan balik hilang dan TSH naik; gangguannya ada di tiroid, misalnya kekurangan iodium, bukan hipofisis. Pernyataan (2) salah: kekurangan iodium menghasilkan pola seperti P (TSH tinggi), bukan TSH rendah. Pernyataan (3) salah: TSH R rendah karena dihambat tiroksin yang tinggi (umpan balik negatif); jika hipofisisnya rusak, tiroksinnya justru rendah. Pernyataan (4) benar: pola Q menunjukkan hipofisis kurang membuat TSH, sehingga tiroid normal yang diberi TSH akan membuat tiroksin. Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "15e-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang penderita miopi memiliki titik jauh 50 cm dan titik dekat 10 cm. Ia memakai kacamata −2 dioptri. Gunakan P = 1/s + 1/s′ (jarak dalam meter; bayangan maya bernilai negatif). Saat berkacamata, benda terdekat yang dapat dilihat jelas adalah benda yang bayangannya terbentuk di titik dekat matanya. Titik dekat baru saat ia memakai kacamata adalah ....",
+      "opsi": [
+        "12,5 cm",
+        "8,3 cm",
+        "10 cm",
+        "25 cm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Bayangan maya harus terbentuk di titik dekat, jadi s′ = −0,1 m. Maka 1/s = P − 1/s′ = −2 − (−10) = 8, sehingga s = 1/8 m = 12,5 cm. Kacamata negatif yang memperbaiki penglihatan jauh ternyata sedikit menjauhkan titik dekat, dari 10 cm menjadi 12,5 cm. Angka 8,3 cm muncul jika s′ dibuat positif sehingga 1/s = −2 − 10 = −12, lalu tanda negatifnya diabaikan. Pemeriksaan: untuk benda sangat jauh, bayangan lensa −2 D terbentuk di 0,5 m, tepat di titik jauh matanya."
+    },
+    {
+      "id": "15e-48",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Selama periode refrakter, bagian akson yang baru saja dilewati impuls dapat langsung dirangsang kembali untuk menghasilkan potensial aksi baru.",
+      "alasan": "Selama periode refrakter, kanal K⁺ tertutup dan terkunci sehingga ion K⁺ tidak dapat keluar dari akson.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: selama periode refrakter bagian akson itu tidak dapat dirangsang lagi, sehingga impuls hanya maju ke satu arah. Alasan salah: yang tertutup dan terkunci (inaktif) selama periode refrakter adalah kanal Na⁺, sedangkan kanal K⁺ justru terbuka sehingga K⁺ keluar dan terjadi repolarisasi. Jadi pernyataan dan alasan keduanya salah."
+    },
+    {
+      "id": "15e-49",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Obat X menghambat kerja saraf parasimpatik pada organ-organ tubuh, sedangkan kerja saraf simpatik tidak terganggu. Pada pasien yang diberi obat X dosis tinggi, kumpulan gejala yang paling mungkin muncul adalah ....",
+      "opsi": [
+        "pupil menyempit, denyut jantung lambat, ludah banyak dan encer",
+        "pupil melebar, denyut jantung cepat, ludah sedikit dan kental",
+        "pupil melebar, denyut jantung lambat, gerak usus dipercepat",
+        "pupil menyempit, denyut jantung cepat, kandung kemih mengerut"
+      ],
+      "kunci": 1,
+      "pembahasan": "Saraf simpatik dan parasimpatik bekerja berlawanan pada organ yang sama. Jika parasimpatik dihambat, pengaruh simpatik menjadi dominan: pupil melebar, denyut jantung dipercepat, ludah sedikit dan kental, gerak usus dihambat, dan kandung kemih mengendur. Pupil menyempit, jantung lambat, ludah encer, usus dipercepat, dan kandung kemih mengerut adalah pengaruh parasimpatik, sehingga justru hilang karena obat X."
+    },
+    {
+      "id": "15e-50",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Untuk mengukur waktu reaksi, seorang teman menjatuhkan penggaris tegak di antara jari-jari Rani tanpa aba-aba, dan Rani menangkapnya setelah penggaris jatuh 20 cm. Jarak jatuh bebas memenuhi h = ½ × g × t² dengan g = 10 m/s². Waktu reaksi Rani dan penjelasan yang tepat adalah ....",
+      "opsi": [
+        "0,2 s; lebih lama dari refleks karena impuls harus diolah di otak",
+        "0,04 s; lebih singkat dari refleks karena impuls tidak melewati otak",
+        "0,2 s; secepat refleks karena tidak melibatkan otak sama sekali",
+        "2 s; lebih lama dari refleks karena impuls harus diolah di otak"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dari h = ½ × g × t², t² = 2 × 0,2 ÷ 10 = 0,04, sehingga t = 0,2 s. Angka 0,04 s adalah t², belum diakarkan. Menangkap penggaris adalah gerak sadar: impuls dari mata dibawa ke otak, diolah, lalu dikirim ke otot tangan, sehingga jalurnya lebih panjang dan lebih lambat daripada gerak refleks yang berbalik di sumsum tulang belakang atau batang otak."
+    }
+  ]
+}

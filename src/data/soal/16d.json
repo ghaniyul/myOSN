@@ -1,0 +1,674 @@
+{
+  "id": "16d",
+  "judul": "Hereditas pada Manusia",
+  "soal": [
+    {
+      "id": "16d-01",
+      "level": "OSK",
+      "teks": "Sepasang suami istri sudah memiliki tiga anak laki-laki. Peluang anak keempat mereka berjenis kelamin perempuan adalah ...",
+      "opsi": [
+        "1/4",
+        "1/8",
+        "1/16",
+        "1/2"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jenis kelamin anak ditentukan oleh sperma: separuh membawa X dan separuh membawa Y. Setiap kelahiran tidak bergantung pada kelahiran sebelumnya, sehingga peluang anak perempuan tetap 1/2. Angka 1/16 adalah peluang empat anak berturut-turut laki-laki yang dihitung sebelum anak pertama lahir, bukan peluang anak keempat."
+    },
+    {
+      "id": "16d-02",
+      "level": "OSK",
+      "teks": "Ayah bergolongan darah A heterozigot (Iᴬi) dan ibu bergolongan darah B heterozigot (Iᴮi). Peluang anak mereka bergolongan darah AB adalah ...",
+      "opsi": [
+        "50%",
+        "25%",
+        "0%",
+        "75%"
+      ],
+      "kunci": 1,
+      "pembahasan": "Ayah menghasilkan gamet Iᴬ dan i, ibu menghasilkan gamet Iᴮ dan i, masing-masing berpeluang 1/2. Anak AB (IᴬIᴮ) memerlukan Iᴬ dari ayah dan Iᴮ dari ibu, sehingga peluangnya 1/2 × 1/2 = 1/4 atau 25%. Pasangan ini dapat memiliki anak bergolongan A, B, AB, dan O dengan peluang masing-masing 25%."
+    },
+    {
+      "id": "16d-03",
+      "level": "OSK",
+      "teks": "Seorang wanita berpenglihatan normal pembawa (carrier) buta warna menikah dengan pria berpenglihatan normal. Jika anak mereka laki-laki, peluang anak tersebut buta warna adalah ...",
+      "opsi": [
+        "50%",
+        "25%",
+        "0%",
+        "100%"
+      ],
+      "kunci": 0,
+      "pembahasan": "Gen buta warna terpaut kromosom X. Ibu bergenotipe XᴮXᵇ dan ayah XᴮY. Anak laki-laki menerima Y dari ayah dan salah satu X dari ibu, sehingga peluangnya buta warna (XᵇY) adalah 1/2. Angka 25% adalah peluang di antara semua anak, padahal soal sudah menyatakan anaknya laki-laki."
+    },
+    {
+      "id": "16d-04",
+      "level": "OSK",
+      "teks": "Jumlah badan Barr (kromatin seks) pada sel tubuh penderita sindrom Turner (45,X) dan penderita sindrom Klinefelter (47,XXY) berturut-turut adalah ...",
+      "opsi": [
+        "1 dan 0",
+        "1 dan 2",
+        "0 dan 1",
+        "0 dan 2"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jumlah badan Barr = jumlah kromosom X − 1. Penderita sindrom Turner hanya memiliki satu X, sehingga tidak memiliki badan Barr. Penderita sindrom Klinefelter memiliki dua X, sehingga memiliki satu badan Barr walaupun berjenis kelamin laki-laki."
+    },
+    {
+      "id": "16d-05",
+      "level": "OSK",
+      "teks": "Pasangan suami istri yang keduanya berkulit normal memiliki seorang anak albino. Albinisme dikendalikan alel resesif autosom. Peluang anak berikutnya juga albino adalah ...",
+      "opsi": [
+        "1/2",
+        "0",
+        "1/4",
+        "3/4"
+      ],
+      "kunci": 2,
+      "pembahasan": "Anak albino bergenotipe aa, sehingga setiap orang tua menyumbang satu alel a. Karena orang tuanya berkulit normal, keduanya pasti heterozigot (Aa). Aa × Aa menghasilkan aa dengan peluang 1/4 pada setiap kelahiran, tidak terpengaruh oleh anak sebelumnya."
+    },
+    {
+      "id": "16d-06",
+      "level": "OSK",
+      "teks": "Hemofilia jauh lebih banyak diderita laki-laki daripada perempuan. Penyebab utamanya adalah ...",
+      "opsi": [
+        "gen hemofilia terpaut X resesif, dan laki-laki hanya memiliki satu X sehingga satu alel sudah menimbulkan penyakit",
+        "gen hemofilia terdapat pada kromosom Y sehingga hanya diwariskan dari ayah ke anak laki-laki",
+        "gen hemofilia bersifat dominan pada laki-laki tetapi resesif pada perempuan karena dipengaruhi hormon kelamin masing-masing",
+        "badan Barr pada perempuan menghancurkan alel hemofilia"
+      ],
+      "kunci": 0,
+      "pembahasan": "Gen faktor pembekuan darah terletak pada kromosom X, dan alel hemofilia bersifat resesif. Laki-laki (XY) hanya memiliki satu X, sehingga satu alel hemofilia langsung menimbulkan penyakit. Perempuan memerlukan dua alel hemofilia (XʰXʰ) untuk menderita, sehingga jauh lebih jarang. Gen ini tidak terletak pada kromosom Y."
+    },
+    {
+      "id": "16d-07",
+      "level": "OSP",
+      "teks": "Peta silsilah berikut menunjukkan pewarisan suatu kelainan dalam satu keluarga. Pola pewarisan yang paling sesuai adalah ...",
+      "opsi": [
+        "autosom dominan",
+        "autosom resesif",
+        "terpaut X resesif",
+        "terpaut X dominan"
+      ],
+      "kunci": 1,
+      "pembahasan": "II-2 menderita, padahal kedua orang tuanya normal, sehingga alelnya resesif dan kedua orang tua adalah pembawa. Jika kelainan ini terpaut X resesif, anak perempuan yang menderita harus menerima alel itu dari ayahnya, sehingga ayahnya (I-1) pasti menderita, padahal I-1 normal. Kelainan dominan juga tidak mungkin, karena anak yang menderita harus memiliki minimal satu orang tua yang menderita.",
+      "gambar": {
+        "file": "16d-07.png",
+        "alt": "Peta silsilah: ayah I-1 dan ibu I-2 normal memiliki anak II-1 laki-laki normal, II-2 perempuan menderita, dan II-3 laki-laki normal"
+      }
+    },
+    {
+      "id": "16d-08",
+      "level": "OSP",
+      "teks": "Seorang anak bergolongan darah O, sedangkan ibunya bergolongan darah A. Golongan darah yang tidak mungkin dimiliki ayah biologis anak tersebut adalah ...",
+      "opsi": [
+        "A",
+        "B",
+        "O",
+        "AB"
+      ],
+      "kunci": 3,
+      "pembahasan": "Anak bergolongan O bergenotipe ii, sehingga ia menerima alel i dari ibu dan dari ayah. Ayah bergolongan A (Iᴬi), B (Iᴮi), atau O (ii) dapat memberikan alel i. Ayah bergolongan AB (IᴬIᴮ) tidak memiliki alel i, sehingga tidak mungkin memiliki anak bergolongan O."
+    },
+    {
+      "id": "16d-09",
+      "level": "OSP",
+      "teks": "Seorang pria buta warna menikah dengan wanita berpenglihatan normal homozigot. Anak perempuan mereka kemudian menikah dengan pria berpenglihatan normal. Peluang anak laki-laki dari anak perempuan tersebut menderita buta warna adalah ...",
+      "opsi": [
+        "50%",
+        "0%",
+        "25%",
+        "100%"
+      ],
+      "kunci": 0,
+      "pembahasan": "Ayah XᵇY selalu mewariskan Xᵇ kepada anak perempuannya, sedangkan ibu XᴮXᴮ memberi Xᴮ, sehingga anak perempuan itu pasti pembawa (XᴮXᵇ). Ia menikah dengan pria XᴮY; anak laki-lakinya menerima Y dari ayah dan Xᴮ atau Xᵇ dari ibu, sehingga peluang buta warna 50%. Pola dari kakek ke cucu laki-laki melalui anak perempuan ini disebut pewarisan silang."
+    },
+    {
+      "id": "16d-10",
+      "level": "OSP",
+      "teks": "Ayah bergolongan darah AB dan Rh⁺ heterozigot (Rr). Ibu bergolongan darah O dan Rh⁻ (rr). Peluang mereka memiliki anak bergolongan darah B dan Rh⁻ adalah ...",
+      "opsi": [
+        "1/8",
+        "1/2",
+        "1/4",
+        "0"
+      ],
+      "kunci": 2,
+      "pembahasan": "Untuk sistem ABO, IᴬIᴮ × ii menghasilkan anak Iᴬi (A) atau Iᴮi (B), masing-masing 1/2. Untuk sistem Rhesus, Rr × rr menghasilkan Rr (Rh⁺) atau rr (Rh⁻), masing-masing 1/2. Kedua gen diwariskan bebas, sehingga peluang anak bergolongan B dan Rh⁻ = 1/2 × 1/2 = 1/4."
+    },
+    {
+      "id": "16d-11",
+      "level": "OSP",
+      "teks": "Rumus kromosom sel tubuh seorang laki-laki penderita sindrom Down (trisomi kromosom 21) adalah ...",
+      "opsi": [
+        "44A + XXY",
+        "44A + XY",
+        "45A + XX",
+        "45A + XY"
+      ],
+      "kunci": 3,
+      "pembahasan": "Sel tubuh laki-laki normal adalah 44A + XY. Pada sindrom Down terdapat tiga kromosom nomor 21, sehingga jumlah autosomnya bertambah satu menjadi 45A, sedangkan kromosom seksnya tetap XY. Jumlah totalnya 47 kromosom (47,XY,+21). Rumus 44A + XXY adalah sindrom Klinefelter."
+    },
+    {
+      "id": "16d-12",
+      "level": "OSP",
+      "teks": "Golongan darah sistem MN dikendalikan dua alel kodominan, Lᴹ dan Lᴺ. Di suatu kelas terdapat 40 siswa: 12 bergolongan M, 20 bergolongan MN, dan 8 bergolongan N. Persentase alel Lᴹ di antara seluruh alel MN di kelas tersebut adalah ...",
+      "opsi": [
+        "30%",
+        "55%",
+        "50%",
+        "45%"
+      ],
+      "kunci": 1,
+      "pembahasan": "Setiap siswa membawa dua alel, sehingga totalnya 40 × 2 = 80 alel. Golongan M (LᴹLᴹ) menyumbang 2 × 12 = 24 alel Lᴹ, dan golongan MN (LᴹLᴺ) menyumbang 20 alel Lᴹ. Jadi persentase Lᴹ = 44 ÷ 80 = 55%. Karena kodominan, genotipe setiap siswa langsung terlihat dari fenotipenya; angka 30% hanya menghitung siswa bergolongan M (12 dari 40)."
+    },
+    {
+      "id": "16d-13",
+      "level": "OSN",
+      "teks": "Peta silsilah berikut menunjukkan keluarga dengan penderita hemofilia (terpaut X resesif). II-2 dan suaminya, II-3, tidak menderita hemofilia. Peluang anak laki-laki pertama mereka (III-1) menderita hemofilia adalah ...",
+      "opsi": [
+        "1/2",
+        "1/4",
+        "1/8",
+        "0"
+      ],
+      "kunci": 1,
+      "pembahasan": "II-1 menderita (XʰY) dan menerima Xʰ dari ibunya, sehingga I-2 adalah pembawa (XᴴXʰ). II-2 normal dan menerima Xᴴ dari ayahnya serta Xᴴ atau Xʰ dari ibunya, sehingga peluangnya pembawa 1/2. Jika II-2 pembawa, anak laki-lakinya menderita dengan peluang 1/2. Jadi peluang III-1 menderita = 1/2 × 1/2 = 1/4; ayah II-3 tidak berpengaruh karena ia memberikan Y kepada anak laki-lakinya.",
+      "gambar": {
+        "file": "16d-13.png",
+        "alt": "Peta silsilah: I-1 dan I-2 normal; anak II-1 laki-laki penderita hemofilia dan II-2 perempuan normal; II-2 menikah dengan II-3 laki-laki normal dan memiliki anak laki-laki III-1 yang ditanyakan"
+      }
+    },
+    {
+      "id": "16d-14",
+      "level": "OSN",
+      "teks": "Seorang anak bergolongan darah A, MN, dan Rh⁻. Ibunya bergolongan darah O, M, dan Rh⁺. Empat pria diduga sebagai ayah biologisnya:\nPria P: B, N, Rh⁺\nPria Q: A, MN, Rh⁻\nPria R: AB, M, Rh⁺\nPria S: O, N, Rh⁻\nPria yang mungkin merupakan ayah biologis anak tersebut adalah ...",
+      "opsi": [
+        "Pria P",
+        "Pria R",
+        "Pria S",
+        "Pria Q"
+      ],
+      "kunci": 3,
+      "pembahasan": "Ibu bergolongan O (ii), sehingga alel Iᴬ anak pasti dari ayah; ayah harus bergolongan A atau AB, sehingga P dan S gugur. Ibu bergolongan M (LᴹLᴹ), sehingga alel Lᴺ anak berasal dari ayah; R bergolongan M tidak memiliki Lᴺ. Anak Rh⁻ (rr) memerlukan alel r dari ayah, dan Q (rr) memilikinya. Jadi hanya Q yang memenuhi ketiga syarat."
+    },
+    {
+      "id": "16d-15",
+      "level": "OSN",
+      "teks": "Seorang pria buta warna bergolongan darah A heterozigot menikah dengan wanita berpenglihatan normal bergolongan darah B heterozigot. Ayah wanita tersebut buta warna. Peluang pasangan ini memiliki anak laki-laki buta warna dengan golongan darah O adalah ...",
+      "opsi": [
+        "1/32",
+        "1/8",
+        "1/16",
+        "3/16"
+      ],
+      "kunci": 2,
+      "pembahasan": "Wanita berpenglihatan normal yang ayahnya buta warna pasti menerima Xᵇ dari ayahnya, sehingga ia pembawa (XᴮXᵇ). Dari XᵇY × XᴮXᵇ, peluang anak laki-laki buta warna (XᵇY) di antara semua anak adalah 1/2 × 1/2 = 1/4. Peluang golongan darah O dari Iᴬi × Iᴮi adalah 1/4. Kedua gen diwariskan bebas, sehingga peluangnya 1/4 × 1/4 = 1/16."
+    },
+    {
+      "id": "16d-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Rumus kromosom sel sperma manusia normal adalah ....",
+      "opsi": [
+        "22A + X atau 22A + Y",
+        "44A + XY untuk semua sperma",
+        "23A + X atau 23A + Y",
+        "22A + XY untuk semua sperma"
+      ],
+      "kunci": 0,
+      "pembahasan": "Sperma adalah gamet haploid (n = 23) yang berisi 22 autosom dan satu kromosom seks, yaitu X atau Y. Rumus 44A + XY adalah rumus sel tubuh laki-laki yang diploid, bukan gamet. Rumus 23A keliru karena jumlah autosom pada gamet hanya 22."
+    },
+    {
+      "id": "16d-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kromosom Y hanya membawa sedikit gen. Gen terpenting pada kromosom Y, yaitu SRY, berfungsi ....",
+      "opsi": [
+        "menonaktifkan salah satu kromosom X di sel",
+        "mengatur pigmen penglihatan warna di retina",
+        "menentukan golongan darah anak laki-laki",
+        "memicu bakal gonad berkembang menjadi testis"
+      ],
+      "kunci": 3,
+      "pembahasan": "Gen SRY memicu bakal gonad pada embrio berkembang menjadi testis, sehingga embrio tumbuh sebagai laki-laki. Penonaktifan kromosom X (badan Barr) terjadi pada sel perempuan, bukan diatur gen SRY. Gen pigmen penglihatan warna terletak pada kromosom X, dan gen golongan darah ABO terletak pada autosom."
+    },
+    {
+      "id": "16d-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seseorang bergolongan darah B memiliki antigen dan antibodi berupa ....",
+      "opsi": [
+        "antigen A di eritrosit dan anti-B di plasma",
+        "antigen B di eritrosit dan anti-B di plasma",
+        "antigen B di eritrosit dan anti-A di plasma",
+        "tanpa antigen di eritrosit dan anti-A di plasma"
+      ],
+      "kunci": 2,
+      "pembahasan": "Golongan darah B memiliki antigen B pada permukaan eritrosit dan antibodi anti-A di plasma. Jika plasmanya mengandung anti-B, antibodi itu akan menggumpalkan eritrositnya sendiri, sehingga pilihan antigen B dengan anti-B tidak mungkin. Antigen A dengan anti-B adalah ciri golongan darah A."
+    },
+    {
+      "id": "16d-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang pria penderita hemofilia (XʰY) menikah dengan wanita normal homozigot (XᴴXᴴ). Peluang anak laki-laki mereka menderita hemofilia adalah ....",
+      "opsi": [
+        "25%",
+        "50%",
+        "0%",
+        "100%"
+      ],
+      "kunci": 2,
+      "pembahasan": "Anak laki-laki menerima kromosom Y dari ayah dan kromosom X dari ibu. Ibu hanya memiliki Xᴴ, sehingga semua anak laki-lakinya XᴴY dan normal. Alel Xʰ dari ayah justru diwariskan kepada semua anak perempuan, yang menjadi pembawa (XᴴXʰ)."
+    },
+    {
+      "id": "16d-20",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang pewarisan golongan darah sistem ABO berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Gen ABO memiliki tiga alel, tetapi setiap orang hanya membawa dua alel.",
+        "Alel Iᴬ bersifat dominan terhadap alel Iᴮ.",
+        "Orang bergolongan darah O tidak memiliki antigen A maupun antigen B pada eritrositnya.",
+        "Anti-A dan anti-B baru terbentuk setelah seseorang menerima transfusi darah."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar: alelnya Iᴬ, Iᴮ, dan i, tetapi setiap orang hanya memiliki dua salinan gen. Pernyataan (2) salah karena Iᴬ dan Iᴮ bersifat kodominan sehingga muncul bersama pada golongan AB. Pernyataan (3) benar karena genotipe ii tidak menghasilkan antigen. Pernyataan (4) salah karena anti-A dan anti-B sudah ada sejak bayi; antibodi yang baru terbentuk setelah paparan adalah anti-Rh."
+    },
+    {
+      "id": "16d-21",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang kelainan terpaut kromosom X resesif, misalnya buta warna, berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Penderita laki-laki jauh lebih banyak daripada penderita perempuan.",
+        "Anak laki-laki penderita menerima alel kelainan itu dari ibunya.",
+        "Anak perempuan penderita pasti memiliki ayah penderita.",
+        "Ayah penderita mewariskan alel kelainan itu kepada semua anak laki-lakinya."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena laki-laki hanya memiliki satu X sehingga satu alel resesif langsung tampak. Pernyataan (2) benar karena kromosom X anak laki-laki selalu berasal dari ibu. Pernyataan (3) benar karena perempuan penderita bergenotipe XᵇXᵇ, dan salah satu Xᵇ pasti dari ayahnya yang hanya memiliki satu X. Pernyataan (4) salah karena ayah memberikan kromosom Y, bukan X, kepada anak laki-lakinya."
+    },
+    {
+      "id": "16d-22",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Laki-laki normal (46,XY) tidak memiliki badan Barr di dalam inti sel tubuhnya.",
+      "alasan": "Badan Barr adalah kromosom X yang tidak aktif, dan jumlahnya satu lebih sedikit daripada jumlah kromosom X dalam sel.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: laki-laki normal tidak memiliki badan Barr. Alasan juga benar: jumlah badan Barr = jumlah kromosom X − 1. Alasan menjelaskan pernyataan, karena laki-laki normal hanya memiliki satu X sehingga jumlah badan Barrnya 1 − 1 = 0."
+    },
+    {
+      "id": "16d-23",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Anak laki-laki yang buta warna mewarisi alel buta warna dari ayahnya.",
+      "alasan": "Anak laki-laki menerima kromosom X dari ibu dan kromosom Y dari ayah.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena gen buta warna terletak pada kromosom X, sedangkan ayah hanya memberikan kromosom Y kepada anak laki-lakinya. Alasan benar: kromosom X anak laki-laki selalu berasal dari ibu. Jadi anak laki-laki buta warna mewarisi alel itu dari ibunya, yang bisa penderita atau pembawa."
+    },
+    {
+      "id": "16d-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Suami dan istri sama-sama pembawa talasemia (Tt) dan tampak sehat. Peluang anak mereka menjadi pembawa talasemia (Tt) seperti orang tuanya adalah ....",
+      "opsi": [
+        "1/4",
+        "3/4",
+        "2/3",
+        "1/2"
+      ],
+      "kunci": 3,
+      "pembahasan": "Persilangan Tt × Tt menghasilkan TT : Tt : tt = 1 : 2 : 1, sehingga peluang Tt adalah 2/4 = 1/2. Angka 1/4 adalah peluang anak menderita talasemia mayor (tt). Angka 2/3 adalah peluang pembawa di antara anak yang sudah diketahui sehat, padahal soal menanyakan peluang di antara semua anak."
+    },
+    {
+      "id": "16d-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kelainan berikut yang diwariskan sebagai sifat autosom dominan adalah ....",
+      "opsi": [
+        "albinisme",
+        "fenilketonuria",
+        "polidaktili",
+        "talasemia"
+      ],
+      "kunci": 2,
+      "pembahasan": "Polidaktili (jari lebih dari lima) muncul cukup dengan satu alel dominan (P_). Albinisme, fenilketonuria, dan talasemia adalah kelainan autosom resesif yang baru muncul bila seseorang membawa dua alel resesif. Karena itu dua orang tua normal dapat memiliki anak albino, tetapi anak polidaktili selalu memiliki minimal satu orang tua polidaktili."
+    },
+    {
+      "id": "16d-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Trisomi kromosom nomor 13, dengan ciri celah bibir dan langit-langit serta kelainan otak dan jantung berat, disebut sindrom ....",
+      "opsi": [
+        "Edwards",
+        "Down",
+        "Jacobs",
+        "Patau"
+      ],
+      "kunci": 3,
+      "pembahasan": "Sindrom Patau adalah trisomi 13 (47,+13) dengan kelainan berat dan harapan hidup sangat pendek. Sindrom Edwards adalah trisomi 18, sindrom Down adalah trisomi 21, sedangkan sindrom Jacobs adalah kelebihan kromosom Y (47,XYY)."
+    },
+    {
+      "id": "16d-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang ibu bergolongan darah AB menikah dengan pria bergolongan darah O. Persentase anak mereka yang bergolongan darah sama dengan salah satu orang tuanya adalah ....",
+      "opsi": [
+        "25%",
+        "50%",
+        "0%",
+        "100%"
+      ],
+      "kunci": 2,
+      "pembahasan": "Ibu IᴬIᴮ menghasilkan gamet Iᴬ atau Iᴮ, sedangkan ayah ii hanya menghasilkan gamet i. Anak-anaknya bergenotipe Iᴬi (golongan A) atau Iᴮi (golongan B), masing-masing 50%. Tidak ada anak yang bergolongan AB atau O, sehingga persentasenya 0%. Jawaban 50% muncul bila mengira separuh anak mengikuti golongan ibu."
+    },
+    {
+      "id": "16d-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Berbeda dengan anti-A dan anti-B, antibodi anti-Rh dalam darah orang Rh⁻ terbentuk ....",
+      "opsi": [
+        "sejak bayi tanpa paparan darah lain",
+        "hanya jika ia bergolongan darah O",
+        "setelah tubuhnya terpapar darah Rh⁺",
+        "setelah ia menerima darah Rh⁻ lain"
+      ],
+      "kunci": 2,
+      "pembahasan": "Anti-Rh baru dibentuk setelah sistem imun orang Rh⁻ bertemu antigen D, misalnya lewat transfusi darah Rh⁺ atau saat melahirkan bayi Rh⁺. Darah Rh⁻ tidak membawa antigen D, sehingga tidak memicu anti-Rh. Antibodi yang sudah ada sejak bayi adalah anti-A dan anti-B, dan pembentukan anti-Rh tidak bergantung pada golongan ABO."
+    },
+    {
+      "id": "16d-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Alel penyakit Huntington bersifat dominan, tetapi tetap banyak diwariskan ke generasi berikutnya. Penyebab utamanya adalah ....",
+      "opsi": [
+        "alelnya terpaut kromosom Y sehingga lolos",
+        "penderitanya lebih subur daripada orang sehat",
+        "alelnya hanya aktif pada tubuh perempuan",
+        "gejala baru muncul sekitar umur 35 sampai 45 tahun"
+      ],
+      "kunci": 3,
+      "pembahasan": "Gejala penyakit Huntington baru muncul pada umur sekitar 35 sampai 45 tahun, sehingga banyak penderita sudah memiliki anak sebelum tahu dirinya membawa alel tersebut. Gen Huntington terletak pada autosom, bukan kromosom Y, dan diwariskan dengan peluang sama ke anak laki-laki maupun perempuan. Penyakit ini tidak membuat penderitanya lebih subur."
+    },
+    {
+      "id": "16d-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Rina tidak menderita fenilketonuria (autosom resesif), tetapi kakak perempuannya menderita. Kedua orang tua Rina normal. Peluang Rina merupakan pembawa adalah ....",
+      "opsi": [
+        "2/3",
+        "1/2",
+        "1/4",
+        "3/4"
+      ],
+      "kunci": 0,
+      "pembahasan": "Misalkan alel normal P dan alel penyebab fenilketonuria p. Kakak Rina menderita, sehingga kedua orang tua yang normal pasti pembawa (Pp). Anak dari Pp × Pp adalah PP : Pp : pp = 1 : 2 : 1. Rina diketahui normal, sehingga kemungkinan pp dihilangkan dan tersisa PP (1 bagian) dan Pp (2 bagian). Jadi peluang Rina pembawa = 2/3; jawaban 1/2 lupa bahwa Rina sudah pasti tidak menderita."
+    },
+    {
+      "id": "16d-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Ayah bergolongan darah A dan ibu bergolongan darah B. Anak pertama mereka bergolongan darah O. Peluang anak kedua mereka laki-laki dan bergolongan darah A adalah ....",
+      "opsi": [
+        "1/4",
+        "1/8",
+        "3/8",
+        "1/16"
+      ],
+      "kunci": 1,
+      "pembahasan": "Anak pertama bergolongan O (ii), sehingga ayah pasti Iᴬi dan ibu pasti Iᴮi. Peluang anak bergolongan A (Iᴬi) = 1/2 × 1/2 = 1/4, dan peluang anak laki-laki = 1/2. Kedua peristiwa bebas, sehingga peluangnya 1/4 × 1/2 = 1/8. Jawaban 1/4 hanya menghitung golongan darah tanpa jenis kelamin."
+    },
+    {
+      "id": "16d-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kehamilan berikut yang paling berisiko mengalami eritroblastosis fetalis adalah ....",
+      "opsi": [
+        "ibu Rh⁺ mengandung janin pertama Rh⁻, dan ayahnya Rh⁻",
+        "ibu Rh⁻ mengandung janin kedua Rh⁺, dan anak pertamanya Rh⁺",
+        "ibu Rh⁻ mengandung janin kedua Rh⁻, dan anak pertamanya Rh⁺",
+        "ibu Rh⁺ mengandung janin kedua Rh⁺, dan anak pertamanya Rh⁻"
+      ],
+      "kunci": 1,
+      "pembahasan": "Saat melahirkan anak pertama Rh⁺, sebagian darah janin masuk ke tubuh ibu Rh⁻ sehingga ibu membentuk anti-Rh. Pada kehamilan berikutnya, anti-Rh menembus plasenta dan merusak eritrosit janin Rh⁺. Janin Rh⁻ tidak diserang karena tidak memiliki antigen D, dan ibu Rh⁺ tidak membentuk anti-Rh."
+    },
+    {
+      "id": "16d-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dalam sebuah keluarga besar, setiap ayah yang menderita suatu kelainan langka memiliki semua anak perempuan penderita dan semua anak laki-laki normal, walaupun istrinya normal. Pola pewarisan yang paling mungkin adalah ....",
+      "opsi": [
+        "terpaut X dominan",
+        "autosom resesif",
+        "terpaut Y",
+        "terpaut X resesif"
+      ],
+      "kunci": 0,
+      "pembahasan": "Ayah memberikan kromosom X kepada semua anak perempuan dan kromosom Y kepada semua anak laki-laki. Jika alel kelainan dominan dan terletak pada X, semua anak perempuan menderita dan semua anak laki-laki normal. Pola terpaut Y justru menurunkan sifat ke semua anak laki-laki, sedangkan pola resesif tidak membuat semua anak perempuan menderita bila ibunya normal homozigot."
+    },
+    {
+      "id": "16d-34",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang kelainan jumlah kromosom berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Sindrom Turner merupakan trisomi kromosom seks.",
+        "Orang dengan kariotipe 47,XXX memiliki dua badan Barr.",
+        "Sel tubuh orang dengan sindrom Edwards berisi 46 kromosom.",
+        "Laki-laki dengan sindrom Klinefelter dan laki-laki 47,XYY sama-sama memiliki 44 autosom."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena sindrom Turner (45,X) adalah monosomi, bukan trisomi. Pernyataan (2) benar: tiga X dikurangi satu menghasilkan dua badan Barr. Pernyataan (3) salah karena sindrom Edwards adalah trisomi 18 sehingga selnya berisi 47 kromosom. Pernyataan (4) benar karena kelebihan kromosom pada kedua sindrom itu terdapat pada kromosom seks (XXY dan XYY), sedangkan autosomnya tetap 44."
+    },
+    {
+      "id": "16d-35",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Dalam sebuah keluarga, ayah dan ibu sama-sama menderita suatu kelainan, sedangkan anak perempuan mereka normal. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kelainan tersebut bersifat resesif.",
+        "Kelainan tersebut pasti terpaut kromosom X.",
+        "Ayah dan ibu pasti bergenotipe homozigot.",
+        "Kelainan tersebut bersifat autosom dominan."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah: dua orang tua penderita yang memiliki anak normal menunjukkan sifat dominan. Pernyataan (2) salah: jika dominan terpaut X, ayah penderita mewariskan X-nya kepada semua anak perempuan sehingga anak perempuannya pasti menderita. Pernyataan (3) salah karena kedua orang tua harus heterozigot agar dapat memberikan alel normal. Pernyataan (4) benar karena hanya pola autosom dominan yang sesuai dengan data."
+    },
+    {
+      "id": "16d-36",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Pasangan pembawa talasemia yang sama-sama tampak sehat dapat memiliki anak penderita talasemia mayor.",
+      "alasan": "Indonesia termasuk wilayah sabuk talasemia dengan sekitar 3 sampai 10% penduduk merupakan pembawa.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena Tt × Tt dapat menghasilkan anak tt dengan peluang 1/4. Alasan juga benar menurut data sebaran talasemia. Namun alasan tidak menjelaskan pernyataan: anak tt muncul karena kedua orang tua menyumbang alel resesif, bukan karena banyaknya pembawa di Indonesia. Banyaknya pembawa hanya menjelaskan mengapa skrining sebelum menikah dianjurkan."
+    },
+    {
+      "id": "16d-37",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Golongan darah sistem MN tidak dipertimbangkan dalam memilih darah donor untuk transfusi.",
+      "alasan": "Alel Lᴹ bersifat dominan penuh terhadap alel Lᴺ.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: sistem MN tidak memengaruhi keberhasilan transfusi, sehingga yang dicocokkan adalah sistem ABO dan Rhesus. Alasan salah karena Lᴹ dan Lᴺ bersifat kodominan; orang LᴹLᴺ menunjukkan kedua antigen dan bergolongan MN."
+    },
+    {
+      "id": "16d-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang wanita pembawa hemofilia (XᴴXʰ) menikah dengan pria penderita hemofilia (XʰY). Persentase seluruh anak mereka yang diperkirakan menderita hemofilia adalah ....",
+      "opsi": [
+        "25%",
+        "50%",
+        "75%",
+        "0%"
+      ],
+      "kunci": 1,
+      "pembahasan": "Persilangan XᴴXʰ × XʰY menghasilkan XᴴXʰ, XʰXʰ, XᴴY, dan XʰY dengan peluang sama. Penderitanya adalah XʰXʰ (perempuan) dan XʰY (laki-laki), yaitu 2 dari 4 atau 50%. Jawaban 25% hanya menghitung anak laki-laki penderita dan lupa bahwa anak perempuan juga dapat menderita."
+    },
+    {
+      "id": "16d-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang ayah heterozigot untuk penyakit Huntington (Hh) menikah dengan ibu normal (hh). Peluang dua anak pertama mereka sama-sama tidak membawa alel Huntington adalah ....",
+      "opsi": [
+        "1/2",
+        "1/4",
+        "3/4",
+        "1/8"
+      ],
+      "kunci": 1,
+      "pembahasan": "Hh × hh menghasilkan Hh dan hh masing-masing 1/2. Setiap kelahiran saling bebas, sehingga peluang dua anak sama-sama hh adalah 1/2 × 1/2 = 1/4. Jawaban 1/2 adalah peluang untuk satu anak saja, sedangkan 3/4 adalah peluang minimal satu anak membawa alel H."
+    },
+    {
+      "id": "16d-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Brakidaktili dikendalikan alel dominan B, dan genotipe BB bersifat letal sehingga janinnya tidak lahir. Jika dua orang penderita brakidaktili menikah, perbandingan anak lahir yang menderita brakidaktili adalah ....",
+      "opsi": [
+        "2/3",
+        "3/4",
+        "1/2",
+        "1/4"
+      ],
+      "kunci": 0,
+      "pembahasan": "Bb × Bb menghasilkan BB : Bb : bb = 1 : 2 : 1. Janin BB tidak lahir, sehingga anak yang lahir hanya Bb (2 bagian) dan bb (1 bagian). Jadi perbandingan anak brakidaktili = 2/3. Jawaban 3/4 lupa bahwa BB letal, sedangkan 1/2 menghitung Bb di antara semua zigot."
+    },
+    {
+      "id": "16d-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang pria memiliki hipertrikosis (rambut di tepi daun telinga) yang diwariskan terpaut kromosom Y. Keturunan berikut yang pasti mewarisi sifat tersebut adalah ....",
+      "opsi": [
+        "semua anak laki-laki dan cucu laki-laki dari anak laki-lakinya",
+        "semua anak laki-laki dan semua anak perempuan dari pria tersebut",
+        "semua cucu laki-laki yang lahir dari anak-anak perempuannya",
+        "separuh anak laki-laki dan separuh anak perempuan dari pria itu"
+      ],
+      "kunci": 0,
+      "pembahasan": "Gen terpaut Y hanya diwariskan lewat kromosom Y dari ayah ke anak laki-laki. Karena itu semua anak laki-lakinya mewarisi sifat ini, dan anak laki-laki tersebut mewariskannya lagi kepada cucu laki-lakinya. Anak perempuan tidak menerima Y, sehingga tidak mewarisi dan tidak dapat meneruskan sifat ini ke anak laki-lakinya."
+    },
+    {
+      "id": "16d-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Berikut data golongan darah empat keluarga.\nKeluarga 1: ayah A, ibu B, anak O\nKeluarga 2: ayah AB, ibu O, anak A\nKeluarga 3: ayah O, ibu O, anak B\nKeluarga 4: ayah B, ibu O, anak O\nAnak yang tidak mungkin merupakan anak kandung pasangan tersebut terdapat pada keluarga ....",
+      "opsi": [
+        "keluarga 1",
+        "keluarga 2",
+        "keluarga 4",
+        "keluarga 3"
+      ],
+      "kunci": 3,
+      "pembahasan": "Orang tua bergolongan O (ii) hanya dapat mewariskan alel i, sehingga anak keluarga 3 pasti bergolongan O, bukan B. Keluarga 1 mungkin bila ayah Iᴬi dan ibu Iᴮi. Keluarga 2 mungkin karena IᴬIᴮ × ii menghasilkan anak Iᴬi. Keluarga 4 mungkin bila ayah Iᴮi."
+    },
+    {
+      "id": "16d-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang ibu penderita anodontia yang diwariskan terpaut X resesif menikah dengan pria normal. Perkiraan keadaan anak-anak mereka adalah ....",
+      "opsi": [
+        "semua anak perempuan penderita dan semua anak laki-laki normal",
+        "semua anak laki-laki penderita dan semua anak perempuan pembawa",
+        "separuh anak laki-laki penderita dan separuh lainnya normal",
+        "semua anak normal karena ayahnya membawa alel normal"
+      ],
+      "kunci": 1,
+      "pembahasan": "Misalkan Xᴬ alel normal dan Xᵃ alel anodontia. Ibu penderita bergenotipe XᵃXᵃ sehingga semua anak menerima Xᵃ darinya. Anak laki-laki menerima Y dari ayah, sehingga semuanya XᵃY dan menderita. Anak perempuan menerima Xᴬ dari ayah, sehingga semuanya XᴬXᵃ: tampak normal tetapi pembawa. Pilihan separuh anak laki-laki penderita berlaku bila ibunya hanya pembawa."
+    },
+    {
+      "id": "16d-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang anak laki-laki buta warna memiliki kariotipe 47,XXY dengan genotipe XᵇXᵇY. Ibunya berpenglihatan normal pembawa (XᴮXᵇ) dan ayahnya berpenglihatan normal (XᴮY). Tanpa memperhitungkan pindah silang, gamet abnormal yang membentuk anak ini berasal dari gagal berpisah pada ....",
+      "opsi": [
+        "meiosis II ibu",
+        "meiosis I ibu",
+        "meiosis I ayah",
+        "meiosis II ayah"
+      ],
+      "kunci": 0,
+      "pembahasan": "Anak membawa dua Xᵇ, padahal ayah hanya memiliki Xᴮ, sehingga kedua Xᵇ dan kromosom Y berasal dari ovum XᵇXᵇ dan sperma Y yang normal. Gagal berpisah pada meiosis I ibu memisahkan pasangan homolog secara keliru sehingga ovum membawa XᴮXᵇ, bukan XᵇXᵇ. Ovum XᵇXᵇ terbentuk bila dua kromatid saudara Xᵇ gagal berpisah pada meiosis II. Gagal berpisah pada ayah akan menghasilkan sperma XᴮY sehingga anak membawa Xᴮ dan tidak buta warna."
+    },
+    {
+      "id": "16d-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Rina dan suaminya sama-sama normal. Masing-masing memiliki saudara kandung penderita fenilketonuria (autosom resesif), dan keempat orang tua mereka normal. Peluang anak pertama Rina menderita fenilketonuria adalah ....",
+      "opsi": [
+        "1/6",
+        "1/9",
+        "1/4",
+        "4/9"
+      ],
+      "kunci": 1,
+      "pembahasan": "Orang tua Rina dan orang tua suaminya pasti pembawa (Pp, dengan p alel penyebab fenilketonuria), sehingga Rina dan suaminya masing-masing berpeluang 2/3 menjadi pembawa. Anak pp hanya mungkin bila keduanya pembawa, lalu peluang anak pp dari Pp × Pp adalah 1/4. Jadi peluangnya 2/3 × 2/3 × 1/4 = 1/9. Angka 4/9 adalah peluang keduanya pembawa, sedangkan 1/6 muncul bila salah satu dianggap pasti pembawa."
+    },
+    {
+      "id": "16d-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Kakek Ani dan Budi pembawa alel albino yang langka (Aa), sedangkan nenek mereka AA. Ayah Ani dan ibu Budi adalah kakak beradik anak kakek-nenek tersebut, dan pasangan mereka masing-masing bukan pembawa (AA). Jika Ani dan Budi yang bersepupu menikah, peluang anak pertama mereka albino adalah ....",
+      "opsi": [
+        "1/16",
+        "1/32",
+        "1/64",
+        "1/256"
+      ],
+      "kunci": 2,
+      "pembahasan": "Ayah Ani berpeluang 1/2 menerima alel a dari kakek, lalu mewariskannya kepada Ani dengan peluang 1/2, sehingga peluang Ani pembawa 1/4. Dengan cara yang sama, peluang Budi pembawa 1/4. Anak albino memerlukan keduanya pembawa dan anak menerima a dari keduanya: 1/4 × 1/4 × 1/4 = 1/64. Jawaban 1/16 lupa faktor 1/4 dari persilangan Aa × Aa."
+    },
+    {
+      "id": "16d-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Tabel berikut menunjukkan perkiraan kejadian sindrom Down menurut umur ibu.\nUmur ibu 20 tahun: 7 per 10.000 kelahiran\nUmur ibu 30 tahun: 11 per 10.000 kelahiran\nUmur ibu 35 tahun: 28 per 10.000 kelahiran\nUmur ibu 40 tahun: 94 per 10.000 kelahiran\nUmur ibu 45 tahun: 333 per 10.000 kelahiran\nKesimpulan yang paling didukung data adalah ....",
+      "opsi": [
+        "risiko naik secara tetap sebesar 4 per 10.000 kelahiran untuk setiap tambahan 5 tahun",
+        "sindrom Down diwariskan dari ibu yang juga memiliki sindrom Down",
+        "ibu berumur 20 tahun tidak mungkin melahirkan anak dengan sindrom Down",
+        "risiko naik tajam setelah 35 tahun, sejalan dengan gagal berpisah pada oosit yang menua"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dari 20 ke 30 tahun kejadian hanya naik dari 7 menjadi 11, tetapi dari 35 ke 45 tahun naik dari 28 menjadi 333, sehingga kenaikannya makin tajam, bukan tetap. Oosit sudah memulai meiosis sejak ibu masih janin, dan makin tua oosit makin besar peluang gagal berpisah kromosom 21. Ibu berumur 20 tahun tetap berisiko walaupun kecil, dan hampir semua kasus sindrom Down terjadi baru, bukan diwariskan dari orang tua penderita."
+    },
+    {
+      "id": "16d-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang anak perempuan memiliki kariotipe 45,X dan buta warna. Ibunya berpenglihatan normal pembawa (XᴮXᵇ), sedangkan ayahnya berpenglihatan normal (XᴮY). Gamet abnormal yang membentuk anak tersebut adalah ....",
+      "opsi": [
+        "sperma yang tidak membawa kromosom seks",
+        "sel telur yang tidak membawa kromosom X",
+        "sel telur yang membawa dua kromosom X",
+        "sperma yang membawa kromosom X dan Y"
+      ],
+      "kunci": 0,
+      "pembahasan": "Anak buta warna dengan satu X berarti satu-satunya X-nya adalah Xᵇ, dan Xᵇ hanya dimiliki ibu. Jadi ovumnya normal (22A + Xᵇ) dan sperma yang membuahinya tidak membawa kromosom seks (22A), akibat gagal berpisah pada ayah. Jika ovum yang tidak membawa X, satu-satunya X anak berasal dari ayah (Xᴮ) sehingga anak tidak buta warna."
+    },
+    {
+      "id": "16d-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Seorang ibu bergolongan darah A, Rh⁻, dan MN melahirkan anak bergolongan darah O, Rh⁺, dan N. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Ayah biologis anak tersebut membawa alel i.",
+        "Ayah biologis anak tersebut bergolongan Rh⁺.",
+        "Ayah biologis anak tersebut memiliki alel Lᴺ.",
+        "Ibu anak tersebut bergenotipe Iᴬi."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena anak bergolongan O (ii) menerima alel i dari ayah dan ibu. Pernyataan (2) benar karena ibu Rh⁻ (rr) hanya mewariskan r, sehingga alel R anak pasti dari ayah. Pernyataan (3) benar karena anak bergolongan N (LᴺLᴺ) menerima satu Lᴺ dari ayah. Pernyataan (4) benar karena ibu bergolongan A yang mewariskan i harus bergenotipe Iᴬi. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "16d-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Pada keluarga dengan ayah penderita kelainan dominan terpaut X dan ibu normal, separuh anak laki-lakinya diperkirakan menderita kelainan tersebut.",
+      "alasan": "Ayah mewariskan kromosom X-nya kepada semua anak laki-lakinya.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: anak laki-laki menerima Y dari ayah dan X normal dari ibu, sehingga tidak ada anak laki-laki yang menderita. Alasan juga salah karena ayah mewariskan kromosom X kepada semua anak perempuan, bukan kepada anak laki-laki. Akibatnya semua anak perempuan menderita dan semua anak laki-laki normal."
+    }
+  ]
+}

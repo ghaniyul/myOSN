@@ -1,0 +1,674 @@
+{
+  "id": "08c",
+  "judul": "Medan Magnet",
+  "soal": [
+    {
+      "id": "08c-01",
+      "level": "OSK",
+      "teks": "Sebuah kompas diletakkan tepat di bawah kawat lurus horizontal yang membentang arah utara-selatan. Ketika kawat dialiri arus dari selatan ke utara, kutub utara jarum kompas akan menyimpang ke arah ....",
+      "opsi": [
+        "timur",
+        "atas, menunjuk kawat",
+        "barat",
+        "selatan, berbalik arah"
+      ],
+      "kunci": 2,
+      "pembahasan": "Dengan kaidah genggaman tangan kanan, ibu jari menunjuk arah arus (ke utara) dan lipatan jari menunjukkan arah medan. Di bawah kawat, medan magnet mengarah ke barat, sehingga kutub utara jarum menyimpang ke barat. Arah timur adalah arah medan di atas kawat, bukan di bawahnya."
+    },
+    {
+      "id": "08c-02",
+      "level": "OSK",
+      "teks": "Tiga batang logam P, Q, dan R diuji dengan saling mendekatkan ujung-ujungnya. Ujung mana pun dari P dan Q selalu tarik-menarik. Salah satu ujung P menolak salah satu ujung R. Ujung mana pun dari Q dan R selalu tarik-menarik. Batang yang pasti merupakan magnet adalah ....",
+      "opsi": [
+        "P dan R saja",
+        "P saja",
+        "Q saja",
+        "P, Q, dan R"
+      ],
+      "kunci": 0,
+      "pembahasan": "Gejala tolak-menolak hanya terjadi antara dua magnet, sehingga P dan R pasti magnet. Q selalu tertarik oleh ujung mana pun dari magnet P maupun R, jadi Q adalah bahan magnetik (misalnya besi) yang bukan magnet. Tarik-menarik saja tidak cukup untuk membuktikan sebuah benda adalah magnet."
+    },
+    {
+      "id": "08c-03",
+      "level": "OSK",
+      "teks": "Seutas kawat lurus sepanjang 50 cm dialiri arus 4 A dan berada dalam medan magnet homogen 0,2 T. Kawat membentuk sudut 30° terhadap arah medan magnet. Besar gaya magnetik pada kawat adalah ....",
+      "opsi": [
+        "0,4 N",
+        "0,2 N",
+        "0,35 N",
+        "40 N"
+      ],
+      "kunci": 1,
+      "pembahasan": "Gaya magnetik F = BIL sin θ = 0,2 × 4 × 0,5 × sin 30° = 0,4 × 0,5 = 0,2 N. Nilai 0,4 N muncul jika sudut diabaikan, 0,35 N jika memakai cos 30°, dan 40 N jika panjang 50 cm tidak diubah ke meter."
+    },
+    {
+      "id": "08c-04",
+      "level": "OSK",
+      "teks": "Sebuah kawat horizontal dialiri arus ke arah timur dan berada dalam medan magnet homogen horizontal yang mengarah ke utara. Arah gaya magnetik pada kawat adalah ....",
+      "opsi": [
+        "vertikal ke bawah",
+        "ke barat",
+        "ke selatan",
+        "vertikal ke atas"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dengan kaidah telapak tangan kanan, ibu jari menunjuk arah arus (timur), keempat jari menunjuk arah medan (utara), dan telapak tangan menghadap arah gaya, yaitu ke atas. Gaya magnetik selalu tegak lurus terhadap arus dan medan, sehingga tidak mungkin mengarah ke barat (sejajar arus) atau ke selatan (sejajar medan)."
+    },
+    {
+      "id": "08c-05",
+      "level": "OSK",
+      "teks": "Seorang siswa membuat elektromagnet dari kumparan kawat yang dililitkan pada paku besi dan dihubungkan ke baterai. Perhatikan tindakan berikut.\n(1) Menambah jumlah lilitan pada panjang kumparan yang sama\n(2) Memperbesar arus listrik\n(3) Mengganti paku besi dengan batang kayu\n(4) Mengganti kawat dengan kawat berhambatan lebih besar, baterai tetap\nTindakan yang memperkuat elektromagnet adalah ....",
+      "opsi": [
+        "(1) dan (3)",
+        "(2) dan (4)",
+        "(1), (2), dan (4)",
+        "(1) dan (2)"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kekuatan elektromagnet bertambah jika jumlah lilitan per panjang dan arusnya bertambah. Inti besi memperkuat medan karena besi feromagnetik, sehingga menggantinya dengan kayu justru melemahkan. Hambatan kawat yang lebih besar dengan baterai yang sama memperkecil arus, sehingga elektromagnet melemah."
+    },
+    {
+      "id": "08c-06",
+      "level": "OSK",
+      "teks": "Kawat lurus panjang dialiri arus 10 A. Jika μ₀ = 4π × 10⁻⁷ Wb/(A m), besar induksi magnetik di titik yang berjarak 5 cm dari kawat adalah ....",
+      "opsi": [
+        "4 × 10⁻⁷ T",
+        "4 × 10⁻⁵ T",
+        "2 × 10⁻⁵ T",
+        "2,5 × 10⁻⁴ T"
+      ],
+      "kunci": 1,
+      "pembahasan": "Induksi magnetik kawat lurus panjang B = μ₀I/(2πa) = (4π × 10⁻⁷ × 10)/(2π × 0,05) = 4 × 10⁻⁵ T. Nilai 4 × 10⁻⁷ T muncul jika jarak 5 cm tidak diubah ke meter, sedangkan 2,5 × 10⁻⁴ T muncul jika faktor 2π dilupakan."
+    },
+    {
+      "id": "08c-07",
+      "level": "OSP",
+      "teks": "Dua kawat lurus panjang P dan Q sejajar dan tegak lurus bidang gambar. Kawat P dialiri arus 2 A keluar bidang gambar dan kawat Q dialiri arus 4 A masuk bidang gambar. Titik X terletak di antara keduanya seperti pada gambar. Jika μ₀ = 4π × 10⁻⁷ Wb/(A m), besar dan arah induksi magnetik di X adalah ....",
+      "opsi": [
+        "2 × 10⁻⁵ T ke arah +y",
+        "2 × 10⁻⁵ T ke arah −y",
+        "nol",
+        "1 × 10⁻⁵ T ke arah +y"
+      ],
+      "kunci": 0,
+      "pembahasan": "Medan dari P di X: B_P = 2 × 10⁻⁷ × 2/0,04 = 1 × 10⁻⁵ T; dari Q: B_Q = 2 × 10⁻⁷ × 4/0,08 = 1 × 10⁻⁵ T. Dengan kaidah tangan kanan, arus keluar bidang di P menghasilkan medan ke +y di sebelah kanannya, dan arus masuk bidang di Q juga menghasilkan medan ke +y di sebelah kirinya. Karena searah, keduanya dijumlahkan menjadi 2 × 10⁻⁵ T ke +y. Jawaban nol hanya benar jika kedua arus searah.",
+      "gambar": {
+        "file": "08c-07.png",
+        "alt": "Penampang dua kawat sejajar: P di kiri dengan arus keluar bidang 2 A, Q di kanan dengan arus masuk bidang 4 A, titik X berjarak 4 cm dari P dan 8 cm dari Q"
+      }
+    },
+    {
+      "id": "08c-08",
+      "level": "OSP",
+      "teks": "Dua kawat sejajar berjarak 20 cm masing-masing dialiri arus 5 A dan 8 A searah, sehingga gaya per satuan panjang antara keduanya 4 × 10⁻⁵ N/m dan tarik-menarik. Jika jarak kedua kawat diubah menjadi 40 cm dan arah arus pada kawat kedua dibalik, gaya per satuan panjangnya menjadi ....",
+      "opsi": [
+        "2 × 10⁻⁵ N/m, tarik-menarik",
+        "1 × 10⁻⁵ N/m, tolak-menolak",
+        "2 × 10⁻⁵ N/m, tolak-menolak",
+        "8 × 10⁻⁵ N/m, tolak-menolak"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gaya per satuan panjang F/L = μ₀I₁I₂/(2πd) berbanding terbalik dengan jarak (bukan kuadrat jarak), sehingga jarak dua kali membuat gaya menjadi setengahnya: 2 × 10⁻⁵ N/m. Arus yang berlawanan arah menghasilkan gaya tolak-menolak. Nilai 1 × 10⁻⁵ N/m muncul dari anggapan keliru bahwa gaya ini berbanding terbalik dengan kuadrat jarak."
+    },
+    {
+      "id": "08c-09",
+      "level": "OSP",
+      "teks": "Gambar menunjukkan empat lintasan partikel yang masuk dari bawah ke dalam medan magnet homogen (arah masuk bidang gambar) dengan kelajuan sama. Partikel-partikel itu adalah proton, deuteron (inti ²H, massa dua kali proton, muatan +e), neutron, dan ion H⁻ (massa hampir sama dengan proton, muatan −e). Pasangan lintasan dan partikel yang benar adalah ....",
+      "opsi": [
+        "1 deuteron, 2 proton, 3 neutron, 4 ion H⁻",
+        "1 proton, 2 deuteron, 3 neutron, 4 ion H⁻",
+        "1 ion H⁻, 2 deuteron, 3 neutron, 4 proton",
+        "1 proton, 2 neutron, 3 deuteron, 4 ion H⁻"
+      ],
+      "kunci": 1,
+      "pembahasan": "Gaya F = qv × B pada muatan positif yang bergerak ke atas dalam medan masuk bidang mengarah ke kiri, sehingga partikel positif membelok ke kiri dan partikel negatif ke kanan; neutron tidak bermuatan sehingga lurus. Jari-jari lintasan r = mv/(qB), sehingga dengan muatan dan kelajuan yang sama, deuteron yang massanya dua kali proton memiliki jari-jari dua kali. Jadi lintasan 1 proton, 2 deuteron, 3 neutron, dan 4 ion H⁻.",
+      "gambar": {
+        "file": "08c-09.png",
+        "alt": "Empat lintasan partikel dalam medan magnet masuk bidang: lintasan 1 dan 2 membelok ke kiri dengan jari-jari kecil dan besar, lintasan 3 lurus, lintasan 4 membelok ke kanan"
+      }
+    },
+    {
+      "id": "08c-10",
+      "level": "OSP",
+      "teks": "Sebuah motor listrik arus searah berputar searah jarum jam. Perhatikan tindakan berikut.\n(1) Membalik kutub baterai\n(2) Membalik posisi kutub-kutub magnet tetap\n(3) Membalik kutub baterai sekaligus membalik posisi kutub magnet\n(4) Menambah jumlah lilitan kumparan\nTindakan yang masing-masing dapat membuat motor berputar berlawanan arah jarum jam adalah ....",
+      "opsi": [
+        "(1), (2), dan (3)",
+        "(3) saja",
+        "(2) dan (4)",
+        "(1) dan (2)"
+      ],
+      "kunci": 3,
+      "pembahasan": "Arah gaya Lorentz pada sisi kumparan bergantung pada arah arus dan arah medan. Membalik salah satunya (tindakan 1 atau 2) membalik arah gaya sehingga putaran berbalik. Membalik keduanya sekaligus membuat arah gaya kembali seperti semula, sedangkan menambah lilitan hanya memperbesar momen gaya tanpa mengubah arah putaran."
+    },
+    {
+      "id": "08c-11",
+      "level": "OSP",
+      "teks": "Sebuah solenoida panjangnya 20 cm terdiri atas 400 lilitan dan dialiri arus 2 A. Solenoida itu kemudian diregangkan menjadi 40 cm tanpa mengubah jumlah lilitan, lalu arusnya diubah menjadi 3 A. Perbandingan induksi magnetik di pusat solenoida sesudah dan sebelum perubahan adalah ....",
+      "opsi": [
+        "3 : 1",
+        "1 : 3",
+        "3 : 4",
+        "4 : 3"
+      ],
+      "kunci": 2,
+      "pembahasan": "Induksi magnetik di pusat solenoida panjang B = μ₀NI/L. Sebelum: B₁ ∝ 400 × 2/0,2 = 4.000; sesudah: B₂ ∝ 400 × 3/0,4 = 3.000. Perbandingannya 3.000 : 4.000 = 3 : 4. Jawaban 3 : 1 muncul jika panjang solenoida dianggap tidak berpengaruh dan arus dianggap naik tiga kali."
+    },
+    {
+      "id": "08c-12",
+      "level": "OSP",
+      "teks": "Seutas kawat vertikal panjang dialiri arus 3 A ke atas. Sebuah kompas diletakkan di tanah 2 cm di sebelah utara kawat. Komponen horizontal medan magnet Bumi di tempat itu 3 × 10⁻⁵ T ke utara dan μ₀ = 4π × 10⁻⁷ Wb/(A m). Kutub utara jarum kompas akan menunjuk ke arah ....",
+      "opsi": [
+        "barat laut",
+        "timur laut",
+        "barat",
+        "utara"
+      ],
+      "kunci": 0,
+      "pembahasan": "Medan dari kawat di jarak 2 cm: B = μ₀I/(2πa) = 2 × 10⁻⁷ × 3/0,02 = 3 × 10⁻⁵ T. Dengan kaidah genggaman tangan kanan untuk arus ke atas, medan di sebelah utara kawat mengarah ke barat. Resultan medan 3 × 10⁻⁵ T ke utara dan 3 × 10⁻⁵ T ke barat mengarah ke barat laut (45° dari utara). Jawaban barat mengabaikan medan magnet Bumi."
+    },
+    {
+      "id": "08c-13",
+      "level": "OSN",
+      "teks": "Pada sebuah selektor kecepatan, dua keping sejajar berjarak 1 cm diberi beda potensial 200 V sehingga timbul medan listrik homogen. Di antara keping terdapat medan magnet 0,1 T yang tegak lurus medan listrik dan arah gerak partikel. Pernyataan yang benar tentang partikel yang keluar lurus dari selektor adalah ....",
+      "opsi": [
+        "Hanya partikel berkelajuan 2 × 10⁵ m/s yang lurus, apa pun muatan dan massanya",
+        "Hanya partikel positif berkelajuan 2 × 10⁵ m/s yang lurus, partikel negatif selalu dibelokkan",
+        "Hanya partikel berkelajuan 2 × 10³ m/s yang lurus, apa pun muatan dan massanya",
+        "Partikel bermassa lebih besar memerlukan kelajuan lebih besar agar lurus"
+      ],
+      "kunci": 0,
+      "pembahasan": "Medan listrik E = V/d = 200 ÷ 0,01 = 2 × 10⁴ V/m. Partikel lurus jika gaya listrik dan gaya magnet seimbang: qE = qvB, sehingga v = E/B = 2 × 10⁴ ÷ 0,1 = 2 × 10⁵ m/s. Muatan q saling menghapus, jadi syarat ini tidak bergantung pada besar maupun tanda muatan, dan massa tidak muncul dalam persamaan. Untuk partikel negatif, kedua gaya sama-sama berbalik arah sehingga tetap seimbang."
+    },
+    {
+      "id": "08c-14",
+      "level": "OSN",
+      "teks": "Ion ¹²C⁺ dan ¹⁴C⁺ keluar dari selektor kecepatan dengan kelajuan sama, lalu masuk tegak lurus ke medan magnet homogen sebuah spektrometer massa. Setelah menempuh setengah lingkaran, keduanya menumbuk detektor. Jika jari-jari lintasan ion ¹²C⁺ 15 cm, jarak antara kedua titik tumbukan pada detektor adalah ....",
+      "opsi": [
+        "2,5 cm",
+        "10 cm",
+        "5 cm",
+        "35 cm"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jari-jari lintasan r = mv/(qB) sebanding dengan massa karena v, q, dan B sama. Jadi r(¹⁴C) = 15 × 14/12 = 17,5 cm. Titik tumbukan berjarak satu diameter dari celah masuk, yaitu 30 cm dan 35 cm, sehingga jaraknya 5 cm. Jawaban 2,5 cm hanya selisih jari-jari, bukan selisih diameter."
+    },
+    {
+      "id": "08c-15",
+      "level": "OSN",
+      "teks": "Sebuah magnet U diletakkan di atas timbangan digital. Seutas kawat horizontal sepanjang 10 cm dijepit pada statif sehingga melintang di celah magnet tanpa menyentuhnya. Tanpa arus, timbangan menunjukkan 200,0 g. Saat kawat dialiri arus 5 A, timbangan menunjukkan 202,0 g. Jika g = 10 m/s², besar medan magnet di celah dan pembacaan timbangan jika arus dibalik serta diperbesar menjadi 10 A adalah ....",
+      "opsi": [
+        "0,04 T dan 204,0 g",
+        "0,04 T dan 196,0 g",
+        "0,4 T dan 196,0 g",
+        "0,04 T dan 198,0 g"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kenaikan 2,0 g berarti magnet mendapat gaya ke bawah 0,002 × 10 = 0,02 N, yang merupakan pasangan reaksi dari gaya magnetik ke atas pada kawat. Maka B = F/(IL) = 0,02 ÷ (5 × 0,1) = 0,04 T. Jika arus dibalik dan dijadikan 10 A, gaya menjadi 0,04 N ke atas pada magnet, sehingga timbangan berkurang 4,0 g menjadi 196,0 g. Nilai 0,4 T muncul dari kesalahan mengubah gram ke kilogram."
+    },
+    {
+      "id": "08c-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah kumparan melingkar terdiri atas 50 lilitan dengan jari-jari 10 cm dan dialiri arus 2 A. Induksi magnetik di pusat kumparan adalah .... (μ₀ = 4π × 10⁻⁷ Wb/A m)",
+      "opsi": [
+        "1,26 × 10⁻³ T",
+        "1,26 × 10⁻⁵ T",
+        "2,00 × 10⁻⁴ T",
+        "6,28 × 10⁻⁴ T"
+      ],
+      "kunci": 3,
+      "pembahasan": "B = μ₀IN/(2a) = 4π × 10⁻⁷ × 2 × 50/(2 × 0,1) = 2π × 10⁻⁴ ≈ 6,28 × 10⁻⁴ T. Nilai 1,26 × 10⁻³ T muncul jika angka 2 pada penyebut dilupakan, dan 1,26 × 10⁻⁵ T muncul jika jumlah lilitan tidak dimasukkan. Nilai 2,00 × 10⁻⁴ T muncul jika memakai rumus kawat lurus."
+    },
+    {
+      "id": "08c-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Solenoida sepanjang 50 cm memiliki 1.000 lilitan dan dialiri arus 1 A. Induksi magnetik di salah satu ujung solenoida adalah .... (μ₀ = 4π × 10⁻⁷ Wb/A m)",
+      "opsi": [
+        "8π × 10⁻⁴ T",
+        "4π × 10⁻⁴ T",
+        "2π × 10⁻⁴ T",
+        "16π × 10⁻⁴ T"
+      ],
+      "kunci": 1,
+      "pembahasan": "Di pusat solenoida B = μ₀IN/L = 4π × 10⁻⁷ × 1 × 1.000/0,5 = 8π × 10⁻⁴ T. Di ujungnya medan tinggal setengah, yaitu μ₀IN/(2L) = 4π × 10⁻⁴ T. Jawaban 8π × 10⁻⁴ T adalah medan di pusat, bukan di ujung."
+    },
+    {
+      "id": "08c-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah toroida memiliki 500 lilitan dengan jari-jari rata-rata 10 cm dan dialiri arus 2 A. Induksi magnetik di dalam rongga toroida adalah .... (μ₀ = 4π × 10⁻⁷ Wb/A m)",
+      "opsi": [
+        "2 × 10⁻⁵ T",
+        "6,28 × 10⁻³ T",
+        "2 × 10⁻³ T",
+        "1 × 10⁻³ T"
+      ],
+      "kunci": 2,
+      "pembahasan": "B = μ₀IN/(2πr) = 2 × 10⁻⁷ × 2 × 500/0,1 = 2 × 10⁻³ T. Nilai 6,28 × 10⁻³ T muncul jika memakai rumus pusat kawat melingkar μ₀IN/(2a), sedangkan 2 × 10⁻⁵ T muncul jika jari-jari tidak diubah ke meter."
+    },
+    {
+      "id": "08c-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah partikel alfa (muatan 3,2 × 10⁻¹⁹ C) bergerak dengan kelajuan 2 × 10⁶ m/s tegak lurus medan magnet homogen 0,5 T. Besar gaya magnetik pada partikel tersebut adalah ....",
+      "opsi": [
+        "3,2 × 10⁻¹³ N",
+        "1,6 × 10⁻¹³ N",
+        "6,4 × 10⁻¹³ N",
+        "1,3 × 10⁻¹² N"
+      ],
+      "kunci": 0,
+      "pembahasan": "F = qvB sin 90° = 3,2 × 10⁻¹⁹ × 2 × 10⁶ × 0,5 = 3,2 × 10⁻¹³ N. Muatan alfa 2e, bukan e, sehingga nilai 1,6 × 10⁻¹³ N keliru. Nilai 6,4 × 10⁻¹³ N muncul jika faktor 0,5 pada B terlupakan, dan 1,3 × 10⁻¹² N muncul jika muatan alfa dikira 4e mengikuti nomor massanya."
+    },
+    {
+      "id": "08c-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah elektron bergerak ke arah utara di dalam medan magnet homogen yang arahnya vertikal ke atas. Arah gaya magnetik pada elektron adalah ....",
+      "opsi": [
+        "ke barat",
+        "ke timur",
+        "vertikal ke atas",
+        "ke selatan"
+      ],
+      "kunci": 0,
+      "pembahasan": "Untuk muatan positif: ibu jari ke utara (arah v), keempat jari ke atas (arah B), telapak tangan mendorong ke timur. Elektron bermuatan negatif sehingga arah gayanya dibalik, yaitu ke barat. Jawaban timur berlaku untuk proton, sedangkan gaya magnetik tidak mungkin searah B atau searah v."
+    },
+    {
+      "id": "08c-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dua kawat lurus sejajar yang sangat panjang berjarak 1 m di ruang hampa dialiri arus yang sama besar. Gaya per meter yang dialami setiap kawat 8 × 10⁻⁷ N. Kuat arus pada setiap kawat adalah ....",
+      "opsi": [
+        "4 A",
+        "1 A",
+        "2 A",
+        "8 A"
+      ],
+      "kunci": 2,
+      "pembahasan": "F/L = μ₀I²/(2πa) = 2 × 10⁻⁷ × I²/1 = 8 × 10⁻⁷, sehingga I² = 4 dan I = 2 A. Inilah dasar definisi lama satu ampere (2 × 10⁻⁷ N/m untuk 1 A). Nilai 4 A muncul jika lupa menarik akar, karena gaya sebanding dengan hasil kali kedua arus."
+    },
+    {
+      "id": "08c-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah proton bergerak dengan kelajuan 4,8 × 10⁵ m/s tegak lurus medan magnet homogen 0,5 T. Jari-jari lintasan proton adalah .... (m p = 1,67 × 10⁻²⁷ kg, e = 1,6 × 10⁻¹⁹ C)",
+      "opsi": [
+        "2,0 cm",
+        "1,0 cm",
+        "0,5 cm",
+        "10 cm"
+      ],
+      "kunci": 1,
+      "pembahasan": "Gaya Lorentz menjadi gaya sentripetal, sehingga r = mv/(qB) = 1,67 × 10⁻²⁷ × 4,8 × 10⁵/(1,6 × 10⁻¹⁹ × 0,5) ≈ 1,0 × 10⁻² m = 1,0 cm. Nilai 2,0 cm adalah diameter lintasan, bukan jari-jarinya."
+    },
+    {
+      "id": "08c-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kumparan motor berukuran 10 cm × 5 cm memiliki 100 lilitan, dialiri arus 0,4 A, dan berada dalam medan magnet 0,5 T. Momen gaya maksimum pada kumparan adalah ....",
+      "opsi": [
+        "1.000 N m",
+        "0,05 N m",
+        "0,001 N m",
+        "0,1 N m"
+      ],
+      "kunci": 3,
+      "pembahasan": "Luas A = 0,10 × 0,05 = 5 × 10⁻³ m², sehingga τ maks = NBIA = 100 × 0,5 × 0,4 × 5 × 10⁻³ = 0,1 N m. Nilai 1.000 N m muncul jika luas dalam cm² tidak diubah ke m², dan 0,001 N m muncul jika jumlah lilitan dilupakan."
+    },
+    {
+      "id": "08c-24",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang magnet dan medan magnet berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Di luar magnet, garis medan magnet keluar dari kutub selatan dan masuk ke kutub utara.",
+        "Garis-garis medan magnet selalu membentuk lintasan tertutup.",
+        "Di dekat kutub utara geografis Bumi terdapat kutub utara magnet Bumi.",
+        "Medan magnet dapat ditimbulkan oleh muatan listrik yang bergerak."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena di luar magnet garis medan keluar dari kutub utara dan masuk ke kutub selatan. Pernyataan (2) benar karena kutub utara dan selatan tidak dapat dipisahkan. Pernyataan (3) salah: ujung utara jarum kompas tertarik ke utara, jadi di dekat kutub utara geografis terdapat kutub selatan magnet Bumi. Pernyataan (4) benar, sesuai percobaan Oersted. Jadi (2) dan (4) benar."
+    },
+    {
+      "id": "08c-25",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang gaya magnetik berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Muatan yang diam di dalam medan magnet tidak mengalami gaya magnetik.",
+        "Kawat berarus yang sejajar dengan arah medan magnet tidak mengalami gaya magnetik.",
+        "Gaya magnetik pada muatan yang bergerak selalu tegak lurus terhadap kecepatannya.",
+        "Gaya magnetik dapat menambah kelajuan muatan yang bergerak di dalam medan magnet."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena F = qvB sin θ bernilai nol jika v = 0. Pernyataan (2) benar karena sin 0° = 0. Pernyataan (3) benar, gaya magnetik selalu tegak lurus v dan B. Pernyataan (4) salah: karena tegak lurus kecepatan, gaya magnetik tidak melakukan usaha sehingga hanya membelokkan arah, tidak mengubah kelajuan. Jadi (1), (2), dan (3) benar."
+    },
+    {
+      "id": "08c-26",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Jarum kompas yang diletakkan di dekat kawat berarus kuat menyimpang dari arah utara.",
+      "alasan": "Garis medan magnet di sekitar magnet batang keluar dari kutub utaranya.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: arus menimbulkan medan magnet melingkar di sekitar kawat, dan medan ini membelokkan jarum kompas seperti pada percobaan Oersted. Alasan juga benar, tetapi alasan itu menjelaskan bentuk medan magnet batang, bukan penyebab kompas menyimpang di dekat kawat berarus. Jadi keduanya benar tetapi tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "08c-27",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Induksi magnetik di pusat sebuah solenoida bertambah besar jika arus yang mengalir diperbesar.",
+      "alasan": "Induksi magnetik di pusat solenoida berbanding terbalik dengan jumlah lilitannya.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena B = μ₀IN/L sebanding dengan arus I. Alasan salah: menurut rumus yang sama, B sebanding dengan jumlah lilitan N (untuk panjang tetap), bukan berbanding terbalik. Yang berbanding terbalik dengan B adalah panjang solenoida L."
+    },
+    {
+      "id": "08c-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seutas kawat lurus panjang dialiri arus 6 A. Induksi magnetik sebesar 3 × 10⁻⁵ T terdapat pada jarak .... dari kawat. (μ₀ = 4π × 10⁻⁷ Wb/A m)",
+      "opsi": [
+        "40 cm",
+        "25 cm",
+        "4 cm",
+        "2 cm"
+      ],
+      "kunci": 2,
+      "pembahasan": "Dari B = μ₀I/(2πa) diperoleh a = 2 × 10⁻⁷ × 6/(3 × 10⁻⁵) = 0,04 m = 4 cm. Nilai 25 cm muncul jika memakai μ₀I/a tanpa 2π, dan 40 cm muncul karena salah konversi meter ke sentimeter."
+    },
+    {
+      "id": "08c-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seutas kawat dibentuk menjadi setengah lingkaran berjari-jari 5 cm dan dialiri arus 10 A. Induksi magnetik di pusat setengah lingkaran tersebut adalah .... (μ₀ = 4π × 10⁻⁷ Wb/A m)",
+      "opsi": [
+        "1,26 × 10⁻⁴ T",
+        "3,14 × 10⁻⁵ T",
+        "2,00 × 10⁻⁵ T",
+        "6,28 × 10⁻⁵ T"
+      ],
+      "kunci": 3,
+      "pembahasan": "Untuk lingkaran penuh B = μ₀I/(2a) = 4π × 10⁻⁷ × 10/0,1 = 4π × 10⁻⁵ T. Setengah lingkaran memberi separuhnya, yaitu 2π × 10⁻⁵ ≈ 6,28 × 10⁻⁵ T. Nilai 1,26 × 10⁻⁴ T adalah medan lingkaran penuh, sedangkan 3,14 × 10⁻⁵ T muncul jika dibagi dua dua kali."
+    },
+    {
+      "id": "08c-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dua kawat lurus panjang sejajar berjarak 20 cm dialiri arus 2 A dan 6 A yang searah. Letak titik yang induksi magnetiknya nol adalah ....",
+      "opsi": [
+        "5 cm dari kawat 2 A, di antara kedua kawat",
+        "15 cm dari kawat 2 A, di antara kedua kawat",
+        "10 cm dari kawat 2 A, di luar kedua kawat",
+        "7,3 cm dari kawat 2 A, di antara kedua kawat"
+      ],
+      "kunci": 0,
+      "pembahasan": "Untuk arus searah, medan kedua kawat berlawanan arah di daerah antara keduanya, sehingga titik nol ada di antara kawat, dekat arus yang lebih kecil. Syaratnya 2/x = 6/(0,2 − x), sehingga 0,4 − 2x = 6x dan x = 0,05 m = 5 cm dari kawat 2 A. Jawaban 10 cm di luar kedua kawat berlaku untuk arus berlawanan, dan 7,3 cm muncul jika medan dianggap berbanding terbalik dengan kuadrat jarak."
+    },
+    {
+      "id": "08c-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tiga kawat lurus panjang P, Q, dan R sejajar dan terletak pada satu bidang dengan urutan P, Q, R. Jarak PQ = 10 cm dan QR = 20 cm. Arus pada P 5 A dan pada Q 2 A searah, sedangkan arus pada R 8 A berlawanan arah dengan arus Q. Gaya per satuan panjang pada kawat Q adalah .... (μ₀ = 4π × 10⁻⁷ Wb/A m)",
+      "opsi": [
+        "4,0 × 10⁻⁶ N/m ke arah P",
+        "3,6 × 10⁻⁵ N/m ke arah P",
+        "3,6 × 10⁻⁵ N/m ke arah R",
+        "4,0 × 10⁻⁶ N/m ke arah R"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dari P (searah, tarik-menarik): 2 × 10⁻⁷ × 5 × 2/0,1 = 2,0 × 10⁻⁵ N/m ke arah P. Dari R (berlawanan, tolak-menolak): 2 × 10⁻⁷ × 8 × 2/0,2 = 1,6 × 10⁻⁵ N/m, mendorong Q menjauhi R, yaitu juga ke arah P. Kedua gaya searah sehingga totalnya 3,6 × 10⁻⁵ N/m ke arah P. Nilai 4,0 × 10⁻⁶ N/m muncul jika kedua gaya dianggap berlawanan arah."
+    },
+    {
+      "id": "08c-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah proton bergerak melingkar di dalam medan magnet homogen 0,5 T. Frekuensi putaran proton dan pengaruh kelajuan terhadap frekuensi tersebut adalah .... (m p = 1,67 × 10⁻²⁷ kg, e = 1,6 × 10⁻¹⁹ C)",
+      "opsi": [
+        "7,6 MHz, bertambah jika kelajuan proton bertambah",
+        "7,6 MHz, tidak bergantung pada kelajuan proton",
+        "48 MHz, tidak bergantung pada kelajuan proton",
+        "48 MHz, bertambah jika kelajuan proton bertambah"
+      ],
+      "kunci": 1,
+      "pembahasan": "f = qB/(2πm) = 1,6 × 10⁻¹⁹ × 0,5/(2π × 1,67 × 10⁻²⁷) ≈ 7,6 × 10⁶ Hz. Rumus ini tidak memuat kelajuan: proton yang lebih cepat menempuh lingkaran lebih besar dalam waktu yang sama, dan sifat inilah yang dipakai siklotron. Nilai 48 MHz muncul jika faktor 2π dilupakan."
+    },
+    {
+      "id": "08c-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah siklotron mempercepat proton di dalam medan magnet 1 T. Jari-jari elektrode D siklotron 0,5 m. Energi kinetik maksimum proton saat keluar adalah .... (m p = 1,67 × 10⁻²⁷ kg, e = 1,6 × 10⁻¹⁹ C)",
+      "opsi": [
+        "1,9 × 10⁻¹² J",
+        "3,8 × 10⁻¹² J",
+        "7,7 × 10⁻¹² J",
+        "9,6 × 10⁻¹³ J"
+      ],
+      "kunci": 0,
+      "pembahasan": "EK maks = q²B²R²/(2m) = (1,6 × 10⁻¹⁹)² × 1² × 0,5²/(2 × 1,67 × 10⁻²⁷) ≈ 1,9 × 10⁻¹² J, sekitar 12 MeV. Nilai 3,8 × 10⁻¹² J muncul jika angka 2 pada penyebut dilupakan, dan 7,7 × 10⁻¹² J muncul jika diameter 1 m dipakai sebagai jari-jari."
+    },
+    {
+      "id": "08c-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah proton dan sebuah partikel alfa (muatan 2e, massa 4 kali massa proton) masing-masing dipercepat dari diam oleh beda potensial yang sama, lalu masuk tegak lurus ke medan magnet homogen yang sama. Jika jari-jari lintasan proton 10 cm, jari-jari lintasan partikel alfa adalah ....",
+      "opsi": [
+        "20,0 cm",
+        "10,0 cm",
+        "7,1 cm",
+        "14,1 cm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Setelah dipercepat, r = (1/B)√(2mV/q), jadi r sebanding dengan √(m/q). Untuk alfa √(4/2) = √2 kali proton, sehingga r = 10√2 ≈ 14,1 cm. Jawaban 20 cm berlaku jika keduanya masuk dengan kelajuan yang sama (r sebanding m/q), padahal di sini yang sama adalah beda potensialnya."
+    },
+    {
+      "id": "08c-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebatang kawat lurus mendatar bermassa 20 g dan panjang 40 cm berada dalam medan magnet homogen mendatar 0,5 T yang tegak lurus kawat. Agar kawat melayang diam, kuat arus yang harus dialirkan adalah .... (g = 10 m/s²)",
+      "opsi": [
+        "10 A",
+        "0,1 A",
+        "1 A",
+        "1.000 A"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gaya magnetik ke atas harus mengimbangi berat: BIL = mg, sehingga I = 0,02 × 10/(0,5 × 0,4) = 1 A. Arah arus harus dipilih sehingga kaidah telapak tangan kanan memberi gaya ke atas. Nilai 1.000 A muncul jika massa tetap dalam gram."
+    },
+    {
+      "id": "08c-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah sensor magnet mengukur induksi magnetik di sekitar kawat lurus panjang berarus dengan hasil berikut.\nJarak dari kawat (cm): 2; 4; 5; 8\nB (μT): 60; 30; 24; 15\nKuat arus pada kawat dan induksi magnetik pada jarak 10 cm berturut-turut adalah .... (μ₀ = 4π × 10⁻⁷ Wb/A m)",
+      "opsi": [
+        "6 A dan 2,4 μT",
+        "600 A dan 12 μT",
+        "3 A dan 12 μT",
+        "6 A dan 12 μT"
+      ],
+      "kunci": 3,
+      "pembahasan": "Hasil kali B × a selalu tetap (60 × 2 = 30 × 4 = 24 × 5 = 15 × 8 = 120 μT cm), jadi B berbanding terbalik dengan jarak. Dari B = 2 × 10⁻⁷ I/a: I = 60 × 10⁻⁶ × 0,02/(2 × 10⁻⁷) = 6 A, dan pada 10 cm B = 120/10 = 12 μT. Nilai 2,4 μT muncul jika B dianggap berbanding terbalik dengan kuadrat jarak, dan 600 A muncul jika jarak tidak diubah ke meter."
+    },
+    {
+      "id": "08c-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah proton masuk ke medan magnet homogen 0,5 T dengan kelajuan 2 × 10⁶ m/s yang membentuk sudut 60° terhadap arah medan, sehingga lintasannya berbentuk spiral (heliks). Jarak antarputaran (kisar) heliks tersebut sekitar .... (m p = 1,67 × 10⁻²⁷ kg, e = 1,6 × 10⁻¹⁹ C)",
+      "opsi": [
+        "23 cm",
+        "26 cm",
+        "13 cm",
+        "3,6 cm"
+      ],
+      "kunci": 2,
+      "pembahasan": "Periode putaran T = 2πm/(qB) = 2π × 1,67 × 10⁻²⁷/(1,6 × 10⁻¹⁹ × 0,5) ≈ 1,31 × 10⁻⁷ s. Komponen kecepatan sejajar medan v cos 60° = 1 × 10⁶ m/s, sehingga kisar p = 1 × 10⁶ × 1,31 × 10⁻⁷ ≈ 0,13 m = 13 cm. Nilai 23 cm muncul jika memakai v sin 60°, 26 cm jika memakai kelajuan penuh, dan 3,6 cm adalah jari-jari heliks."
+    },
+    {
+      "id": "08c-38",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Sebuah partikel bermuatan bergerak melingkar beraturan di dalam medan magnet homogen dengan kecepatan tegak lurus medan. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Jika kelajuannya dijadikan dua kali, periode putarannya menjadi dua kali.",
+        "Jika medan magnetnya dijadikan dua kali, jari-jari lintasannya menjadi dua kali.",
+        "Selama bergerak melingkar, energi kinetik partikel terus bertambah.",
+        "Jika massanya dua kali dengan muatan dan kelajuan tetap, jari-jari lintasannya menjadi dua kali."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena T = 2πm/(qB) tidak bergantung pada kelajuan. Pernyataan (2) salah karena r = mv/(qB) berbanding terbalik dengan B, sehingga jari-jari menjadi setengahnya. Pernyataan (3) salah karena gaya magnetik tidak melakukan usaha, sehingga energi kinetik tetap. Pernyataan (4) benar karena r sebanding dengan m. Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "08c-39",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang motor listrik arus searah berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Komutator membalik arah arus dalam kumparan setiap setengah putaran.",
+        "Momen gaya pada kumparan paling besar ketika bidang kumparan tegak lurus medan magnet.",
+        "Menambah jumlah lilitan memperbesar momen gaya pada arus yang sama.",
+        "Motor listrik mengubah energi gerak menjadi energi listrik."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar, komutator membuat momen gaya selalu mendorong ke arah yang sama. Pernyataan (2) salah: τ = NBIA sin θ dengan θ sudut antara normal kumparan dan B, sehingga saat bidang kumparan tegak lurus medan θ = 0 dan momen gayanya nol. Pernyataan (3) benar karena τ sebanding dengan N. Pernyataan (4) salah karena motor mengubah energi listrik menjadi energi gerak; kebalikannya adalah generator. Jadi (1) dan (3) benar."
+    },
+    {
+      "id": "08c-40",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Dua kawat lurus sejajar yang dialiri arus searah saling tarik-menarik.",
+      "alasan": "Medan magnet dari kawat pertama mengerjakan gaya Lorentz pada arus di kawat kedua yang arahnya menuju kawat pertama.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: kawat berarus searah saling tarik, kawat berarus berlawanan saling tolak. Alasan benar: kawat pertama membuat medan magnet di tempat kawat kedua, dan dengan kaidah telapak tangan kanan gaya pada arus kawat kedua mengarah ke kawat pertama (dan sebaliknya). Alasan ini tepat menjelaskan mengapa keduanya saling tarik, jadi keduanya berhubungan sebab akibat."
+    },
+    {
+      "id": "08c-41",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Di dalam medan magnet homogen, partikel bermuatan yang lebih cepat memerlukan waktu lebih lama untuk menempuh satu putaran penuh.",
+      "alasan": "Jari-jari lintasan partikel bermuatan di dalam medan magnet homogen sebanding dengan kelajuannya.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena periode T = 2πm/(qB) tidak bergantung pada kelajuan. Alasan benar: r = mv/(qB) sebanding dengan v. Partikel yang lebih cepat memang menempuh lingkaran yang lebih besar, tetapi kelajuannya juga lebih besar dengan perbandingan yang sama, sehingga waktu satu putarannya tetap."
+    },
+    {
+      "id": "08c-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah kawat melingkar berjari-jari 10 cm dialiri arus 5 A. Sebuah kawat lurus panjang terletak sebidang dengan lingkaran, berjarak 20 cm dari pusat lingkaran. Agar induksi magnetik di pusat lingkaran nol, kuat arus pada kawat lurus adalah .... (μ₀ = 4π × 10⁻⁷ Wb/A m)",
+      "opsi": [
+        "10 A",
+        "31,4 A",
+        "5 A",
+        "15,7 A"
+      ],
+      "kunci": 1,
+      "pembahasan": "Medan di pusat lingkaran μ₀I/(2a) = 4π × 10⁻⁷ × 5/0,2 = π × 10⁻⁵ T. Kawat lurus harus menghasilkan medan yang sama besar dan berlawanan arah: 2 × 10⁻⁷ × I/0,2 = π × 10⁻⁵, sehingga I = 10π ≈ 31,4 A. Nilai 15,7 A muncul jika jarak kawat lurus diambil 10 cm, dan 10 A muncul jika faktor π diabaikan."
+    },
+    {
+      "id": "08c-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah proton masuk tegak lurus ke daerah medan magnet homogen 0,5 T dan keluar dari daerah itu setelah menempuh seperempat lingkaran. Lama proton berada di dalam medan adalah .... (m p = 1,67 × 10⁻²⁷ kg, e = 1,6 × 10⁻¹⁹ C)",
+      "opsi": [
+        "3,3 × 10⁻⁸ s",
+        "1,3 × 10⁻⁷ s",
+        "6,6 × 10⁻⁸ s",
+        "1,6 × 10⁻⁸ s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Periode satu putaran T = 2πm/(qB) = 2π × 1,67 × 10⁻²⁷/(8 × 10⁻²⁰) ≈ 1,31 × 10⁻⁷ s. Seperempat lingkaran memerlukan T/4 ≈ 3,3 × 10⁻⁸ s, dan hasil ini tidak bergantung pada kelajuan proton. Nilai 1,3 × 10⁻⁷ s adalah satu putaran penuh, dan 6,6 × 10⁻⁸ s adalah setengah putaran."
+    },
+    {
+      "id": "08c-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah kawat lurus panjang dialiri arus 10 A. Sebuah loop persegi bersisi 10 cm yang dialiri arus 2 A terletak sebidang dengan kawat. Sisi loop yang terdekat sejajar kawat, berjarak 10 cm dari kawat, dan arusnya searah dengan arus kawat. Gaya magnetik total pada loop adalah .... (μ₀ = 4π × 10⁻⁷ Wb/A m)",
+      "opsi": [
+        "2 × 10⁻⁶ N menuju kawat",
+        "6 × 10⁻⁶ N menuju kawat",
+        "nol karena gaya pada sisi-sisi loop saling meniadakan",
+        "2 × 10⁻⁶ N menjauhi kawat"
+      ],
+      "kunci": 0,
+      "pembahasan": "Sisi dekat (searah, jarak 0,1 m) ditarik: F = 2 × 10⁻⁷ × 10 × 2 × 0,1/0,1 = 4 × 10⁻⁶ N. Sisi jauh (arus berlawanan, jarak 0,2 m) ditolak: F = 2 × 10⁻⁷ × 10 × 2 × 0,1/0,2 = 2 × 10⁻⁶ N. Gaya pada dua sisi yang tegak lurus kawat sama besar dan berlawanan, jadi resultannya 4 − 2 = 2 × 10⁻⁶ N menuju kawat. Resultan tidak nol karena medan kawat tidak homogen: sisi dekat merasakan medan yang lebih kuat."
+    },
+    {
+      "id": "08c-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah proton masuk tegak lurus ke sebuah daerah medan magnet homogen yang dibatasi dua bidang sejajar. Di dalam medan, jari-jari lintasan proton 10 cm. Sudut pembelokan arah proton ketika lebar daerah medan 5 cm, dan ketika lebar daerah medan 15 cm, berturut-turut adalah ....",
+      "opsi": [
+        "30° dan 90°",
+        "30° dan 180°",
+        "60° dan 180°",
+        "60° dan 90°"
+      ],
+      "kunci": 1,
+      "pembahasan": "Jika lebar d lebih kecil dari r, proton keluar di sisi seberang setelah menempuh busur dengan sin θ = d/r = 5/10 = 0,5, jadi θ = 30°. Jika lebar 15 cm lebih besar dari r, proton tidak mencapai sisi seberang; ia menempuh setengah lingkaran dan keluar kembali melalui bidang masuknya dengan arah berlawanan, sehingga dibelokkan 180°. Nilai 60° muncul jika memakai cos θ = d/r."
+    },
+    {
+      "id": "08c-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebatang logam bermassa 60 g dan panjang 30 cm diletakkan mendatar di atas dua rel licin yang miring 37° terhadap horizontal. Medan magnet homogen 0,5 T berarah vertikal ke atas. Agar batang diam, kuat arus yang dialirkan melalui batang adalah .... (g = 10 m/s², sin 37° = 0,6, cos 37° = 0,8)",
+      "opsi": [
+        "2,4 A",
+        "4 A",
+        "3 A",
+        "5 A"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gaya magnetik BIL berarah mendatar (tegak lurus B vertikal dan batang). Sepanjang bidang miring, komponennya BIL cos 37° harus mengimbangi komponen berat mg sin 37°, sehingga I = mg tan 37°/(BL) = 0,6 × 0,75/(0,5 × 0,3) = 3 A. Nilai 4 A muncul jika gaya magnetik disamakan langsung dengan berat, dan 2,4 A muncul jika komponen gaya magnetik diabaikan."
+    },
+    {
+      "id": "08c-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Dalam percobaan menentukan perbandingan muatan dan massa elektron (e/m), elektron dipercepat dari diam oleh beda potensial 200 V, lalu masuk tegak lurus ke medan magnet homogen 1,0 mT. Jari-jari lintasan elektron yang teramati 4,77 cm. Nilai e/m dari data ini adalah ....",
+      "opsi": [
+        "8,79 × 10¹⁰ C/kg",
+        "3,52 × 10¹¹ C/kg",
+        "8,39 × 10⁶ C/kg",
+        "1,76 × 10¹¹ C/kg"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dari eV = ½mv² dan r = mv/(eB) diperoleh e/m = 2V/(B²r²) = 2 × 200/((10⁻³)² × (0,0477)²) ≈ 1,76 × 10¹¹ C/kg, sesuai nilai yang diketahui. Nilai 8,79 × 10¹⁰ C/kg muncul jika faktor 2 dilupakan, sedangkan 3,52 × 10¹¹ C/kg muncul jika faktor 2 terhitung dua kali."
+    },
+    {
+      "id": "08c-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah elektron bergerak sejajar kawat lurus panjang berarus 10 A, searah dengan arus, pada jarak 2 cm dari kawat dengan kelajuan 1 × 10⁶ m/s. Besar dan arah gaya magnetik pada elektron adalah .... (μ₀ = 4π × 10⁻⁷ Wb/A m)",
+      "opsi": [
+        "1,6 × 10⁻¹⁷ N menuju kawat",
+        "1,6 × 10⁻¹⁷ N menjauhi kawat",
+        "1,6 × 10⁻¹⁵ N menjauhi kawat",
+        "nol karena elektron bergerak sejajar kawat"
+      ],
+      "kunci": 1,
+      "pembahasan": "Medan di tempat elektron B = 2 × 10⁻⁷ × 10/0,02 = 1 × 10⁻⁴ T, arahnya tegak lurus kecepatan elektron. F = evB = 1,6 × 10⁻¹⁹ × 10⁶ × 10⁻⁴ = 1,6 × 10⁻¹⁷ N. Muatan positif yang bergerak searah arus akan ditarik ke kawat (seperti dua arus searah), sehingga elektron justru didorong menjauhi kawat. Gaya tidak nol karena yang menentukan adalah sudut antara v dan B, bukan antara v dan kawat."
+    },
+    {
+      "id": "08c-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Ion ²⁰Ne⁺ dan ²²Ne⁺ dipercepat dari diam oleh beda potensial yang sama, lalu masuk tegak lurus ke medan magnet homogen sebuah spektrometer massa. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kedua ion memiliki energi kinetik yang sama ketika masuk ke medan magnet.",
+        "Ion ²⁰Ne⁺ bergerak lebih cepat daripada ion ²²Ne⁺ ketika masuk ke medan magnet.",
+        "Jari-jari lintasan ion ²²Ne⁺ lebih besar daripada jari-jari lintasan ion ²⁰Ne⁺.",
+        "Perbandingan jari-jari lintasan ion ²²Ne⁺ terhadap ion ²⁰Ne⁺ sama dengan √(22/20)."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena EK = qV dan muatan keduanya sama (+e). Pernyataan (2) benar karena dengan energi kinetik sama, ion yang lebih ringan lebih cepat. Pernyataan (3) benar karena r = (1/B)√(2mV/q) bertambah dengan massa. Pernyataan (4) benar karena r sebanding dengan √m untuk q, V, dan B yang sama. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "08c-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Induksi magnetik di dalam rongga sebuah toroida bernilai sama di semua titik, tidak bergantung pada jarak titik itu dari pusat toroida.",
+      "alasan": "Induksi magnetik di luar toroida ideal sama besar dengan induksi magnetik di dalam rongganya.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena B = μ₀IN/(2πr) berbanding terbalik dengan jarak r dari pusat toroida, sehingga sisi dalam rongga bermedan sedikit lebih kuat daripada sisi luarnya. Alasan juga salah: medan toroida ideal terkurung di dalam rongga, dan di luar toroida medannya praktis nol. Jadi pernyataan dan alasan keduanya salah."
+    }
+  ]
+}

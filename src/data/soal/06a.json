@@ -1,0 +1,678 @@
+{
+  "id": "06a",
+  "judul": "Getaran dan Pegas",
+  "soal": [
+    {
+      "id": "06a-01",
+      "level": "OSK",
+      "teks": "Sebuah bandul berayun bolak-balik di antara titik P dan titik R, dengan Q sebagai titik terendah. Waktu yang diperlukan bandul untuk bergerak dari P ke R adalah 0,4 s. Frekuensi ayunan bandul tersebut adalah ....",
+      "opsi": [
+        "2,5 Hz",
+        "0,625 Hz",
+        "1,25 Hz",
+        "0,8 Hz"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gerak dari P ke R baru setengah getaran, karena satu getaran penuh adalah P ke R lalu kembali ke P. Jadi T = 2 × 0,4 = 0,8 s dan f = 1/T = 1,25 Hz. Nilai 2,5 Hz muncul jika 0,4 s dianggap satu periode, sedangkan 0,8 Hz muncul karena periode dan frekuensi tertukar."
+    },
+    {
+      "id": "06a-02",
+      "level": "OSK",
+      "teks": "Panjang sebuah pegas tanpa beban adalah 20 cm. Ketika digantungi beban 150 g, panjangnya menjadi 23 cm. Jika beban diganti dengan beban 400 g dan pegas masih dalam batas elastis, panjang pegas menjadi ....",
+      "opsi": [
+        "28 cm",
+        "8 cm",
+        "61,3 cm",
+        "31 cm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pertambahan panjang sebanding dengan beban (hukum Hooke): 150 g menghasilkan Δx = 3 cm, sehingga 400 g menghasilkan Δx = 3 × 400/150 = 8 cm. Panjang pegas menjadi 20 + 8 = 28 cm. Angka 8 cm hanya pertambahan panjangnya, sedangkan 61,3 cm muncul jika panjang total (bukan pertambahan panjang) yang dianggap sebanding dengan beban."
+    },
+    {
+      "id": "06a-03",
+      "level": "OSK",
+      "teks": "Dua pegas identik disusun seri, lalu digantungi beban bermassa m. Kedua pegas yang sama kemudian disusun paralel dan digantungi beban yang sama. Perbandingan pertambahan panjang total susunan seri terhadap susunan paralel adalah ....",
+      "opsi": [
+        "1 : 4",
+        "2 : 1",
+        "1 : 1",
+        "4 : 1"
+      ],
+      "kunci": 3,
+      "pembahasan": "Untuk dua pegas identik berkonstanta k, susunan seri memiliki konstanta k/2, sedangkan susunan paralel 2k. Dengan beban sama, Δx = F/k, sehingga Δx seri : Δx paralel = (2/k) : (1/(2k)) = 4 : 1. Pengecoh 1 : 4 berasal dari anggapan bahwa susunan seri lebih kaku."
+    },
+    {
+      "id": "06a-04",
+      "level": "OSK",
+      "teks": "Perhatikan besaran-besaran berikut.\n(1) massa beban bandul\n(2) panjang tali bandul\n(3) percepatan gravitasi di tempat itu\n(4) simpangan awal (selama sudutnya kecil)\nBesaran yang memengaruhi periode bandul sederhana adalah ....",
+      "opsi": [
+        "(1) dan (2)",
+        "(2) dan (3)",
+        "(1), (2), dan (3)",
+        "(2), (3), dan (4)"
+      ],
+      "kunci": 1,
+      "pembahasan": "Periode bandul sederhana T = 2π√(L/g) hanya bergantung pada panjang tali dan percepatan gravitasi. Massa beban tidak muncul dalam rumus, dan untuk sudut kecil simpangan awal hampir tidak berpengaruh. Banyak siswa mengira beban yang lebih berat berayun lebih lambat, padahal tidak."
+    },
+    {
+      "id": "06a-05",
+      "level": "OSK",
+      "teks": "Sebuah beban yang digantung pada pegas bergetar naik turun tanpa gesekan. Pada saat beban melewati titik setimbangnya, keadaan beban adalah ....",
+      "opsi": [
+        "kecepatannya maksimum dan percepatannya nol",
+        "kecepatannya nol dan percepatannya maksimum",
+        "kecepatannya maksimum dan percepatannya maksimum",
+        "kecepatannya nol dan percepatannya nol"
+      ],
+      "kunci": 0,
+      "pembahasan": "Di titik setimbang simpangannya nol, sehingga gaya pemulih dan percepatannya juga nol. Seluruh energi berbentuk energi kinetik, jadi kecepatannya maksimum. Keadaan sebaliknya (kecepatan nol, percepatan maksimum) terjadi di simpangan terjauh."
+    },
+    {
+      "id": "06a-06",
+      "level": "OSK",
+      "teks": "Grafik berikut menunjukkan simpangan sebuah benda yang bergetar terhadap waktu. Amplitudo dan frekuensi getaran benda tersebut adalah ....",
+      "opsi": [
+        "8 cm dan 2 Hz",
+        "4 cm dan 0,5 Hz",
+        "4 cm dan 2 Hz",
+        "8 cm dan 1 Hz"
+      ],
+      "kunci": 2,
+      "pembahasan": "Amplitudo adalah simpangan terbesar dari titik setimbang, yaitu 4 cm (bukan 8 cm yang merupakan jarak puncak ke lembah). Satu getaran penuh selesai pada t = 0,5 s, jadi T = 0,5 s dan f = 1/T = 2 Hz. Nilai 0,5 Hz muncul jika periode dan frekuensi tertukar.",
+      "gambar": {
+        "file": "06a-06.png",
+        "alt": "Grafik simpangan y (cm) terhadap waktu t (s) berbentuk sinus dengan puncak di 4 cm dan lembah di minus 4 cm, digambar dari t = 0 sampai t = 1 s"
+      }
+    },
+    {
+      "id": "06a-07",
+      "level": "OSP",
+      "teks": "Sebuah pegas yang digantungi beban bertambah panjang 12 cm. Pegas itu kemudian dipotong menjadi dua bagian yang sama panjang, lalu kedua potongan dipasang paralel dan digantungi beban yang sama. Pertambahan panjang susunan baru adalah ....",
+      "opsi": [
+        "6 cm",
+        "3 cm",
+        "12 cm",
+        "24 cm"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pegas utuh setara dengan dua potongan identik yang tersusun seri, sehingga tiap potongan memiliki konstanta 2k. Dua potongan paralel memberi konstanta 2k + 2k = 4k. Dengan beban sama, pertambahan panjangnya menjadi 12/4 = 3 cm. Jawaban 6 cm muncul jika hanya memperhitungkan susunan paralel tanpa menyadari bahwa tiap potongan lebih kaku."
+    },
+    {
+      "id": "06a-08",
+      "level": "OSP",
+      "teks": "Sebuah beban bermassa m digantung pada pegas dan bergetar dengan periode 0,4 s. Ketika beban ditambah 300 g, periodenya menjadi 0,6 s. Massa m adalah ....",
+      "opsi": [
+        "600 g",
+        "120 g",
+        "400 g",
+        "240 g"
+      ],
+      "kunci": 3,
+      "pembahasan": "Periode pegas T = 2π√(m/k), sehingga T² sebanding dengan massa. (0,6/0,4)² = 2,25 = (m + 300)/m, maka 1,25m = 300 dan m = 240 g. Jawaban 600 g diperoleh jika periode dianggap sebanding langsung dengan massa."
+    },
+    {
+      "id": "06a-09",
+      "level": "OSP",
+      "teks": "Sebuah jam bandul berjalan tepat di Bumi. Jam itu dibawa ke sebuah planet yang percepatan gravitasinya seperempat percepatan gravitasi Bumi. Setelah 1 jam waktu sebenarnya berlalu di planet itu, jam bandul tersebut menunjukkan selang waktu ....",
+      "opsi": [
+        "30 menit",
+        "2 jam",
+        "15 menit",
+        "4 jam"
+      ],
+      "kunci": 0,
+      "pembahasan": "Karena T = 2π√(L/g), gravitasi seperempat kali membuat periode menjadi √4 = 2 kali lebih lama. Jam bandul menghitung jumlah ayunan, sehingga dalam 1 jam sebenarnya bandul hanya berayun setengah dari jumlah ayunan normal dan jam menunjukkan 30 menit. Jawaban 15 menit muncul jika periode dianggap sebanding dengan 1/g, bukan 1/√g."
+    },
+    {
+      "id": "06a-10",
+      "level": "OSP",
+      "teks": "Sebuah balok bermassa 0,5 kg diikatkan pada pegas mendatar dengan konstanta 200 N/m di atas lantai licin. Balok ditarik 10 cm dari titik setimbang lalu dilepaskan. Kelajuan balok saat simpangannya 6 cm adalah ....",
+      "opsi": [
+        "2,0 m/s",
+        "1,2 m/s",
+        "1,6 m/s",
+        "0,8 m/s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Dari kekekalan energi: ½kA² = ½ky² + ½mv², sehingga v = √(k/m) × √(A² − y²) = 20 × √(0,01 − 0,0036) = 20 × 0,08 = 1,6 m/s. Nilai 2,0 m/s adalah kelajuan maksimum di titik setimbang, sedangkan 1,2 m/s diperoleh dari ω × y yang tidak sesuai dengan kekekalan energi."
+    },
+    {
+      "id": "06a-11",
+      "level": "OSP",
+      "teks": "Grafik berikut menunjukkan hubungan gaya tarik F dengan pertambahan panjang Δx untuk pegas A dan pegas B. Kedua pegas disambung seri, lalu ujungnya digantungi beban yang beratnya 4 N. Pertambahan panjang total susunan pegas adalah ....",
+      "opsi": [
+        "1,3 cm",
+        "3 cm",
+        "4 cm",
+        "6 cm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dari grafik, pegas A bertambah 1 cm untuk setiap 2 N (k = 200 N/m) dan pegas B bertambah 1 cm untuk setiap 1 N (k = 100 N/m). Pada susunan seri, kedua pegas menahan gaya yang sama, yaitu 4 N, sehingga Δx = 2 cm + 4 cm = 6 cm. Nilai 1,3 cm adalah hasil untuk susunan paralel.",
+      "gambar": {
+        "file": "06a-11.png",
+        "alt": "Grafik gaya F (N) terhadap pertambahan panjang (cm) untuk dua pegas: garis pegas A lebih curam, melalui 2 N pada 1 cm; garis pegas B melalui 1 N pada 1 cm"
+      }
+    },
+    {
+      "id": "06a-12",
+      "level": "OSP",
+      "teks": "Sebuah bandul sederhana sepanjang 40 cm dan sebuah sistem pegas dengan beban 100 g digantung pada batang mendatar yang sama. Bandul diayunkan sehingga batang ikut bergetar sedikit dengan frekuensi ayunan bandul. Agar beban pada pegas ikut bergetar dengan amplitudo terbesar, konstanta pegas harus .... (g = 10 m/s²)",
+      "opsi": [
+        "25 N/m",
+        "2,5 N/m",
+        "0,25 N/m",
+        "4 N/m"
+      ],
+      "kunci": 1,
+      "pembahasan": "Amplitudo terbesar terjadi saat resonansi, yaitu ketika frekuensi alami pegas sama dengan frekuensi bandul. Syaratnya k/m = g/L, sehingga k = mg/L = 0,1 × 10 / 0,4 = 2,5 N/m. Nilai 25 N/m muncul jika rasio g/L tidak dikalikan dengan massa beban."
+    },
+    {
+      "id": "06a-13",
+      "level": "OSN",
+      "teks": "Seutas tali sepanjang 1,6 m digantung di titik O dan diberi beban kecil. Sebuah paku dipasang 1,2 m tepat di bawah O, seperti pada gambar. Saat bandul berayun ke kanan, tali tertahan paku sehingga bagian yang berayun hanya 0,4 m. Periode satu ayunan lengkap bandul (sudut simpangan kecil) adalah .... (g = 10 m/s², π = 3,14)",
+      "opsi": [
+        "2,51 s",
+        "1,26 s",
+        "1,88 s",
+        "1,99 s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Setengah ayunan di kiri memakai tali 1,6 m dan setengah ayunan di kanan memakai tali 0,4 m. T = ½ × 2π√(1,6/10) + ½ × 2π√(0,4/10) = π(0,4 + 0,2) = 0,6π ≈ 1,88 s. Nilai 2,51 s adalah periode tanpa paku, sedangkan 1,99 s salah karena memakai panjang rata-rata 1,0 m.",
+      "gambar": {
+        "file": "06a-13.png",
+        "alt": "Bandul dengan tali 1,6 m tergantung di titik O; sebuah paku berada 1,2 m di bawah O sehingga bagian tali di bawah paku sepanjang 0,4 m"
+      }
+    },
+    {
+      "id": "06a-14",
+      "level": "OSN",
+      "teks": "Seorang astronaut mengukur periode bandul sederhana di sebuah planet dan memperoleh data berikut.\nPanjang tali (cm): 20; 40; 60; 80\nPeriode (s): 1,40; 1,99; 2,43; 2,81\nDi planet itu ia lalu menggantungkan beban 2 kg pada pegas dengan konstanta 40 N/m. Pertambahan panjang pegas mendekati .... (π² ≈ 9,87)",
+      "opsi": [
+        "20 cm",
+        "49 cm",
+        "50 cm",
+        "8 cm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dari T = 2π√(L/g) diperoleh g = 4π²L/T². Untuk L = 0,4 m dan T = 1,99 s, g = 4 × 9,87 × 0,4 / 3,96 ≈ 4,0 m/s², dan data lain memberi hasil yang sama. Pertambahan panjang pegas Δx = mg/k = 2 × 4 / 40 = 0,2 m = 20 cm. Jawaban 49 cm dan 50 cm salah karena memakai gravitasi Bumi."
+    },
+    {
+      "id": "06a-15",
+      "level": "OSN",
+      "teks": "Beban 200 g digantung pada pegas sehingga pegas bertambah panjang 5 cm dalam keadaan setimbang. Beban kemudian ditarik 3 cm lagi ke bawah lalu dilepaskan. Perhatikan pernyataan berikut. (g = 10 m/s²)\n(1) Periode getarannya sekitar 0,44 s.\n(2) Kelajuan maksimum beban sekitar 0,42 m/s.\n(3) Gaya pegas terbesar selama bergetar adalah 1,2 N.\n(4) Di titik tertinggi, pegas dalam keadaan tertekan.\nPernyataan yang benar adalah ....",
+      "opsi": [
+        "(1), (2), dan (3)",
+        "(1) dan (2)",
+        "(2) dan (4)",
+        "(1) dan (3)"
+      ],
+      "kunci": 1,
+      "pembahasan": "k = mg/Δx = 2/0,05 = 40 N/m, sehingga T = 2π√(0,2/40) ≈ 0,44 s dan vmaks = A√(k/m) = 0,03 × √200 ≈ 0,42 m/s. Gaya pegas terbesar terjadi di titik terendah saat pegas bertambah 8 cm, yaitu 40 × 0,08 = 3,2 N; nilai 1,2 N hanya kA dan melupakan regangan awal akibat berat beban. Di titik tertinggi pegas masih bertambah 5 − 3 = 2 cm, jadi masih teregang, bukan tertekan."
+    },
+    {
+      "id": "06a-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seutas kawat dengan luas penampang 2 mm² dipakai untuk menggantung beban bermassa 40 kg. Jika g = 10 m/s², tegangan (stress) pada kawat adalah ....",
+      "opsi": [
+        "2 × 10⁷ Pa",
+        "2 × 10⁵ Pa",
+        "8 × 10⁸ Pa",
+        "2 × 10⁸ Pa"
+      ],
+      "kunci": 3,
+      "pembahasan": "Gaya tarik sama dengan berat beban, 40 × 10 = 400 N, dan luas penampang 2 mm² = 2 × 10⁻⁶ m². Tegangan σ = F ÷ A = 400 ÷ (2 × 10⁻⁶) = 2 × 10⁸ Pa. Nilai 2 × 10⁷ Pa muncul jika massa tidak dikalikan g, dan 2 × 10⁵ Pa muncul jika 1 mm² dianggap sama dengan 10⁻³ m²."
+    },
+    {
+      "id": "06a-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seutas kawat sepanjang 2 m bertambah panjang 1 mm ketika ditarik. Regangan kawat tersebut adalah ....",
+      "opsi": [
+        "5 × 10⁻⁴",
+        "5 × 10⁻¹",
+        "2 × 10³",
+        "2 × 10⁻³"
+      ],
+      "kunci": 0,
+      "pembahasan": "Regangan e = ΔL ÷ L₀ = 0,001 m ÷ 2 m = 5 × 10⁻⁴, tanpa satuan karena merupakan perbandingan dua panjang. Nilai 5 × 10⁻¹ muncul jika angka milimeter dan meter dibagi langsung tanpa disamakan satuannya, sedangkan 2 × 10³ adalah kebalikan regangan."
+    },
+    {
+      "id": "06a-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah pegas bertambah panjang 3 cm ketika ditarik dengan gaya 6 N. Energi potensial yang tersimpan di dalam pegas pada keadaan itu adalah ....",
+      "opsi": [
+        "0,18 J",
+        "9 J",
+        "0,045 J",
+        "0,09 J"
+      ],
+      "kunci": 3,
+      "pembahasan": "Energi potensial pegas Ep = ½FΔx = ½ × 6 × 0,03 = 0,09 J (atau k = 200 N/m dan Ep = ½ × 200 × 0,03² = 0,09 J). Nilai 0,18 J muncul jika faktor ½ dilupakan, padahal gaya pegas naik dari nol sehingga usahanya adalah luas segitiga. Nilai 9 J muncul jika pertambahan panjang tidak diubah ke meter."
+    },
+    {
+      "id": "06a-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Setelah gaya yang bekerja padanya dihilangkan, benda berikut yang tidak kembali ke bentuk semulanya adalah ....",
+      "opsi": [
+        "karet gelang yang ditarik",
+        "plastisin yang dipencet",
+        "per jok motor yang ditekan",
+        "bola basket yang dipantulkan"
+      ],
+      "kunci": 1,
+      "pembahasan": "Plastisin bersifat plastis: partikelnya bergeser ke posisi baru dan tetap di sana, sehingga bentuknya berubah permanen. Karet gelang, per jok motor, dan bola basket bersifat elastis selama gaya yang diberikan tidak melewati batas elastisnya."
+    },
+    {
+      "id": "06a-20",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang tegangan, regangan, dan modulus Young berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Modulus Young sebatang kawat baja bertambah jika kawatnya diperpanjang.",
+        "Regangan tidak memiliki satuan.",
+        "Dengan beban yang sama, kawat yang lebih tebal mengalami tegangan yang lebih besar.",
+        "Satuan modulus Young sama dengan satuan tegangan, yaitu pascal."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena modulus Young adalah ciri bahan dan tidak bergantung pada ukuran benda. Pernyataan (2) benar karena regangan adalah perbandingan dua panjang. Pernyataan (3) salah karena tegangan σ = F ÷ A, sehingga luas penampang yang lebih besar justru memberi tegangan lebih kecil. Pernyataan (4) benar karena E = σ ÷ e dan e tidak bersatuan, sehingga satuan E sama dengan satuan σ, yaitu Pa."
+    },
+    {
+      "id": "06a-21",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Sebuah beban yang digantung pada pegas melakukan gerak harmonik sederhana dengan amplitudo A. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Dalam satu periode, beban menempuh jarak 4A.",
+        "Di simpangan terjauh, kecepatan beban sesaat bernilai nol.",
+        "Frekuensi getaran sama dengan kebalikan periodenya.",
+        "Jika amplitudo diperbesar, periode getaran pegas ikut bertambah."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena satu getaran penuh dari A ke −A lalu kembali ke A menempuh jarak 4A. Pernyataan (2) benar karena di simpangan terjauh beban berbalik arah sehingga sesaat diam. Pernyataan (3) benar karena f = 1/T. Pernyataan (4) salah karena periode pegas T = 2π√(m/k) tidak memuat amplitudo."
+    },
+    {
+      "id": "06a-22",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Jarak antargaris skala pada neraca pegas dibuat sama besar.",
+      "alasan": "Pertambahan panjang pegas sebanding dengan gaya yang menariknya selama masih dalam batas elastis.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: skala neraca pegas di laboratorium sama jarak. Alasan benar, itulah hukum Hooke F = kΔx. Alasan menjelaskan pernyataan: karena Δx sebanding dengan F, setiap tambahan gaya yang sama menghasilkan tambahan panjang yang sama, sehingga jarak antargaris skalanya rata."
+    },
+    {
+      "id": "06a-23",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Bandul sederhana yang bebannya lebih berat berayun dengan periode yang lebih besar.",
+      "alasan": "Periode bandul sederhana bergantung pada panjang tali dan percepatan gravitasi.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah: massa beban tidak muncul dalam T = 2π√(L/g), jadi bandul berat dan bandul ringan dengan tali sama panjang memiliki periode sama. Alasan benar sesuai rumus tersebut."
+    },
+    {
+      "id": "06a-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah beban pada pegas bergetar naik turun sebanyak 40 getaran dalam 10 sekon. Jarak antara titik tertinggi dan titik terendah yang dicapai beban adalah 10 cm. Amplitudo dan frekuensi getaran beban adalah ....",
+      "opsi": [
+        "5 cm dan 4 Hz",
+        "10 cm dan 4 Hz",
+        "5 cm dan 0,25 Hz",
+        "10 cm dan 0,25 Hz"
+      ],
+      "kunci": 0,
+      "pembahasan": "Amplitudo adalah simpangan terbesar dari titik setimbang, yaitu setengah jarak titik tertinggi ke titik terendah: 10 ÷ 2 = 5 cm. Frekuensi f = n ÷ t = 40 ÷ 10 = 4 Hz. Angka 0,25 adalah periodenya dalam sekon, bukan frekuensi, dan 10 cm adalah dua kali amplitudo."
+    },
+    {
+      "id": "06a-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dua pegas dengan konstanta 100 N/m dan 300 N/m dipasang paralel, lalu digantungi beban 2 kg. Jika g = 10 m/s², pertambahan panjang susunan pegas adalah ....",
+      "opsi": [
+        "5 cm",
+        "10 cm",
+        "20 cm",
+        "26,7 cm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada susunan paralel konstanta pengganti k p = 100 + 300 = 400 N/m. Pertambahan panjang Δx = F ÷ k = 20 ÷ 400 = 0,05 m = 5 cm. Nilai 26,7 cm adalah hasil untuk susunan seri (k = 75 N/m), sedangkan 20 cm muncul jika hanya pegas 100 N/m yang dihitung."
+    },
+    {
+      "id": "06a-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Beban 400 g digantung pada pegas dengan konstanta 160 N/m lalu digetarkan. Periode getaran beban adalah ....",
+      "opsi": [
+        "0,1π s",
+        "0,05π s",
+        "0,2π s",
+        "40π s"
+      ],
+      "kunci": 0,
+      "pembahasan": "T = 2π√(m/k) = 2π√(0,4 ÷ 160) = 2π√0,0025 = 2π × 0,05 = 0,1π s ≈ 0,31 s. Nilai 0,05π s muncul jika faktor 2 dilupakan, dan 40π s muncul jika perbandingan m dan k dibalik."
+    },
+    {
+      "id": "06a-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah bandul sederhana memiliki panjang tali 2,5 m. Jika g = 10 m/s² dan π = 3,14, periode ayunan bandul untuk simpangan kecil adalah ....",
+      "opsi": [
+        "1,57 s",
+        "6,28 s",
+        "3,14 s",
+        "0,50 s"
+      ],
+      "kunci": 2,
+      "pembahasan": "T = 2π√(L/g) = 2 × 3,14 × √(2,5 ÷ 10) = 6,28 × 0,5 = 3,14 s. Nilai 1,57 s muncul jika akar dilupakan (6,28 × 0,25), 6,28 s jika faktor √(L/g) tidak dikalikan, dan 0,50 s hanyalah nilai √(L/g)."
+    },
+    {
+      "id": "06a-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah benda bergetar harmonik dengan amplitudo A. Energi kinetik benda sama dengan energi potensialnya ketika simpangannya ....",
+      "opsi": [
+        "0,50A",
+        "0,25A",
+        "sekitar 0,71A",
+        "sekitar 0,87A"
+      ],
+      "kunci": 2,
+      "pembahasan": "Ek = Ep berarti masing-masing bernilai setengah energi mekanik: ½ky² = ½ × ½kA², sehingga y = A ÷ √2 ≈ 0,71A. Pada y = 0,50A energi potensial baru ¼ energi mekanik, jadi Ek = 3Ep. Banyak siswa menebak setengah amplitudo karena lupa bahwa energi potensial sebanding dengan kuadrat simpangan."
+    },
+    {
+      "id": "06a-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Karet ketapel dengan konstanta 400 N/m ditarik sejauh 10 cm, lalu dilepaskan untuk melontarkan batu bermassa 40 g. Jika seluruh energi karet berubah menjadi energi kinetik batu, kelajuan batu saat lepas adalah ....",
+      "opsi": [
+        "7,1 m/s",
+        "14,1 m/s",
+        "10 m/s",
+        "100 m/s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Energi karet Ep = ½kΔx² = ½ × 400 × 0,1² = 2 J. Dari ½mv² = 2 J diperoleh v = √(2 × 2 ÷ 0,04) = √100 = 10 m/s. Nilai 14,1 m/s muncul jika faktor ½ pada energi pegas dilupakan, dan 100 m/s muncul jika lupa menarik akar."
+    },
+    {
+      "id": "06a-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seutas kawat sepanjang 2 m dan berdiameter 2 mm ditarik dengan gaya 314 N sehingga bertambah panjang 1 mm. Modulus Young bahan kawat adalah .... (π = 3,14)",
+      "opsi": [
+        "5 × 10¹⁰ Pa",
+        "8 × 10¹¹ Pa",
+        "2 × 10¹¹ Pa",
+        "2 × 10⁸ Pa"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jari-jari kawat 1 mm, sehingga A = 3,14 × (10⁻³)² = 3,14 × 10⁻⁶ m² dan σ = 314 ÷ (3,14 × 10⁻⁶) = 10⁸ Pa. Regangan e = 0,001 ÷ 2 = 5 × 10⁻⁴, sehingga E = σ ÷ e = 2 × 10¹¹ Pa (sesuai baja). Nilai 5 × 10¹⁰ Pa muncul jika diameter dipakai sebagai jari-jari, dan 2 × 10⁸ Pa muncul jika pertambahan panjang tidak diubah ke meter."
+    },
+    {
+      "id": "06a-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pegas P dan pegas Q, masing-masing berkonstanta 600 N/m, disusun seri. Susunan itu kemudian dipasang paralel dengan pegas R berkonstanta 300 N/m, dan ujung bawahnya digantungi beban 1,2 kg. Jika g = 10 m/s², pertambahan panjang susunan adalah ....",
+      "opsi": [
+        "3 cm",
+        "8 cm",
+        "0,8 cm",
+        "2 cm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Seri P dan Q: k = 600 × 600 ÷ (600 + 600) = 300 N/m. Paralel dengan R: k total = 300 + 300 = 600 N/m. Pertambahan panjang = 12 ÷ 600 = 0,02 m = 2 cm. Nilai 3 cm muncul jika urutannya tertukar (P dan Q paralel lalu seri dengan R), 8 cm jika ketiganya dianggap seri, dan 0,8 cm jika ketiganya dianggap paralel."
+    },
+    {
+      "id": "06a-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Simpangan sebuah benda yang bergetar harmonik dinyatakan dengan y = 0,04 sin(5πt), dengan y dalam meter dan t dalam sekon. Percepatan maksimum benda tersebut mendekati .... (π² ≈ 9,87)",
+      "opsi": [
+        "0,63 m/s²",
+        "9,9 m/s²",
+        "1,0 m/s²",
+        "247 m/s²"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dari persamaan, A = 0,04 m dan ω = 5π rad/s. Percepatan maksimum a maks = Aω² = 0,04 × 25π² = π² ≈ 9,9 m/s². Angka 0,63 adalah besar kecepatan maksimumnya (Aω = 0,2π m/s), 1,0 m/s² muncul jika π di dalam ω dilupakan, dan 247 hanyalah nilai ω²."
+    },
+    {
+      "id": "06a-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah benda bergetar harmonik dengan periode 0,6 s. Beda sudut fase antara keadaan benda pada t = 0,2 s dan t = 0,65 s adalah ....",
+      "opsi": [
+        "90°",
+        "270°",
+        "135°",
+        "0,75°"
+      ],
+      "kunci": 1,
+      "pembahasan": "Beda fase Δφ = Δt ÷ T = (0,65 − 0,2) ÷ 0,6 = 0,75. Beda sudut fase = 0,75 × 360° = 270°. Nilai 0,75° muncul karena fase (tanpa satuan) disamakan dengan sudut fase dalam derajat, dan 90° adalah sudut fase untuk beda fase ¼."
+    },
+    {
+      "id": "06a-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah benda mulai bergetar harmonik dari titik setimbang dengan arah gerak ke atas. Amplitudonya 6 cm dan periodenya 1,2 s. Simpangan benda pada t = 0,1 s adalah ....",
+      "opsi": [
+        "5,2 cm",
+        "6,0 cm",
+        "0,5 cm",
+        "3,0 cm"
+      ],
+      "kunci": 3,
+      "pembahasan": "y = A sin(2πt ÷ T) = 6 sin(2π × 0,1 ÷ 1,2) = 6 sin 30° = 3,0 cm. Nilai 5,2 cm muncul jika memakai cos 30°, padahal benda mulai dari titik setimbang sehingga fungsi yang tepat adalah sinus. Nilai 0,5 cm hanyalah sin 30° tanpa dikalikan amplitudo."
+    },
+    {
+      "id": "06a-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah benda bergetar harmonik dengan periode 1,2 s. Waktu tersingkat yang diperlukan benda untuk bergerak dari titik setimbang sampai energi kinetiknya tiga kali energi potensialnya adalah ....",
+      "opsi": [
+        "0,15 s",
+        "0,20 s",
+        "0,30 s",
+        "0,10 s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Ek = 3Ep berarti Ep = ¼Em, sehingga ½ky² = ¼ × ½kA² dan y = A/2. Dari y = A sin θ diperoleh sin θ = ½, θ = 30° = 1/12 putaran, sehingga t = T ÷ 12 = 0,10 s. Nilai 0,15 s adalah waktu sampai Ek = Ep (θ = 45°), dan 0,30 s adalah waktu sampai simpangan maksimum."
+    },
+    {
+      "id": "06a-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah beban digantung pada pegas sehingga pegas bertambah panjang 10 cm dalam keadaan setimbang. Beban lalu ditarik sedikit ke bawah dan dilepaskan. Jika g = 10 m/s² dan π = 3,14, periode getaran beban adalah ....",
+      "opsi": [
+        "0,63 s",
+        "6,28 s",
+        "0,10 s",
+        "0,20 s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Saat setimbang kΔx = mg, sehingga m/k = Δx/g. Periode T = 2π√(m/k) = 2π√(Δx/g) = 6,28 × √(0,1 ÷ 10) = 6,28 × 0,1 ≈ 0,63 s. Nilai 6,28 s muncul jika pertambahan panjang ditulis 10 (dalam cm), dan 0,10 s hanyalah √(Δx/g) tanpa dikalikan 2π."
+    },
+    {
+      "id": "06a-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah bandul sederhana berayun dengan periode 2,0 s ketika berada di dalam lift yang diam. Lift kemudian bergerak ke atas dengan percepatan tetap 2,5 m/s². Jika g = 10 m/s², periode bandul selama lift dipercepat adalah ....",
+      "opsi": [
+        "1,79 s",
+        "2,31 s",
+        "1,60 s",
+        "2,00 s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Di lift yang dipercepat ke atas, percepatan gravitasi efektif g + a = 12,5 m/s². Karena T sebanding dengan 1/√g, T = 2,0 × √(10 ÷ 12,5) = 2,0 × 0,894 ≈ 1,79 s. Nilai 2,31 s muncul jika percepatan lift dikurangkan, dan 1,60 s muncul jika periode dianggap sebanding dengan 1/g tanpa akar."
+    },
+    {
+      "id": "06a-38",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Simpangan sebuah benda dinyatakan dengan y = 0,05 sin(4πt + π/2), dengan y dalam meter dan t dalam sekon. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Amplitudo getaran adalah 5 cm.",
+        "Frekuensi getaran adalah 4 Hz.",
+        "Pada t = 0, benda berada di simpangan maksimum.",
+        "Percepatan maksimum benda adalah 0,2π m/s²."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar: A = 0,05 m = 5 cm. Pernyataan (2) salah: ω = 4π rad/s, sehingga f = ω ÷ 2π = 2 Hz. Pernyataan (3) benar: pada t = 0, y = 0,05 sin(π/2) = 0,05 m, yaitu simpangan maksimum. Pernyataan (4) salah: 0,2π adalah kecepatan maksimum Aω (dalam m/s), sedangkan percepatan maksimumnya Aω² = 0,8π² ≈ 7,9 m/s²."
+    },
+    {
+      "id": "06a-39",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Balok bermassa 1 kg di atas lantai licin diikat pada pegas mendatar dengan konstanta 100 N/m. Balok ditarik 20 cm dari titik setimbang lalu dilepaskan. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Energi mekanik sistem adalah 2 J.",
+        "Kelajuan maksimum balok adalah 2 m/s.",
+        "Saat simpangannya 10 cm, energi kinetik balok 1,5 J.",
+        "Energi kinetik sama dengan energi potensial saat simpangannya sekitar 14 cm."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: Em = ½kA² = ½ × 100 × 0,2² = 2 J. Pernyataan (2) benar: ω = √(k/m) = 10 rad/s, sehingga v maks = Aω = 2 m/s. Pernyataan (3) benar: Ep = ½ × 100 × 0,1² = 0,5 J, sehingga Ek = 2 − 0,5 = 1,5 J. Pernyataan (4) benar: Ek = Ep saat y = A ÷ √2 = 20 ÷ 1,41 ≈ 14 cm. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "06a-40",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Dua pegas identik yang disusun seri lebih mudah diregangkan daripada satu pegas tersebut.",
+      "alasan": "Energi potensial pegas sebanding dengan kuadrat pertambahan panjangnya.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: susunan seri dua pegas identik memiliki konstanta k/2, sehingga untuk gaya yang sama pertambahan panjangnya dua kali lipat. Alasan juga benar, Ep = ½kΔx². Namun alasan tidak menjelaskan pernyataan; susunan seri lebih lunak karena setiap pegas menahan gaya penuh dan pertambahan panjangnya dijumlahkan, bukan karena rumus energi."
+    },
+    {
+      "id": "06a-41",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Jam bandul yang berjalan tepat di tepi pantai akan berjalan lebih lambat ketika dibawa ke puncak gunung yang sangat tinggi.",
+      "alasan": "Massa beban bandul berkurang ketika dibawa ke tempat yang lebih tinggi.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: di puncak gunung percepatan gravitasi sedikit lebih kecil, sehingga periode T = 2π√(L/g) membesar dan jam berjalan lebih lambat. Alasan salah: massa benda tidak berubah karena tempat, dan massa beban juga tidak memengaruhi periode bandul."
+    },
+    {
+      "id": "06a-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kabel baja sebuah lift memiliki luas penampang 5 cm². Batas elastis baja 2,4 × 10⁸ Pa, dan perancang memakai faktor keamanan 4, artinya tegangan kerja kabel hanya seperempat batas elastis. Jika g = 10 m/s², massa total maksimum lift beserta muatannya adalah ....",
+      "opsi": [
+        "3.000 kg",
+        "12.000 kg",
+        "750 kg",
+        "300 kg"
+      ],
+      "kunci": 0,
+      "pembahasan": "Tegangan kerja = 2,4 × 10⁸ ÷ 4 = 6 × 10⁷ Pa. Gaya maksimum F = σA = 6 × 10⁷ × 5 × 10⁻⁴ = 3 × 10⁴ N, setara dengan massa 3.000 kg. Nilai 12.000 kg muncul jika faktor keamanan diabaikan, dan 300 kg muncul jika 5 cm² dianggap 5 × 10⁻⁵ m²."
+    },
+    {
+      "id": "06a-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seutas kawat aluminium (E = 7 × 10¹⁰ Pa) sepanjang 1,4 m dengan luas penampang 2 mm² dipakai menggantung beban 50 kg. Jika g = 10 m/s², pertambahan panjang kawat adalah ....",
+      "opsi": [
+        "0,5 mm",
+        "5,0 mm",
+        "50 mm",
+        "2,5 mm"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kawat berperilaku seperti pegas dengan k = EA ÷ L₀ = 7 × 10¹⁰ × 2 × 10⁻⁶ ÷ 1,4 = 10⁵ N/m. Pertambahan panjang Δx = F ÷ k = 500 ÷ 10⁵ = 5 × 10⁻³ m = 5,0 mm. Nilai 0,5 mm muncul jika massa 50 kg langsung dipakai sebagai gaya tanpa dikalikan g."
+    },
+    {
+      "id": "06a-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah balok bermassa 0,5 kg berada di lantai licin di antara dua dinding. Sisi kiri balok diikat pada pegas berkonstanta 30 N/m yang terhubung ke dinding kiri, dan sisi kanannya diikat pada pegas berkonstanta 20 N/m yang terhubung ke dinding kanan. Balok digeser sedikit lalu dilepaskan. Periode getaran balok adalah ....",
+      "opsi": [
+        "0,41π s",
+        "0,26π s",
+        "0,2π s",
+        "0,1π s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jika balok bergeser x ke kanan, pegas kiri teregang dan menarik ke kiri sebesar 30x, sedangkan pegas kanan tertekan dan mendorong ke kiri sebesar 20x. Gaya pemulih totalnya 50x, jadi kedua pegas bekerja seperti susunan paralel dengan k = 50 N/m. T = 2π√(0,5 ÷ 50) = 2π × 0,1 = 0,2π s. Nilai 0,41π s muncul jika pegas dianggap tersusun seri (k = 12 N/m), dan 0,26π s jika hanya pegas 30 N/m yang dihitung."
+    },
+    {
+      "id": "06a-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah tabung reaksi berpemberat bermassa 50 g dengan luas penampang 2 cm² terapung tegak di dalam air (ρ = 1.000 kg/m³). Tabung ditekan sedikit ke bawah lalu dilepaskan sehingga bergetar naik turun. Dengan mengabaikan gesekan dan gerak air, periode getarannya mendekati .... (g = 10 m/s², π² ≈ 10)",
+      "opsi": [
+        "0,16 s",
+        "2,0 s",
+        "1,0 s",
+        "6,3 s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jika tabung turun sejauh x dari posisi setimbang, gaya apung bertambah ρgAx, sehingga gaya pemulihnya sebanding dengan simpangan dengan k = ρgA = 1.000 × 10 × 2 × 10⁻⁴ = 2 N/m. Periodenya T = 2π√(m/k) = 2π√(0,05 ÷ 2) = √(4π² × 0,025) ≈ √1 = 1,0 s. Nilai 0,16 s muncul jika faktor 2π dilupakan, dan 6,3 s jika hasil √(4π² × 0,025) dikalikan 2π sekali lagi."
+    },
+    {
+      "id": "06a-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah peluru bermassa 20 g melaju mendatar dengan kelajuan 100 m/s dan menancap pada balok bermassa 1,98 kg yang diam di lantai licin. Balok terhubung ke dinding melalui pegas mendatar berkonstanta 200 N/m. Amplitudo getaran balok setelah peluru menancap adalah ....",
+      "opsi": [
+        "100 cm",
+        "10 cm",
+        "1 cm",
+        "20 cm"
+      ],
+      "kunci": 1,
+      "pembahasan": "Saat tumbukan, momentum kekal: 0,02 × 100 = 2 × v, sehingga v = 1 m/s. Setelah itu energi mekanik kekal: ½ × 2 × 1² = ½ × 200 × A², sehingga A = 0,1 m = 10 cm. Nilai 100 cm muncul jika energi kinetik peluru (100 J) langsung dipakai, padahal sebagian besar energi itu berubah menjadi panas dan deformasi saat peluru menancap."
+    },
+    {
+      "id": "06a-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang siswa mengukur periode getaran pegas untuk beberapa massa beban dan memperoleh data berikut.\nm (kg): 0,1; 0,2; 0,3; 0,4\nT² (s²): 0,10; 0,18; 0,26; 0,34\nGrafik T² terhadap m berupa garis lurus yang tidak melalui titik asal karena massa pegas ikut bergetar. Konstanta pegas tersebut adalah .... (π² ≈ 10)",
+      "opsi": [
+        "40 N/m",
+        "50 N/m",
+        "47 N/m",
+        "1,25 N/m"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dari T² = (4π²/k)(m + m₀), kemiringan grafik T² terhadap m adalah 4π²/k. Kemiringan = (0,34 − 0,10) ÷ (0,4 − 0,1) = 0,8 s²/kg, sehingga k = 40 ÷ 0,8 = 50 N/m. Nilai 40 N/m dan 47 N/m diperoleh jika hanya satu titik data dimasukkan ke T = 2π√(m/k), yang mengabaikan pengaruh massa pegas. Nilai 1,25 hanyalah kebalikan kemiringan."
+    },
+    {
+      "id": "06a-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah benda bergetar harmonik dengan amplitudo 10 cm dan periode 2,4 s. Waktu tersingkat yang diperlukan benda untuk berpindah dari simpangan +5 cm ke simpangan −5 cm adalah ....",
+      "opsi": [
+        "0,2 s",
+        "0,6 s",
+        "1,2 s",
+        "0,4 s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Lintasan tersingkat adalah melewati titik setimbang. Dari y = +5 cm (sin θ = ½, dengan θ = 150° saat bergerak turun) ke y = −5 cm (θ = 210°), sudut fase berubah 60° atau 1/6 putaran. Jadi t = T ÷ 6 = 0,4 s. Nilai 1,2 s (setengah periode) muncul jika jalurnya dianggap melewati simpangan terjauh, dan 0,2 s hanya waktu dari +5 cm ke titik setimbang."
+    },
+    {
+      "id": "06a-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Sebuah bandul sederhana dan sebuah pegas berbeban dibawa ke dalam lift. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Saat lift dipercepat ke atas, periode bandul menjadi lebih besar.",
+        "Saat lift dipercepat ke atas, periode pegas berbeban menjadi lebih kecil.",
+        "Saat lift jatuh bebas, bandul tetap berayun dengan periode seperti ketika lift diam.",
+        "Saat lift bergerak turun dengan kecepatan tetap, periode keduanya sama dengan saat lift diam."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena g efektif menjadi g + a, sehingga periode bandul T = 2π√(L/g efektif) justru mengecil. Pernyataan (2) salah karena periode pegas T = 2π√(m/k) tidak bergantung pada g, sehingga tidak berubah. Pernyataan (3) salah karena saat jatuh bebas g efektif nol, sehingga tidak ada gaya pemulih dan bandul tidak berayun. Pernyataan (4) benar karena kecepatan tetap berarti percepatan nol, sehingga g efektif sama dengan g dan kedua periode tidak berubah."
+    },
+    {
+      "id": "06a-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Bandul sederhana yang diayunkan dengan simpangan sudut 60° memiliki periode tepat 2π√(L/g).",
+      "alasan": "Periode bandul sederhana tidak bergantung pada simpangan sudut, berapa pun besarnya.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: rumus 2π√(L/g) diturunkan dengan pendekatan sin θ ≈ θ yang hanya berlaku untuk sudut kecil; pada 60° periodenya sekitar 7% lebih besar. Alasan juga salah: periode hampir tidak bergantung pada simpangan hanya selama sudutnya kecil. Pada sudut besar, gaya pemulih mg sin θ tidak lagi sebanding dengan simpangan."
+    }
+  ]
+}

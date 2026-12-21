@@ -1,0 +1,674 @@
+{
+  "id": "11h",
+  "judul": "Animalia",
+  "soal": [
+    {
+      "id": "11h-01",
+      "level": "OSK",
+      "teks": "Seorang penyelam menemukan hewan laut bertubuh lunak berbentuk payung. Tubuhnya bersimetri radial, tersusun atas dua lapisan sel, dan tentakelnya dapat menyengat mangsa. Saluran pencernaannya berupa rongga dengan satu lubang yang berfungsi sebagai mulut sekaligus anus. Hewan tersebut termasuk filum ....",
+      "opsi": [
+        "Porifera",
+        "Platyhelminthes",
+        "Cnidaria",
+        "Echinodermata"
+      ],
+      "kunci": 2,
+      "pembahasan": "Simetri radial, tubuh diploblastik, sel penyengat (knidosit), dan rongga gastrovaskular berlubang satu adalah ciri Cnidaria, misalnya ubur-ubur. Porifera tidak memiliki jaringan sejati dan tidak bertentakel penyengat. Echinodermata juga tampak radial, tetapi tubuhnya triploblastik dan berkulit duri."
+    },
+    {
+      "id": "11h-02",
+      "level": "OSK",
+      "teks": "Pada spons tipe askon, air yang membawa makanan mengalir melalui bagian tubuh dengan urutan ....",
+      "opsi": [
+        "ostium → spongosol → oskulum",
+        "oskulum → spongosol → ostium",
+        "ostium → oskulum → spongosol",
+        "spongosol → ostium → oskulum"
+      ],
+      "kunci": 0,
+      "pembahasan": "Air masuk melalui pori-pori kecil (ostium) di dinding tubuh, menuju rongga tubuh (spongosol) yang dilapisi koanosit, lalu keluar lewat lubang besar di puncak tubuh (oskulum). Oskulum adalah lubang keluar, bukan lubang masuk, sehingga urutan yang diawali oskulum keliru."
+    },
+    {
+      "id": "11h-03",
+      "level": "OSK",
+      "teks": "Pasangan hewan dan tipe rongga tubuhnya yang benar adalah ....",
+      "opsi": [
+        "Planaria (cacing pipih): pseudoselomata",
+        "Lumbricus (cacing tanah): aselomata",
+        "Hydra (hewan berongga): selomata",
+        "Ascaris (cacing gelang): pseudoselomata"
+      ],
+      "kunci": 3,
+      "pembahasan": "Cacing gelang (Ascaris) memiliki rongga semu karena rongganya tidak seluruhnya dilapisi mesoderm. Planaria adalah aselomata karena ruang di antara saluran pencernaan dan dinding tubuh terisi jaringan. Cacing tanah adalah selomata, sedangkan Hydra diploblastik sehingga tidak memiliki selom."
+    },
+    {
+      "id": "11h-04",
+      "level": "OSK",
+      "teks": "Seseorang diketahui memiliki cacing pita Taenia solium dewasa di dalam ususnya. Cara yang paling mungkin menyebabkan orang tersebut terinfeksi adalah ....",
+      "opsi": [
+        "larva cacing menembus kulit kaki saat berjalan tanpa alas kaki",
+        "memakan daging babi kurang matang yang mengandung sistiserkus",
+        "digigit nyamuk yang membawa larva cacing",
+        "meminum air yang mengandung serkaria dari siput air"
+      ],
+      "kunci": 1,
+      "pembahasan": "Cacing pita babi dewasa berkembang di usus manusia setelah orang memakan daging babi mentah atau kurang matang yang berisi larva sistiserkus. Larva yang menembus kulit adalah cara masuk cacing tambang, sedangkan nyamuk menularkan cacing filaria. Serkaria dari siput terkait dengan cacing trematoda, bukan cacing pita."
+    },
+    {
+      "id": "11h-05",
+      "level": "OSK",
+      "teks": "Seekor hewan memiliki tubuh yang terbagi menjadi sefalotoraks dan abdomen, empat pasang kaki beruas, tidak memiliki antena, dan bernapas dengan paru-paru buku. Hewan tersebut termasuk kelas ....",
+      "opsi": [
+        "Insecta",
+        "Arachnida",
+        "Crustacea",
+        "Myriapoda"
+      ],
+      "kunci": 1,
+      "pembahasan": "Empat pasang kaki, tubuh dua bagian (sefalotoraks dan abdomen), dan tidak berantena adalah ciri Arachnida, misalnya laba-laba dan kalajengking. Insecta berkaki tiga pasang dan memiliki sepasang antena. Crustacea memiliki dua pasang antena, sedangkan Myriapoda berkaki sangat banyak."
+    },
+    {
+      "id": "11h-06",
+      "level": "OSK",
+      "teks": "Bintang laut dapat merayap di dasar laut dan menempel kuat pada cangkang kerang yang akan dimakannya. Struktur yang berperan dalam kedua kegiatan tersebut adalah ....",
+      "opsi": [
+        "parapodia berotot yang dilengkapi banyak rambut kitin di setiap sisi tubuh",
+        "tentakel di sekitar mulut yang memiliki banyak sel penyengat",
+        "seta kaku yang tertanam pada setiap segmen tubuh bagian bawah",
+        "kaki tabung yang digerakkan oleh sistem pembuluh air (ambulakral)"
+      ],
+      "kunci": 3,
+      "pembahasan": "Bintang laut memiliki sistem ambulakral: air dipompa ke kaki tabung sehingga kaki memanjang, lalu ujungnya melekat seperti alat isap. Parapodia dan seta adalah alat gerak Annelida, sedangkan tentakel bersel penyengat dimiliki Cnidaria."
+    },
+    {
+      "id": "11h-07",
+      "level": "OSP",
+      "teks": "Perhatikan tabel ciri empat hewan K, L, M, dan N berikut.\nHewan yang berturut-turut termasuk filum Platyhelminthes dan Annelida adalah ....",
+      "opsi": [
+        "L dan N",
+        "M dan N",
+        "K dan L",
+        "L dan M"
+      ],
+      "kunci": 0,
+      "pembahasan": "L bersimetri bilateral, triploblastik, tidak memiliki rongga tubuh, pipih, dan pencernaannya berlubang satu, sehingga termasuk Platyhelminthes. N memiliki selom, tubuh bersegmen, klitelum, dan seta, yaitu ciri Annelida. M adalah Nemathelminthes karena berongga semu, sedangkan K adalah Cnidaria.",
+      "gambar": {
+        "file": "11h-07.png",
+        "alt": "Tabel ciri hewan K, L, M, dan N: simetri, jumlah lapisan embrio, rongga tubuh, segmentasi, dan ciri lain"
+      }
+    },
+    {
+      "id": "11h-08",
+      "level": "OSP",
+      "teks": "Perhatikan pernyataan tentang daur hidup ubur-ubur Aurelia berikut.\n(1) Medusa dewasa menghasilkan sel telur dan sperma.\n(2) Larva planula tumbuh langsung menjadi medusa dewasa.\n(3) Polip membentuk efira melalui strobilasi.\n(4) Zigot berkembang menjadi polip tanpa melalui tahap larva.\nPernyataan yang benar adalah ....",
+      "opsi": [
+        "(1) dan (2)",
+        "(2) dan (4)",
+        "(1) dan (3)",
+        "(3) dan (4)"
+      ],
+      "kunci": 2,
+      "pembahasan": "Medusa adalah fase seksual yang menghasilkan gamet. Zigot berkembang menjadi larva planula, planula menempel dan tumbuh menjadi polip (skifistoma), lalu polip membelah melintang (strobilasi) menghasilkan efira yang tumbuh menjadi medusa. Jadi planula tidak langsung menjadi medusa, dan zigot tetap melalui tahap larva."
+    },
+    {
+      "id": "11h-09",
+      "level": "OSP",
+      "teks": "Daur hidup cacing hati Fasciola hepatica: telur → mirasidium → sporokista → redia → serkaria → metaserkaria → cacing dewasa. Siput air Lymnaea adalah inang perantaranya. Jika semua siput Lymnaea di suatu daerah dimusnahkan, tahap paling awal yang tidak akan terbentuk adalah ....",
+      "opsi": [
+        "mirasidium",
+        "metaserkaria",
+        "sporokista",
+        "telur"
+      ],
+      "kunci": 2,
+      "pembahasan": "Telur menetas di air menjadi mirasidium tanpa memerlukan siput. Mirasidium harus masuk ke tubuh siput untuk berubah menjadi sporokista, lalu redia dan serkaria. Tanpa siput, sporokista adalah tahap pertama yang gagal terbentuk. Metaserkaria juga tidak akan terbentuk, tetapi tahap itu muncul jauh lebih belakang."
+    },
+    {
+      "id": "11h-10",
+      "level": "OSP",
+      "teks": "Perhatikan pernyataan tentang cumi-cumi (kelas Cephalopoda) berikut.\n(1) Sistem peredaran darahnya tertutup.\n(2) Cangkangnya tereduksi dan terdapat di dalam tubuh.\n(3) Bernapas dengan paru-paru yang terbentuk dari rongga mantel.\n(4) Kakinya termodifikasi menjadi lengan dan tentakel di sekitar kepala.\nPernyataan yang benar adalah ....",
+      "opsi": [
+        "(1), (2), dan (3)",
+        "(1), (2), dan (4)",
+        "(2), (3), dan (4)",
+        "(1), (3), dan (4)"
+      ],
+      "kunci": 1,
+      "pembahasan": "Cumi-cumi adalah moluska yang aktif berenang, sehingga memiliki peredaran darah tertutup, cangkang dalam yang tipis (pen), serta kaki yang berubah menjadi lengan dan tentakel di kepala. Cumi-cumi bernapas dengan insang di dalam rongga mantel. Paru-paru dari rongga mantel dimiliki siput darat (Gastropoda)."
+    },
+    {
+      "id": "11h-11",
+      "level": "OSP",
+      "teks": "Kelompok serangga berikut yang semuanya mengalami metamorfosis sempurna (telur, larva, pupa, imago) adalah ....",
+      "opsi": [
+        "belalang, kecoak, dan jangkrik",
+        "capung, nyamuk, dan kecoak",
+        "kupu-kupu, belalang, dan lalat",
+        "nyamuk, kupu-kupu, dan kumbang"
+      ],
+      "kunci": 3,
+      "pembahasan": "Nyamuk, kupu-kupu, kumbang, dan lalat melalui tahap pupa sehingga metamorfosisnya sempurna. Belalang, kecoak, dan jangkrik mengalami metamorfosis tidak sempurna: telur, nimfa, imago. Capung juga tidak memiliki tahap pupa, karena nimfanya yang hidup di air langsung berganti kulit menjadi dewasa."
+    },
+    {
+      "id": "11h-12",
+      "level": "OSP",
+      "teks": "Ikan memiliki jantung dua ruang (satu atrium dan satu ventrikel) dengan sistem peredaran darah tunggal: jantung → insang → seluruh tubuh → jantung. Darah yang mengalir melalui jantung ikan adalah ....",
+      "opsi": [
+        "darah miskin oksigen saja",
+        "darah kaya oksigen saja",
+        "campuran darah kaya dan miskin oksigen",
+        "darah kaya oksigen dan miskin oksigen secara bergantian"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada peredaran tunggal, darah dari tubuh (miskin oksigen) masuk ke jantung, lalu dipompa ke insang untuk mengambil oksigen, kemudian langsung beredar ke tubuh tanpa kembali ke jantung. Karena itu jantung ikan hanya dilalui darah miskin oksigen. Pencampuran darah justru terjadi pada ventrikel tunggal amfibi."
+    },
+    {
+      "id": "11h-13",
+      "level": "OSN",
+      "teks": "Diagram berikut adalah kunci pengelompokan hewan berdasarkan rencana tubuh. Bintang laut dewasa bersimetri radial dengan pola lima bagian, tetapi larvanya bersimetri bilateral. Bintang laut memiliki selom, dan pada perkembangan embrionya blastopor menjadi anus. Posisi bintang laut yang tepat pada kunci tersebut adalah ....",
+      "opsi": [
+        "II, karena tubuh dewasanya bersimetri radial dengan lengan yang tersusun melingkar seperti tentakel ubur-ubur",
+        "VI, karena simetri radialnya muncul belakangan, larvanya bilateral, dan blastopornya menjadi anus",
+        "V, karena bintang laut memiliki selom sejati dan blastopor pada embrionya berkembang menjadi mulut",
+        "IV, karena rongga tubuhnya berupa sistem pembuluh air sehingga dianggap rongga semu"
+      ],
+      "kunci": 1,
+      "pembahasan": "Simetri radial pada Echinodermata adalah simetri sekunder: larvanya bilateral, jadi Echinodermata termasuk hewan bilateral. Bintang laut juga memiliki selom sejati dan bersifat deuterostomia (blastopor menjadi anus), sehingga berada di cabang VI bersama Chordata. Memasukkannya ke II hanya berdasarkan bentuk dewasa adalah miskonsepsi, dan sistem pembuluh air bukan rongga semu.",
+      "gambar": {
+        "file": "11h-13.png",
+        "alt": "Diagram kunci rencana tubuh hewan dengan pertanyaan jaringan sejati, simetri, rongga tubuh, dan nasib blastopor, berujung pada kelompok I sampai VI"
+      }
+    },
+    {
+      "id": "11h-14",
+      "level": "OSN",
+      "teks": "Spons tipe leukon memiliki banyak ruang berflagela yang dilapisi koanosit. Pada sebuah spons, debit air yang melewati sistem salurannya tetap, yaitu 10 cm³/s (debit = luas penampang × kelajuan). Luas penampang total semua ruang berflagela adalah 1.000 cm², sedangkan luas penampang oskulum 2 cm². Perbandingan kelajuan air di oskulum terhadap kelajuan air di ruang berflagela beserta makna biologisnya adalah ....",
+      "opsi": [
+        "500 : 1; aliran lambat di ruang berflagela memberi koanosit waktu menyaring makanan",
+        "1 : 500; air harus mengalir paling cepat di ruang berflagela agar koanosit menerima makanan sebanyak mungkin",
+        "500 : 1; air paling cepat di oskulum karena koanosit terbanyak terdapat di sekitar oskulum",
+        "5 : 1; kelajuan air hampir sama di seluruh saluran sehingga penyaringan makanan terjadi merata"
+      ],
+      "kunci": 0,
+      "pembahasan": "Debit tetap sehingga kelajuan = debit ÷ luas penampang. Di ruang berflagela v = 10 ÷ 1.000 = 0,01 cm/s, sedangkan di oskulum v = 10 ÷ 2 = 5 cm/s, jadi perbandingannya 500 : 1. Air yang sangat lambat di ruang berflagela memberi waktu koanosit menangkap partikel makanan, sedangkan semburan cepat di oskulum membuang air bekas jauh dari tubuh agar tidak tersedot kembali. Perbandingan 1 : 500 muncul jika perbandingan dibalik, dan oskulum tidak dilapisi koanosit karena koanosit terdapat di ruang berflagela."
+    },
+    {
+      "id": "11h-15",
+      "level": "OSN",
+      "teks": "Pada burung, udara mengalir searah melalui paru-paru (parabronkus) dengan bantuan kantong udara. Udara yang dihirup pada satu tarikan napas memerlukan dua siklus napas untuk keluar: inspirasi pertama mengisi kantong udara posterior, ekspirasi pertama mendorongnya ke parabronkus, inspirasi kedua memindahkannya ke kantong udara anterior, dan ekspirasi kedua mengeluarkannya. Seekor burung menghirup gas penanda hanya pada satu tarikan napas. Pada akhir inspirasi kedua, sebagian besar gas penanda berada di ....",
+      "opsi": [
+        "kantong udara posterior",
+        "parabronkus paru-paru",
+        "luar tubuh melalui trakea",
+        "kantong udara anterior"
+      ],
+      "kunci": 3,
+      "pembahasan": "Gas penanda masuk ke kantong udara posterior saat inspirasi pertama, lalu pindah ke parabronkus saat ekspirasi pertama. Ketika inspirasi kedua, kantong anterior mengembang dan menarik udara dari paru-paru, sehingga gas penanda berpindah ke kantong udara anterior. Gas baru keluar melalui trakea pada ekspirasi kedua. Jawaban kantong posterior keliru karena kantong itu pada inspirasi kedua diisi udara segar yang baru dihirup."
+    },
+    {
+      "id": "11h-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seekor hewan laut hidup menempel di dasar perairan. Tubuhnya tidak memiliki jaringan sejati, sel saraf, otot, maupun saluran pencernaan, dan makanannya dicerna di dalam sel.\nHewan tersebut termasuk filum ....",
+      "opsi": [
+        "Cnidaria",
+        "Echinodermata",
+        "Porifera",
+        "Platyhelminthes"
+      ],
+      "kunci": 2,
+      "pembahasan": "Tidak adanya jaringan sejati, saraf, otot, dan saluran pencernaan, serta pencernaan intrasel oleh koanosit, adalah ciri Porifera (Parazoa). Cnidaria sudah memiliki jaringan, jaring saraf, dan rongga gastrovaskular, sedangkan Echinodermata dan Platyhelminthes memiliki saluran pencernaan."
+    },
+    {
+      "id": "11h-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Di suatu desa banyak anak menderita anemia akibat cacing tambang. Warga desa itu biasa bekerja di kebun tanpa alas kaki.\nUpaya pencegahan yang paling tepat adalah ....",
+      "opsi": [
+        "membiasakan memakai alas kaki saat berada di tanah",
+        "memasak daging babi dan sapi sampai benar-benar matang",
+        "tidur memakai kelambu agar terhindar dari gigitan nyamuk",
+        "mengganti sprei dan pakaian dalam setiap hari secara rutin"
+      ],
+      "kunci": 0,
+      "pembahasan": "Larva filariform cacing tambang menembus kulit kaki yang bersentuhan dengan tanah tercemar tinja, sehingga alas kaki memutus jalan masuknya. Memasak daging mencegah cacing pita dan Trichinella, kelambu mencegah filariasis, dan mengganti sprei mencegah cacing kremi."
+    },
+    {
+      "id": "11h-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Penyakit kaki gajah (filariasis) disebabkan cacing Wuchereria bancrofti atau Brugia malayi yang menyumbat saluran limfa.\nPenyakit ini ditularkan melalui ....",
+      "opsi": [
+        "makanan yang tercemar telur cacing",
+        "larva yang menembus kulit telapak kaki",
+        "pewarisan sifat dari orang tua ke anak",
+        "gigitan nyamuk yang membawa larva cacing"
+      ],
+      "kunci": 3,
+      "pembahasan": "Cacing filaria ditularkan oleh nyamuk seperti Culex, Anopheles, Aedes, dan Mansonia yang membawa larvanya. Menelan telur adalah cara masuk cacing gelang, menembus kulit adalah cara cacing tambang, dan kaki gajah bukan penyakit keturunan."
+    },
+    {
+      "id": "11h-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Di bawah tumpukan daun lembap ditemukan hewan bertubuh silindris dan beruas banyak. Setiap ruasnya memiliki dua pasang kaki, dan hewan itu menggulung saat disentuh.\nHewan tersebut termasuk ....",
+      "opsi": [
+        "Chilopoda, misalnya lipan raksasa",
+        "Diplopoda, misalnya kaki seribu",
+        "Insecta, misalnya rayap pekerja",
+        "Arachnida, misalnya tungau tanah"
+      ],
+      "kunci": 1,
+      "pembahasan": "Tubuh silindris dengan dua pasang kaki tiap ruas dan kebiasaan menggulung adalah ciri Diplopoda (kaki seribu). Chilopoda bertubuh pipih dengan satu pasang kaki tiap ruas, Insecta berkaki tiga pasang, dan Arachnida berkaki empat pasang."
+    },
+    {
+      "id": "11h-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada cacing tanah Lumbricus terdapat penebalan kulit seperti sabuk di sekitar segmen 32 sampai 37 yang disebut klitelum.\nFungsi klitelum adalah ....",
+      "opsi": [
+        "mengeluarkan lendir saat kawin dan membentuk kokon untuk telur",
+        "menyaring sisa metabolisme dari cairan tubuh di setiap segmen",
+        "memompa darah dari pembuluh dorsal ke pembuluh ventral tubuh",
+        "mencengkeram tanah saat cacing bergerak maju di dalam lorong"
+      ],
+      "kunci": 0,
+      "pembahasan": "Klitelum mengeluarkan lendir yang merekatkan dua cacing saat kawin, lalu membentuk kokon tempat telur dibuahi dan berkembang. Penyaringan sisa metabolisme dilakukan nefridia, pemompaan darah oleh lengkung aorta, dan cengkeraman tanah oleh seta."
+    },
+    {
+      "id": "11h-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kerang hijau (Perna viridis) tidak memiliki kepala dan radula.\nCara kerang hijau memperoleh makanan adalah ....",
+      "opsi": [
+        "memarut alga di batu dengan pita bergigi di mulutnya",
+        "menangkap ikan kecil dengan lengan yang berpengisap",
+        "menyaring partikel makanan dari air yang melewati insangnya",
+        "mengeluarkan lambung untuk mencerna mangsa di luar tubuh"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pelecypoda seperti kerang hijau makan dengan menyaring air lewat insang. Memarut dengan radula dilakukan siput, lengan berpengisap dimiliki Cephalopoda, dan mengeluarkan lambung dilakukan bintang laut."
+    },
+    {
+      "id": "11h-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seekor serangga memiliki sayap depan yang keras dan tebal (elitra) yang melindungi sayap belakang yang tipis. Mulutnya bertipe penggigit, dan dalam hidupnya ada tahap pupa.\nSerangga tersebut termasuk ordo ....",
+      "opsi": [
+        "Orthoptera",
+        "Hemiptera",
+        "Lepidoptera",
+        "Coleoptera"
+      ],
+      "kunci": 3,
+      "pembahasan": "Sayap depan keras berupa elitra, mulut penggigit, dan metamorfosis sempurna adalah ciri Coleoptera (kumbang). Orthoptera dan Hemiptera mengalami metamorfosis tidak sempurna tanpa pupa, sedangkan Lepidoptera bersayap sisik dan imagonya bermulut pengisap."
+    },
+    {
+      "id": "11h-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kelelawar dapat terbang seperti burung, tetapi digolongkan ke dalam kelas Mammalia.\nCiri yang menunjukkan hal tersebut adalah ....",
+      "opsi": [
+        "sayapnya tersusun atas bulu yang tumpang tindih",
+        "tubuhnya berambut dan induknya menyusui anaknya",
+        "tulangnya berongga sehingga ringan untuk terbang",
+        "bertelur dengan cangkang kapur lalu mengeraminya"
+      ],
+      "kunci": 1,
+      "pembahasan": "Rambut dan kelenjar susu adalah ciri khas Mammalia, dan kelelawar memiliki keduanya. Sayap berbulu, tulang berongga, dan telur bercangkang kapur adalah ciri Aves, sedangkan sayap kelelawar berupa selaput kulit di antara jari."
+    },
+    {
+      "id": "11h-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Berudu katak yang hidup di air berubah menjadi katak muda berkaki empat tanpa ekor.\nHormon yang memicu perubahan tersebut adalah ....",
+      "opsi": [
+        "tiroksin dari kelenjar tiroid",
+        "ekdison dari kelenjar protoraks",
+        "hormon juvenil dari korpus alata",
+        "insulin dari kelenjar pankreas"
+      ],
+      "kunci": 0,
+      "pembahasan": "Metamorfosis katak dipicu hormon tiroksin dari kelenjar tiroid. Ekdison dan hormon juvenil mengatur pergantian kulit dan metamorfosis serangga, sedangkan insulin mengatur kadar gula darah."
+    },
+    {
+      "id": "11h-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Di hutan Papua hidup mamalia berduri yang bertelur dan anaknya menjilat susu dari pori kulit induk karena induknya tidak memiliki puting.\nHewan tersebut adalah ....",
+      "opsi": [
+        "kuskus (Phalanger)",
+        "trenggiling (Manis)",
+        "kanguru pohon (Dendrolagus)",
+        "ekidna (Zaglossus)"
+      ],
+      "kunci": 3,
+      "pembahasan": "Mamalia bertelur tanpa puting adalah Monotremata, dan wakilnya di Papua adalah ekidna atau landak semut Zaglossus. Kuskus dan kanguru pohon adalah Marsupialia yang melahirkan dan menyusui di kantung, sedangkan trenggiling adalah Plasentalia bersisik."
+    },
+    {
+      "id": "11h-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang Arthropoda berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Tubuhnya dilindungi rangka luar dari kitin.",
+        "Sistem peredaran darahnya tertutup seperti pada cacing tanah.",
+        "Hewan ini harus berganti kulit (ekdisis) agar dapat tumbuh.",
+        "Semua anggotanya bernapas dengan insang."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar, eksoskeleton kitin adalah ciri utama Arthropoda. Pernyataan (2) salah karena peredarannya terbuka: jantung memompa hemolimfa ke rongga tubuh. Pernyataan (3) benar karena rangka luar tidak dapat membesar. Pernyataan (4) salah karena insang hanya pada Crustacea; serangga memakai trakea dan laba-laba memakai paru-paru buku."
+    },
+    {
+      "id": "11h-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang terumbu karang berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Karang adalah tumbuhan laut yang membentuk batu kapur.",
+        "Zooxanthellae di dalam polip karang memberikan hasil fotosintesis kepada karang.",
+        "Polip karang pembentuk terumbu termasuk kelas Scyphozoa.",
+        "Karang dapat memutih jika suhu laut naik terlalu lama."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena karang adalah koloni polip hewan. Pernyataan (2) benar, alga dinoflagelata itu memberi hasil fotosintesis dan warna. Pernyataan (3) salah karena karang batu termasuk Anthozoa yang hanya berbentuk polip. Pernyataan (4) benar, karang mengusir zooxanthellae sehingga memutih (coral bleaching)."
+    },
+    {
+      "id": "11h-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Laba-laba termasuk kelas Insecta.",
+      "alasan": "Laba-laba memiliki empat pasang kaki dan tidak memiliki antena.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena laba-laba termasuk Arachnida. Alasan benar, dan ciri itulah yang justru membedakannya dari serangga yang berkaki tiga pasang, memiliki sepasang antena, dan bertubuh tiga bagian."
+    },
+    {
+      "id": "11h-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Cacing pita dewasa dapat hidup di usus manusia walaupun tidak memiliki mulut dan saluran pencernaan.",
+      "alasan": "Cacing pita menyerap sari makanan yang sudah dicerna inangnya langsung melalui permukaan tubuh.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: Cestoda sama sekali tidak memiliki saluran pencernaan. Alasan benar, dan alasan menjelaskan pernyataan, sebab makanan di usus inang sudah tercerna sehingga cacing pita cukup menyerapnya lewat permukaan tubuh."
+    },
+    {
+      "id": "11h-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dari tinja seorang pasien ditemukan proglotid cacing pita. Setelah pengobatan, skoleks yang keluar memiliki empat alat isap tanpa kait.\nJenis cacing dan sumber infeksi yang paling mungkin adalah ....",
+      "opsi": [
+        "Taenia solium, dari daging babi kurang matang",
+        "Taenia saginata, dari daging sapi kurang matang",
+        "Taenia saginata, dari daging babi kurang matang",
+        "Taenia solium, dari sayuran yang tercemar telur"
+      ],
+      "kunci": 1,
+      "pembahasan": "Skoleks dengan empat alat isap tanpa kait adalah ciri Taenia saginata yang inang perantaranya sapi, sehingga infeksi berasal dari daging sapi yang mengandung sistiserkus. Taenia solium memiliki rostelum berkait dan inang perantaranya babi. Menelan telur T. solium menyebabkan sistiserkosis, bukan cacing pita dewasa di usus."
+    },
+    {
+      "id": "11h-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Cacing tanah bergerak dengan gelombang kontraksi otot yang berjalan dari depan ke belakang.\nKeadaan segmen saat otot melingkarnya berkontraksi adalah ....",
+      "opsi": [
+        "segmen memanjang dan menyempit, dan seta tidak mencengkeram",
+        "segmen memendek dan menggembung, dan seta mencengkeram tanah",
+        "segmen memanjang dan menggembung, dan seta mencengkeram tanah",
+        "segmen memendek dan menyempit, dan seta tidak mencengkeram"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kontraksi otot melingkar menekan cairan selom sehingga segmen memanjang dan menyempit, lalu bagian depan terdorong maju. Saat otot memanjang yang berkontraksi, segmen memendek dan menggembung, lalu seta mencengkeram tanah. Pengecoh lain mencampurkan keadaan kedua otot tersebut."
+    },
+    {
+      "id": "11h-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Perhatikan jumlah ruang jantung beberapa hewan berikut.\nIkan mas: 1 atrium, 1 ventrikel\nKatak: 2 atrium, 1 ventrikel\nBuaya: 2 atrium, 2 ventrikel\nMerpati: 2 atrium, 2 ventrikel\nHewan yang darah kaya oksigen dan miskin oksigennya bercampur di dalam ventrikel adalah ....",
+      "opsi": [
+        "ikan mas",
+        "buaya",
+        "katak",
+        "merpati"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada katak, darah kaya oksigen dari paru-paru dan darah miskin oksigen dari tubuh masuk ke dua atrium, lalu bertemu di satu ventrikel sehingga bercampur. Jantung ikan hanya dilalui darah miskin oksigen, sedangkan buaya dan merpati memiliki dua ventrikel yang terpisah."
+    },
+    {
+      "id": "11h-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seekor serangga memiliki satu pasang sayap, sedangkan sayap belakangnya berubah menjadi halter penyeimbang. Mulut betinanya bertipe penusuk pengisap, dan larvanya hidup di air sebelum menjadi pupa.\nOrdo dan contoh serangga tersebut adalah ....",
+      "opsi": [
+        "Hymenoptera; lebah",
+        "Hemiptera; walang sangit",
+        "Odonata; capung",
+        "Diptera; nyamuk"
+      ],
+      "kunci": 3,
+      "pembahasan": "Satu pasang sayap dengan halter adalah ciri Diptera, dan mulut penusuk pengisap serta larva air yang menjadi pupa sesuai dengan nyamuk. Lebah bersayap dua pasang, walang sangit tidak memiliki tahap pupa, dan capung bersayap dua pasang serta bermetamorfosis tidak sempurna."
+    },
+    {
+      "id": "11h-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang anak yang menderita askariasis berat sempat mengalami batuk sebelum cacing dewasa ditemukan di tinjanya.\nPenjelasan yang paling tepat untuk gejala batuk tersebut adalah ....",
+      "opsi": [
+        "cacing dewasa keluar dari usus lalu bertelur di dalam saluran pernapasan",
+        "larva Ascaris beredar dan sempat singgah di paru-paru sebelum kembali ke usus",
+        "telur Ascaris terhirup bersama debu lalu menetas di dalam tenggorokan",
+        "larva menembus kulit kaki lalu langsung menetap di dalam paru-paru"
+      ],
+      "kunci": 1,
+      "pembahasan": "Telur Ascaris yang tertelan menetas di usus, lalu larvanya masuk ke aliran darah dan singgah di paru-paru sebelum naik ke tenggorokan, tertelan lagi, dan menjadi dewasa di usus halus. Cacing dewasa tidak bertelur di saluran napas, dan menembus kulit kaki adalah cara masuk cacing tambang."
+    },
+    {
+      "id": "11h-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seorang penyelam menemukan hewan laut dengan cakram pusat bulat yang jelas dan lima lengan panjang, ramping, dan lentur. Hewan itu bergerak dengan menggeliatkan lengannya, kaki tabungnya tanpa pengisap, dan tidak memiliki anus.\nHewan tersebut termasuk kelas ....",
+      "opsi": [
+        "Asteroidea",
+        "Echinoidea",
+        "Ophiuroidea",
+        "Crinoidea"
+      ],
+      "kunci": 2,
+      "pembahasan": "Cakram pusat yang jelas, lengan ramping yang lentur, kaki tabung tanpa pengisap, dan tanpa anus adalah ciri bintang ular (Ophiuroidea). Asteroidea memiliki lengan yang menyatu dengan cakram dan kaki tabung berpengisap, Echinoidea tidak berlengan, dan Crinoidea berlengan seperti bulu dengan mulut menghadap ke atas."
+    },
+    {
+      "id": "11h-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seekor hewan laut dewasa hidup menempel di karang. Tubuhnya dibungkus tunik dari zat mirip selulosa, dan ia menyaring air lewat celah faring. Larvanya berenang dengan ekor yang berisi notokorda.\nHewan tersebut termasuk ....",
+      "opsi": [
+        "Urochordata",
+        "Cephalochordata",
+        "Porifera",
+        "Vertebrata"
+      ],
+      "kunci": 0,
+      "pembahasan": "Tunikata dewasa hidup menetap dan menyaring air dengan celah faring, sedangkan notokordanya hanya ada di ekor larva, jadi termasuk Urochordata. Cephalochordata memiliki notokorda seumur hidup, Porifera tidak memiliki notokorda maupun celah faring, dan Vertebrata memiliki tulang belakang."
+    },
+    {
+      "id": "11h-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Perhatikan ciri empat ikan berikut.\nP: berahang, rangka tulang sejati, insang ditutup operkulum\nQ: tidak berahang, mulut bulat seperti pengisap, tidak bersisik\nR: berahang, rangka tulang rawan, celah insang tanpa tutup, sisik plakoid\nS: berahang, rangka tulang sejati, sirip berdaging\nIkan yang berturut-turut termasuk Chondrichthyes dan Agnatha adalah ....",
+      "opsi": [
+        "Q dan R",
+        "R dan S",
+        "P dan Q",
+        "R dan Q"
+      ],
+      "kunci": 3,
+      "pembahasan": "R bertulang rawan dengan celah insang tanpa tutup dan sisik plakoid, jadi Chondrichthyes seperti hiu. Q tidak berahang dan bermulut pengisap, jadi Agnatha seperti lamprey. P dan S bertulang sejati sehingga termasuk Osteichthyes; S mirip ikan raja laut."
+    },
+    {
+      "id": "11h-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada serangga, hormon ekdison memicu pergantian kulit, sedangkan hormon juvenil menjaga hewan tetap dalam bentuk muda. Seekor ulat sutra terus diberi hormon juvenil dalam kadar tinggi.\nAkibat yang paling mungkin terjadi adalah ....",
+      "opsi": [
+        "ulat langsung menjadi imago tanpa melewati tahap pupa sama sekali",
+        "ulat berhenti berganti kulit sehingga tidak dapat bertambah besar",
+        "ulat tetap berganti kulit sebagai larva dan tidak berubah menjadi pupa",
+        "ulat lebih cepat menjadi pupa karena pergantian kulitnya dipercepat"
+      ],
+      "kunci": 2,
+      "pembahasan": "Perubahan ke pupa terjadi saat kadar hormon juvenil turun. Jika hormon juvenil terus tinggi, ekdison tetap memicu pergantian kulit, tetapi setiap pergantian menghasilkan larva lagi. Ulat tidak berhenti berganti kulit karena ekdison tetap bekerja, dan hormon juvenil justru mencegah, bukan mempercepat, pembentukan pupa."
+    },
+    {
+      "id": "11h-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Di Lembah Lindu, Sulawesi Tengah, penyakit akibat Schistosoma japonicum masih ditemukan. Serkarianya hidup di air sawah atau rawa dan berasal dari siput Oncomelania.\nUpaya memutus daur hidup cacing ini yang paling tepat adalah ....",
+      "opsi": [
+        "memasak daging babi dan sapi sampai matang sebelum dimakan oleh warga",
+        "mengendalikan siput Oncomelania dan memakai sepatu bot saat turun ke sawah",
+        "menyemprot nyamuk dewasa dan memasang kelambu pada malam hari",
+        "mencuci sayuran mentah dan memotong kuku anak-anak secara rutin"
+      ],
+      "kunci": 1,
+      "pembahasan": "Serkaria Schistosoma menembus kulit orang yang turun ke air, dan larvanya berkembang di siput Oncomelania sebagai inang perantara. Mengendalikan siput dan melindungi kulit memutus daur pada dua titik. Memasak daging, kelambu, dan mencuci sayur ditujukan untuk cacing pita, filaria, dan cacing gelang."
+    },
+    {
+      "id": "11h-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang kelas-kelas Mollusca berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Gastropoda bergerak dengan kaki yang terletak di bagian perut.",
+        "Amphineura (kiton) memiliki cangkang berupa delapan lempeng.",
+        "Cephalopoda memiliki sistem peredaran darah tertutup.",
+        "Pelecypoda memakai radula untuk memarut makanan."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar, nama Gastropoda berarti perut-kaki. Pernyataan (2) benar, cangkang kiton tersusun atas 8 lempeng seperti genting. Pernyataan (3) benar, peredaran tertutup mendukung gerak cepat cumi dan gurita. Pernyataan (4) salah karena Pelecypoda tidak berkepala dan tidak beradula; ia menyaring makanan lewat insang."
+    },
+    {
+      "id": "11h-41",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang adaptasi burung untuk terbang berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Tulangnya berongga sehingga ringan tetapi tetap kokoh.",
+        "Tulang dadanya berlunas sebagai tempat melekat otot terbang yang besar.",
+        "Burung tidak memiliki kandung kemih dan membuang sisa nitrogen sebagai asam urat.",
+        "Kantung udara membuat pertukaran gas di paru-paru terjadi saat inspirasi maupun ekspirasi."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar, tulang pneumatik meringankan rangka. Pernyataan (2) benar, sternum berlunas menjadi tempat melekat otot terbang. Pernyataan (3) benar, sehingga burung tidak membawa air berlebih. Pernyataan (4) benar karena udara mengalir searah melalui paru-paru. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "11h-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Cacing tanah termasuk hewan selomata.",
+      "alasan": "Cacing tanah bernapas melalui kulitnya yang selalu lembap.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena rongga tubuh cacing tanah dilapisi mesoderm dan terbagi per segmen oleh septa. Alasan juga benar. Namun cara bernapas lewat kulit tidak menentukan tipe rongga tubuh, jadi keduanya tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "11h-43",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Hydra mengalami metagenesis seperti ubur-ubur Aurelia.",
+      "alasan": "Hydra termasuk kelas Scyphozoa yang bentuk dominannya medusa.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena Hydra tidak pernah memiliki fase medusa, sehingga tidak mengalami metagenesis; ia bereproduksi dengan tunas atau secara seksual sebagai polip. Alasan juga salah karena Hydra termasuk Hydrozoa dan bentuknya polip, sedangkan Scyphozoa adalah kelas Aurelia."
+    },
+    {
+      "id": "11h-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Planaria dipotong melintang menjadi dua. Kelompok I tidak diberi perlakuan lain. Kelompok II terlebih dahulu disinari radiasi dosis tertentu yang hanya merusak sel-sel yang aktif membelah, termasuk neoblas. Setelah 14 hari, potongan kelompok I tumbuh menjadi dua Planaria utuh, sedangkan potongan kelompok II tidak membentuk bagian yang hilang lalu mati.\nKesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "regenerasi Planaria memerlukan neoblas yang mampu membelah dan membentuk jaringan baru",
+        "regenerasi Planaria hanya memerlukan bintik mata yang masih utuh di bagian kepala",
+        "radiasi membuat potongan tubuh Planaria tidak lagi memerlukan oksigen untuk hidup",
+        "potongan Planaria tumbuh kembali karena sel-sel ototnya berubah menjadi sel saraf"
+      ],
+      "kunci": 0,
+      "pembahasan": "Satu-satunya perbedaan kedua kelompok adalah rusaknya sel yang aktif membelah, termasuk neoblas, dan hanya kelompok yang neoblasnya utuh yang beregenerasi. Jadi neoblas (sel punca) diperlukan untuk membentuk bagian yang hilang. Potongan ekor juga beregenerasi meskipun tidak memiliki bintik mata, dan data tidak menunjukkan sel otot berubah menjadi sel saraf."
+    },
+    {
+      "id": "11h-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Kadar oksigen darah diukur pada ruang-ruang jantung seekor hewan vertebrata dewasa.\nAtrium kanan: 60%\nAtrium kiri: 95%\nVentrikel: 80%\nHanya ada satu ventrikel pada jantung hewan itu.\nHewan tersebut paling mungkin adalah ....",
+      "opsi": [
+        "ikan mas",
+        "burung merpati",
+        "kucing",
+        "katak sawah"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kadar di ventrikel (80%) berada di antara kadar atrium kanan (60%) dan atrium kiri (95%), menunjukkan darah dari kedua atrium bercampur di satu ventrikel, ciri jantung tiga ruang seperti pada katak. Ikan hanya memiliki satu atrium berisi darah miskin oksigen, sedangkan merpati dan kucing memiliki dua ventrikel sehingga darahnya tidak bercampur."
+    },
+    {
+      "id": "11h-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Petani menghadapi dua hama: wereng cokelat (Homoptera) dan ulat grayak (Lepidoptera). Sebuah insektisida baru bekerja dengan mencegah pembentukan pupa.\nHama yang dapat dikendalikan insektisida tersebut dan alasannya adalah ....",
+      "opsi": [
+        "ulat grayak saja, karena hanya serangga holometabola yang membentuk pupa",
+        "wereng saja, karena nimfanya sudah mirip induk dan sedang membentuk pupa",
+        "keduanya, karena semua serangga melewati tahap pupa sebelum menjadi imago",
+        "tidak keduanya, karena tahap pupa hanya terdapat pada ordo serangga Diptera"
+      ],
+      "kunci": 0,
+      "pembahasan": "Lepidoptera mengalami metamorfosis sempurna (telur, larva, pupa, imago), sehingga ulat grayak akan terhambat. Homoptera seperti wereng bermetamorfosis tidak sempurna: nimfa langsung menjadi imago tanpa pupa, sehingga insektisida ini tidak berpengaruh. Tahap pupa juga ada pada Coleoptera, Lepidoptera, Hymenoptera, dan Siphonaptera, bukan hanya Diptera."
+    },
+    {
+      "id": "11h-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang peneliti menemukan hewan baru di tanah. Hewan itu bilateral, triploblastik, bertubuh bulat panjang tanpa segmen, dan dilapisi kutikula yang diganti saat tumbuh. Rongga tubuhnya hanya sebagian dilapisi mesoderm, saluran pencernaannya lengkap dari mulut sampai anus, tetapi tidak memiliki sistem peredaran darah.\nHewan tersebut paling tepat digolongkan ke filum ....",
+      "opsi": [
+        "Annelida",
+        "Platyhelminthes",
+        "Nemathelminthes",
+        "Arthropoda"
+      ],
+      "kunci": 2,
+      "pembahasan": "Rongga tubuh yang hanya sebagian dilapisi mesoderm adalah pseudoselom, dan bersama tubuh bulat tak bersegmen, kutikula, serta saluran pencernaan lengkap tanpa peredaran darah, ciri ini sesuai dengan Nemathelminthes. Annelida bersegmen dan selomata dengan peredaran tertutup, Platyhelminthes aselomata tanpa anus, dan Arthropoda berkaki beruas dengan peredaran terbuka."
+    },
+    {
+      "id": "11h-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Petugas kesehatan memeriksa darah tepi warga di daerah endemis filariasis. Rata-rata jumlah mikrofilaria per 20 µL darah adalah sebagai berikut.\nPukul 10.00: 0\nPukul 16.00: 2\nPukul 22.00: 48\nPukul 02.00: 55\nWaktu pengambilan darah yang paling tepat dan alasannya adalah ....",
+      "opsi": [
+        "siang hari, karena mikrofilaria paling aktif saat suhu udara sedang tinggi",
+        "malam hari, karena mikrofilaria berada di darah tepi saat nyamuk vektor aktif",
+        "kapan saja, karena jumlah mikrofilaria di darah tepi selalu tetap sepanjang hari",
+        "sore hari, karena mikrofilaria baru menetas dari telur cacing pada sore hari"
+      ],
+      "kunci": 1,
+      "pembahasan": "Data menunjukkan mikrofilaria hampir tidak ada di darah tepi pada siang hari dan melimpah pada pukul 22.00 dan 02.00. Pola ini sesuai dengan waktu nyamuk vektor mengisap darah, sehingga pemeriksaan malam hari paling mungkin menemukan mikrofilaria. Data membantah pilihan siang hari dan kapan saja, dan mikrofilaria dilahirkan cacing betina di saluran limfa, bukan menetas di darah pada sore hari."
+    },
+    {
+      "id": "11h-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang Taenia solium dan Taenia saginata berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Manusia tidak pernah dapat menjadi tempat berkembangnya larva Taenia solium.",
+        "Skoleks Taenia saginata memiliki rostelum berkait seperti Taenia solium.",
+        "Memasak daging babi sampai matang sudah cukup untuk mencegah sistiserkosis.",
+        "Orang yang tidak pernah makan daging babi tetap dapat terkena sistiserkosis jika menelan telur Taenia solium dari makanan yang tercemar tinja."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena larva T. solium dapat berkista di otot, mata, atau otak manusia jika telurnya tertelan. Pernyataan (2) salah karena skoleks T. saginata tidak berkait. Pernyataan (3) salah karena sistiserkosis berasal dari telur yang tertelan, bukan dari daging. Pernyataan (4) benar karena telur dapat masuk lewat makanan atau tangan yang tercemar tinja penderita."
+    },
+    {
+      "id": "11h-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Ledakan populasi bintang laut mahkota duri (Acanthaster planci) dapat merusak satu hamparan terumbu karang dalam beberapa bulan.",
+      "alasan": "Acanthaster planci termasuk Cnidaria yang membunuh polip karang dengan sengatan knidositnya.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena Acanthaster memakan polip karang, sehingga dalam jumlah besar ia cepat merusak terumbu. Alasan salah karena Acanthaster termasuk Echinodermata kelas Asteroidea yang tidak memiliki knidosit; ia mencerna polip dengan mengeluarkan lambungnya ke atas karang."
+    }
+  ]
+}

@@ -1,0 +1,678 @@
+{
+  "id": "08b",
+  "judul": "Listrik Dinamis",
+  "soal": [
+    {
+      "id": "08b-01",
+      "level": "OSK",
+      "teks": "Sebuah kawat penghantar dialiri arus listrik tetap 0,4 A selama 2 menit. Jika muatan satu elektron 1,6 × 10⁻¹⁹ C, banyak elektron yang melewati penampang kawat selama waktu tersebut adalah ....",
+      "opsi": [
+        "2,5 × 10¹⁸ elektron",
+        "3 × 10²⁰ elektron",
+        "5 × 10¹⁸ elektron",
+        "7,68 × 10⁻¹⁸ elektron"
+      ],
+      "kunci": 1,
+      "pembahasan": "Muatan yang lewat Q = I × t = 0,4 A × 120 s = 48 C. Banyak elektron n = Q/e = 48 ÷ (1,6 × 10⁻¹⁹) = 3 × 10²⁰. Nilai 2,5 × 10¹⁸ adalah jumlah elektron tiap sekon saja, sedangkan 7,68 × 10⁻¹⁸ muncul jika Q dikalikan dengan e, bukan dibagi."
+    },
+    {
+      "id": "08b-02",
+      "level": "OSK",
+      "teks": "Kawat A memiliki panjang L, diameter d, dan hambatan R. Kawat B terbuat dari bahan yang sama dengan panjang 2L dan diameter 2d. Hambatan kawat B adalah ....",
+      "opsi": [
+        "R",
+        "2R",
+        "4R",
+        "R/2"
+      ],
+      "kunci": 3,
+      "pembahasan": "Hambatan R = ρL/A, dengan luas penampang A sebanding dengan kuadrat diameter. Panjang menjadi 2 kali sehingga R ikut 2 kali, sedangkan diameter 2 kali membuat luas menjadi 4 kali sehingga R menjadi 1/4 kali. Hasilnya 2 × 1/4 = 1/2, jadi hambatan B adalah R/2. Jawaban R muncul jika luas dianggap sebanding dengan diameter, bukan kuadratnya."
+    },
+    {
+      "id": "08b-03",
+      "level": "OSK",
+      "teks": "Sebuah lampu bertuliskan 12 V; 0,5 A. Lampu itu kemudian dipasang pada sumber tegangan 6 V. Jika hambatan lampu dianggap tetap, daya yang dipakai lampu adalah ....",
+      "opsi": [
+        "1,5 W",
+        "3 W",
+        "6 W",
+        "0,75 W"
+      ],
+      "kunci": 0,
+      "pembahasan": "Hambatan lampu R = V/I = 12 ÷ 0,5 = 24 Ω. Pada 6 V, daya P = V²/R = 36 ÷ 24 = 1,5 W. Daya tidak turun menjadi setengah (3 W) karena tegangan dan arus sama-sama turun setengah, sehingga daya turun menjadi seperempat dari 6 W."
+    },
+    {
+      "id": "08b-04",
+      "level": "OSK",
+      "teks": "Sebuah resistor memiliki gelang warna berurutan kuning, ungu, jingga, emas. Kode warna: kuning = 4, ungu = 7, jingga = 3 (sebagai pengali 10³), dan emas = toleransi 5%. Rentang nilai hambatan resistor tersebut adalah ....",
+      "opsi": [
+        "4,465 kΩ sampai 4,935 kΩ",
+        "42,3 kΩ sampai 51,7 kΩ",
+        "44,65 kΩ sampai 49,35 kΩ",
+        "46,95 kΩ sampai 47,05 kΩ"
+      ],
+      "kunci": 2,
+      "pembahasan": "Dua gelang pertama memberi angka 47, gelang ketiga pengali 10³, jadi nilainya 47.000 Ω = 47 kΩ. Toleransi 5% dari 47 kΩ adalah 2,35 kΩ sehingga rentangnya 44,65 kΩ sampai 49,35 kΩ. Rentang 42,3 sampai 51,7 kΩ memakai toleransi 10%, sedangkan 4,465 sampai 4,935 kΩ salah membaca pengali."
+    },
+    {
+      "id": "08b-05",
+      "level": "OSK",
+      "teks": "Dua lampu identik dirangkai seri lalu dihubungkan ke sebuah baterai ideal. Kemudian kedua lampu itu dirangkai paralel dan dihubungkan ke baterai yang sama. Jika hambatan lampu tetap, perbandingan daya total rangkaian paralel terhadap rangkaian seri adalah ....",
+      "opsi": [
+        "2 : 1",
+        "1 : 1",
+        "4 : 1",
+        "1 : 4"
+      ],
+      "kunci": 2,
+      "pembahasan": "Misalkan hambatan tiap lampu R. Pada rangkaian seri hambatan total 2R sehingga daya total V²/2R. Pada rangkaian paralel hambatan total R/2 sehingga daya total 2V²/R. Perbandingannya (2V²/R) : (V²/2R) = 4 : 1. Jawaban 2 : 1 muncul jika hanya memperhitungkan perubahan hambatan pada salah satu rangkaian."
+    },
+    {
+      "id": "08b-06",
+      "level": "OSK",
+      "teks": "Sebuah setrika listrik 350 W dipakai 2 jam setiap hari. Jika tarif listrik Rp1.500 per kWh, biaya pemakaian setrika selama 30 hari adalah ....",
+      "opsi": [
+        "Rp31.500",
+        "Rp15.750",
+        "Rp3.150",
+        "Rp315.000"
+      ],
+      "kunci": 0,
+      "pembahasan": "Energi per hari 0,35 kW × 2 jam = 0,7 kWh, sehingga selama 30 hari 21 kWh. Biayanya 21 × Rp1.500 = Rp31.500. Rp15.750 muncul jika lama pemakaian dianggap 1 jam per hari, sedangkan Rp3.150 dan Rp315.000 berasal dari kesalahan mengubah watt menjadi kilowatt."
+    },
+    {
+      "id": "08b-07",
+      "level": "OSP",
+      "teks": "Grafik menunjukkan hubungan kuat arus I terhadap beda potensial V untuk dua resistor P dan Q. Jika kedua resistor dirangkai seri lalu dihubungkan ke sumber tegangan 12 V, kuat arus yang mengalir adalah ....",
+      "opsi": [
+        "0,80 A",
+        "0,40 A",
+        "0,60 A",
+        "0,15 A"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dari grafik, P dilalui 0,30 A pada 6 V sehingga R_P = 20 Ω, sedangkan Q dilalui 0,10 A pada 6 V sehingga R_Q = 60 Ω. Rangkaian seri memiliki hambatan 80 Ω, sehingga I = 12 ÷ 80 = 0,15 A. Nilai 0,80 A adalah arus jika keduanya dirangkai paralel, dan 0,60 A muncul jika hanya resistor P yang diperhitungkan.",
+      "gambar": {
+        "file": "08b-07.png",
+        "alt": "Grafik kuat arus terhadap beda potensial: garis P melalui 6 V dan 0,30 A, garis Q melalui 6 V dan 0,10 A"
+      }
+    },
+    {
+      "id": "08b-08",
+      "level": "OSP",
+      "teks": "Perhatikan rangkaian pada gambar. Baterai dianggap ideal. Kuat arus yang melalui hambatan 12 Ω adalah ....",
+      "opsi": [
+        "1,0 A",
+        "0,5 A",
+        "1,5 A",
+        "0,75 A"
+      ],
+      "kunci": 1,
+      "pembahasan": "Hambatan paralel 6 Ω dan 12 Ω adalah (6 × 12)/(6 + 12) = 4 Ω, sehingga hambatan total 4 + 4 = 8 Ω dan arus total 12 ÷ 8 = 1,5 A. Tegangan pada bagian paralel 1,5 × 4 = 6 V, jadi arus pada 12 Ω adalah 6 ÷ 12 = 0,5 A. Nilai 0,75 A salah karena arus tidak terbagi sama rata pada hambatan yang berbeda; 1,0 A adalah arus pada cabang 6 Ω.",
+      "gambar": {
+        "file": "08b-08.png",
+        "alt": "Rangkaian: baterai 12 V, hambatan R1 4 ohm seri dengan susunan paralel 6 ohm dan 12 ohm"
+      }
+    },
+    {
+      "id": "08b-09",
+      "level": "OSP",
+      "teks": "Sebuah baterai dihubungkan ke hambatan luar R. Saat R = 8 Ω, voltmeter yang dipasang pada kutub baterai menunjukkan 8 V. Saat R diganti 3,5 Ω, voltmeter menunjukkan 7 V. GGL dan hambatan dalam baterai berturut-turut adalah ....",
+      "opsi": [
+        "9 V dan 1 Ω",
+        "8 V dan 0 Ω",
+        "10 V dan 2 Ω",
+        "9 V dan 0,5 Ω"
+      ],
+      "kunci": 0,
+      "pembahasan": "Arus pertama I₁ = 8 ÷ 8 = 1 A dan arus kedua I₂ = 7 ÷ 3,5 = 2 A. Dari ε = V + Ir diperoleh ε = 8 + r dan ε = 7 + 2r, sehingga r = 1 Ω dan ε = 9 V. Menganggap GGL sama dengan tegangan jepit 8 V keliru karena tegangan jepit turun saat arus bertambah, yang justru menunjukkan adanya hambatan dalam."
+    },
+    {
+      "id": "08b-10",
+      "level": "OSP",
+      "teks": "Sebuah galvanometer memiliki hambatan dalam 9 Ω dan simpangan penuh pada arus 10 mA. Agar alat ini dapat mengukur arus sampai 100 mA, galvanometer harus dipasangi ....",
+      "opsi": [
+        "hambatan 1 Ω secara seri",
+        "hambatan 81 Ω secara seri",
+        "hambatan 1 Ω secara paralel",
+        "hambatan 0,9 Ω secara paralel"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada simpangan penuh, galvanometer dilalui 10 mA sehingga sisa 90 mA harus dialirkan lewat hambatan shunt yang dipasang paralel. Tegangan galvanometer 0,01 × 9 = 0,09 V, sehingga R_shunt = 0,09 ÷ 0,09 = 1 Ω. Hambatan seri dipakai untuk mengubah galvanometer menjadi voltmeter, bukan amperemeter, dan 0,9 Ω muncul dari pembagian 9 ÷ 10 yang tidak tepat."
+    },
+    {
+      "id": "08b-11",
+      "level": "OSP",
+      "teks": "Lampu P bertuliskan 60 W; 220 V dan lampu Q bertuliskan 100 W; 220 V. Kedua lampu dirangkai seri lalu dihubungkan ke tegangan 220 V. Jika hambatan lampu dianggap tetap, pernyataan yang benar adalah ....",
+      "opsi": [
+        "Lampu Q lebih terang dengan daya sekitar 23 W",
+        "Lampu P lebih terang dengan daya sekitar 23 W",
+        "Lampu Q lebih terang dengan daya 100 W",
+        "Kedua lampu sama terang karena arusnya sama"
+      ],
+      "kunci": 1,
+      "pembahasan": "Hambatan R_P = 220²/60 ≈ 807 Ω dan R_Q = 220²/100 = 484 Ω. Arus seri I = 220 ÷ 1.291 ≈ 0,17 A, sehingga P_P = I²R_P ≈ 23 W dan P_Q ≈ 14 W. Pada rangkaian seri arusnya sama, jadi lampu dengan hambatan lebih besar (lampu 60 W) memakai daya lebih besar dan lebih terang. Anggapan lampu 100 W selalu lebih terang hanya berlaku jika keduanya mendapat tegangan 220 V penuh."
+    },
+    {
+      "id": "08b-12",
+      "level": "OSP",
+      "teks": "Perhatikan rangkaian dua loop pada gambar. Kedua baterai ideal dengan kutub positif di bagian atas. Kuat arus yang melalui hambatan R₃ adalah ....",
+      "opsi": [
+        "3,0 A",
+        "0,6 A",
+        "2,4 A",
+        "1,8 A"
+      ],
+      "kunci": 3,
+      "pembahasan": "Misalkan tegangan titik atas terhadap titik bawah V. Hukum I Kirchhoff di titik atas: (12 − V)/2 + (6 − V)/2 = V/4, sehingga 9 = 1,25V dan V = 7,2 V. Arus pada R₃ = 7,2 ÷ 4 = 1,8 A. Arus pada cabang kiri 2,4 A, sedangkan cabang kanan 0,6 A tetapi arahnya masuk ke kutub positif baterai 6 V (baterai itu sedang diisi).",
+      "gambar": {
+        "file": "08b-12.png",
+        "alt": "Rangkaian dua loop: cabang kiri baterai 12 V dan R1 2 ohm, cabang tengah R3 4 ohm, cabang kanan baterai 6 V dan R2 2 ohm"
+      }
+    },
+    {
+      "id": "08b-13",
+      "level": "OSN",
+      "teks": "Seutas kawat berhambatan 16 Ω ditarik sehingga panjangnya menjadi dua kali semula (volume kawat tetap). Kawat itu lalu dipotong menjadi empat bagian sama panjang dan keempat potongan dirangkai paralel. Hambatan pengganti susunan tersebut adalah ....",
+      "opsi": [
+        "1 Ω",
+        "16 Ω",
+        "64 Ω",
+        "4 Ω"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jika panjang menjadi 2 kali dengan volume tetap, luas penampang menjadi 1/2 kali sehingga hambatan menjadi 2 × 2 = 4 kali, yaitu 64 Ω. Setiap potongan seperempat panjangnya berhambatan 16 Ω, dan empat hambatan 16 Ω yang diparalel menghasilkan 16 ÷ 4 = 4 Ω. Jawaban 1 Ω muncul jika penarikan kawat diabaikan sehingga hambatannya dianggap tetap 16 Ω, sedangkan 64 Ω adalah hambatan kawat setelah ditarik tetapi sebelum dipotong."
+    },
+    {
+      "id": "08b-14",
+      "level": "OSN",
+      "teks": "Sebuah pemanas air bertuliskan 1.000 W; 220 V dipakai pada tegangan 200 V untuk memanaskan 2 kg air dari 25 °C sampai 100 °C. Kalor jenis air 4.200 J/(kg °C) dan hanya 80% energi listrik yang diserap air. Jika hambatan pemanas tetap, waktu yang diperlukan sekitar ....",
+      "opsi": [
+        "10,5 menit",
+        "15,9 menit",
+        "13,1 menit",
+        "12,7 menit"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kalor yang diperlukan Q = mcΔT = 2 × 4.200 × 75 = 630.000 J. Pada 200 V daya pemanas P = 1.000 × (200/220)² ≈ 826 W, dan daya yang diserap air 0,8 × 826 ≈ 661 W, sehingga t = 630.000 ÷ 661 ≈ 953 s ≈ 15,9 menit. Nilai 10,5 menit mengabaikan penurunan tegangan dan efisiensi, 13,1 menit hanya memperhitungkan efisiensi, dan 12,7 menit hanya memperhitungkan penurunan tegangan."
+    },
+    {
+      "id": "08b-15",
+      "level": "OSN",
+      "teks": "Tiga lampu identik L₁, L₂, dan L₃ dihubungkan ke baterai ideal: L₁ dirangkai seri dengan susunan paralel L₂ dan L₃. Kemudian filamen L₃ putus. Jika hambatan lampu dianggap tetap, yang terjadi adalah ....",
+      "opsi": [
+        "L₁ meredup, L₂ makin terang, dan daya total rangkaian berkurang",
+        "L₁ makin terang, L₂ meredup, dan daya total rangkaian bertambah",
+        "L₁ dan L₂ sama-sama makin terang karena arus tidak terbagi lagi",
+        "L₁ tetap, L₂ makin terang, dan daya total rangkaian tetap"
+      ],
+      "kunci": 0,
+      "pembahasan": "Sebelum putus, hambatan total 1,5R sehingga arus L₁ adalah V/1,5R dan arus L₂ setengahnya; daya L₁ = 4V²/9R dan daya L₂ = V²/9R. Setelah L₃ putus, hambatan total 2R dan kedua lampu dilalui arus V/2R, sehingga daya masing-masing V²/4R. Daya L₁ turun dari 0,44V²/R ke 0,25V²/R (meredup), daya L₂ naik dari 0,11V²/R ke 0,25V²/R (makin terang), dan daya total turun dari 0,67V²/R ke 0,5V²/R. Anggapan L₁ makin terang keliru karena hambatan total justru bertambah sehingga arus utama berkurang."
+    },
+    {
+      "id": "08b-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Resistor 15 Ω dan 45 Ω dirangkai seri lalu dihubungkan ke baterai ideal 12 V. Beda potensial pada resistor 45 Ω adalah ....",
+      "opsi": [
+        "3 V",
+        "9 V",
+        "12 V",
+        "6 V"
+      ],
+      "kunci": 1,
+      "pembahasan": "Hambatan total 15 + 45 = 60 Ω, sehingga arus I = 12/60 = 0,2 A dan sama di kedua resistor. Tegangan pada 45 Ω adalah 0,2 × 45 = 9 V (dan 3 V pada 15 Ω). Jawaban 12 V keliru karena pada rangkaian seri tegangan sumber terbagi, tidak diterima penuh oleh tiap resistor."
+    },
+    {
+      "id": "08b-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Tiga resistor masing-masing 6 Ω, 12 Ω, dan 12 Ω dirangkai paralel. Hambatan penggantinya adalah ....",
+      "opsi": [
+        "30 Ω",
+        "0,33 Ω",
+        "10 Ω",
+        "3 Ω"
+      ],
+      "kunci": 3,
+      "pembahasan": "1/R = 1/6 + 1/12 + 1/12 = 4/12, sehingga R = 3 Ω. Hasil ini lebih kecil dari hambatan terkecil (6 Ω), sesuai sifat rangkaian paralel. Nilai 0,33 Ω muncul jika lupa membalik hasil 1/R, sedangkan 30 Ω adalah hasil rangkaian seri."
+    },
+    {
+      "id": "08b-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah voltmeter analog dipasang pada batas ukur 10 V. Skala pada alat bernilai 0 sampai 50, dan jarum menunjuk angka 35. Beda potensial yang terukur adalah ....",
+      "opsi": [
+        "7 V",
+        "35 V",
+        "3,5 V",
+        "70 V"
+      ],
+      "kunci": 0,
+      "pembahasan": "Hasil ukur = (skala yang ditunjuk/skala maksimum) × batas ukur = 35/50 × 10 = 7 V. Angka 35 V keliru karena angka pada skala belum dikonversi terhadap batas ukur. Nilai 70 V muncul jika perbandingan dibalik menjadi 35 × 10/5."
+    },
+    {
+      "id": "08b-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Tegangan listrik PLN di rumah tertulis 220 V. Tegangan puncak ke puncak yang terlihat pada layar osiloskop sekitar ....",
+      "opsi": [
+        "311 V",
+        "440 V",
+        "622 V",
+        "156 V"
+      ],
+      "kunci": 2,
+      "pembahasan": "Angka 220 V adalah tegangan efektif. Tegangan maksimum V m = 220√2 ≈ 311 V, dan tegangan puncak ke puncak 2V m ≈ 622 V. Nilai 311 V hanya tegangan maksimum, sedangkan 156 V muncul jika 220 V dibagi √2, padahal seharusnya dikali."
+    },
+    {
+      "id": "08b-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah pengisi daya mengalirkan arus tetap 2 A ke baterai ponsel selama 1,5 jam. Muatan listrik yang mengalir adalah ....",
+      "opsi": [
+        "3 C",
+        "13.200 C",
+        "10.800 C",
+        "1.080 C"
+      ],
+      "kunci": 2,
+      "pembahasan": "Q = It = 2 A × (1,5 × 3.600 s) = 10.800 C. Waktu harus dalam sekon. Nilai 3 C muncul jika waktu tetap dalam jam, sedangkan 13.200 C muncul jika 1,5 jam keliru dianggap 1 jam 50 menit."
+    },
+    {
+      "id": "08b-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah kawat logam berhambatan 50 Ω pada suhu 20 °C. Koefisien suhu hambatan logam tersebut 0,004 /°C. Hambatan kawat pada suhu 70 °C adalah ....",
+      "opsi": [
+        "60 Ω",
+        "64 Ω",
+        "50,2 Ω",
+        "10 Ω"
+      ],
+      "kunci": 0,
+      "pembahasan": "R = R₀(1 + αΔT) = 50(1 + 0,004 × 50) = 50 × 1,2 = 60 Ω. Kenaikan suhunya ΔT = 70 − 20 = 50 °C. Nilai 64 Ω muncul jika suhu akhir 70 °C langsung dipakai sebagai ΔT, dan 10 Ω hanya besar kenaikannya."
+    },
+    {
+      "id": "08b-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah pemanas listrik bertuliskan 1.100 W; 220 V dipakai sesuai tegangannya. Kuat arus yang mengalir dan hambatan pemanas berturut-turut adalah ....",
+      "opsi": [
+        "0,2 A dan 1.100 Ω",
+        "5 A dan 4,4 Ω",
+        "0,2 A dan 44 Ω",
+        "5 A dan 44 Ω"
+      ],
+      "kunci": 3,
+      "pembahasan": "I = P/V = 1.100/220 = 5 A, dan R = V/I = 220/5 = 44 Ω (sama dengan V²/P = 48.400/1.100). Nilai 0,2 A muncul jika perbandingannya dibalik menjadi V/P. Nilai 4,4 Ω adalah salah hitung pembagian."
+    },
+    {
+      "id": "08b-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah voltmeter memiliki hambatan dalam 1 kΩ dan batas ukur 10 V. Agar dapat mengukur tegangan sampai 50 V, voltmeter itu harus dipasangi ....",
+      "opsi": [
+        "hambatan 5 kΩ secara seri",
+        "hambatan 4 kΩ secara seri",
+        "hambatan 250 Ω secara paralel",
+        "hambatan 4 kΩ secara paralel"
+      ],
+      "kunci": 1,
+      "pembahasan": "Batas ukur diperbesar n = 50/10 = 5 kali, sehingga hambatan depan R m = (n − 1)R d = 4 × 1 kΩ = 4 kΩ yang dipasang seri. Hambatan seri ini menanggung sisa tegangan 40 V. Hambatan paralel (shunt) dipakai untuk memperbesar batas ukur amperemeter, bukan voltmeter."
+    },
+    {
+      "id": "08b-24",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang penggunaan alat ukur listrik berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Amperemeter dipasang seri dengan komponen yang diukur arusnya.",
+        "Voltmeter yang ideal memiliki hambatan dalam yang sangat kecil.",
+        "Jika ragu terhadap besar arus, pengukuran dimulai dari batas ukur terbesar.",
+        "Membaca jarum dari samping skala mengurangi kesalahan paralaks."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena arus yang diukur harus melewati amperemeter. Pernyataan (2) salah: voltmeter ideal berhambatan sangat besar agar hampir tidak menarik arus dari rangkaian. Pernyataan (3) benar supaya alat tidak rusak oleh arus yang melebihi batas. Pernyataan (4) salah karena jarum harus dibaca tegak lurus di depan skala untuk menghindari paralaks. Jadi (1) dan (3) benar."
+    },
+    {
+      "id": "08b-25",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang instalasi listrik rumah berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Lampu dan alat listrik di rumah dirangkai paralel.",
+        "Pada sumber ideal, setiap lampu paralel tetap mendapat tegangan penuh walaupun jumlah lampu ditambah.",
+        "Memutus salah satu lampu tidak membuat lampu yang lain padam.",
+        "Hambatan pengganti rangkaian paralel lebih besar daripada hambatan terbesar di dalamnya."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar, instalasi rumah dibuat paralel. Pernyataan (2) benar karena tiap cabang paralel terhubung langsung ke sumber. Pernyataan (3) benar karena cabang lain tetap membentuk rangkaian tertutup. Pernyataan (4) salah: hambatan pengganti paralel justru lebih kecil daripada hambatan terkecil di dalamnya. Jadi (1), (2), dan (3) benar."
+    },
+    {
+      "id": "08b-26",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Lampu pijar 100 W; 220 V yang dipasang pada tegangan 110 V menyala dengan daya 25 W.",
+      "alasan": "Jika hambatan lampu tetap, daya lampu sebanding dengan kuadrat tegangan yang diberikan.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: P' = (110/220)² × 100 W = 25 W, dengan anggapan hambatan lampu tetap. Alasan benar karena P = V²/R, sehingga untuk R tetap daya sebanding dengan V². Alasan ini menjelaskan mengapa tegangan setengahnya menghasilkan daya seperempatnya, jadi keduanya berhubungan sebab akibat."
+    },
+    {
+      "id": "08b-27",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Arus listrik pada kawat logam di luar sumber didefinisikan mengalir dari kutub negatif ke kutub positif.",
+      "alasan": "Pembawa muatan yang bergerak di dalam kawat logam adalah elektron.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena arus konvensional didefinisikan mengalir dari kutub positif ke kutub negatif di luar sumber. Alasan benar: di dalam logam yang bergerak adalah elektron bebas, dan geraknya berlawanan dengan arah arus konvensional, yaitu dari kutub negatif ke kutub positif."
+    },
+    {
+      "id": "08b-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah baterai dengan GGL 6 V dan hambatan dalam 0,5 Ω dihubungkan ke resistor 5,5 Ω. Tegangan jepit baterai, dan kuat arus jika kedua kutub baterai dihubungkan singkat dengan kawat tanpa hambatan, berturut-turut adalah ....",
+      "opsi": [
+        "5,5 V dan 12 A",
+        "6 V dan 12 A",
+        "5,5 V dan 1 A",
+        "0,5 V dan 12 A"
+      ],
+      "kunci": 0,
+      "pembahasan": "Arus I = E/(R + r) = 6/(5,5 + 0,5) = 1 A, sehingga V jepit = E − Ir = 6 − 0,5 = 5,5 V. Saat dihubung singkat, hanya hambatan dalam yang membatasi arus: I = 6/0,5 = 12 A. Jawaban 6 V keliru karena tegangan jepit selalu lebih kecil dari GGL ketika baterai mengalirkan arus, dan 0,5 V hanya penurunan tegangan di dalam baterai."
+    },
+    {
+      "id": "08b-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seutas kawat nikrom panjangnya 2 m dan luas penampangnya 0,5 mm². Hambatan jenis nikrom 1,0 × 10⁻⁶ Ω m. Hambatan kawat tersebut adalah ....",
+      "opsi": [
+        "4 × 10⁻⁶ Ω",
+        "4 Ω",
+        "0,25 Ω",
+        "40 Ω"
+      ],
+      "kunci": 1,
+      "pembahasan": "A = 0,5 mm² = 0,5 × 10⁻⁶ m², sehingga R = ρL/A = 1,0 × 10⁻⁶ × 2/(0,5 × 10⁻⁶) = 4 Ω. Nilai 4 × 10⁻⁶ Ω muncul jika luas penampang tidak diubah ke m², dan 0,25 Ω muncul jika rumusnya dibalik menjadi A/(ρL)."
+    },
+    {
+      "id": "08b-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Data pemakaian alat listrik sebuah rumah setiap hari adalah sebagai berikut.\n4 lampu, masing-masing 10 W, menyala 10 jam\n1 televisi 100 W, menyala 5 jam\n1 kulkas 150 W, menyala 24 jam\nJika tarif listrik Rp1.400 per kWh, biaya listrik rumah itu selama 30 hari adalah ....",
+      "opsi": [
+        "Rp176.400",
+        "Rp6.300",
+        "Rp189.000",
+        "Rp1.890.000"
+      ],
+      "kunci": 2,
+      "pembahasan": "Energi per hari: lampu 4 × 10 × 10 = 400 Wh, televisi 100 × 5 = 500 Wh, kulkas 150 × 24 = 3.600 Wh, totalnya 4,5 kWh. Selama 30 hari 135 kWh, sehingga biaya 135 × 1.400 = Rp189.000. Nilai Rp176.400 muncul jika lampu hanya dihitung satu buah, dan Rp6.300 adalah biaya satu hari saja."
+    },
+    {
+      "id": "08b-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Baterai dengan GGL 12 V dan hambatan dalam 1 Ω dihubungkan ke resistor 3 Ω yang dirangkai seri dengan susunan paralel resistor 12 Ω dan 6 Ω. Daya yang diserap resistor 6 Ω adalah ....",
+      "opsi": [
+        "13,5 W",
+        "24 W",
+        "3 W",
+        "6 W"
+      ],
+      "kunci": 3,
+      "pembahasan": "Paralel 12 Ω dan 6 Ω = 4 Ω, hambatan total 1 + 3 + 4 = 8 Ω, sehingga I = 12/8 = 1,5 A. Tegangan pada bagian paralel 1,5 × 4 = 6 V, jadi daya pada 6 Ω adalah 6²/6 = 6 W. Nilai 13,5 W muncul jika seluruh arus total dianggap melewati resistor 6 Ω, padahal arus terbagi di cabang paralel. Nilai 3 W adalah daya resistor 12 Ω."
+    },
+    {
+      "id": "08b-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Empat resistor membentuk jembatan antara titik M dan N. Jalur atas berisi R₁ = 4 Ω lalu R₂ = 8 Ω dengan titik tengah X. Jalur bawah berisi R₃ = 6 Ω lalu R₄ = 12 Ω dengan titik tengah Y. Di antara X dan Y dipasang resistor 5 Ω. Hambatan pengganti antara M dan N adalah ....",
+      "opsi": [
+        "35 Ω",
+        "12 Ω",
+        "2,4 Ω",
+        "7,2 Ω"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jembatan seimbang karena R₁R₄ = 4 × 12 = 48 = R₂R₃ = 8 × 6. Akibatnya potensial X dan Y sama dan resistor 5 Ω tidak dilalui arus, sehingga boleh diabaikan. Hambatan pengganti = (4 + 8) paralel (6 + 12) = 12 × 18/30 = 7,2 Ω. Nilai 35 Ω muncul jika semua resistor dijumlahkan seperti rangkaian seri."
+    },
+    {
+      "id": "08b-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah baterai memiliki GGL 12 V dan hambatan dalam 2 Ω. Agar daya yang diterima hambatan luar paling besar, nilai hambatan luar dan daya maksimumnya adalah ....",
+      "opsi": [
+        "2 Ω dan 36 W",
+        "4 Ω dan 16 W",
+        "2 Ω dan 18 W",
+        "0 Ω dan 72 W"
+      ],
+      "kunci": 2,
+      "pembahasan": "Daya pada hambatan luar maksimum jika R = r = 2 Ω. Arusnya 12/(2 + 2) = 3 A, sehingga P = I²R = 9 × 2 = 18 W (sama dengan E²/4r). Untuk R = 4 Ω dayanya hanya 2² × 4 = 16 W. Nilai 36 W muncul jika memakai E²/2r, dan R = 0 justru membuat daya pada hambatan luar nol."
+    },
+    {
+      "id": "08b-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dalam satu loop tertutup terdapat baterai 12 V dan baterai 4 V yang dipasang saling berlawanan (kutub positif bertemu kutub positif). Hambatan dalam masing-masing baterai 1 Ω, dan loop itu berisi resistor 6 Ω. Kuat arus dalam loop adalah ....",
+      "opsi": [
+        "2 A",
+        "1 A",
+        "1,33 A",
+        "0,5 A"
+      ],
+      "kunci": 1,
+      "pembahasan": "Karena dipasang berlawanan, GGL efektif 12 − 4 = 8 V. Hambatan total loop 1 + 1 + 6 = 8 Ω, sehingga I = 8/8 = 1 A, searah dengan dorongan baterai 12 V. Nilai 2 A muncul jika kedua GGL dijumlahkan, dan 1,33 A muncul jika hambatan dalam diabaikan."
+    },
+    {
+      "id": "08b-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dua resistor masing-masing 10 kΩ dirangkai seri dan dihubungkan ke sumber ideal 12 V. Sebuah voltmeter berhambatan dalam 10 kΩ dipasang pada salah satu resistor. Penunjukan voltmeter adalah ....",
+      "opsi": [
+        "4 V",
+        "6 V",
+        "3 V",
+        "8 V"
+      ],
+      "kunci": 0,
+      "pembahasan": "Voltmeter paralel dengan satu resistor membentuk hambatan 10 × 10/20 = 5 kΩ. Rangkaian menjadi 5 kΩ seri 10 kΩ, sehingga tegangan pada bagian yang diukur 12 × 5/15 = 4 V. Jawaban 6 V adalah tegangan sebenarnya tanpa voltmeter; voltmeter yang hambatannya tidak cukup besar ikut mengubah rangkaian yang diukurnya."
+    },
+    {
+      "id": "08b-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah sumber AC ditampilkan pada osiloskop dengan pengaturan 5 V/div dan 5 ms/div. Puncak gelombang berada 3 kotak di atas garis tengah, dan satu gelombang penuh menempati 4 kotak mendatar. Tegangan efektif dan frekuensi sumber adalah ....",
+      "opsi": [
+        "15 V dan 50 Hz",
+        "10,6 V dan 50 Hz",
+        "10,6 V dan 200 Hz",
+        "21,2 V dan 50 Hz"
+      ],
+      "kunci": 1,
+      "pembahasan": "Tegangan maksimum V m = 3 × 5 = 15 V, sehingga V ef = 15/√2 ≈ 10,6 V. Periode T = 4 × 5 ms = 20 ms, jadi f = 1/0,02 = 50 Hz. Nilai 15 V adalah tegangan maksimum, bukan efektif, sedangkan 200 Hz muncul jika periode dianggap 5 ms."
+    },
+    {
+      "id": "08b-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah baterai ponsel bertuliskan 4.000 mAh; 3,7 V. Energi listrik yang tersimpan saat baterai penuh adalah ....",
+      "opsi": [
+        "5,3 × 10⁴ J",
+        "14,8 J",
+        "1,5 × 10⁴ J",
+        "8,9 × 10² J"
+      ],
+      "kunci": 0,
+      "pembahasan": "Muatan Q = 4 A × 3.600 s = 14.400 C, sehingga energi W = QV = 14.400 × 3,7 ≈ 5,3 × 10⁴ J (setara 14,8 Wh). Nilai 14,8 J muncul jika satuan watt jam dianggap joule, sedangkan 8,9 × 10² J muncul jika jam dikalikan 60, bukan 3.600."
+    },
+    {
+      "id": "08b-38",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Hasil pengukuran tegangan dan arus pada sebuah lampu pijar kecil adalah sebagai berikut.\nV (V): 2; 4; 6; 8\nI (A): 0,20; 0,32; 0,40; 0,44\nPernyataan yang benar berdasarkan data tersebut adalah ....",
+      "pernyataan": [
+        "Hambatan lampu pada tegangan 6 V adalah 2,4 Ω.",
+        "Kenaikan arus makin kecil untuk setiap kenaikan tegangan 2 V.",
+        "Hambatan lampu makin kecil ketika tegangannya dinaikkan.",
+        "Daya lampu pada tegangan 8 V adalah 3,52 W."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah: R = V/I = 6/0,40 = 15 Ω, sedangkan 2,4 adalah hasil kali V × I (daya dalam watt). Pernyataan (2) benar: kenaikan arus berturut-turut 0,12 A, 0,08 A, dan 0,04 A. Pernyataan (3) salah: hambatan 10 Ω, 12,5 Ω, 15 Ω, dan sekitar 18,2 Ω, jadi makin besar karena filamen makin panas. Pernyataan (4) benar: P = 8 × 0,44 = 3,52 W. Jadi (2) dan (4) benar."
+    },
+    {
+      "id": "08b-39",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang listrik AC dan transmisi listrik berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Tegangan AC mudah dinaikkan dan diturunkan dengan transformator.",
+        "Transmisi bertegangan tinggi memperkecil arus sehingga energi yang hilang di kabel berkurang.",
+        "Angka 220 V pada listrik rumah menyatakan nilai efektif tegangan.",
+        "Untuk daya yang sama, menaikkan tegangan transmisi 10 kali membuat daya yang hilang di kabel menjadi 1/100 kali."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar, inilah keunggulan utama AC. Pernyataan (2) benar karena untuk daya tetap I = P/V mengecil, sehingga rugi I²R berkurang. Pernyataan (3) benar, 220 V adalah tegangan efektif dengan nilai maksimum sekitar 311 V. Pernyataan (4) benar: arus menjadi 1/10 kali sehingga I²R menjadi 1/100 kali. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "08b-40",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Kawat tembaga jauh lebih banyak dipakai sebagai kabel listrik rumah daripada kawat nikrom.",
+      "alasan": "Hambatan kawat logam bertambah besar ketika suhunya naik.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: hambatan jenis tembaga (1,7 × 10⁻⁸ Ω m) jauh lebih kecil daripada nikrom (1,0 × 10⁻⁶ Ω m), sehingga energi yang terbuang di kabel kecil. Alasan juga benar, hambatan logam naik seiring suhu (R = R₀(1 + αΔT)). Namun sifat itu berlaku untuk kedua logam dan tidak menjelaskan mengapa tembaga dipilih, jadi keduanya benar tetapi tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "08b-41",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Tegangan jepit baterai yang sedang mengalirkan arus lebih kecil daripada GGL-nya.",
+      "alasan": "Hambatan dalam baterai bertambah besar ketika arus yang ditarik dari baterai bertambah.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena V jepit = E − Ir, sebagian tegangan turun di dalam baterai ketika arus mengalir. Alasan salah: dalam model rangkaian, hambatan dalam r dianggap tetap. Tegangan jepit turun karena hasil kali Ir bertambah ketika arus bertambah, bukan karena r berubah."
+    },
+    {
+      "id": "08b-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah rumah dilindungi MCB 4 A dengan tegangan 220 V. Sebuah penanak nasi 450 W sedang menyala. Banyak lampu 100 W yang masih dapat dinyalakan bersamaan tanpa membuat MCB memutus arus adalah ....",
+      "opsi": [
+        "8 lampu",
+        "5 lampu",
+        "3 lampu",
+        "4 lampu"
+      ],
+      "kunci": 3,
+      "pembahasan": "Daya maksimum yang diizinkan P = VI = 220 × 4 = 880 W. Sisa daya setelah penanak nasi 880 − 450 = 430 W, sehingga lampu 100 W yang dapat dinyalakan paling banyak 4 buah (400 W). Jawaban 8 lampu lupa memperhitungkan penanak nasi, sedangkan 5 lampu (500 W) sudah melebihi sisa daya."
+    },
+    {
+      "id": "08b-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah lampu bertuliskan 6 V; 3 W akan dinyalakan normal memakai sumber ideal 9 V. Hambatan yang harus dipasang seri dengan lampu dan daya yang diserap hambatan itu berturut-turut adalah ....",
+      "opsi": [
+        "18 Ω dan 4,5 W",
+        "6 Ω dan 3 W",
+        "6 Ω dan 1,5 W",
+        "12 Ω dan 1,5 W"
+      ],
+      "kunci": 2,
+      "pembahasan": "Agar menyala normal, arus lampu I = P/V = 3/6 = 0,5 A. Hambatan seri harus menanggung 9 − 6 = 3 V, sehingga R = 3/0,5 = 6 Ω dan dayanya 3 × 0,5 = 1,5 W. Nilai 18 Ω muncul jika seluruh 9 V dibagi arus, dan 12 Ω adalah hambatan lampu sendiri."
+    },
+    {
+      "id": "08b-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Dua belas resistor identik masing-masing 12 Ω dirangkai membentuk rusuk-rusuk sebuah kubus. Hambatan pengganti antara dua titik sudut kubus yang berseberangan pada diagonal ruang adalah ....",
+      "opsi": [
+        "9 Ω",
+        "7 Ω",
+        "10 Ω",
+        "36 Ω"
+      ],
+      "kunci": 2,
+      "pembahasan": "Dari titik awal, tiga rusuk simetris sehingga arus I terbagi rata I/3. Enam rusuk di tengah dilalui I/6, lalu tiga rusuk terakhir masing-masing I/3 lagi. Beda potensial sepanjang satu lintasan: (I/3)R + (I/6)R + (I/3)R = (5/6)IR, jadi hambatan pengganti 5R/6 = 10 Ω. Nilai 9 Ω adalah hambatan antara ujung diagonal sisi (3R/4), 7 Ω antara ujung satu rusuk (7R/12), dan 36 Ω muncul jika hanya satu lintasan tiga rusuk yang dihitung."
+    },
+    {
+      "id": "08b-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Dua kumparan pemanas identik masing-masing dapat mendidihkan sejumlah air dalam 10 menit jika dipasang sendirian pada sumber tegangan V. Jika kedua kumparan dirangkai seri, lalu dirangkai paralel, dan masing-masing susunan dipasang pada sumber yang sama untuk mendidihkan air yang sama, waktu yang diperlukan berturut-turut adalah .... (hambatan tetap, kalor yang hilang diabaikan)",
+      "opsi": [
+        "5 menit dan 20 menit",
+        "20 menit dan 10 menit",
+        "10 menit dan 5 menit",
+        "20 menit dan 5 menit"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kalor yang dibutuhkan tetap, dan daya P = V²/R. Susunan seri berhambatan 2R sehingga dayanya setengah dan waktunya dua kali, yaitu 20 menit. Susunan paralel berhambatan R/2 sehingga dayanya dua kali dan waktunya setengah, yaitu 5 menit. Jawaban terbalik muncul jika daya dianggap sebanding dengan hambatan, padahal pada tegangan tetap daya berbanding terbalik dengan hambatan."
+    },
+    {
+      "id": "08b-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah baterai dihubungkan ke hambatan geser, lalu tegangan jepit dan arusnya diukur.\nI (A): 0,5; 1,0; 1,5\nV (V): 5,5; 5,0; 4,5\nGGL baterai, hambatan dalamnya, dan daya maksimum yang dapat diberikan baterai ke hambatan luar berturut-turut adalah ....",
+      "opsi": [
+        "6 V, 1 Ω, dan 9 W",
+        "6 V, 1 Ω, dan 36 W",
+        "5,5 V, 11 Ω, dan 2,75 W",
+        "6 V, 0,5 Ω, dan 18 W"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dari V = E − Ir, setiap kenaikan arus 0,5 A menurunkan tegangan 0,5 V, jadi r = 1 Ω. Untuk I = 0,5 A: 5,5 = E − 0,5, sehingga E = 6 V. Daya maksimum terjadi saat R = r: P = E²/4r = 36/4 = 9 W. Nilai 36 W muncul jika memakai E²/r, sedangkan 11 Ω adalah hambatan luar pada data pertama, bukan hambatan dalam."
+    },
+    {
+      "id": "08b-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Empat sel identik masing-masing ber-GGL 1,5 V dan berhambatan dalam 0,5 Ω akan dipakai untuk mengalirkan arus sebesar mungkin melalui resistor 0,5 Ω. Susunan terbaik dan arus yang dihasilkannya adalah ....",
+      "opsi": [
+        "empat sel dirangkai seri berurutan, arus 2,4 A",
+        "dua pasang sel seri yang diparalelkan, arus 3 A",
+        "empat sel dirangkai paralel semuanya, arus 2,4 A",
+        "empat sel dirangkai seri berurutan, arus 12 A"
+      ],
+      "kunci": 1,
+      "pembahasan": "Empat sel seri: E = 6 V, r = 2 Ω, I = 6/2,5 = 2,4 A. Empat sel paralel: E = 1,5 V, r = 0,125 Ω, I = 1,5/0,625 = 2,4 A. Susunan campuran, yaitu dua pasang sel seri yang diparalelkan,: E = 3 V, r = 0,5 Ω, I = 3/1 = 3 A, paling besar karena hambatan dalam totalnya sama dengan hambatan luar. Nilai 12 A muncul jika hambatan dalam diabaikan."
+    },
+    {
+      "id": "08b-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Pembangkit mengirim daya 100 kW melalui kabel transmisi dengan hambatan total 5 Ω. Persentase daya yang hilang di kabel jika pengiriman memakai tegangan 10 kV dan jika memakai tegangan 2 kV berturut-turut adalah ....",
+      "opsi": [
+        "0,5% dan 2,5%",
+        "5% dan 25%",
+        "0,05% dan 1,25%",
+        "0,5% dan 12,5%"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada 10 kV: I = 100.000/10.000 = 10 A, rugi daya I²R = 100 × 5 = 500 W, yaitu 0,5%. Pada 2 kV: I = 50 A, rugi daya 2.500 × 5 = 12.500 W, yaitu 12,5%. Tegangan turun 5 kali membuat rugi naik 25 kali, bukan 5 kali seperti pada pilihan 0,5% dan 2,5%."
+    },
+    {
+      "id": "08b-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Sebuah baterai ber-GGL E memiliki hambatan dalam r. Mula-mula dua lampu identik yang hambatannya masing-masing r dirangkai paralel pada baterai itu. Kemudian lampu ketiga yang identik ditambahkan secara paralel. Anggap hambatan lampu tetap. Pernyataan yang benar setelah lampu ketiga dipasang adalah ....",
+      "pernyataan": [
+        "Tegangan jepit baterai tidak berubah.",
+        "Setiap lampu menyala lebih terang daripada semula.",
+        "Arus total yang keluar dari baterai berkurang.",
+        "Daya total yang diterima ketiga lampu lebih kecil daripada daya total dua lampu semula."
+      ],
+      "kunci": 3,
+      "pembahasan": "Semula hambatan luar r/2, arus E/(1,5r) = 2E/3r, dan tegangan jepit E/3. Setelah tiga lampu, hambatan luar r/3, arus E/(4r/3) = 3E/4r, dan tegangan jepit E/4. Pernyataan (1) salah karena tegangan jepit turun dari E/3 ke E/4. Pernyataan (2) salah karena tegangan tiap lampu turun sehingga lebih redup. Pernyataan (3) salah karena arus total naik. Pernyataan (4) benar: daya luar semula (E/3)²/(r/2) = 2E²/9r ≈ 0,22E²/r, sekarang (E/4)²/(r/3) = 3E²/16r ≈ 0,19E²/r, karena hambatan luar makin menjauh dari r. Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "08b-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Jika hambatan luar yang dipasang pada baterai berhambatan dalam dijadikan dua kali semula, arus dari baterai tepat menjadi setengah kali semula.",
+      "alasan": "Daya pada hambatan luar selalu paling besar ketika hambatan luar jauh lebih besar daripada hambatan dalam baterai.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena I = E/(R + r). Jika R dijadikan 2R, arus menjadi E/(2R + r), yang lebih besar dari setengah arus semula selama r tidak nol. Alasan juga salah: daya pada hambatan luar paling besar ketika R = r. Jika R jauh lebih besar dari r, arusnya kecil sehingga dayanya juga kecil. Jadi pernyataan dan alasan keduanya salah."
+    }
+  ]
+}

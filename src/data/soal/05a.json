@@ -1,0 +1,678 @@
+{
+  "id": "05a",
+  "judul": "Fluida",
+  "soal": [
+    {
+      "id": "05a-01",
+      "level": "OSK",
+      "teks": "Tiga wadah A, B, dan C dengan bentuk berbeda diisi air sampai ketinggian yang sama seperti pada gambar. Wadah C memiliki alas paling luas, wadah B memiliki alas paling sempit, dan wadah A berisi air paling banyak. Pernyataan yang benar tentang tekanan hidrostatis di dasar ketiga wadah adalah ....",
+      "opsi": [
+        "Tekanan di dasar ketiga wadah sama besar",
+        "Tekanan di dasar wadah C paling besar karena alasnya paling luas",
+        "Tekanan di dasar wadah A paling besar karena airnya paling banyak",
+        "Tekanan di dasar wadah B paling kecil karena alasnya paling sempit"
+      ],
+      "kunci": 0,
+      "pembahasan": "Tekanan hidrostatis p = ρ g h hanya bergantung pada massa jenis zat cair, percepatan gravitasi, dan kedalaman. Ketiga wadah berisi air dengan kedalaman sama, jadi tekanan di dasarnya sama. Bentuk wadah, luas alas, dan volume air tidak memengaruhi tekanan; keadaan ini disebut paradoks hidrostatis.",
+      "gambar": {
+        "file": "05a-01.png",
+        "alt": "Tiga wadah berbeda bentuk: A tegak, B melebar ke atas, C menyempit ke atas, semuanya berisi air sampai garis permukaan yang sama tinggi"
+      }
+    },
+    {
+      "id": "05a-02",
+      "level": "OSK",
+      "teks": "Seorang siswa bermassa 50 kg berdiri tegak di lantai dengan kedua kakinya. Luas telapak tiap sepatu yang menyentuh lantai 250 cm². Jika g = 10 m/s², tekanan siswa pada lantai adalah ....",
+      "opsi": [
+        "20.000 Pa",
+        "2 Pa",
+        "1.000 Pa",
+        "10.000 Pa"
+      ],
+      "kunci": 3,
+      "pembahasan": "Gaya tekan sama dengan berat: 50 × 10 = 500 N. Luas total kedua sepatu 2 × 250 cm² = 500 cm² = 0,05 m². Tekanan = 500 ÷ 0,05 = 10.000 Pa. Nilai 20.000 Pa muncul jika hanya satu sepatu yang dihitung, dan 1.000 Pa muncul jika berat dihitung dalam kilogram, bukan newton."
+    },
+    {
+      "id": "05a-03",
+      "level": "OSK",
+      "teks": "Sebuah dongkrak hidrolik memiliki piston kecil seluas 10 cm² dan piston besar seluas 500 cm². Gaya minimum yang diberikan pada piston kecil untuk mengangkat mobil seberat 10.000 N di atas piston besar adalah ....",
+      "opsi": [
+        "500 N",
+        "50 N",
+        "200 N",
+        "500.000 N"
+      ],
+      "kunci": 2,
+      "pembahasan": "Menurut hukum Pascal tekanan diteruskan sama besar: F₁ ÷ A₁ = F₂ ÷ A₂. Jadi F₁ = 10.000 × 10 ÷ 500 = 200 N. Satuan luas boleh tetap dalam cm² karena yang dipakai perbandingannya. Nilai 500.000 N muncul dari perbandingan luas yang terbalik."
+    },
+    {
+      "id": "05a-04",
+      "level": "OSK",
+      "teks": "Sebuah batu ditimbang dengan neraca pegas. Di udara neraca menunjukkan 10 N, dan saat batu tercelup seluruhnya di dalam air (ρ = 1.000 kg/m³) neraca menunjukkan 6 N. Jika g = 10 m/s², massa jenis batu adalah ....",
+      "opsi": [
+        "1.667 kg/m³",
+        "4.000 kg/m³",
+        "2.500 kg/m³",
+        "600 kg/m³"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gaya apung = 10 − 6 = 4 N, sehingga volume batu = 4 ÷ (1.000 × 10) = 4 × 10⁻⁴ m³. Massa batu 1 kg, jadi massa jenisnya 1 ÷ (4 × 10⁻⁴) = 2.500 kg/m³. Cara singkat: ρ batu ÷ ρ air = berat di udara ÷ gaya apung = 10 ÷ 4. Nilai 1.667 kg/m³ muncul jika dibagi dengan 6 N, padahal 6 N adalah berat semu, bukan gaya apung."
+    },
+    {
+      "id": "05a-05",
+      "level": "OSK",
+      "teks": "Sebuah balok kayu dengan massa jenis 600 kg/m³ terapung di air (ρ = 1.000 kg/m³). Bagian volume balok yang muncul di atas permukaan air adalah ....",
+      "opsi": [
+        "60%",
+        "6%",
+        "40%",
+        "0%, karena balok melayang"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada benda terapung, berat benda sama dengan gaya apung: ρ benda × V = ρ air × V tercelup. Jadi bagian yang tercelup = 600 ÷ 1.000 = 60%, dan bagian yang muncul 100% − 60% = 40%. Jawaban 60% adalah bagian yang tercelup, bukan yang muncul. Benda melayang hanya jika massa jenisnya sama dengan massa jenis air."
+    },
+    {
+      "id": "05a-06",
+      "level": "OSK",
+      "teks": "Pipa kapiler kaca yang sempit dicelupkan tegak ke dalam air, dan pipa yang sama dicelupkan ke dalam raksa. Pernyataan yang benar adalah ....",
+      "opsi": [
+        "Air turun di dalam pipa dengan meniskus cembung, sedangkan raksa naik dengan meniskus cekung",
+        "Air naik di dalam pipa dengan meniskus cekung, sedangkan raksa turun dengan meniskus cembung",
+        "Air dan raksa sama-sama naik, tetapi raksa naik lebih tinggi karena lebih berat",
+        "Air naik makin tinggi jika diameter pipa diperbesar"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada air, adhesi air dengan kaca lebih besar dari kohesinya, sehingga meniskusnya cekung dan air naik. Pada raksa, kohesi lebih besar dari adhesi, sehingga meniskusnya cembung dan raksa turun. Kenaikan kapiler berbanding terbalik dengan jari-jari pipa, jadi pipa yang lebih lebar membuat air naik lebih rendah, bukan lebih tinggi."
+    },
+    {
+      "id": "05a-07",
+      "level": "OSP",
+      "teks": "Pipa U mula-mula berisi air. Ke kaki kanan dituangkan minyak (ρ = 800 kg/m³) setinggi 12 cm seperti pada gambar. Massa jenis air 1.000 kg/m³. Selisih tinggi permukaan minyak dan permukaan air (Δh) adalah ....",
+      "opsi": [
+        "9,6 cm",
+        "12 cm",
+        "3,0 cm",
+        "2,4 cm"
+      ],
+      "kunci": 3,
+      "pembahasan": "Titik-titik pada garis batas minyak-air berada dalam air yang sama dan sama tinggi, sehingga tekanannya sama: ρ air × h air = ρ minyak × h minyak. Jadi h air = 800 × 12 ÷ 1.000 = 9,6 cm di atas garis batas. Selisihnya 12 − 9,6 = 2,4 cm, dengan permukaan minyak lebih tinggi. Nilai 9,6 cm adalah tinggi kolom air di atas garis batas, bukan selisih yang ditanyakan.",
+      "gambar": {
+        "file": "05a-07.png",
+        "alt": "Pipa U berisi air dengan kolom minyak setinggi 12 cm di kaki kanan; permukaan minyak lebih tinggi dari permukaan air di kaki kiri dengan selisih Δh"
+      }
+    },
+    {
+      "id": "05a-08",
+      "level": "OSP",
+      "teks": "Air mengalir di dalam selang berdiameter 2 cm dengan kelajuan 2 m/s. Ujung selang dipasangi nosel berdiameter 1 cm. Kelajuan air yang keluar dari nosel adalah ....",
+      "opsi": [
+        "8 m/s",
+        "4 m/s",
+        "1 m/s",
+        "0,5 m/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Menurut persamaan kontinuitas, debit tetap: A₁v₁ = A₂v₂. Luas penampang sebanding dengan kuadrat diameter, sehingga v₂ = 2 × (2 ÷ 1)² = 8 m/s. Nilai 4 m/s muncul jika kelajuan dianggap berbanding terbalik dengan diameter, bukan dengan luas penampang."
+    },
+    {
+      "id": "05a-09",
+      "level": "OSP",
+      "teks": "Sebuah gelas berisi air (ρ = 1.000 kg/m³) yang di atasnya terdapat lapisan minyak (ρ = 800 kg/m³) yang cukup tebal. Sebuah balok dengan massa jenis 900 kg/m³ dimasukkan dan akhirnya terapung di batas kedua zat cair, dengan bagian atasnya seluruhnya berada di dalam minyak. Bagian volume balok yang berada di dalam air adalah ....",
+      "opsi": [
+        "90%",
+        "50%",
+        "10%",
+        "80%"
+      ],
+      "kunci": 1,
+      "pembahasan": "Berat balok diimbangi gaya apung dari air dan minyak: 900V = 1.000x V + 800(1 − x)V, dengan x bagian yang di dalam air. Diperoleh 100 = 200x, sehingga x = 0,5 atau 50%. Nilai 90% adalah bagian tercelup jika balok terapung di air saja, tanpa gaya apung dari minyak."
+    },
+    {
+      "id": "05a-10",
+      "level": "OSP",
+      "teks": "Sebuah drum berisi air dengan permukaan air 2,6 m di atas tanah. Drum bocor melalui lubang kecil di dindingnya yang berada 0,8 m di atas tanah. Jika g = 10 m/s², air dari lubang mengenai tanah pada jarak mendatar ... dari dinding drum.",
+      "opsi": [
+        "2,4 m",
+        "3,6 m",
+        "1,2 m",
+        "4,8 m"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kedalaman lubang dari permukaan air h = 2,6 − 0,8 = 1,8 m, sehingga kelajuan semburan menurut Torricelli v = √(2gh) = 6 m/s. Air jatuh dari ketinggian 0,8 m dalam waktu t = √(2 × 0,8 ÷ 10) = 0,4 s, sehingga jarak mendatar = 6 × 0,4 = 2,4 m. Kesalahan umum adalah memakai tinggi lubang dari tanah untuk menghitung kelajuan semburan."
+    },
+    {
+      "id": "05a-11",
+      "level": "OSP",
+      "teks": "Sebuah bola bermassa 0,5 kg dan bervolume 2 liter diikat dengan tali ke dasar kolam sehingga bola tercelup seluruhnya di dalam air (ρ = 1.000 kg/m³). Jika g = 10 m/s², tegangan tali adalah ....",
+      "opsi": [
+        "15 N",
+        "20 N",
+        "5 N",
+        "25 N"
+      ],
+      "kunci": 0,
+      "pembahasan": "Gaya apung = ρ g V = 1.000 × 10 × 0,002 = 20 N ke atas, sedangkan berat bola 5 N ke bawah. Agar bola diam, tali menarik ke bawah sebesar 20 − 5 = 15 N. Nilai 25 N muncul jika berat dan gaya apung dijumlahkan, padahal keduanya berlawanan arah."
+    },
+    {
+      "id": "05a-12",
+      "level": "OSP",
+      "teks": "Udara (ρ = 1,2 kg/m³) mengalir di atas sayap pesawat dengan kelajuan 70 m/s dan di bawah sayap dengan kelajuan 60 m/s. Luas total sayap 20 m². Dengan hukum Bernoulli dan mengabaikan beda ketinggian, gaya angkat pada sayap adalah ....",
+      "opsi": [
+        "780 N",
+        "31.200 N",
+        "15.600 N",
+        "1.200 N"
+      ],
+      "kunci": 2,
+      "pembahasan": "Udara di atas sayap lebih cepat sehingga tekanannya lebih kecil. Selisih tekanan Δp = ½ ρ (v₁² − v₂²) = 0,6 × (4.900 − 3.600) = 780 Pa. Gaya angkat = Δp × A = 780 × 20 = 15.600 N. Nilai 780 N belum dikalikan luas sayap, dan 31.200 N muncul jika faktor ½ dilupakan."
+    },
+    {
+      "id": "05a-13",
+      "level": "OSN",
+      "teks": "Gelas I berisi air dengan sebongkah es murni yang terapung. Gelas II berisi air dengan sebongkah es yang di dalamnya terdapat kerikil kecil, dan bongkahan itu juga terapung. Setelah seluruh es mencair (kerikil di gelas II tenggelam ke dasar), permukaan air di gelas I dan gelas II berturut-turut ....",
+      "opsi": [
+        "naik dan naik",
+        "tetap dan turun",
+        "tetap dan naik",
+        "turun dan tetap"
+      ],
+      "kunci": 1,
+      "pembahasan": "Es terapung memindahkan air yang massanya sama dengan massa es, dan saat mencair es menjadi air dengan massa yang sama, sehingga mengisi tepat volume yang tadi dipindahkan; permukaan gelas I tetap. Di gelas II, selama terapung kerikil ikut memindahkan air seberat dirinya, yang volumenya lebih besar dari volume kerikil karena kerikil lebih rapat dari air. Setelah tenggelam, kerikil hanya memindahkan air sebesar volumenya sendiri, sehingga permukaan air turun."
+    },
+    {
+      "id": "05a-14",
+      "level": "OSN",
+      "teks": "Sebuah pengangkat hidrolik memiliki piston kecil seluas 5 cm² dan piston besar seluas 200 cm². Piston kecil ditekan dengan gaya 50 N sejauh 20 cm. Gesekan diabaikan dan zat cair tidak dapat dimampatkan. Pernyataan yang benar adalah ....",
+      "opsi": [
+        "Piston besar mengangkat beban 2.000 N setinggi 20 cm, sehingga usaha keluarannya 400 J",
+        "Piston besar mengangkat beban 1.250 N setinggi 0,5 cm, dan usaha keluarannya lebih kecil dari usaha masukan",
+        "Piston besar mengangkat beban 2.000 N setinggi 8 cm, dan usaha keluarannya 160 J",
+        "Piston besar mengangkat beban 2.000 N setinggi 0,5 cm, dan usaha pada kedua piston sama, yaitu 10 J"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dari hukum Pascal F₂ = 50 × 200 ÷ 5 = 2.000 N. Volume zat cair yang terdorong sama: 5 × 20 = 200 × s₂, sehingga s₂ = 0,5 cm. Usaha masukan 50 × 0,2 = 10 J dan usaha keluaran 2.000 × 0,005 = 10 J. Pengangkat hidrolik melipatgandakan gaya, tetapi tidak melipatgandakan usaha."
+    },
+    {
+      "id": "05a-15",
+      "level": "OSN",
+      "teks": "Sebuah benda digantung pada neraca pegas dan ditimbang di udara, di dalam air (ρ = 1.000 kg/m³), dan di dalam cairan X, dengan benda selalu tercelup seluruhnya. Hasilnya ditunjukkan pada gambar. Massa jenis cairan X adalah ....",
+      "opsi": [
+        "1.333 kg/m³",
+        "750 kg/m³",
+        "1.125 kg/m³",
+        "900 kg/m³"
+      ],
+      "kunci": 1,
+      "pembahasan": "Gaya apung di air = 12 − 8 = 4 N dan di cairan X = 12 − 9 = 3 N. Karena volume tercelup sama, gaya apung sebanding dengan massa jenis cairan: ρX = 1.000 × 3 ÷ 4 = 750 kg/m³. Nilai 1.125 kg/m³ muncul jika yang dibandingkan angka neraca (9 ÷ 8), padahal angka neraca adalah berat semu, bukan gaya apung. Dari data yang sama, massa jenis benda = 1.000 × 12 ÷ 4 = 3.000 kg/m³.",
+      "gambar": {
+        "file": "05a-15.png",
+        "alt": "Tiga neraca pegas menggantung benda yang sama: di udara terbaca 12 N, di dalam air 8 N, dan di dalam cairan X 9 N"
+      }
+    },
+    {
+      "id": "05a-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Seorang anak menyelam di kolam renang sampai kedalaman 4 m. Jika tekanan udara di permukaan 1,0 × 10⁵ Pa, ρ air = 1.000 kg/m³, dan g = 10 m/s², tekanan mutlak yang dialami anak itu adalah ....",
+      "opsi": [
+        "4,0 × 10⁴ Pa",
+        "6,0 × 10⁴ Pa",
+        "1,04 × 10⁵ Pa",
+        "1,4 × 10⁵ Pa"
+      ],
+      "kunci": 3,
+      "pembahasan": "Tekanan hidrostatis pada kedalaman 4 m adalah ρgh = 1.000 × 10 × 4 = 4,0 × 10⁴ Pa. Tekanan mutlak menambahkan tekanan udara di permukaan: 1,0 × 10⁵ + 0,4 × 10⁵ = 1,4 × 10⁵ Pa. Nilai 4,0 × 10⁴ Pa hanya tekanan hidrostatisnya, 6,0 × 10⁴ Pa muncul jika tekanan hidrostatis justru dikurangkan, dan 1,04 × 10⁵ Pa muncul jika g lupa dikalikan."
+    },
+    {
+      "id": "05a-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah balok logam berukuran 5 cm × 4 cm × 2 cm memiliki massa 108 g. Massa jenis balok tersebut adalah ....",
+      "opsi": [
+        "0,37 g/cm³",
+        "2,7 g/cm³",
+        "5,4 g/cm³",
+        "27 g/cm³"
+      ],
+      "kunci": 1,
+      "pembahasan": "Volume balok V = 5 × 4 × 2 = 40 cm³, sehingga ρ = m ÷ V = 108 ÷ 40 = 2,7 g/cm³ (2.700 kg/m³, sama dengan aluminium). Nilai 0,37 g/cm³ muncul jika volume dibagi massa, dan 5,4 g/cm³ muncul jika volume salah dihitung menjadi 20 cm³."
+    },
+    {
+      "id": "05a-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Montir selalu membuang gelembung udara dari saluran minyak rem hidrolik. Jika gelembung udara dibiarkan, rem menjadi kurang pakem karena ....",
+      "opsi": [
+        "udara memperbesar massa jenis minyak rem sehingga minyak sulit mengalir",
+        "udara mudah dimampatkan sehingga tekanan dari pedal tidak diteruskan penuh",
+        "udara membuat minyak rem lebih kental sehingga pedal terasa sangat berat",
+        "udara menaikkan tekanan di saluran sehingga kampas rem terdorong menjauh"
+      ],
+      "kunci": 1,
+      "pembahasan": "Hukum Pascal bekerja baik jika zat cair di ruang tertutup tidak dapat dimampatkan. Gelembung udara mudah dimampatkan, sehingga sebagian dorongan pedal habis untuk memampatkan gelembung dan tekanan tidak diteruskan penuh ke silinder roda. Udara justru memperkecil massa jenis rata-rata dan tidak membuat minyak rem lebih kental."
+    },
+    {
+      "id": "05a-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kapal yang terbuat dari baja (ρ baja ≈ 7.870 kg/m³) dapat terapung di laut. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "massa kapal dibagi volume lambungnya, termasuk ruang udara, lebih kecil dari massa jenis air laut",
+        "baja yang dibentuk menjadi lambung kapal berubah massa jenisnya menjadi lebih kecil dari air laut",
+        "gaya apung air laut pada kapal selalu lebih besar daripada berat kapal di setiap keadaan terapung",
+        "tegangan permukaan air laut cukup kuat untuk menahan berat kapal baja yang ukurannya sangat besar"
+      ],
+      "kunci": 0,
+      "pembahasan": "Terapung atau tenggelamnya benda ditentukan oleh massa jenis rata-ratanya, yaitu massa total dibagi volume luar. Lambung kapal berongga berisi udara sehingga massa jenis rata-ratanya lebih kecil dari air laut. Massa jenis bahan baja tidak berubah, gaya apung pada kapal yang terapung sama dengan beratnya (bukan lebih besar), dan tegangan permukaan terlalu lemah untuk menahan benda sebesar kapal."
+    },
+    {
+      "id": "05a-20",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang gaya apung berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Besar gaya apung bergantung pada massa jenis zat cair tempat benda tercelup.",
+        "Benda yang sudah tercelup seluruhnya mendapat gaya apung makin besar jika diturunkan makin dalam.",
+        "Gaya apung muncul karena tekanan zat cair di bagian bawah benda lebih besar daripada di bagian atasnya.",
+        "Benda yang melayang di dalam air memiliki massa jenis lebih kecil daripada massa jenis air."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena gaya apung = ρ zat cair × g × V tercelup. Pernyataan (2) salah karena setelah benda tercelup seluruhnya, volume tercelup tidak bertambah lagi sehingga gaya apung tetap. Pernyataan (3) benar karena tekanan hidrostatis bertambah dengan kedalaman, sehingga dorongan ke atas di bagian bawah lebih besar. Pernyataan (4) salah karena benda melayang memiliki massa jenis sama dengan massa jenis air."
+    },
+    {
+      "id": "05a-21",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang tegangan permukaan dan kapilaritas berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Silet yang terapung di permukaan air ditahan oleh gaya apung Archimedes.",
+        "Menambahkan sabun ke dalam air akan memperbesar tegangan permukaan air.",
+        "Raksa di dalam pipa kaca membentuk meniskus cekung karena adhesinya besar.",
+        "Tetes air cenderung berbentuk hampir bulat karena permukaannya mengerut seminimal mungkin."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena massa jenis baja jauh lebih besar dari air; yang menahan silet adalah tegangan permukaan. Pernyataan (2) salah karena sabun justru menurunkan tegangan permukaan, sehingga silet langsung tenggelam setelah air diberi sabun. Pernyataan (3) salah karena pada raksa kohesi lebih kuat daripada adhesi, sehingga meniskusnya cembung. Pernyataan (4) benar karena tegangan permukaan membuat zat cair mengambil luas permukaan terkecil, dan bentuk bola memiliki luas terkecil untuk volume tertentu."
+    },
+    {
+      "id": "05a-22",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Dinding bendungan dibuat makin tebal ke arah dasarnya.",
+      "alasan": "Tekanan hidrostatis air makin besar seiring bertambahnya kedalaman.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: bagian bawah dinding bendungan dibuat paling tebal. Alasan benar karena p = ρgh bertambah dengan kedalaman h. Alasan menjelaskan pernyataan: bagian bawah dinding menahan tekanan air paling besar, sehingga perlu dibuat paling kuat."
+    },
+    {
+      "id": "05a-23",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Bola besi yang tercelup seluruhnya di dalam air mendapat gaya apung lebih besar daripada bola kayu bervolume sama yang juga tercelup seluruhnya.",
+      "alasan": "Besar gaya apung bergantung pada massa jenis benda yang tercelup.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: gaya apung = ρ air × g × V tercelup, dan kedua bola memiliki volume tercelup sama, sehingga gaya apungnya sama besar. Alasan juga salah karena massa jenis yang menentukan gaya apung adalah massa jenis zat cair, bukan massa jenis benda. Massa jenis benda hanya menentukan apakah benda terapung, melayang, atau tenggelam."
+    },
+    {
+      "id": "05a-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah keran mengisi ember bervolume 20 liter sampai penuh dalam waktu 40 sekon. Debit air keran tersebut adalah ....",
+      "opsi": [
+        "5 × 10⁻⁴ m³/s",
+        "2 × 10⁻³ m³/s",
+        "5 × 10⁻¹ m³/s",
+        "8 × 10⁻¹ m³/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Debit Q = V ÷ t = 20 L ÷ 40 s = 0,5 L/s. Karena 1 L = 10⁻³ m³, Q = 0,5 × 10⁻³ = 5 × 10⁻⁴ m³/s. Nilai 2 × 10⁻³ m³/s muncul jika waktu dibagi volume, sedangkan 5 × 10⁻¹ m³/s muncul jika liter lupa diubah menjadi m³."
+    },
+    {
+      "id": "05a-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah hidrometer dimasukkan berturut-turut ke dalam tiga cairan P, Q, dan R. Panjang batang yang tercelup di cairan P 12 cm, di cairan Q 10 cm, dan di cairan R 14 cm. Urutan massa jenis cairan dari yang terbesar adalah ....",
+      "opsi": [
+        "R, P, Q",
+        "P, Q, R",
+        "P, R, Q",
+        "Q, P, R"
+      ],
+      "kunci": 3,
+      "pembahasan": "Hidrometer selalu terapung, sehingga gaya apungnya sama dengan beratnya di ketiga cairan: ρ cairan × V tercelup bernilai tetap. Makin besar massa jenis cairan, makin sedikit bagian yang tercelup. Jadi cairan Q (tercelup paling sedikit) paling rapat, lalu P, lalu R. Urutan R, P, Q muncul jika bagian tercelup dianggap sebanding dengan massa jenis."
+    },
+    {
+      "id": "05a-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Oli mesin jauh lebih kental daripada air, tetapi tumpahan oli justru mengapung di atas genangan air. Hal ini terjadi karena ....",
+      "opsi": [
+        "viskositas oli lebih besar daripada viskositas air",
+        "tegangan permukaan oli lebih besar daripada air",
+        "massa jenis oli lebih kecil daripada massa jenis air",
+        "oli lebih mudah menguap daripada air di udara"
+      ],
+      "kunci": 2,
+      "pembahasan": "Zat cair yang massa jenisnya lebih kecil akan berada di atas. Massa jenis oli sekitar 900 kg/m³, lebih kecil dari air. Viskositas (kekentalan) adalah besaran yang berbeda dari massa jenis, sehingga zat cair yang lebih kental belum tentu lebih berat."
+    },
+    {
+      "id": "05a-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada penyemprot nyamuk, cairan di dalam tabung dapat naik melalui pipa kecil ketika pompa ditekan. Penyebabnya adalah ....",
+      "opsi": [
+        "udara yang menyembur cepat di ujung pipa membuat tekanan di situ lebih tinggi",
+        "pompa menekan permukaan cairan di dalam tabung secara langsung ke arah bawah",
+        "udara yang menyembur cepat di ujung pipa membuat tekanan di situ lebih rendah",
+        "kapilaritas pipa kecil menarik cairan naik setiap kali pompa sedang ditekan"
+      ],
+      "kunci": 2,
+      "pembahasan": "Menurut hukum Bernoulli, di tempat aliran udara cepat tekanannya rendah. Tekanan di ujung atas pipa menjadi lebih kecil daripada tekanan udara yang menekan permukaan cairan di tabung, sehingga cairan terdorong naik lalu dipecah menjadi butiran halus. Kapilaritas tidak bergantung pada ditekan atau tidaknya pompa."
+    },
+    {
+      "id": "05a-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah dongkrak hidrolik memiliki piston kecil berdiameter 4 cm dan piston besar berdiameter 20 cm. Gaya minimal pada piston kecil untuk mengangkat beban 5.000 N adalah ....",
+      "opsi": [
+        "1.000 N",
+        "200 N",
+        "25.000 N",
+        "125.000 N"
+      ],
+      "kunci": 1,
+      "pembahasan": "Luas piston sebanding dengan kuadrat diameter, sehingga F₁ = F₂ × (d₁ ÷ d₂)² = 5.000 × (4 ÷ 20)² = 5.000 × 0,04 = 200 N. Nilai 1.000 N muncul jika perbandingan diameter tidak dikuadratkan, sedangkan 125.000 N muncul jika perbandingannya dibalik."
+    },
+    {
+      "id": "05a-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah tangki terbuka berisi air memiliki lubang kecil pada dindingnya, 45 cm di bawah permukaan air. Jika g = 10 m/s², kelajuan air yang keluar dari lubang adalah ....",
+      "opsi": [
+        "9,0 m/s",
+        "3,0 m/s",
+        "2,1 m/s",
+        "4,5 m/s"
+      ],
+      "kunci": 1,
+      "pembahasan": "Menurut teorema Torricelli v = √(2gh) = √(2 × 10 × 0,45) = √9 = 3,0 m/s. Nilai 9,0 m/s muncul jika lupa menarik akar, sedangkan 2,1 m/s muncul dari √(gh) tanpa faktor 2."
+    },
+    {
+      "id": "05a-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah tabung gas dihubungkan ke salah satu kaki manometer pipa U berisi raksa, sedangkan kaki lainnya terbuka ke udara. Permukaan raksa di kaki yang terbuka 15 cm lebih tinggi daripada di kaki yang terhubung ke tabung. Tekanan udara luar 76 cmHg (1 atm = 76 cmHg = 1,013 × 10⁵ Pa). Tekanan gas di dalam tabung adalah ....",
+      "opsi": [
+        "8,13 × 10⁴ Pa",
+        "2,00 × 10⁴ Pa",
+        "1,21 × 10⁵ Pa",
+        "1,01 × 10⁵ Pa"
+      ],
+      "kunci": 2,
+      "pembahasan": "Raksa terdorong ke arah kaki terbuka, artinya tekanan gas lebih besar daripada tekanan udara luar. Titik-titik yang sejajar di dalam raksa memiliki tekanan sama, sehingga p gas = 76 + 15 = 91 cmHg = 91 ÷ 76 × 1,013 × 10⁵ ≈ 1,21 × 10⁵ Pa. Nilai 8,13 × 10⁴ Pa muncul jika selisih 15 cmHg dikurangkan (61 cmHg), dan 2,00 × 10⁴ Pa hanya tekanan gauge-nya."
+    },
+    {
+      "id": "05a-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah kubus kayu bersisi 10 cm terapung di air (ρ = 1.000 kg/m³) dengan 3 cm bagian atasnya berada di atas permukaan. Massa minimum beban yang harus diletakkan di atas kubus agar seluruh kubus tepat tercelup (beban tidak ikut tercelup) adalah ....",
+      "opsi": [
+        "700 g",
+        "30 g",
+        "1.000 g",
+        "300 g"
+      ],
+      "kunci": 3,
+      "pembahasan": "Mula-mula 7 cm tercelup, jadi ρ kayu = 0,7 × 1.000 = 700 kg/m³ dan massa kubus 0,7 kg. Saat tercelup seluruhnya, gaya apung setara dengan massa air 1.000 cm³ = 1 kg, sehingga beban tambahan = 1 − 0,7 = 0,3 kg = 300 g. Cara cepat: beban harus mengganti air yang dipindahkan oleh volume tambahan 3 cm × 10 cm × 10 cm = 300 cm³. Nilai 700 g adalah massa kubus itu sendiri."
+    },
+    {
+      "id": "05a-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah balon berisi helium bervolume 10 m³. Massa jenis udara 1,3 kg/m³, massa jenis helium 0,18 kg/m³, dan massa kulit balon beserta talinya 2 kg. Jika g = 10 m/s², massa beban maksimum yang masih dapat diangkat balon adalah ....",
+      "opsi": [
+        "11,2 kg",
+        "13,0 kg",
+        "9,2 kg",
+        "11,0 kg"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gaya apung = ρ udara × g × V = 1,3 × 10 × 10 = 130 N. Berat helium = 0,18 × 10 × 10 = 18 N dan berat kulit balon 20 N. Sisa gaya untuk beban = 130 − 18 − 20 = 92 N, setara dengan 9,2 kg. Nilai 11,2 kg muncul jika kulit balon dilupakan, sedangkan 11,0 kg muncul jika berat helium dilupakan."
+    },
+    {
+      "id": "05a-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Venturimeter tanpa manometer memiliki perbandingan luas penampang bagian lebar dan bagian sempit 3 : 1. Selisih tinggi air pada kedua pipa tegaknya 10 cm. Jika g = 10 m/s², kelajuan air di bagian sempit adalah ....",
+      "opsi": [
+        "0,5 m/s",
+        "1,4 m/s",
+        "4,5 m/s",
+        "1,5 m/s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dari Bernoulli dan kontinuitas, kelajuan di bagian lebar v₁ = √(2gΔh ÷ ((A₁/A₂)² − 1)) = √(2 × 10 × 0,1 ÷ 8) = √0,25 = 0,5 m/s. Kontinuitas memberi v₂ = 3 × 0,5 = 1,5 m/s. Nilai 0,5 m/s adalah kelajuan di bagian lebar, dan 1,4 m/s muncul dari √(2gΔh) tanpa memperhitungkan perbandingan luas."
+    },
+    {
+      "id": "05a-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Tabung pitot dipasang pada terowongan angin. Manometer air (ρ = 1.000 kg/m³) pada tabung itu menunjukkan selisih tinggi 15 cm. Jika massa jenis udara 1,2 kg/m³ dan g = 10 m/s², kelajuan aliran udara adalah ....",
+      "opsi": [
+        "35 m/s",
+        "1,7 m/s",
+        "2.500 m/s",
+        "50 m/s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Untuk tabung pitot v = √(2ρ'gh ÷ ρ udara) = √(2 × 1.000 × 10 × 0,15 ÷ 1,2) = √2.500 = 50 m/s (180 km/jam). Nilai 2.500 m/s muncul jika lupa menarik akar, 35 m/s jika faktor 2 dilupakan, dan 1,7 m/s muncul dari √(2gh) yang mengabaikan perbedaan massa jenis air dan udara."
+    },
+    {
+      "id": "05a-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kelereng kaca kecil (ρ = 2.500 kg/m³) berjari-jari 1,5 mm dijatuhkan ke dalam oli (ρ = 900 kg/m³, η = 0,4 Pa·s). Jika g = 10 m/s², kecepatan terminal kelereng adalah ....",
+      "opsi": [
+        "3,1 cm/s",
+        "8,0 cm/s",
+        "2,0 cm/s",
+        "1,0 cm/s"
+      ],
+      "kunci": 2,
+      "pembahasan": "v T = 2r²g(ρ b − ρ f) ÷ (9η) = 2 × (1,5 × 10⁻³)² × 10 × 1.600 ÷ (9 × 0,4) = 0,072 ÷ 3,6 = 0,02 m/s = 2,0 cm/s. Nilai 3,1 cm/s muncul jika gaya apung oli diabaikan (memakai 2.500, bukan 1.600), dan 8,0 cm/s muncul jika diameter 3 mm dipakai sebagai jari-jari."
+    },
+    {
+      "id": "05a-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kawat penggeser sepanjang 8 cm dipasang mendatar pada rangka kawat tegak berbentuk U terbalik. Rangka dicelupkan ke air sabun (γ = 0,03 N/m) sehingga terbentuk lapisan sabun di atas kawat penggeser. Agar kawat penggeser tetap diam tergantung pada lapisan sabun, massa kawat penggeser paling besar adalah .... (g = 10 m/s²)",
+      "opsi": [
+        "0,48 g",
+        "0,24 g",
+        "4,8 g",
+        "2,4 g"
+      ],
+      "kunci": 0,
+      "pembahasan": "Lapisan sabun memiliki dua permukaan, sehingga gaya tegangan permukaan pada kawat F = 2γL = 2 × 0,03 × 0,08 = 4,8 × 10⁻³ N. Gaya ini harus sama dengan berat kawat: m = 4,8 × 10⁻³ ÷ 10 = 4,8 × 10⁻⁴ kg = 0,48 g. Nilai 0,24 g muncul jika lapisan dianggap hanya memiliki satu permukaan."
+    },
+    {
+      "id": "05a-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah pipa kaca berdiameter dalam 0,48 mm dicelupkan tegak ke dalam air (γ = 0,072 N/m, sudut kontak 0°, ρ = 1.000 kg/m³, g = 10 m/s²). Kenaikan air di dalam pipa adalah ....",
+      "opsi": [
+        "6,0 cm",
+        "3,0 cm",
+        "12 cm",
+        "0,6 cm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Jari-jari pipa r = 0,24 mm = 2,4 × 10⁻⁴ m. h = 2γ cos θ ÷ (ρgr) = 2 × 0,072 × 1 ÷ (1.000 × 10 × 2,4 × 10⁻⁴) = 0,144 ÷ 2,4 = 0,06 m = 6,0 cm. Nilai 3,0 cm muncul jika diameter dipakai sebagai jari-jari, sehingga kenaikannya terhitung setengahnya."
+    },
+    {
+      "id": "05a-38",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Air (ρ = 1.000 kg/m³) mengalir pada pipa mendatar dari bagian A yang berdiameter 6 cm ke bagian B yang berdiameter 3 cm. Kelajuan air di bagian A 1 m/s. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kelajuan air di bagian B adalah 4 m/s.",
+        "Debit air di bagian A sama dengan debit air di bagian B.",
+        "Tekanan air di bagian B lebih kecil daripada tekanan di bagian A.",
+        "Selisih tekanan antara bagian A dengan bagian B adalah 7.500 Pa."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: v B = 1 × (6 ÷ 3)² = 4 m/s. Pernyataan (2) benar: fluida ideal tidak tertimbun di tengah pipa, sehingga debit sama di setiap penampang. Pernyataan (3) benar: pada pipa mendatar, tekanan lebih rendah di tempat yang alirannya lebih cepat. Pernyataan (4) benar: p A − p B = ½ρ(v B² − v A²) = 500 × (16 − 1) = 7.500 Pa. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "05a-39",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Sebuah bola baja kecil dilepaskan dari permukaan gliserin di dalam tabung yang tinggi. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kecepatan terminal bola sebanding dengan kuadrat jari-jari bola.",
+        "Saat kecepatan terminal tercapai, berat bola sama dengan jumlah gaya apung dan gaya Stokes.",
+        "Rumus Stokes berlaku jika aliran di sekitar bola pelan, yaitu bilangan Reynolds jauh lebih kecil dari 1.",
+        "Jika gliserin dipanaskan, bola yang sama akan jatuh dengan kecepatan terminal lebih kecil."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena v T = 2r²g(ρ b − ρ f) ÷ (9η) memuat r². Pernyataan (2) benar karena pada kecepatan terminal percepatan nol, sehingga gaya ke bawah (berat) sama dengan gaya ke atas (gaya apung dan gaya Stokes). Pernyataan (3) benar karena hukum Stokes hanya tepat untuk aliran pelan di sekitar bola. Pernyataan (4) salah karena viskositas zat cair turun saat dipanaskan, sehingga kecepatan terminal justru membesar."
+    },
+    {
+      "id": "05a-40",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Jarum baja yang diletakkan perlahan di permukaan air dapat tetap terapung.",
+      "alasan": "Massa jenis baja jauh lebih besar daripada massa jenis air.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: jarum yang diletakkan hati-hati ditahan oleh tegangan permukaan air. Alasan juga benar, massa jenis baja sekitar 7.800 kg/m³. Namun alasan tidak menjelaskan pernyataan; menurut Archimedes, massa jenis yang besar justru membuat jarum seharusnya tenggelam. Jarum terapung karena tegangan permukaan, bukan karena massa jenisnya."
+    },
+    {
+      "id": "05a-41",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Pada pipa mendatar, tekanan air di bagian yang sempit lebih besar daripada tekanan di bagian yang lebar.",
+      "alasan": "Kelajuan air di bagian pipa yang sempit lebih besar daripada kelajuan di bagian yang lebar.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah: menurut hukum Bernoulli pada pipa mendatar, tekanan lebih rendah di tempat yang kelajuannya tinggi, sehingga tekanan di bagian sempit lebih kecil. Alasan benar menurut persamaan kontinuitas A₁v₁ = A₂v₂: penampang yang kecil membuat kelajuan besar."
+    },
+    {
+      "id": "05a-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah tangki terbuka berdiri di tanah dan diisi air sampai permukaannya 2 m di atas tanah, dan ketinggian air dijaga tetap. Lubang kecil akan dibuat di dinding tangki agar pancaran air mendarat sejauh mungkin dari dinding. Tinggi lubang dari tanah dan jarak pancaran terjauh berturut-turut adalah ....",
+      "opsi": [
+        "0,5 m dan 1,7 m",
+        "1,5 m dan 1,7 m",
+        "1,0 m dan 2,0 m",
+        "1,0 m dan 4,0 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jika lubang setinggi y dari tanah, kedalamannya dari permukaan h = 2 − y dan jarak pancaran x = 2√(hy). Hasil kali h × y paling besar jika h = y = 1 m, sehingga x = 2√(1 × 1) = 2,0 m. Lubang pada 0,5 m atau 1,5 m sama-sama memberi x = 2√0,75 ≈ 1,7 m. Jarak 4,0 m tidak mungkin, karena jarak pancaran terjauh sama dengan tinggi permukaan air dari tanah."
+    },
+    {
+      "id": "05a-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pipa U mula-mula berisi raksa (ρ = 13.600 kg/m³). Ke dalam kaki kiri dituangkan air (ρ = 1.000 kg/m³) setinggi 27,2 cm. Selisih tinggi permukaan raksa di kedua kaki adalah ....",
+      "opsi": [
+        "2,0 cm",
+        "1,0 cm",
+        "25,2 cm",
+        "13,6 cm"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pilih titik pada batas air dan raksa di kaki kiri, dan titik sejajar di kaki kanan di dalam raksa. Tekanannya sama: ρ air × h air = ρ raksa × Δh, sehingga Δh = 1.000 × 27,2 ÷ 13.600 = 2,0 cm. Nilai 1,0 cm adalah besar penurunan raksa di kaki kiri (sama dengan kenaikannya di kaki kanan), bukan selisih tingginya. Nilai 25,2 cm adalah selisih tinggi permukaan air dan permukaan raksa di kaki kanan."
+    },
+    {
+      "id": "05a-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah gelas berisi air diletakkan di atas timbangan, dan timbangan menunjukkan 2,0 kg. Sebuah benda bermassa 0,6 kg dan bervolume 200 cm³ digantung pada neraca pegas, lalu dicelupkan seluruhnya ke dalam air tanpa menyentuh dasar maupun dinding gelas dan tanpa ada air yang tumpah. Jika g = 10 m/s², penunjukan timbangan dan neraca pegas berturut-turut adalah ....",
+      "opsi": [
+        "2,2 kg dan 4 N",
+        "2,6 kg dan 4 N",
+        "2,0 kg dan 4 N",
+        "2,2 kg dan 6 N"
+      ],
+      "kunci": 0,
+      "pembahasan": "Gaya apung pada benda = 1.000 × 10 × 2 × 10⁻⁴ = 2 N, sehingga neraca pegas menunjukkan 6 − 2 = 4 N. Menurut hukum III Newton, benda menekan air ke bawah dengan gaya 2 N, dan gaya ini diteruskan ke timbangan, sehingga penunjukan timbangan bertambah setara 0,2 kg menjadi 2,2 kg. Nilai 2,6 kg muncul jika seluruh massa benda dianggap ditopang timbangan, padahal sebagian ditahan neraca pegas."
+    },
+    {
+      "id": "05a-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah tangki silinder berpenampang 0,5 m² berisi air setinggi 1,8 m di atas lubang kecil seluas 5 cm² di dasarnya. Waktu pengosongan tangki dari ketinggian h sampai habis adalah t = (A/a)√(2h/g), dengan A luas penampang tangki dan a luas lubang. Jika g = 10 m/s², waktu yang diperlukan agar ketinggian air turun dari 1,8 m menjadi 0,2 m adalah ....",
+      "opsi": [
+        "600 s",
+        "400 s",
+        "200 s",
+        "533 s"
+      ],
+      "kunci": 1,
+      "pembahasan": "A/a = 0,5 ÷ (5 × 10⁻⁴) = 1.000. Waktu mengosongkan dari 1,8 m sampai habis: 1.000 × √(2 × 1,8 ÷ 10) = 1.000 × 0,6 = 600 s. Waktu mengosongkan dari 0,2 m sampai habis: 1.000 × √0,04 = 200 s. Jadi turun dari 1,8 m ke 0,2 m memerlukan 600 − 200 = 400 s. Nilai 533 s muncul jika ketinggian dianggap turun dengan laju tetap, padahal pancaran makin lambat saat air makin dangkal."
+    },
+    {
+      "id": "05a-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah gabus terapung di dalam ember berisi air yang berada di lantai lift. Ketika lift mulai bergerak ke atas dengan percepatan tetap, bagian volume gabus yang tercelup ....",
+      "opsi": [
+        "bertambah, karena gabus terasa lebih berat ketika lift sedang dipercepat ke arah atas",
+        "tetap, karena berat gabus dan gaya apung sama-sama sebanding dengan percepatan efektif",
+        "berkurang, karena gaya apung pada gabus bertambah besar ketika lift dipercepat ke atas",
+        "bertambah sampai gabus tenggelam, karena tekanan air di dasar ember ikut menjadi naik"
+      ],
+      "kunci": 1,
+      "pembahasan": "Di dalam lift yang dipercepat ke atas, percepatan gravitasi efektif menjadi g + a. Berat gabus menjadi m(g + a) dan gaya apung menjadi ρ air × (g + a) × V tercelup. Syarat terapung tetap memberi V tercelup = m ÷ ρ air, jadi bagian yang tercelup tidak berubah. Berat dan gaya apung memang sama-sama bertambah, tetapi dengan faktor yang sama."
+    },
+    {
+      "id": "05a-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Air (ρ = 1.000 kg/m³) mengalir dalam pipa yang naik. Di titik bawah, diameter pipa 4 cm, kelajuan air 1 m/s, dan tekanannya 1,5 × 10⁵ Pa. Titik atas berada 2 m lebih tinggi dan diameter pipanya 2 cm. Jika g = 10 m/s², tekanan air di titik atas adalah ....",
+      "opsi": [
+        "1,225 × 10⁵ Pa",
+        "1,425 × 10⁵ Pa",
+        "1,300 × 10⁵ Pa",
+        "1,775 × 10⁵ Pa"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kontinuitas: v₂ = 1 × (4 ÷ 2)² = 4 m/s. Bernoulli: p₂ = p₁ + ½ρ(v₁² − v₂²) + ρg(h₁ − h₂) = 150.000 + 500 × (1 − 16) − 1.000 × 10 × 2 = 150.000 − 7.500 − 20.000 = 122.500 Pa. Nilai 1,425 × 10⁵ Pa lupa memperhitungkan beda ketinggian, dan 1,300 × 10⁵ Pa lupa memperhitungkan perubahan kelajuan."
+    },
+    {
+      "id": "05a-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah pintu air berbentuk persegi panjang dengan lebar 2 m menahan air yang dalamnya 3 m, dari permukaan sampai tepi bawah pintu. Tekanan udara bekerja di kedua sisi pintu sehingga dapat diabaikan. Gaya total yang dikerjakan air pada pintu adalah .... (ρ = 1.000 kg/m³, g = 10 m/s²)",
+      "opsi": [
+        "1,8 × 10⁵ N",
+        "3,0 × 10⁴ N",
+        "4,5 × 10⁴ N",
+        "9,0 × 10⁴ N"
+      ],
+      "kunci": 3,
+      "pembahasan": "Tekanan hidrostatis naik secara linear dari 0 di permukaan sampai ρgh = 30.000 Pa di tepi bawah, sehingga tekanan rata-rata pada pintu 15.000 Pa. Gaya total = tekanan rata-rata × luas = 15.000 × (2 × 3) = 9,0 × 10⁴ N. Nilai 1,8 × 10⁵ N muncul jika tekanan di tepi bawah dianggap bekerja pada seluruh pintu, dan 3,0 × 10⁴ N hanyalah angka tekanan di tepi bawah yang tidak dikalikan luas."
+    },
+    {
+      "id": "05a-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Sebuah hidrometer terapung tegak di dalam air (ρ = 1.000 kg/m³) dengan volume tercelup 25 cm³. Hidrometer yang sama kemudian dipindahkan ke cairan yang massa jenisnya 1.250 kg/m³. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Gaya apung pada hidrometer di dalam air lebih besar daripada di dalam cairan.",
+        "Volume hidrometer yang tercelup di dalam cairan adalah 20 cm³.",
+        "Di dalam cairan yang lebih rapat, hidrometer tercelup lebih dalam daripada di air.",
+        "Angka massa jenis yang besar pada skala hidrometer terletak di bagian bawah batangnya."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena hidrometer terapung di kedua zat cair, sehingga gaya apungnya selalu sama dengan beratnya. Pernyataan (2) benar: 1.000 × 25 = 1.250 × V, sehingga V = 20 cm³. Pernyataan (3) salah karena di cairan yang lebih rapat volume tercelup lebih kecil, sehingga hidrometer muncul lebih tinggi. Pernyataan (4) benar karena pada cairan rapat permukaan cairan memotong batang di titik yang lebih rendah, jadi angka massa jenis besar ditulis di bagian bawah skala."
+    },
+    {
+      "id": "05a-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Kapal yang berlayar dari laut ke sungai tercelup lebih dalam ketika berada di sungai.",
+      "alasan": "Gaya apung yang dialami kapal di sungai lebih kecil daripada gaya apung yang dialaminya di laut.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: massa jenis air sungai (sekitar 1.000 kg/m³) lebih kecil daripada air laut (sekitar 1.025 kg/m³), sehingga volume tercelup harus lebih besar agar berat air yang dipindahkan tetap sama. Alasan salah: di kedua tempat kapal terapung, sehingga gaya apungnya sama dengan berat kapal dan nilainya sama besar. Yang berubah adalah volume tercelup, bukan gaya apungnya."
+    }
+  ]
+}

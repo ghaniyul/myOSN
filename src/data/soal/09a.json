@@ -1,0 +1,674 @@
+{
+  "id": "09a",
+  "judul": "Bumi dan Antariksa",
+  "soal": [
+    {
+      "id": "09a-01",
+      "level": "OSK",
+      "teks": "Kota London terletak pada bujur 0° dan kota Jakarta pada bujur 105° BT. Jika memakai waktu matahari lokal (setiap 15° bujur berbeda 1 jam), saat di London pukul 12.00, di Jakarta pukul ....",
+      "opsi": [
+        "19.00",
+        "05.00",
+        "17.00",
+        "18.45"
+      ],
+      "kunci": 0,
+      "pembahasan": "Selisih bujur 105° setara dengan 105 ÷ 15 = 7 jam. Bumi berotasi dari barat ke timur, sehingga tempat di sebelah timur lebih dulu mengalami tengah hari sehingga jam matahari lokalnya lebih maju: 12.00 + 7 jam = 19.00. Pukul 05.00 muncul jika selisih waktu dikurangkan, seolah-olah Jakarta berada di sebelah barat London."
+    },
+    {
+      "id": "09a-02",
+      "level": "OSK",
+      "teks": "Bumi berada pada jarak terdekat dengan Matahari (perihelion) sekitar awal Januari, ketika belahan Bumi utara justru mengalami musim dingin. Penyebab utama terjadinya pergantian musim di Bumi adalah ....",
+      "opsi": [
+        "Jarak Bumi ke Matahari berubah sehingga musim panas terjadi saat Bumi berada di perihelion",
+        "Energi yang dipancarkan Matahari lebih besar pada bulan-bulan tertentu",
+        "Sumbu rotasi Bumi miring terhadap bidang orbitnya sehingga sudut datang dan lama penyinaran Matahari berubah sepanjang tahun",
+        "Rotasi Bumi melambat pada musim dingin sehingga malam menjadi lebih panjang"
+      ],
+      "kunci": 2,
+      "pembahasan": "Sumbu rotasi Bumi miring sekitar 23,5° terhadap garis tegak lurus bidang orbit, sehingga sepanjang revolusi belahan utara dan selatan bergantian lebih condong ke arah Matahari. Belahan yang condong menerima sinar lebih tegak dan siang lebih panjang. Fakta bahwa perihelion terjadi saat musim dingin di belahan utara membuktikan bahwa perubahan jarak bukan penyebab utama musim."
+    },
+    {
+      "id": "09a-03",
+      "level": "OSK",
+      "teks": "Beberapa hari setelah fase Bulan baru, Bulan tampak sebagai sabit tipis. Waktu dan arah terbaik untuk mengamati Bulan sabit tersebut adalah ....",
+      "opsi": [
+        "pagi hari di langit timur, sesaat sebelum Matahari terbit",
+        "tengah malam di dekat titik zenit",
+        "sepanjang malam, dari Matahari terbenam sampai terbit",
+        "sore hari di langit barat, sesaat setelah Matahari terbenam"
+      ],
+      "kunci": 3,
+      "pembahasan": "Beberapa hari setelah Bulan baru, posisi Bulan di langit hanya sedikit di sebelah timur Matahari, sehingga Bulan terbenam tidak lama setelah Matahari. Karena itu sabit awal terlihat di langit barat setelah Matahari terbenam. Sabit yang terlihat di timur sebelum Matahari terbit adalah sabit akhir menjelang Bulan baru berikutnya, dan Bulan yang terlihat sepanjang malam adalah purnama."
+    },
+    {
+      "id": "09a-04",
+      "level": "OSK",
+      "teks": "Gerhana Bulan hanya dapat terjadi pada fase Bulan tertentu, tetapi tidak terjadi setiap bulan. Pernyataan yang benar adalah ....",
+      "opsi": [
+        "Terjadi saat Bulan baru; tidak setiap bulan karena bidang orbit Bulan miring sekitar 5° terhadap bidang orbit Bumi",
+        "Terjadi saat purnama; tidak setiap bulan karena bidang orbit Bulan miring sekitar 5° terhadap bidang orbit Bumi",
+        "Terjadi saat purnama; tidak setiap bulan karena jarak Bumi ke Bulan berubah-ubah",
+        "Terjadi saat Bulan baru; tidak setiap bulan karena kala rotasi Bulan sama dengan kala revolusinya"
+      ],
+      "kunci": 1,
+      "pembahasan": "Gerhana Bulan terjadi saat Bulan masuk ke bayangan Bumi, yaitu ketika Matahari, Bumi, dan Bulan segaris dengan Bumi di tengah; posisi itu adalah fase purnama. Karena orbit Bulan miring sekitar 5°, pada sebagian besar purnama Bulan lewat sedikit di atas atau di bawah bayangan Bumi. Perubahan jarak Bumi ke Bulan memengaruhi jenis gerhana Matahari (total atau cincin), bukan frekuensi gerhana Bulan."
+    },
+    {
+      "id": "09a-05",
+      "level": "OSK",
+      "teks": "Di lapisan troposfer, suhu udara rata-rata turun sekitar 6,5 °C setiap kenaikan 1 km. Jika suhu di pantai (ketinggian 0 m) 30 °C, perkiraan suhu di puncak gunung setinggi 3.000 m adalah ....",
+      "opsi": [
+        "19,5 °C",
+        "10,5 °C",
+        "49,5 °C",
+        "27 °C"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kenaikan 3.000 m sama dengan 3 km, sehingga suhu turun 3 × 6,5 = 19,5 °C. Suhu di puncak 30 − 19,5 = 10,5 °C. Nilai 19,5 °C adalah besar penurunannya, bukan suhunya, sedangkan 49,5 °C muncul dari anggapan keliru bahwa suhu naik karena lebih dekat ke Matahari."
+    },
+    {
+      "id": "09a-06",
+      "level": "OSK",
+      "teks": "Pengukuran seismograf di berbagai tempat menunjukkan bahwa gelombang S (gelombang transversal) dari gempa besar tidak pernah terekam di sisi Bumi yang berseberangan dengan pusat gempa, karena gelombang S tidak dapat melewati inti luar. Kesimpulan yang tepat tentang inti luar Bumi adalah ....",
+      "opsi": [
+        "Inti luar berwujud gas karena suhunya sangat tinggi",
+        "Inti luar berupa batuan padat yang sangat rapat",
+        "Inti luar kosong sehingga gelombang tidak dapat merambat",
+        "Inti luar berwujud cair"
+      ],
+      "kunci": 3,
+      "pembahasan": "Gelombang S hanya merambat dalam zat padat karena memerlukan kekakuan medium untuk getaran transversalnya, sedangkan gelombang P dapat merambat dalam padat, cair, dan gas. Gelombang S tertahan di inti luar, sehingga inti luar berwujud cair. Inti luar tidak berwujud gas karena tekanannya sangat besar, dan gelombang P masih dapat menembusnya sehingga inti luar tidak kosong."
+    },
+    {
+      "id": "09a-07",
+      "level": "OSP",
+      "teks": "Sebuah stasiun seismik mencatat gelombang S tiba 15 s setelah gelombang P. Jika kelajuan gelombang P 6 km/s dan gelombang S 4 km/s, jarak stasiun ke pusat gempa adalah ....",
+      "opsi": [
+        "30 km",
+        "60 km",
+        "180 km",
+        "90 km"
+      ],
+      "kunci": 2,
+      "pembahasan": "Misalkan jaraknya d. Selisih waktu tiba d/4 − d/6 = 15 s, sehingga d × (3 − 2)/12 = 15 dan d = 180 km. Nilai 30 km muncul dari mengalikan selisih waktu dengan selisih kelajuan, sedangkan 60 km dan 90 km hanya mengalikan selisih waktu dengan salah satu kelajuan."
+    },
+    {
+      "id": "09a-08",
+      "level": "OSP",
+      "teks": "Gambar menunjukkan delapan posisi Bulan dalam orbitnya mengelilingi Bumi, dilihat dari atas kutub utara. Posisi Bulan saat fase kuartir awal (paruh pertama) dan perkiraan waktu Bulan pada fase itu berada di titik tertingginya di langit adalah ....",
+      "opsi": [
+        "Posisi 3, sekitar pukul 18.00",
+        "Posisi 7, sekitar pukul 18.00",
+        "Posisi 3, sekitar pukul 06.00",
+        "Posisi 5, sekitar pukul 24.00"
+      ],
+      "kunci": 0,
+      "pembahasan": "Posisi 1 berada di antara Bumi dan Matahari (Bulan baru); karena Bulan beredar berlawanan arah jarum jam, seperempat orbit kemudian Bulan berada di posisi 3 sebagai kuartir awal. Bulan kuartir awal berada 90° di sebelah timur Matahari, sehingga mencapai titik tertinggi saat Matahari terbenam, sekitar pukul 18.00. Posisi 7 adalah kuartir akhir yang mencapai titik tertinggi sekitar pukul 06.00, dan posisi 5 adalah purnama.",
+      "gambar": {
+        "file": "09a-08.png",
+        "alt": "Delapan posisi Bulan bernomor 1 sampai 8 mengelilingi Bumi berlawanan arah jarum jam, cahaya Matahari datang dari kanan"
+      }
+    },
+    {
+      "id": "09a-09",
+      "level": "OSP",
+      "teks": "Perhatikan pernyataan tentang pasang surut air laut berikut.\n(1) Pasang purnama (pasang tertinggi) terjadi saat Bulan baru dan saat purnama\n(2) Pasang perbani (pasang terendah) terjadi saat Bulan kuartir awal dan kuartir akhir\n(3) Di banyak pantai terjadi dua kali pasang naik dalam waktu sekitar 24 jam 50 menit\n(4) Pasang naik hanya terjadi di sisi Bumi yang menghadap Bulan\nPernyataan yang benar adalah ....",
+      "opsi": [
+        "(1) dan (4)",
+        "(2), (3), dan (4)",
+        "(1), (2), dan (4)",
+        "(1), (2), dan (3)"
+      ],
+      "kunci": 3,
+      "pembahasan": "Saat Bulan baru dan purnama, gaya pasang dari Bulan dan Matahari segaris dan saling menguatkan (pasang purnama), sedangkan saat kuartir keduanya tegak lurus dan saling melemahkan (pasang perbani). Air laut menggembung di sisi yang menghadap Bulan dan juga di sisi yang membelakanginya, sehingga satu tempat umumnya mengalami dua kali pasang naik. Selang 24 jam 50 menit terjadi karena Bulan bergeser dalam orbitnya selama Bumi berotasi."
+    },
+    {
+      "id": "09a-10",
+      "level": "OSP",
+      "teks": "Di selatan Pulau Jawa, Lempeng Indo-Australia (lempeng samudra) bergerak ke utara dan bertemu dengan Lempeng Eurasia (lempeng benua). Jenis batas lempeng dan bentukan alam yang dihasilkannya adalah ....",
+      "opsi": [
+        "Batas divergen, membentuk punggungan tengah samudra",
+        "Batas konvergen (subduksi), membentuk palung laut dan deretan gunung api di daratan",
+        "Batas transform, membentuk sesar mendatar tanpa gunung api",
+        "Batas konvergen antara dua lempeng benua, membentuk pegunungan lipatan tanpa palung"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kedua lempeng saling mendekat sehingga batasnya konvergen. Lempeng samudra yang lebih rapat menunjam ke bawah lempeng benua (subduksi), membentuk Palung Jawa di laut. Batuan yang menunjam meleleh pada kedalaman tertentu dan magmanya naik membentuk deretan gunung api di Sumatra, Jawa, dan Nusa Tenggara. Tabrakan benua dengan benua seperti di Himalaya tidak menghasilkan palung dan jarang memiliki gunung api."
+    },
+    {
+      "id": "09a-11",
+      "level": "OSP",
+      "teks": "Grafik menunjukkan perubahan suhu udara terhadap ketinggian di atmosfer Bumi yang dibagi menjadi lapisan I sampai IV. Lapisan yang mengandung lapisan ozon dan alasan suhunya naik seiring ketinggian adalah ....",
+      "opsi": [
+        "Lapisan II; ozon menyerap sinar ultraviolet dari Matahari",
+        "Lapisan II; letaknya makin dekat ke Matahari",
+        "Lapisan IV; ozon menyerap sinar ultraviolet dari Matahari",
+        "Lapisan III; udaranya makin renggang"
+      ],
+      "kunci": 0,
+      "pembahasan": "Lapisan II (stratosfer, sekitar 12 sampai 50 km) mengandung ozon yang menyerap sinar ultraviolet dan mengubahnya menjadi panas, sehingga suhunya naik dengan ketinggian. Lapisan IV (termosfer) juga memanas, tetapi karena molekul oksigen dan nitrogen menyerap radiasi berenergi sangat tinggi, bukan karena ozon. Kedekatan ke Matahari tidak berpengaruh karena selisih beberapa puluh kilometer sangat kecil dibandingkan jarak 150 juta km.",
+      "gambar": {
+        "file": "09a-11.png",
+        "alt": "Grafik suhu terhadap ketinggian: suhu turun pada lapisan I (0 sampai 12 km), naik pada lapisan II (12 sampai 50 km), turun pada lapisan III (50 sampai 85 km), dan naik pada lapisan IV"
+      }
+    },
+    {
+      "id": "09a-12",
+      "level": "OSP",
+      "teks": "Data empat gempa bumi adalah sebagai berikut.\n(1) Magnitudo 7,6; kedalaman 20 km; pusat di laut; sesar naik\n(2) Magnitudo 7,9; kedalaman 600 km; pusat di laut; sesar naik\n(3) Magnitudo 7,5; kedalaman 15 km; pusat di darat; sesar naik\n(4) Magnitudo 6,0; kedalaman 10 km; pusat di laut; sesar mendatar\nGempa yang paling berpotensi menimbulkan tsunami adalah ....",
+      "opsi": [
+        "gempa (2)",
+        "gempa (3)",
+        "gempa (1)",
+        "gempa (4)"
+      ],
+      "kunci": 2,
+      "pembahasan": "Tsunami umumnya dipicu gempa bermagnitudo besar (sekitar 7 atau lebih), dangkal (kurang dari sekitar 70 km), berpusat di laut, dan menggeser dasar laut secara vertikal seperti pada sesar naik. Gempa (1) memenuhi semua syarat. Gempa (2) terlalu dalam, gempa (3) berpusat di darat, dan gempa (4) bermagnitudo lebih kecil dengan sesar mendatar yang tidak banyak mengangkat kolom air."
+    },
+    {
+      "id": "09a-13",
+      "level": "OSN",
+      "teks": "Kelajuan tsunami di laut dalam dapat diperkirakan dengan v = √(g × h), dengan h kedalaman laut. Sebuah gempa memicu tsunami 360 km dari pantai, dengan kedalaman laut rata-rata 4.000 m dan g = 10 m/s². Perkiraan waktu tiba tsunami dan perilakunya saat memasuki perairan dangkal adalah ....",
+      "opsi": [
+        "30 menit; gelombang makin cepat dan tingginya bertambah",
+        "30 menit; gelombang melambat dan tingginya berkurang",
+        "30 menit; gelombang melambat dan tingginya bertambah",
+        "95 menit; gelombang melambat dan tingginya bertambah"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kelajuan v = √(10 × 4.000) = 200 m/s, sehingga waktu tempuh 360.000 ÷ 200 = 1.800 s = 30 menit. Di perairan dangkal h mengecil sehingga kelajuan berkurang; bagian belakang gelombang menyusul bagian depan dan energinya terkumpul pada kolom air yang lebih dangkal, sehingga gelombang meninggi. Nilai 95 menit muncul jika g lupa dimasukkan ke dalam akar."
+    },
+    {
+      "id": "09a-14",
+      "level": "OSN",
+      "teks": "Diameter Matahari 1.392.000 km dan jaraknya dari Bumi 150.000.000 km, sedangkan diameter Bulan 3.474 km. Jarak Bumi ke Bulan berubah antara sekitar 363.000 km (perigee) dan 405.000 km (apogee). Jarak Bulan terjauh agar Bulan masih dapat menutupi seluruh piringan Matahari, dan jenis gerhana Matahari yang terjadi jika Bulan berada di apogee, adalah ....",
+      "opsi": [
+        "sekitar 374.000 km; gerhana cincin",
+        "sekitar 374.000 km; gerhana total yang lebih lama",
+        "sekitar 187.000 km; gerhana cincin",
+        "sekitar 374.000 km; gerhana total jika terjadi di perigee maupun apogee"
+      ],
+      "kunci": 0,
+      "pembahasan": "Bulan tepat menutupi Matahari jika ukuran sudut keduanya sama: 3.474/d = 1.392.000/150.000.000, sehingga d ≈ 374.000 km. Di apogee (405.000 km) Bulan lebih jauh dari batas ini sehingga tampak lebih kecil dari Matahari, dan tepi Matahari masih terlihat sebagai cincin. Nilai 187.000 km muncul jika jari-jari Bulan dibandingkan dengan diameter Matahari."
+    },
+    {
+      "id": "09a-15",
+      "level": "OSN",
+      "teks": "Kota Jakarta terletak pada lintang sekitar 6° LS. Pada tanggal 21 Juni, Matahari berada di atas Garis Balik Utara (23,5° LU). Tinggi Matahari saat berkulminasi (tengah hari) di Jakarta pada tanggal itu adalah ....",
+      "opsi": [
+        "60,5° di langit selatan",
+        "72,5° di langit utara",
+        "84° di langit utara",
+        "60,5° di langit utara"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jarak sudut antara titik zenit Jakarta (6° LS) dan posisi Matahari (23,5° LU) adalah 6 + 23,5 = 29,5°, sehingga tinggi Matahari 90 − 29,5 = 60,5°. Matahari berada di utara Jakarta, sehingga kulminasi terjadi di langit utara dan bayangan benda tegak mengarah ke selatan. Nilai 72,5° muncul jika lintang selatan dan lintang utara dikurangkan, padahal keduanya berada di sisi ekuator yang berlawanan."
+    },
+    {
+      "id": "09a-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ciri yang dimiliki planet luar (planet jovian) seperti Jupiter dan Saturnus adalah ....",
+      "opsi": [
+        "massa jenis kecil, satelitnya banyak, dan memiliki cincin",
+        "permukaan padat berbatu, satelitnya sedikit, tanpa cincin",
+        "massa jenis besar, satelitnya banyak, dan tanpa cincin",
+        "tersusun dari batuan dan logam serta mengorbit di dalam sabuk asteroid"
+      ],
+      "kunci": 0,
+      "pembahasan": "Planet luar berukuran besar dan sebagian besar tersusun dari gas (hidrogen dan helium) serta es, sehingga massa jenisnya kecil, satelitnya banyak, dan semuanya bercincin. Permukaan padat berbatu, massa jenis besar, dan orbit di dalam sabuk asteroid adalah ciri planet dalam seperti Merkurius, Venus, Bumi, dan Mars."
+    },
+    {
+      "id": "09a-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah batuan kecil melayang di antariksa, lalu masuk ke atmosfer dan terbakar sehingga tampak sebagai garis cahaya, kemudian sisanya jatuh di sawah. Nama benda tersebut berturut-turut pada ketiga tahap itu adalah ....",
+      "opsi": [
+        "meteor, meteoroid, meteorit",
+        "meteorit, meteor, meteoroid",
+        "asteroid, meteorit, meteor",
+        "meteoroid, meteor, meteorit"
+      ],
+      "kunci": 3,
+      "pembahasan": "Batuan kecil di antariksa disebut meteoroid. Jejak cahaya saat meteoroid terbakar karena gesekan dengan udara disebut meteor atau bintang jatuh, dan sisa yang sampai di permukaan Bumi disebut meteorit. Asteroid adalah bongkahan batuan yang jauh lebih besar dan sebagian besar beredar di antara orbit Mars dan Jupiter."
+    },
+    {
+      "id": "09a-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Saat sebuah komet mendekati Matahari, esnya menguap dan membentuk ekor. Arah ekor komet tersebut adalah ....",
+      "opsi": [
+        "selalu di belakang komet, berlawanan dengan arah geraknya",
+        "selalu menuju Matahari karena ditarik gravitasi Matahari",
+        "selalu mengarah ke Bumi karena ditarik gravitasi Bumi",
+        "selalu menjauhi Matahari karena didorong angin matahari dan tekanan cahaya"
+      ],
+      "kunci": 3,
+      "pembahasan": "Ekor komet terbentuk dari gas dan debu yang didorong angin matahari dan tekanan cahaya Matahari, sehingga ekornya selalu mengarah menjauhi Matahari. Akibatnya ketika komet bergerak menjauhi Matahari, ekornya justru berada di depan komet. Anggapan ekor selalu di belakang komet berasal dari bayangan ekor seperti asap kendaraan yang bergerak."
+    },
+    {
+      "id": "09a-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah pertandingan sepak bola di Jayapura (WIT) dimulai pukul 20.00 WIT dan disiarkan langsung. Penonton di Medan (WIB) menyaksikan awal pertandingan pada pukul ....",
+      "opsi": [
+        "22.00 WIB",
+        "19.00 WIB",
+        "21.00 WIB",
+        "18.00 WIB"
+      ],
+      "kunci": 3,
+      "pembahasan": "WIT adalah UTC+9 dan WIB adalah UTC+7, sehingga WIB tertinggal 2 jam dari WIT. Jadi pukul 20.00 WIT sama dengan pukul 18.00 WIB. Nilai 22.00 WIB muncul jika selisihnya ditambahkan, padahal Medan terletak di sebelah barat Jayapura sehingga jamnya lebih kecil."
+    },
+    {
+      "id": "09a-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Menurut Hukum II Kepler, Bumi bergerak paling cepat pada orbitnya saat berada di perihelion. Bumi bergerak paling cepat sekitar bulan ....",
+      "opsi": [
+        "Juli",
+        "Januari",
+        "Maret",
+        "September"
+      ],
+      "kunci": 1,
+      "pembahasan": "Bumi mencapai perihelion, yaitu titik terdekat dengan Matahari, sekitar awal Januari. Menurut Hukum II Kepler, planet bergerak paling cepat di perihelion karena garis penghubungnya dengan Matahari paling pendek. Juli adalah waktu aphelion, saat Bumi paling jauh dan paling lambat, sedangkan Maret dan September adalah waktu ekuinoks yang berkaitan dengan musim, bukan dengan jarak."
+    },
+    {
+      "id": "09a-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Lapisan Matahari yang tampak sebagai permukaannya dan bersuhu sekitar 5.500 °C adalah ....",
+      "opsi": [
+        "kromosfer",
+        "korona",
+        "fotosfer",
+        "zona konvektif"
+      ],
+      "kunci": 2,
+      "pembahasan": "Fotosfer adalah lapisan yang memancarkan sebagian besar cahaya tampak sehingga terlihat sebagai permukaan Matahari, dengan suhu sekitar 5.500 °C. Kromosfer adalah lapisan tipis kemerahan di atasnya, korona adalah lapisan terluar bersuhu jutaan °C yang tampak saat gerhana total, dan zona konvektif terletak di bawah fotosfer sehingga tidak terlihat."
+    },
+    {
+      "id": "09a-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Cahaya warna-warni yang disebut aurora sering terlihat di langit daerah dekat kutub. Aurora terjadi karena ....",
+      "opsi": [
+        "partikel bermuatan dari angin matahari menumbuk atmosfer di dekat kutub",
+        "cahaya Matahari dipantulkan oleh es di daerah kutub",
+        "meteor terbakar dalam jumlah besar di atas daerah kutub",
+        "lapisan ozon di atas kutub menyerap sinar ultraviolet"
+      ],
+      "kunci": 0,
+      "pembahasan": "Angin matahari membawa partikel bermuatan dari korona. Medan magnet Bumi mengarahkan partikel itu ke daerah dekat kutub, dan tumbukannya dengan gas atmosfer membuat gas berpendar warna-warni. Pantulan cahaya oleh es dan penyerapan ultraviolet oleh ozon tidak menghasilkan cahaya berwarna di langit malam."
+    },
+    {
+      "id": "09a-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada fase purnama, Bulan berada di sisi Bumi yang berseberangan dengan Matahari. Bulan purnama terbit sekitar pukul ....",
+      "opsi": [
+        "06.00 di ufuk timur",
+        "18.00 di ufuk timur",
+        "24.00 di ufuk timur",
+        "18.00 di ufuk barat"
+      ],
+      "kunci": 1,
+      "pembahasan": "Saat purnama, Bulan berseberangan dengan Matahari, sehingga Bulan terbit di timur ketika Matahari terbenam di barat, sekitar pukul 18.00, dan terbenam sekitar pukul 06.00. Semua benda langit terbit di timur karena Bumi berotasi dari barat ke timur. Bulan yang terbit sekitar pukul 06.00 adalah Bulan baru, yang terbit bersama Matahari."
+    },
+    {
+      "id": "09a-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Satu tahun kalender Hijriah terdiri atas 12 bulan dengan panjang rata-rata 29,5 hari. Dibandingkan dengan tahun Masehi (365 hari), hari raya Idulfitri pada kalender Masehi setiap tahun datang lebih awal sekitar ....",
+      "opsi": [
+        "30 hari",
+        "1 hari",
+        "6 hari",
+        "11 hari"
+      ],
+      "kunci": 3,
+      "pembahasan": "Satu tahun Hijriah sekitar 12 × 29,5 = 354 hari. Selisihnya dengan tahun Masehi 365 − 354 = 11 hari, sehingga tanggal Hijriah yang sama jatuh sekitar 11 hari lebih awal setiap tahun Masehi. Nilai 30 hari adalah panjang sekitar satu bulan, bukan selisih satu tahun."
+    },
+    {
+      "id": "09a-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Lempeng-lempeng tektonik yang bergerak di atas astenosfer sebenarnya adalah pecahan litosfer. Litosfer adalah ....",
+      "opsi": [
+        "lapisan inti luar Bumi yang berwujud cair",
+        "bagian atas mantel yang lunak dan dapat mengalir",
+        "kerak Bumi ditambah bagian paling atas mantel yang kaku",
+        "kerak samudra saja, tanpa kerak benua"
+      ],
+      "kunci": 2,
+      "pembahasan": "Litosfer terdiri atas kerak Bumi dan bagian paling atas mantel yang kaku, dan lapisan inilah yang terpecah menjadi lempeng-lempeng. Bagian atas mantel yang lunak dan dapat mengalir perlahan adalah astenosfer, tempat lempeng bergerak. Inti luar yang cair berada jauh di bawah, pada kedalaman 2.900 sampai 5.100 km."
+    },
+    {
+      "id": "09a-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan peristiwa berikut. Peristiwa yang merupakan akibat rotasi Bumi adalah ....",
+      "pernyataan": [
+        "Terjadinya siang dan malam secara bergantian.",
+        "Terjadinya pergantian musim di daerah subtropis.",
+        "Gerak semu harian Matahari dan bintang dari timur ke barat.",
+        "Rasi bintang yang tampak pada malam hari berganti dari bulan ke bulan."
+      ],
+      "kunci": 1,
+      "pembahasan": "Peristiwa (1) adalah akibat rotasi karena perputaran Bumi membuat setiap tempat bergantian menghadap dan membelakangi Matahari. Peristiwa (2) adalah akibat revolusi Bumi dengan sumbu yang miring. Peristiwa (3) adalah akibat rotasi karena Bumi berputar dari barat ke timur sehingga benda langit tampak bergerak dari timur ke barat. Peristiwa (4) adalah akibat revolusi karena posisi Bumi di orbitnya berubah sehingga arah langit malam ikut berubah."
+    },
+    {
+      "id": "09a-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang gunung api berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Lahar adalah aliran material vulkanik bercampur air yang mengalir melalui sungai.",
+        "Awan panas meluncur sangat cepat menuruni lereng dan sangat mematikan.",
+        "Tanah di sekitar gunung api umumnya subur.",
+        "Gunung api strato tersusun berlapis dari lava dan material lepas dengan lereng curam."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena lahar terbentuk ketika material vulkanik bercampur air, misalnya air hujan, lalu mengalir lewat sungai. Pernyataan (2) benar karena awan panas adalah campuran gas panas dan material vulkanik yang meluncur sangat cepat. Pernyataan (3) benar karena abu dan material vulkanik kaya mineral yang menyuburkan tanah. Pernyataan (4) benar karena gunung strato seperti Merapi dan Semeru berlapis lava dan material lepas dengan lereng curam. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "09a-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Dari Bumi, kita selalu melihat sisi Bulan yang sama.",
+      "alasan": "Bulan memancarkan cahayanya sendiri sehingga sisi terangnya selalu terlihat dari Bumi.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena waktu rotasi Bulan sama dengan waktu revolusinya mengelilingi Bumi, sehingga sisi yang menghadap Bumi selalu sama. Alasan salah karena Bulan tidak memancarkan cahaya sendiri; Bulan hanya memantulkan cahaya Matahari. Jadi pernyataan benar dan alasan salah."
+    },
+    {
+      "id": "09a-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Di stasiun seismik, gelombang primer (P) tercatat lebih dulu daripada gelombang sekunder (S).",
+      "alasan": "Gelombang P merambat lebih cepat daripada gelombang S.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: pada seismogram gelombang P selalu tiba paling awal. Alasan benar karena gelombang P adalah gelombang longitudinal yang paling cepat. Alasan menjelaskan pernyataan, karena kedua gelombang berangkat bersamaan dari sumber gempa sehingga gelombang yang lebih cepat tiba lebih dulu."
+    },
+    {
+      "id": "09a-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah planet kerdil mengelilingi Matahari dengan periode revolusi 27 tahun. Menurut Hukum III Kepler (T² sebanding dengan a³, dengan T dalam tahun dan a dalam SA), jarak rata-rata planet kerdil itu ke Matahari adalah ....",
+      "opsi": [
+        "27 SA",
+        "9 SA",
+        "5,2 SA",
+        "3 SA"
+      ],
+      "kunci": 1,
+      "pembahasan": "Untuk benda yang mengelilingi Matahari, T² = a³ jika T dalam tahun dan a dalam SA. Jadi a³ = 27² = 729, sehingga a = 9 SA. Nilai 3 SA muncul jika 27 langsung ditarik akar pangkat tiga tanpa dikuadratkan dahulu, sedangkan 5,2 SA muncul dari akar kuadrat 27."
+    },
+    {
+      "id": "09a-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada tanggal 1 Januari pukul 07.00 waktu matahari lokal di sebuah kota pada bujur 105° BT, waktu matahari lokal di sebuah kota pada bujur 75° BB adalah ....",
+      "opsi": [
+        "1 Januari pukul 19.00",
+        "31 Desember pukul 19.00",
+        "1 Januari pukul 05.00",
+        "31 Desember pukul 05.00"
+      ],
+      "kunci": 1,
+      "pembahasan": "Selisih bujur kedua kota 105° + 75° = 180°, setara dengan 180 ÷ 15 = 12 jam. Kota di bujur barat lebih lambat, sehingga waktunya 07.00 − 12 jam = 19.00 pada hari sebelumnya, yaitu 31 Desember. Nilai 05.00 muncul jika bujur barat dan bujur timur dikurangkan (105° − 75° = 30°), padahal keduanya berada di sisi berlawanan dari bujur 0°."
+    },
+    {
+      "id": "09a-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada tanggal 21 Juni, lama siang hari di kota P (40° LU), kota Q (0°), dan kota R (40° LS) jika dibandingkan adalah ....",
+      "opsi": [
+        "P kurang dari 12 jam, Q sekitar 12 jam, R lebih dari 12 jam",
+        "P lebih dari 12 jam, Q sekitar 12 jam, R kurang dari 12 jam",
+        "P, Q, dan R sama-sama sekitar 12 jam",
+        "P lebih dari 12 jam, Q lebih dari 12 jam, R sekitar 12 jam"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada 21 Juni, belahan Bumi utara condong ke arah Matahari, sehingga kota di lintang utara mengalami siang lebih dari 12 jam dan kota di lintang selatan kurang dari 12 jam. Di khatulistiwa lama siang selalu sekitar 12 jam sepanjang tahun. Siang dan malam sama panjang di seluruh Bumi hanya terjadi saat ekuinoks, yaitu sekitar 21 Maret dan 23 September."
+    },
+    {
+      "id": "09a-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Gempa X bermagnitudo 7 dan gempa Y bermagnitudo 5. Setiap kenaikan 1 magnitudo setara dengan amplitudo seismogram sekitar 10 kali dan energi sekitar 32 kali. Dibandingkan gempa Y, gempa X memiliki ....",
+      "opsi": [
+        "amplitudo sekitar 20 kali dan energi sekitar 64 kali",
+        "amplitudo sekitar 100 kali dan energi sekitar 64 kali",
+        "amplitudo sekitar 100 kali dan energi sekitar 1.000 kali",
+        "amplitudo sekitar 2 kali dan energi sekitar 2 kali"
+      ],
+      "kunci": 2,
+      "pembahasan": "Selisih magnitudo 2, sehingga amplitudo menjadi 10 × 10 = 100 kali dan energi 32 × 32 = 1.024, yaitu sekitar 1.000 kali. Nilai 20 kali dan 64 kali muncul jika faktornya dijumlahkan atau dikalikan 2, padahal skala magnitudo bersifat logaritmik sehingga faktornya dikalikan berulang."
+    },
+    {
+      "id": "09a-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah gempa tercatat berkekuatan magnitudo 6,2. Kota K yang dekat dengan episentrum melaporkan intensitas VII MMI, sedangkan kota L yang jauh melaporkan intensitas III MMI. Pernyataan yang tepat adalah ....",
+      "opsi": [
+        "Gempa itu hanya memiliki satu magnitudo, tetapi intensitasnya berbeda di setiap tempat",
+        "Gempa itu memiliki dua magnitudo karena dirasakan berbeda di dua kota",
+        "Intensitas di kota K lebih besar karena magnitudo di kota K lebih besar",
+        "Magnitudo dan intensitas sama-sama menyatakan energi di sumber gempa"
+      ],
+      "kunci": 0,
+      "pembahasan": "Magnitudo menyatakan besar energi yang dilepaskan di sumber gempa, sehingga satu gempa hanya memiliki satu nilai magnitudo. Intensitas menyatakan kuatnya guncangan dan dampaknya di suatu tempat, sehingga umumnya makin tinggi di dekat episentrum dan makin rendah di tempat yang jauh. Anggapan magnitudo berbeda di tiap kota mencampuradukkan kedua besaran itu."
+    },
+    {
+      "id": "09a-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah planet menempuh busur AB di dekat perihelion dan busur CD di dekat aphelion dalam selang waktu yang sama. Menurut Hukum II Kepler, perbandingan luas juring dan panjang busur keduanya adalah ....",
+      "opsi": [
+        "luas juring AB lebih besar, panjang busur sama",
+        "luas juring sama, busur AB lebih panjang",
+        "luas juring sama, busur CD lebih panjang",
+        "luas juring CD lebih besar, busur CD lebih panjang"
+      ],
+      "kunci": 1,
+      "pembahasan": "Hukum II Kepler menyatakan garis penghubung planet dan Matahari menyapu luas yang sama dalam waktu yang sama, sehingga kedua juring sama luas. Di dekat perihelion jari-jari juring pendek, sehingga busurnya harus lebih panjang agar luasnya sama; artinya planet bergerak lebih cepat. Busur CD di dekat aphelion justru lebih pendek karena planet bergerak paling lambat di sana."
+    },
+    {
+      "id": "09a-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebagian besar meteor terbakar habis sebelum mencapai permukaan Bumi. Lapisan atmosfer tempat sebagian besar meteor terbakar dan kecenderungan suhu di lapisan itu adalah ....",
+      "opsi": [
+        "mesosfer, suhunya naik seiring bertambahnya ketinggian",
+        "stratosfer, suhunya naik seiring bertambahnya ketinggian",
+        "mesosfer, suhunya turun seiring bertambahnya ketinggian",
+        "troposfer, suhunya turun seiring bertambahnya ketinggian"
+      ],
+      "kunci": 2,
+      "pembahasan": "Sebagian besar meteor terbakar di mesosfer, sekitar 50 sampai 85 km, karena di sana udara sudah cukup rapat untuk menimbulkan gesekan yang kuat. Suhu di mesosfer turun seiring ketinggian sampai menjadi bagian terdingin atmosfer di mesopause. Suhu yang naik terhadap ketinggian terjadi di stratosfer karena ozon menyerap ultraviolet, dan juga di termosfer."
+    },
+    {
+      "id": "09a-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pasang purnama (pasang tertinggi) terjadi saat Bulan baru dan saat purnama. Selang waktu antara dua pasang purnama yang berurutan kira-kira ....",
+      "opsi": [
+        "14,8 hari",
+        "29,5 hari",
+        "7,4 hari",
+        "24 jam 50 menit"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pasang purnama terjadi dua kali dalam satu bulan sinodis, yaitu saat Bulan baru dan saat purnama, karena pada kedua posisi itu Matahari, Bumi, dan Bulan segaris. Jadi selangnya sekitar 29,5 ÷ 2 ≈ 14,8 hari. Nilai 29,5 hari menganggap pasang purnama hanya terjadi saat purnama, sedangkan 7,4 hari adalah selang antara pasang purnama dan pasang perbani."
+    },
+    {
+      "id": "09a-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Di tengah Samudra Atlantik terdapat punggungan tengah samudra yang memanjang dari utara ke selatan. Jenis batas lempeng di tempat itu dan ciri batuan dasar lautnya adalah ....",
+      "opsi": [
+        "konvergen, batuan dasar laut makin muda jika makin jauh dari punggungan",
+        "divergen, batuan dasar laut makin muda jika makin jauh dari punggungan",
+        "divergen, batuan dasar laut makin tua jika makin jauh dari punggungan",
+        "transform, umur batuan dasar laut sama di semua tempat"
+      ],
+      "kunci": 2,
+      "pembahasan": "Di punggungan tengah samudra, dua lempeng saling menjauh (batas divergen) dan magma naik membentuk kerak samudra baru. Kerak baru itu terus terdorong ke kedua sisi, sehingga batuan dasar laut paling muda berada di punggungan dan makin tua jika makin jauh darinya. Batas konvergen justru menghasilkan palung tempat kerak samudra menunjam."
+    },
+    {
+      "id": "09a-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Untuk menentukan letak episentrum gempa, petugas menghitung jarak episentrum dari beberapa stasiun seismik berdasarkan selisih waktu tiba gelombang P dan S. Banyak stasiun minimal yang diperlukan agar letak episentrum dapat ditentukan pasti adalah ....",
+      "opsi": [
+        "1 stasiun, karena jarak episentrum sudah dapat dihitung",
+        "2 stasiun, karena dua lingkaran jarak selalu berpotongan di satu titik",
+        "3 stasiun, karena tiga lingkaran jarak berpotongan di satu titik",
+        "4 stasiun, karena satu stasiun diperlukan untuk setiap arah mata angin"
+      ],
+      "kunci": 2,
+      "pembahasan": "Satu stasiun hanya memberi jarak, sehingga episentrum bisa berada di mana saja pada lingkaran berjari-jari jarak itu. Dua lingkaran umumnya berpotongan di dua titik, sehingga masih ada dua kemungkinan. Lingkaran dari stasiun ketiga menentukan satu titik potong bersama, yaitu letak episentrum."
+    },
+    {
+      "id": "09a-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang Bulan berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Diameter Bulan sekitar seperempat diameter Bumi.",
+        "Selang dari Bulan baru ke Bulan baru berikutnya sekitar 29,5 hari.",
+        "Gerhana Matahari hanya dapat terjadi pada fase Bulan baru.",
+        "Fase Bulan terjadi karena sebagian permukaan Bulan tertutup bayangan Bumi."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena diameter Bulan sekitar 3.474 km, kira-kira ¼ diameter Bumi. Pernyataan (2) benar karena satu bulan sinodis sekitar 29,5 hari. Pernyataan (3) benar karena bayangan Bulan hanya dapat jatuh ke Bumi saat Bulan berada di antara Matahari dan Bumi, yaitu fase Bulan baru. Pernyataan (4) salah karena fase terjadi akibat berubahnya bagian Bulan yang tersinari yang menghadap Bumi; bayangan Bumi hanya mengenai Bulan saat gerhana Bulan."
+    },
+    {
+      "id": "09a-41",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang Matahari dan aktivitasnya berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Energi Matahari berasal dari pembakaran hidrogen dengan oksigen di intinya.",
+        "Bintik matahari tampak gelap karena suhunya lebih rendah daripada fotosfer di sekitarnya.",
+        "Jumlah bintik matahari naik turun dalam siklus sekitar 76 tahun.",
+        "Flare dapat mengganggu komunikasi radio, satelit, dan GPS di Bumi."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena energi Matahari berasal dari fusi nuklir yang menggabungkan hidrogen menjadi helium, bukan pembakaran yang memerlukan oksigen. Pernyataan (2) benar karena bintik matahari lebih dingin daripada daerah sekitarnya sehingga tampak gelap. Pernyataan (3) salah karena siklus bintik matahari sekitar 11 tahun; 76 tahun adalah periode komet Halley. Pernyataan (4) benar karena ledakan energi flare dapat mengganggu komunikasi radio, satelit, dan GPS."
+    },
+    {
+      "id": "09a-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Periode revolusi Neptunus lebih pendek daripada periode revolusi Jupiter.",
+      "alasan": "Menurut Hukum III Kepler, makin jauh planet dari Matahari, makin lama periode revolusinya.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena Neptunus jauh lebih jauh dari Matahari (sekitar 30 SA) daripada Jupiter (sekitar 5,2 SA), sehingga periodenya jauh lebih lama, sekitar 165 tahun dibandingkan 12 tahun. Alasan benar sesuai Hukum III Kepler, T² sebanding dengan a³. Jadi pernyataan salah dan alasan benar."
+    },
+    {
+      "id": "09a-43",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Matahari tampak terbit di timur dan terbenam di barat.",
+      "alasan": "Bumi berevolusi mengelilingi Matahari dengan periode sekitar 365¼ hari.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: Matahari tampak bergerak dari timur ke barat setiap hari. Alasan juga benar karena satu kali revolusi Bumi memerlukan sekitar 365¼ hari. Namun gerak semu harian Matahari disebabkan oleh rotasi Bumi dari barat ke timur, bukan oleh revolusi, sehingga keduanya tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "09a-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Jupiter mengorbit Matahari dengan periode sekitar 11,86 tahun. Dari Bumi, Jupiter tampak paling terang saat oposisi, yaitu ketika Bumi tepat berada di antara Matahari dan Jupiter. Karena Bumi bergerak lebih cepat dan menyusul Jupiter, selang S antara dua oposisi memenuhi 1/S = 1/T_Bumi − 1/T_Jupiter. Selang antara dua oposisi Jupiter yang berurutan sekitar ....",
+      "opsi": [
+        "365 hari",
+        "337 hari",
+        "4.332 hari",
+        "399 hari"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dengan T dalam tahun, 1/S = 1 − 1/11,86 = 0,9157, sehingga S ≈ 1,092 tahun ≈ 1,092 × 365,25 ≈ 399 hari. Selang ini lebih dari satu tahun karena setelah Bumi menempuh satu putaran, Jupiter sudah bergeser sekitar 30° sehingga Bumi perlu waktu tambahan untuk menyusulnya. Nilai 337 hari muncul jika kedua kebalikan periode dijumlahkan, sedangkan 4.332 hari adalah periode revolusi Jupiter sendiri."
+    },
+    {
+      "id": "09a-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah pesawat berangkat dari Jakarta (UTC+7) pada 1 Januari pukul 22.00 dan terbang selama 12 jam ke Los Angeles (UTC−8) melintasi Samudra Pasifik. Waktu setempat saat pesawat mendarat di Los Angeles adalah ....",
+      "opsi": [
+        "1 Januari pukul 19.00",
+        "2 Januari pukul 10.00",
+        "2 Januari pukul 19.00",
+        "31 Desember pukul 19.00"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pukul 22.00 UTC+7 sama dengan 15.00 UTC pada 1 Januari. Setelah 12 jam terbang, waktu UTC menjadi 03.00 pada 2 Januari, dan di Los Angeles (UTC−8) menjadi 03.00 − 8 jam = 19.00 pada 1 Januari. Pesawat seolah-olah mendarat lebih awal daripada jam berangkat karena melintasi garis batas tanggal ke arah timur. Nilai 2 Januari pukul 10.00 muncul jika lama terbang ditambahkan tanpa memperhitungkan zona waktu."
+    },
+    {
+      "id": "09a-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Pada jarak Bulan, diameter umbra Bumi sekitar 9.000 km, sedangkan diameter Bulan sekitar 3.500 km. Bulan bergerak relatif terhadap bayangan Bumi dengan kelajuan sekitar 3.600 km/jam. Jika Bulan melintas tepat melalui pusat umbra, lama fase total gerhana Bulan paling lama sekitar ....",
+      "opsi": [
+        "150 menit",
+        "208 menit",
+        "58 menit",
+        "92 menit"
+      ],
+      "kunci": 3,
+      "pembahasan": "Fase total berlangsung sejak seluruh piringan Bulan masuk ke umbra sampai tepi depan Bulan mulai keluar, sehingga jarak tempuhnya 9.000 − 3.500 = 5.500 km. Waktunya 5.500 ÷ 3.600 ≈ 1,53 jam ≈ 92 menit. Nilai 208 menit adalah lama seluruh fase umbra, dari Bulan mulai masuk sampai seluruhnya keluar ((9.000 + 3.500) ÷ 3.600), sedangkan 150 menit muncul jika diameter Bulan diabaikan."
+    },
+    {
+      "id": "09a-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Pada tanggal 21 Juni, Matahari tegak lurus di atas Garis Balik Utara (23,5° LU). Lintang paling selatan di belahan Bumi utara yang mengalami Matahari tidak terbenam selama 24 jam pada tanggal itu adalah ....",
+      "opsi": [
+        "66,5° LU",
+        "23,5° LU",
+        "90° LU",
+        "45° LU"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada 21 Juni, sumbu Bumi condong 23,5° ke arah Matahari, sehingga daerah dalam jarak 23,5° dari kutub utara tetap tersinari walaupun Bumi berotasi. Batasnya 90° − 23,5° = 66,5° LU, yaitu Lingkar Kutub Utara. Lintang 23,5° LU adalah tempat Matahari tepat di zenit pada siang hari, bukan tempat Matahari tidak terbenam."
+    },
+    {
+      "id": "09a-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Bulan beredar mengelilingi Bumi ke arah timur dan menempuh 360° dalam sekitar 27,3 hari, sedangkan Bumi berotasi 1° setiap 4 menit. Akibatnya, dibandingkan hari sebelumnya, Bulan terbit ....",
+      "opsi": [
+        "sekitar 50 menit lebih lambat",
+        "sekitar 4 menit lebih awal",
+        "sekitar 50 menit lebih awal",
+        "pada jam yang sama"
+      ],
+      "kunci": 0,
+      "pembahasan": "Setiap hari Bulan bergeser ke timur sekitar 360° ÷ 27,3 ≈ 13°, sehingga Bumi harus berotasi sekitar 13° lagi agar Bulan kembali terbit. Waktu tambahannya 13 × 4 menit ≈ 52 menit, atau sekitar 50 menit, sehingga Bulan terbit makin lambat setiap hari. Nilai 4 menit lebih awal berlaku untuk bintang-bintang akibat revolusi Bumi, bukan untuk Bulan."
+    },
+    {
+      "id": "09a-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Data empat planet di tata surya adalah sebagai berikut.\nPlanet P: jarak 0,7 SA; massa jenis 5,2 g/cm³; satelit 0\nPlanet Q: jarak 1,5 SA; massa jenis 3,9 g/cm³; satelit 2\nPlanet R: jarak 9,5 SA; massa jenis 0,7 g/cm³; satelit lebih dari 100\nPlanet S: jarak 30 SA; massa jenis 1,6 g/cm³; satelit 16\nPernyataan yang benar berdasarkan data tersebut adalah ....",
+      "pernyataan": [
+        "Planet P termasuk planet luar karena tidak memiliki satelit.",
+        "Periode revolusi planet R lebih pendek daripada periode revolusi planet Q.",
+        "Planet S tersusun terutama dari batuan karena massa jenisnya lebih besar daripada planet R.",
+        "Orbit planet Q terletak di antara orbit Bumi dan sabuk asteroid."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena planet P berjarak 0,7 SA, di dalam sabuk asteroid, dengan massa jenis besar, sehingga termasuk planet dalam (Venus). Pernyataan (2) salah karena R lebih jauh dari Matahari daripada Q, sehingga periodenya lebih lama menurut Hukum III Kepler. Pernyataan (3) salah karena massa jenis 1,6 g/cm³ masih jauh lebih kecil daripada batuan (sekitar 3 sampai 5 g/cm³), sehingga S adalah planet raksasa gas dan es (Neptunus). Pernyataan (4) benar karena 1,5 SA lebih jauh dari orbit Bumi (1 SA) dan lebih dekat daripada sabuk asteroid di antara Mars dan Jupiter."
+    },
+    {
+      "id": "09a-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Gerhana Matahari total dapat diamati dari seluruh belahan Bumi yang sedang mengalami siang hari.",
+      "alasan": "Diameter umbra Bulan yang jatuh di permukaan Bumi lebih besar daripada diameter Bumi.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena gerhana Matahari total hanya teramati di jalur sempit yang dilalui umbra Bulan, sedangkan daerah di sekitarnya yang terkena penumbra hanya melihat gerhana sebagian. Alasan juga salah karena umbra Bulan di permukaan Bumi hanya selebar paling banyak beberapa ratus kilometer, jauh lebih kecil daripada diameter Bumi. Jadi pernyataan dan alasan keduanya salah."
+    }
+  ]
+}

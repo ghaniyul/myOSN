@@ -1,0 +1,678 @@
+{
+  "id": "04a",
+  "judul": "Gerak Lurus",
+  "soal": [
+    {
+      "id": "04a-01",
+      "level": "OSK",
+      "teks": "Sebuah motor menempuh 30 km pertama dalam waktu 0,5 jam. Sisa perjalanan sejauh 30 km ditempuh dengan kelajuan tetap 20 km/jam. Kelajuan rata-rata motor selama seluruh perjalanan adalah ....",
+      "opsi": [
+        "40 km/jam",
+        "35 km/jam",
+        "30 km/jam",
+        "25 km/jam"
+      ],
+      "kunci": 2,
+      "pembahasan": "Tahap kedua memerlukan waktu 30 ÷ 20 = 1,5 jam, sehingga waktu total 0,5 + 1,5 = 2 jam. Kelajuan rata-rata = jarak total ÷ waktu total = 60 ÷ 2 = 30 km/jam. Jawaban 40 km/jam muncul dari merata-ratakan 60 km/jam dan 20 km/jam, padahal motor lebih lama berada di tahap yang lambat."
+    },
+    {
+      "id": "04a-02",
+      "level": "OSK",
+      "teks": "Seorang siswa berjalan 40 m ke utara, lalu berbelok dan berjalan 30 m ke timur. Seluruh perjalanan memerlukan waktu 50 s. Besar kecepatan rata-rata siswa itu adalah ....",
+      "opsi": [
+        "1,0 m/s",
+        "1,4 m/s",
+        "0,2 m/s",
+        "2,0 m/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Perpindahan adalah garis lurus dari titik awal ke titik akhir: √(40² + 30²) = 50 m. Kecepatan rata-rata = perpindahan ÷ waktu = 50 ÷ 50 = 1,0 m/s. Nilai 1,4 m/s adalah kelajuan rata-rata (jarak 70 m ÷ 50 s), bukan kecepatan rata-rata."
+    },
+    {
+      "id": "04a-03",
+      "level": "OSK",
+      "teks": "Sebuah mobil mula-mula diam, lalu dipercepat tetap 2 m/s². Jarak yang ditempuh mobil selama detik ke-5 saja (dari t = 4 s sampai t = 5 s) adalah ....",
+      "opsi": [
+        "25 m",
+        "9 m",
+        "10 m",
+        "16 m"
+      ],
+      "kunci": 1,
+      "pembahasan": "Jarak sampai t = 5 s adalah ½ × 2 × 5² = 25 m, dan sampai t = 4 s adalah ½ × 2 × 4² = 16 m. Jarak selama detik ke-5 = 25 − 16 = 9 m. Nilai 25 m adalah jarak total lima detik, bukan jarak pada detik kelima saja."
+    },
+    {
+      "id": "04a-04",
+      "level": "OSK",
+      "teks": "Sebuah batu dijatuhkan tanpa kecepatan awal dari mulut sumur. Batu menyentuh permukaan air 2 s kemudian. Jika g = 10 m/s² dan hambatan udara diabaikan, jarak mulut sumur ke permukaan air adalah ....",
+      "opsi": [
+        "20 m",
+        "10 m",
+        "40 m",
+        "5 m"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada jatuh bebas h = ½ g t² = ½ × 10 × 2² = 20 m. Jawaban 40 m muncul jika lupa faktor ½, sedangkan 10 m muncul dari h = ½ g t tanpa mengkuadratkan waktu."
+    },
+    {
+      "id": "04a-05",
+      "level": "OSK",
+      "teks": "Grafik berikut menunjukkan posisi sebuah benda yang bergerak pada lintasan lurus terhadap waktu. Kecepatan benda pada saat t = 6 s adalah ....",
+      "opsi": [
+        "3 m/s menjauhi titik awal",
+        "0 m/s karena benda sedang berhenti",
+        "3 m/s menuju titik awal",
+        "6 m/s menuju titik awal"
+      ],
+      "kunci": 2,
+      "pembahasan": "Antara t = 5 s dan t = 7 s posisi turun dari 6 m menjadi 0 m, jadi kemiringan grafik = (0 − 6) ÷ 2 = −3 m/s. Tanda negatif berarti benda bergerak kembali menuju titik awal dengan kelajuan 3 m/s. Benda hanya diam pada selang 2 s sampai 5 s, ketika grafiknya mendatar.",
+      "gambar": {
+        "file": "04a-05.png",
+        "alt": "Grafik posisi s terhadap waktu t: naik lurus dari 0 m ke 6 m pada 0 sampai 2 s, mendatar di 6 m sampai 5 s, lalu turun lurus ke 0 m pada 7 s"
+      }
+    },
+    {
+      "id": "04a-06",
+      "level": "OSK",
+      "teks": "Sebuah mobil melaju 72 km/jam, lalu direm dengan perlambatan tetap 5 m/s² hingga berhenti. Jarak yang ditempuh mobil sejak mulai direm sampai berhenti adalah ....",
+      "opsi": [
+        "20 m",
+        "80 m",
+        "4 m",
+        "40 m"
+      ],
+      "kunci": 3,
+      "pembahasan": "Ubah satuan: 72 km/jam = 20 m/s. Dari v² = v₀² − 2as dengan v = 0 diperoleh s = v₀² ÷ (2a) = 400 ÷ 10 = 40 m. Jawaban 80 m muncul jika lupa angka 2 pada penyebut, sedangkan angka 4 sebenarnya lama pengereman dalam sekon (20 ÷ 5 = 4 s), bukan jarak."
+    },
+    {
+      "id": "04a-07",
+      "level": "OSP",
+      "teks": "Mobil A berangkat dari kota P dengan kecepatan tetap 15 m/s. Sepuluh sekon kemudian mobil B berangkat dari titik yang sama, searah dengan mobil A, dengan kecepatan tetap 20 m/s. Mobil B menyusul mobil A pada jarak ... dari kota P.",
+      "opsi": [
+        "400 m",
+        "600 m",
+        "800 m",
+        "300 m"
+      ],
+      "kunci": 1,
+      "pembahasan": "Saat menyusul, jarak tempuh keduanya sama: 15t = 20(t − 10), dengan t dihitung sejak mobil A berangkat. Diperoleh t = 40 s, sehingga jaraknya 15 × 40 = 600 m. Cara lain: saat B berangkat, A sudah unggul 150 m dan selisih kecepatan 5 m/s, jadi B perlu 30 s untuk menyusul dan menempuh 20 × 30 = 600 m. Kesalahan umum adalah memakai waktu yang sama untuk kedua mobil, padahal B berangkat 10 s lebih lambat."
+    },
+    {
+      "id": "04a-08",
+      "level": "OSP",
+      "teks": "Grafik berikut menunjukkan kecepatan sebuah kereta mainan yang bergerak lurus. Kecepatan rata-rata kereta selama 16 s adalah ....",
+      "opsi": [
+        "5,0 m/s",
+        "7,5 m/s",
+        "10 m/s",
+        "8,0 m/s"
+      ],
+      "kunci": 1,
+      "pembahasan": "Perpindahan sama dengan luas di bawah grafik v-t: ½ × 4 × 10 + 8 × 10 + ½ × 4 × 10 = 120 m. Kecepatan rata-rata = 120 ÷ 16 = 7,5 m/s. Nilai 5,0 m/s adalah rata-rata kecepatan awal dan puncak, yang hanya berlaku untuk GLBB murni, sedangkan 10 m/s hanyalah kecepatan maksimum.",
+      "gambar": {
+        "file": "04a-08.png",
+        "alt": "Grafik kecepatan v terhadap waktu t: naik dari 0 ke 10 m/s pada 0 sampai 4 s, tetap 10 m/s sampai 12 s, lalu turun ke 0 pada 16 s"
+      }
+    },
+    {
+      "id": "04a-09",
+      "level": "OSP",
+      "teks": "Seorang pengemudi melaju 20 m/s dan melihat pohon tumbang melintang di jalan 60 m di depannya. Setelah melihat, ia memerlukan waktu reaksi sebelum menginjak rem. Perlambatan maksimum mobil saat direm 5 m/s². Waktu reaksi paling lama agar mobil berhenti tepat sebelum pohon adalah ....",
+      "opsi": [
+        "0,5 s",
+        "2,0 s",
+        "1,0 s",
+        "3,0 s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jarak pengereman = 20² ÷ (2 × 5) = 40 m, jadi jarak yang boleh ditempuh selama waktu reaksi adalah 60 − 40 = 20 m. Selama waktu reaksi mobil bergerak lurus beraturan, sehingga t = 20 ÷ 20 = 1,0 s. Jawaban 3,0 s muncul jika seluruh 60 m dianggap ditempuh selama waktu reaksi, tanpa jarak pengereman."
+    },
+    {
+      "id": "04a-10",
+      "level": "OSP",
+      "teks": "Dari puncak menara setinggi 25 m, sebuah bola dilempar vertikal ke atas dengan kecepatan 20 m/s. Bola kemudian jatuh ke tanah di kaki menara. Jika g = 10 m/s² dan hambatan udara diabaikan, bola menyentuh tanah ... setelah dilempar.",
+      "opsi": [
+        "4 s",
+        "5 s",
+        "2 s",
+        "√5 s"
+      ],
+      "kunci": 1,
+      "pembahasan": "Ambil arah ke atas positif dan titik lempar sebagai acuan: −25 = 20t − 5t², atau t² − 4t − 5 = 0, sehingga t = 5 s. Nilai 4 s adalah waktu bola kembali ke ketinggian puncak menara, dan √5 s adalah waktu jatuh bebas dari 25 m tanpa kecepatan awal."
+    },
+    {
+      "id": "04a-11",
+      "level": "OSP",
+      "teks": "Seorang pesepeda menempuh jalan menanjak dengan kelajuan tetap 10 km/jam, lalu kembali melalui jalan yang sama (menurun) dengan kelajuan tetap 30 km/jam. Kelajuan rata-rata pesepeda selama pergi dan pulang adalah ....",
+      "opsi": [
+        "20 km/jam",
+        "18 km/jam",
+        "25 km/jam",
+        "15 km/jam"
+      ],
+      "kunci": 3,
+      "pembahasan": "Misalkan panjang jalan d. Waktu naik d/10 dan waktu turun d/30, sehingga waktu total 4d/30. Kelajuan rata-rata = 2d ÷ (4d/30) = 15 km/jam. Nilai 20 km/jam salah karena waktu menanjak tiga kali lebih lama daripada waktu menurun, jadi kelajuan rendah lebih berpengaruh."
+    },
+    {
+      "id": "04a-12",
+      "level": "OSP",
+      "teks": "Waktu reaksi diukur dengan penggaris jatuh. Penggaris dilepas tanpa kecepatan awal dan ditangkap secepatnya. Penggaris Ani tertangkap setelah jatuh 20 cm, sedangkan penggaris Budi tertangkap setelah jatuh 45 cm. Jika g = 10 m/s², waktu reaksi Budi lebih lama daripada waktu reaksi Ani sebesar ....",
+      "opsi": [
+        "0,25 s",
+        "0,05 s",
+        "0,5 s",
+        "0,1 s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dari h = ½ g t² diperoleh t = √(2h/g). Ani: √(2 × 0,2 ÷ 10) = 0,2 s. Budi: √(2 × 0,45 ÷ 10) = 0,3 s. Selisihnya 0,1 s. Jawaban 0,25 s muncul jika waktu dianggap sebanding dengan jarak jatuh, padahal jarak sebanding dengan kuadrat waktu."
+    },
+    {
+      "id": "04a-13",
+      "level": "OSN",
+      "teks": "Mobil P dan mobil Q berangkat bersamaan dari titik yang sama dan bergerak searah pada jalan lurus. Grafik kecepatan keduanya ditunjukkan di bawah, dan mobil Q terus dipercepat dengan percepatan yang sama setelah t = 12 s. Jarak terjauh antara kedua mobil sebelum Q menyusul P, serta saat Q menyusul P, berturut-turut adalah ....",
+      "opsi": [
+        "50 m dan t = 10 s",
+        "100 m dan t = 20 s",
+        "100 m dan t = 10 s",
+        "50 m dan t = 20 s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Selama Q lebih lambat dari P, jarak keduanya terus bertambah; jarak terjauh terjadi saat kecepatannya sama, yaitu t = 10 s. Saat itu P sudah menempuh 100 m dan Q menempuh ½ × 10 × 10 = 50 m, jadi jaraknya 50 m. Q menyusul ketika luas di bawah kedua grafik sama: 10t = ½ × 1 × t², sehingga t = 20 s. Perpotongan grafik pada t = 10 s bukan saat menyusul, melainkan saat kecepatan sama.",
+      "gambar": {
+        "file": "04a-13.png",
+        "alt": "Grafik v-t: mobil P garis mendatar 10 m/s, mobil Q garis lurus naik dari 0 dengan kemiringan 1 m/s² dan memotong garis P pada t = 10 s"
+      }
+    },
+    {
+      "id": "04a-14",
+      "level": "OSN",
+      "teks": "Sebuah troli dilepas dari keadaan diam di lintasan miring. Posisinya direkam setiap 0,1 s:\nt (s): 0; 0,1; 0,2; 0,3; 0,4\nx (cm): 0; 1,5; 6,0; 13,5; 24,0\nPercepatan troli dan kecepatannya pada t = 0,4 s berturut-turut adalah ....",
+      "opsi": [
+        "3 m/s² dan 1,2 m/s",
+        "3 m/s² dan 0,6 m/s",
+        "1,5 m/s² dan 0,6 m/s",
+        "1,5 m/s² dan 1,2 m/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Jarak tiap selang 0,1 s adalah 1,5; 4,5; 7,5; 10,5 cm, dengan selisih tetap 3 cm, jadi geraknya GLBB. Percepatan = Δs ÷ T² = 0,03 ÷ 0,01 = 3 m/s² (cocok dengan x = ½ × 3 × t²). Kecepatan pada 0,4 s = a × t = 1,2 m/s. Nilai 0,6 m/s adalah kecepatan rata-rata (0,24 m ÷ 0,4 s), bukan kecepatan sesaat di akhir selang."
+    },
+    {
+      "id": "04a-15",
+      "level": "OSN",
+      "teks": "Bola pertama dilempar vertikal ke atas dari tanah dengan kecepatan 30 m/s. Satu sekon kemudian, bola kedua dilempar vertikal ke atas dari titik yang sama dengan kecepatan 30 m/s juga. Jika g = 10 m/s² dan hambatan udara diabaikan, kedua bola bertemu pada saat ... setelah bola pertama dilempar, pada ketinggian ....",
+      "opsi": [
+        "3,0 s; 45 m",
+        "3,5 s; 45 m",
+        "3,5 s; 43,75 m",
+        "4,0 s; 40 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Posisi bola pertama y₁ = 30t − 5t² dan bola kedua y₂ = 30(t − 1) − 5(t − 1)². Dari y₁ = y₂ diperoleh 10t − 35 = 0, jadi t = 3,5 s, dan ketinggiannya 30 × 3,5 − 5 × 3,5² = 43,75 m. Pertemuan terjadi 0,5 s setelah bola pertama melewati puncak (t = 3 s) dan 0,5 s sebelum bola kedua mencapai puncaknya, sehingga keduanya tidak bertemu tepat di puncak 45 m."
+    },
+    {
+      "id": "04a-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah kereta melaju dengan kecepatan tetap 108 km/jam selama 5 menit. Jarak yang ditempuh kereta adalah ....",
+      "opsi": [
+        "540 km",
+        "9 km",
+        "90 km",
+        "0,9 km"
+      ],
+      "kunci": 1,
+      "pembahasan": "Ubah satuan lebih dulu: 108 km/jam = 108 ÷ 3,6 = 30 m/s dan 5 menit = 300 s. Jarak s = v × t = 30 × 300 = 9.000 m = 9 km. Hasil 540 km muncul jika 108 langsung dikalikan 5 tanpa mengubah menit menjadi jam, padahal 5 menit hanya 1/12 jam."
+    },
+    {
+      "id": "04a-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Mobil P dan mobil Q mula-mula terpisah 500 m pada jalan lurus. Pada saat yang sama, P bergerak menuju Q dengan kecepatan tetap 15 m/s, dan Q bergerak menuju P dengan kecepatan tetap 10 m/s. Kedua mobil berpapasan ....",
+      "opsi": [
+        "20 s kemudian, 200 m dari posisi awal P",
+        "100 s kemudian, 250 m dari posisi awal P",
+        "50 s kemudian, 250 m dari posisi awal P",
+        "20 s kemudian, 300 m dari posisi awal P"
+      ],
+      "kunci": 3,
+      "pembahasan": "Saat berpapasan, jumlah jarak tempuh kedua mobil sama dengan jarak awal: 15t + 10t = 500, sehingga t = 20 s. Posisi titik temu dari P adalah 15 × 20 = 300 m (dan 10 × 20 = 200 m dari Q). Pengecoh 100 s muncul jika kecepatan dikurangkan, padahal kedua mobil saling mendekat sehingga kecepatannya dijumlahkan."
+    },
+    {
+      "id": "04a-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Kecepatan sebuah sepeda motor bertambah secara beraturan dari 10 m/s menjadi 30 m/s dalam waktu 4 s. Jarak yang ditempuh motor selama 4 s itu adalah ....",
+      "opsi": [
+        "120 m",
+        "80 m",
+        "40 m",
+        "60 m"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada GLBB, kecepatan rata-rata = ½(v₀ + vₜ) = ½(10 + 30) = 20 m/s, sehingga s = 20 × 4 = 80 m. Cara lain: a = (30 − 10) ÷ 4 = 5 m/s² dan s = 10 × 4 + ½ × 5 × 4² = 40 + 40 = 80 m. Jawaban 120 m keliru karena memakai kecepatan akhir seolah-olah tetap sejak awal."
+    },
+    {
+      "id": "04a-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah bola dijatuhkan tanpa kecepatan awal dari ketinggian 80 m. Jika g = 10 m/s² dan hambatan udara diabaikan, waktu jatuh dan kelajuan bola saat menyentuh tanah berturut-turut adalah ....",
+      "opsi": [
+        "8 s dan 80 m/s",
+        "4 s dan 20 m/s",
+        "16 s dan 160 m/s",
+        "4 s dan 40 m/s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Waktu jatuh t = √(2h/g) = √(160/10) = √16 = 4 s, dan kelajuannya v = g × t = 10 × 4 = 40 m/s (cek: √(2gh) = √1.600 = 40 m/s). Kelajuan 20 m/s adalah kecepatan rata-rata selama jatuh (80 ÷ 4), bukan kelajuan saat menyentuh tanah. Pengecoh 8 s muncul dari h ÷ g tanpa akar."
+    },
+    {
+      "id": "04a-20",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Seorang pelari menempuh tepat dua putaran lintasan yang panjangnya 400 m per putaran dalam waktu 100 s, lalu berhenti tepat di garis start. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Jarak yang ditempuh pelari adalah 800 m.",
+        "Perpindahan pelari adalah 800 m.",
+        "Kelajuan rata-rata pelari adalah 8 m/s.",
+        "Kecepatan rata-rata pelari adalah 8 m/s."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena jarak adalah panjang seluruh lintasan, 2 × 400 = 800 m. Pernyataan (2) salah karena posisi akhir sama dengan posisi awal sehingga perpindahannya nol. Pernyataan (3) benar: kelajuan rata-rata = jarak ÷ waktu = 800 ÷ 100 = 8 m/s. Pernyataan (4) salah karena kecepatan rata-rata = perpindahan ÷ waktu = 0 ÷ 100 = 0 m/s."
+    },
+    {
+      "id": "04a-21",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Sebuah bola dilempar vertikal ke atas dari tangan dengan kecepatan 20 m/s. Gunakan g = 10 m/s² dan abaikan hambatan udara. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Percepatan bola di titik tertinggi sama dengan nol.",
+        "Bola mencapai titik tertinggi 2 s setelah dilempar.",
+        "Bola kembali ke tangan dengan kelajuan kurang dari 20 m/s.",
+        "Tinggi maksimum bola diukur dari tangan adalah 20 m."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah: di titik tertinggi kecepatannya nol, tetapi percepatannya tetap g = 10 m/s² ke bawah. Pernyataan (2) benar: t naik = v₀ ÷ g = 20 ÷ 10 = 2 s. Pernyataan (3) salah karena tanpa hambatan udara gerak naik dan turun simetris, jadi bola kembali dengan kelajuan 20 m/s. Pernyataan (4) benar: h maks = v₀² ÷ 2g = 400 ÷ 20 = 20 m."
+    },
+    {
+      "id": "04a-22",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Palu dan bulu yang dilepas bersamaan dari ketinggian yang sama di permukaan Bulan menyentuh tanah pada saat yang sama.",
+      "alasan": "Bulan tidak memiliki atmosfer sehingga tidak ada hambatan udara dan semua benda jatuh dengan percepatan yang sama.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar; hal ini diperlihatkan astronot Apollo 15 pada tahun 1971. Alasan juga benar: tanpa udara, satu-satunya gaya adalah gaya berat, sehingga semua benda jatuh dengan percepatan gravitasi yang sama berapa pun massanya. Alasan menjelaskan pernyataan, karena di Bumi bulu jatuh lambat justru akibat hambatan udara."
+    },
+    {
+      "id": "04a-23",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Mobil yang melaju di jalan lurus dengan kecepatan tetap 60 km/jam tidak dikenai gaya apa pun.",
+      "alasan": "Pada gerak lurus beraturan, percepatan benda sama dengan nol.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah. Mobil tetap didorong oleh gaya dari mesin dan ditahan gesekan serta hambatan udara; gaya-gaya itu ada, hanya resultannya nol. Alasan benar karena pada GLB kecepatan tidak berubah sehingga percepatannya nol. Percepatan nol berarti resultan gaya nol, bukan berarti tidak ada gaya sama sekali."
+    },
+    {
+      "id": "04a-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah benda mulai bergerak dari keadaan diam dengan percepatan tetap. Selama detik pertama, benda menempuh jarak 2 m. Jarak yang ditempuh benda selama detik keempat saja adalah ....",
+      "opsi": [
+        "8 m",
+        "32 m",
+        "18 m",
+        "14 m"
+      ],
+      "kunci": 3,
+      "pembahasan": "Untuk GLBB dari keadaan diam, jarak pada detik-detik berurutan berbanding 1 : 3 : 5 : 7, sehingga jarak pada detik keempat = 7 × 2 = 14 m. Cek: dari s = ½at² untuk t = 1 s diperoleh a = 4 m/s², lalu s(4) − s(3) = 32 − 18 = 14 m. Nilai 32 m adalah jarak total selama 4 s, bukan jarak pada detik keempat saja."
+    },
+    {
+      "id": "04a-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah benda bergerak pada sumbu x dengan kecepatan −8 m/s dan percepatan tetap −2 m/s². Kelajuan benda setelah 3 s dan keadaan geraknya adalah ....",
+      "opsi": [
+        "14 m/s, benda makin cepat",
+        "2 m/s, benda makin lambat",
+        "14 m/s, benda makin lambat",
+        "2 m/s, benda makin cepat"
+      ],
+      "kunci": 0,
+      "pembahasan": "vₜ = v₀ + at = −8 + (−2)(3) = −14 m/s, jadi kelajuannya 14 m/s. Percepatan searah dengan kecepatan (keduanya negatif), sehingga benda makin cepat. Anggapan bahwa percepatan negatif selalu berarti melambat adalah keliru; benda melambat hanya jika percepatan berlawanan arah dengan kecepatan."
+    },
+    {
+      "id": "04a-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pewaktu ketik membuat satu titik setiap 0,02 s pada pita yang ditarik sebuah troli. Jarak antara dua titik berurutan pada pita selalu 2 cm. Gerak troli tersebut adalah ....",
+      "opsi": [
+        "GLB dengan kelajuan 1 m/s",
+        "GLB dengan kelajuan 0,1 m/s",
+        "GLBB dengan percepatan 1 m/s²",
+        "GLB dengan kelajuan 10 m/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Jarak antartitik yang selalu sama berarti troli menempuh jarak sama dalam selang waktu sama, yaitu GLB. Kelajuannya v = 2 cm ÷ 0,02 s = 100 cm/s = 1 m/s. GLBB akan ditandai titik-titik yang makin renggang atau makin rapat; pengecoh 0,1 m/s dan 10 m/s berasal dari salah mengubah cm ke m."
+    },
+    {
+      "id": "04a-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Bola besi bermassa 5 kg dan bola kayu bermassa 1 kg yang ukurannya sama dijatuhkan bersamaan dari ketinggian 20 m di dalam ruang hampa udara (g = 10 m/s²). Pernyataan yang benar adalah ....",
+      "opsi": [
+        "keduanya menyentuh dasar bersamaan setelah 4 s",
+        "bola besi tiba lebih dulu karena beratnya lebih besar",
+        "bola besi tiba lima kali lebih cepat daripada bola kayu",
+        "keduanya menyentuh dasar bersamaan setelah 2 s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Tanpa hambatan udara, semua benda jatuh dengan percepatan g yang sama, sehingga massa tidak berpengaruh. Waktu jatuhnya t = √(2h/g) = √(40/10) = 2 s untuk kedua bola. Gaya berat bola besi memang lebih besar, tetapi massanya juga lebih besar dengan perbandingan yang sama, sehingga percepatannya tetap sama. Nilai 4 s muncul jika akar lupa ditarik."
+    },
+    {
+      "id": "04a-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah mobil melaju 90 km/jam, kemudian direm dengan perlambatan tetap dan berhenti setelah menempuh jarak 50 m. Lama pengereman adalah ....",
+      "opsi": [
+        "4 s",
+        "2 s",
+        "6,25 s",
+        "8 s"
+      ],
+      "kunci": 0,
+      "pembahasan": "90 km/jam = 25 m/s. Pada GLBB, kecepatan rata-rata selama pengereman = ½(25 + 0) = 12,5 m/s, sehingga t = 50 ÷ 12,5 = 4 s. Cek: a = v₀² ÷ 2s = 625 ÷ 100 = 6,25 m/s² dan t = 25 ÷ 6,25 = 4 s. Jawaban 2 s keliru karena membagi jarak dengan kecepatan awal seolah-olah mobil tidak melambat."
+    },
+    {
+      "id": "04a-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dari sebuah jembatan, batu dilempar vertikal ke bawah dengan kecepatan 5 m/s dan menyentuh permukaan sungai 2 s kemudian. Jika g = 10 m/s² dan hambatan udara diabaikan, tinggi jembatan dari permukaan sungai adalah ....",
+      "opsi": [
+        "20 m",
+        "10 m",
+        "50 m",
+        "30 m"
+      ],
+      "kunci": 3,
+      "pembahasan": "Untuk gerak vertikal ke bawah, h = v₀t + ½gt² = 5 × 2 + ½ × 10 × 2² = 10 + 20 = 30 m. Nilai 20 m hanya menghitung bagian jatuh bebas dan melupakan kecepatan awal, sedangkan 10 m hanya menghitung bagian v₀t. Nilai 50 m muncul jika kecepatan akhir 25 m/s dikalikan waktu, padahal kecepatan tidak tetap."
+    },
+    {
+      "id": "04a-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah mobil berangkat dari keadaan diam dan dipercepat tetap 2 m/s² selama 10 s, lalu bergerak dengan kecepatan tetap selama 20 s, kemudian direm dengan perlambatan tetap 4 m/s² sampai berhenti. Jarak total yang ditempuh mobil adalah ....",
+      "opsi": [
+        "500 m",
+        "550 m",
+        "600 m",
+        "650 m"
+      ],
+      "kunci": 1,
+      "pembahasan": "Tahap 1: v = 2 × 10 = 20 m/s dan s₁ = ½ × 2 × 10² = 100 m. Tahap 2: s₂ = 20 × 20 = 400 m. Tahap 3: s₃ = v² ÷ 2a = 400 ÷ 8 = 50 m. Jarak total = 100 + 400 + 50 = 550 m. Pengecoh 600 m muncul jika jarak pengereman dihitung v² ÷ a tanpa faktor 2, dan 650 m jika tahap 1 dihitung v × t seolah-olah kecepatannya tetap 20 m/s."
+    },
+    {
+      "id": "04a-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah truk melaju dengan kecepatan tetap 20 m/s melewati sepeda motor yang sedang diam. Tepat saat truk lewat, sepeda motor mulai bergerak searah dengan percepatan tetap 2 m/s². Waktu yang diperlukan motor untuk menyusul truk dan kecepatan motor saat menyusul berturut-turut adalah ....",
+      "opsi": [
+        "10 s dan 20 m/s",
+        "20 s dan 20 m/s",
+        "20 s dan 40 m/s",
+        "10 s dan 40 m/s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Motor menyusul saat posisinya sama: 20t = ½ × 2 × t² = t², sehingga t = 20 s. Kecepatan motor saat itu v = 2 × 20 = 40 m/s. Pada t = 10 s kecepatan keduanya memang sama (20 m/s), tetapi itu saat jarak antara keduanya paling besar (100 m), bukan saat menyusul."
+    },
+    {
+      "id": "04a-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah bola dilempar vertikal ke atas dari tanah. Seorang pengamat di jendela setinggi 40 m melihat bola lewat ketika naik, lalu melihatnya lewat lagi ketika turun 2 s kemudian. Jika g = 10 m/s² dan hambatan udara diabaikan, kecepatan awal bola adalah ....",
+      "opsi": [
+        "30 m/s",
+        "10 m/s",
+        "20 m/s",
+        "40 m/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Gerak naik dan turun simetris, jadi bola memerlukan 1 s dari jendela ke titik tertinggi. Kelajuan bola di jendela = g × 1 = 10 m/s. Dari v₀² = v² + 2gh = 10² + 2 × 10 × 40 = 900, diperoleh v₀ = 30 m/s. Nilai 10 m/s adalah kelajuan di jendela, bukan kelajuan awal di tanah."
+    },
+    {
+      "id": "04a-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kecepatan sebuah sepeda yang bergerak lurus dicatat setiap 2 s. Di antara dua titik data, kecepatannya berubah secara beraturan.\nt (s): 0; 2; 4; 6; 8\nv (m/s): 0; 6; 12; 12; 4\nJarak yang ditempuh sepeda selama 8 s adalah ....",
+      "opsi": [
+        "68 m",
+        "64 m",
+        "96 m",
+        "48 m"
+      ],
+      "kunci": 1,
+      "pembahasan": "Jarak sama dengan luas di bawah grafik v-t. Luas tiap selang: 0 sampai 2 s: ½ × 2 × 6 = 6 m; 2 sampai 4 s: ½ × (6 + 12) × 2 = 18 m; 4 sampai 6 s: 12 × 2 = 24 m; 6 sampai 8 s: ½ × (12 + 4) × 2 = 16 m. Totalnya 64 m. Nilai 68 m diperoleh jika setiap selang dianggap persegi panjang dengan kecepatan akhir selang, dan 96 m jika kecepatan 12 m/s dianggap berlaku selama 8 s."
+    },
+    {
+      "id": "04a-34",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Kecepatan sebuah benda yang bergerak lurus mula-mula +10 m/s, lalu berkurang secara beraturan sehingga menjadi nol pada t = 5 s dan menjadi −6 m/s pada t = 8 s. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Benda berbalik arah pada t = 5 s.",
+        "Percepatan benda tetap, besarnya 2 m/s² dan arahnya berlawanan dengan kecepatan awal.",
+        "Jarak yang ditempuh benda selama 8 s adalah 34 m.",
+        "Perpindahan benda selama 8 s adalah 34 m."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena kecepatan berganti tanda dari positif ke negatif pada t = 5 s. Pernyataan (2) benar: a = (0 − 10) ÷ 5 = (−6 − 0) ÷ 3 = −2 m/s², tetap sepanjang gerak. Pernyataan (3) benar: luas 0 sampai 5 s = ½ × 5 × 10 = 25 m dan luas 5 sampai 8 s = ½ × 3 × 6 = 9 m, jadi jarak = 25 + 9 = 34 m. Pernyataan (4) salah karena luas di bawah sumbu t bernilai negatif untuk perpindahan: 25 − 9 = 16 m."
+    },
+    {
+      "id": "04a-35",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Sebuah kereta sepanjang 200 m melaju dengan kecepatan tetap 20 m/s dan melintasi jembatan sepanjang 300 m. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Waktu sejak lokomotif mulai masuk jembatan sampai gerbong terakhir keluar dari jembatan adalah 25 s.",
+        "Lamanya seluruh badan kereta berada di atas jembatan adalah 5 s.",
+        "Lokomotif memerlukan 15 s untuk melintasi jembatan dari ujung ke ujung.",
+        "Kereta lain sepanjang 100 m yang melaju 10 m/s berlawanan arah akan selesai berpapasan dengan kereta ini dalam 10 s."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar: ujung belakang kereta harus menempuh 300 + 200 = 500 m, jadi t = 500 ÷ 20 = 25 s. Pernyataan (2) benar: seluruh kereta berada di atas jembatan selama ujung depan bergerak dari 200 m sampai 300 m, yaitu 100 m ÷ 20 = 5 s. Pernyataan (3) benar: 300 ÷ 20 = 15 s. Pernyataan (4) benar: kecepatan relatif 20 + 10 = 30 m/s dan panjang yang harus dilewati 200 + 100 = 300 m, sehingga t = 10 s."
+    },
+    {
+      "id": "04a-36",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Benda yang grafik v-t-nya berupa garis lurus miring turun dan memotong sumbu t pada t = 4 s berbalik arah pada t = 4 s.",
+      "alasan": "Percepatan benda pada t = 4 s sama dengan nol.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena kecepatan berubah tanda dari positif ke negatif pada t = 4 s, artinya benda berbalik arah. Alasan salah: grafik v-t berupa garis lurus sehingga kemiringannya (percepatan) tetap dan tidak nol, termasuk pada t = 4 s. Pada saat itu yang bernilai nol adalah kecepatannya, bukan percepatannya."
+    },
+    {
+      "id": "04a-37",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Jika waktu reaksi pengemudi sama, jarak reaksi sebanding dengan kelajuan mobil saat pengemudi melihat bahaya.",
+      "alasan": "Jarak pengereman mobil dengan perlambatan tetap sebanding dengan kuadrat kelajuan awalnya.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena selama waktu reaksi mobil masih bergerak lurus beraturan, sehingga jarak reaksi = v × t reaksi, sebanding dengan v. Alasan juga benar karena dari 0 = v² − 2as diperoleh s = v² ÷ 2a. Namun alasan membahas tahap pengereman, bukan tahap reaksi, sehingga tidak menjelaskan pernyataan."
+    },
+    {
+      "id": "04a-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Batu P dijatuhkan tanpa kecepatan awal dari puncak menara setinggi 45 m. Satu sekon kemudian, batu Q dilempar vertikal ke bawah dari tempat yang sama, dan kedua batu menyentuh tanah bersamaan. Jika g = 10 m/s² dan hambatan udara diabaikan, kecepatan awal batu Q adalah ....",
+      "opsi": [
+        "10 m/s",
+        "15 m/s",
+        "12,5 m/s",
+        "22,5 m/s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Batu P jatuh selama t = √(2 × 45 ÷ 10) = 3 s, sehingga batu Q hanya punya waktu 2 s. Untuk Q: 45 = v₀ × 2 + ½ × 10 × 2², jadi 45 = 2v₀ + 20 dan v₀ = 12,5 m/s. Nilai 22,5 m/s muncul jika 45 m dibagi 2 s tanpa memperhitungkan percepatan gravitasi."
+    },
+    {
+      "id": "04a-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah benda dijatuhkan dari ketinggian h tanpa kecepatan awal. Dalam satu sekon terakhir sebelum menyentuh tanah, benda menempuh 25 m. Jika g = 10 m/s² dan hambatan udara diabaikan, nilai h adalah ....",
+      "opsi": [
+        "31,25 m",
+        "50 m",
+        "30 m",
+        "45 m"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jika waktu jatuh total t, jarak pada sekon terakhir = ½g[t² − (t − 1)²] = 5(2t − 1). Dari 5(2t − 1) = 25 diperoleh t = 3 s, sehingga h = ½ × 10 × 3² = 45 m. Nilai 31,25 m muncul jika 25 dianggap sebagai kelajuan akhir (h = 25² ÷ 20), padahal 25 m adalah jarak."
+    },
+    {
+      "id": "04a-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah mobil mula-mula diam. Selama 5 s pertama percepatannya 2 m/s² searah gerak, lalu selama 10 s berikutnya percepatannya 1 m/s² berlawanan arah gerak. Kecepatan maksimum mobil dan jarak total yang ditempuh selama 15 s adalah ....",
+      "opsi": [
+        "10 m/s dan 75 m",
+        "10 m/s dan 50 m",
+        "20 m/s dan 75 m",
+        "10 m/s dan 125 m"
+      ],
+      "kunci": 0,
+      "pembahasan": "Luas grafik a-t sama dengan perubahan kecepatan: setelah 5 s, v = 2 × 5 = 10 m/s (maksimum), lalu turun 1 × 10 = 10 m/s sehingga menjadi nol pada t = 15 s. Jarak tahap 1 = ½ × 2 × 5² = 25 m, tahap 2 = 10 × 10 − ½ × 1 × 10² = 50 m, total 75 m. Nilai 125 m muncul jika tahap 2 dihitung 10 m/s × 10 s seolah-olah kecepatannya tetap."
+    },
+    {
+      "id": "04a-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah lift bergerak naik dengan kecepatan tetap 2 m/s. Sebuah baut lepas dari langit-langit lift yang berada 2,45 m di atas lantai lift. Jika g = 10 m/s², waktu yang diperlukan baut untuk sampai di lantai lift adalah ....",
+      "opsi": [
+        "0,5 s",
+        "0,7 s",
+        "0,93 s",
+        "1,4 s"
+      ],
+      "kunci": 1,
+      "pembahasan": "Lift yang bergerak dengan kecepatan tetap adalah kerangka acuan yang setara dengan lift diam, karena baut dan lantai sama-sama bergerak 2 m/s ke atas saat baut lepas. Relatif terhadap lift, baut jatuh bebas sejauh 2,45 m: t = √(2 × 2,45 ÷ 10) = √0,49 = 0,7 s. Nilai 0,93 s muncul jika baut dianggap bergerak ke atas 2 m/s tetapi lantai lift dianggap diam."
+    },
+    {
+      "id": "04a-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Posisi sebuah benda pada lintasan lurus dicatat setiap sekon. Di antara titik data, benda bergerak dengan kecepatan tetap.\nt (s): 0; 1; 2; 3; 4; 5\nx (m): 0; 4; 8; 8; 4; 0\nKelajuan rata-rata dan kecepatan rata-rata benda selama 5 s berturut-turut adalah ....",
+      "opsi": [
+        "0 m/s dan 3,2 m/s",
+        "1,6 m/s dan 0 m/s",
+        "3,2 m/s dan 0 m/s",
+        "3,2 m/s dan 3,2 m/s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Benda maju 8 m (0 sampai 2 s), diam (2 sampai 3 s), lalu mundur 8 m (3 sampai 5 s). Jarak total 16 m sehingga kelajuan rata-rata = 16 ÷ 5 = 3,2 m/s. Posisi akhir sama dengan posisi awal, jadi perpindahan nol dan kecepatan rata-rata 0 m/s. Nilai 1,6 m/s muncul jika jarak hanya dihitung 8 m."
+    },
+    {
+      "id": "04a-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Mobil P mula-mula diam, lalu dipercepat tetap 2 m/s² menuju mobil Q. Pada saat yang sama, mobil Q yang berjarak 200 m dari P bergerak menuju P dengan kecepatan tetap 10 m/s. Jarak titik berpapasan dari posisi awal P adalah ....",
+      "opsi": [
+        "33,3 m",
+        "122 m",
+        "100 m",
+        "50 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Saat berpapasan, jumlah jarak tempuh sama dengan 200 m: ½ × 2 × t² + 10t = 200, sehingga t² + 10t − 200 = 0 atau (t + 20)(t − 10) = 0, jadi t = 10 s. Jarak P = ½ × 2 × 10² = 100 m (Q juga menempuh 10 × 10 = 100 m). Nilai 33,3 m muncul jika 2 m/s² dianggap kecepatan tetap 2 m/s, dan 122 m jika faktor ½ pada rumus jarak dilupakan."
+    },
+    {
+      "id": "04a-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Bola P dilepas tanpa kecepatan awal dari puncak menara setinggi 40 m. Pada saat yang sama, bola Q dilempar vertikal ke atas dengan kecepatan 20 m/s dari tanah tepat di bawahnya. Jika g = 10 m/s² dan hambatan udara diabaikan, pernyataan yang tepat tentang pertemuan kedua bola adalah ....",
+      "opsi": [
+        "bertemu 20 m di atas tanah, tepat saat Q di titik tertingginya",
+        "bertemu 20 m di atas tanah, saat Q masih naik dengan 10 m/s",
+        "bertemu 30 m di atas tanah, saat Q masih naik dengan 10 m/s",
+        "bertemu 20 m di atas tanah, saat Q sudah turun dengan 10 m/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kedua bola mengalami percepatan g yang sama, sehingga relatif satu sama lain keduanya bergerak lurus beraturan dengan kecepatan relatif 20 m/s. Waktu bertemu t = 40 ÷ 20 = 2 s. Posisi P = 40 − ½ × 10 × 2² = 20 m di atas tanah, dan kecepatan Q = 20 − 10 × 2 = 0, jadi Q tepat di titik tertingginya. Pengecoh lain muncul dari salah menghitung waktu atau tanda kecepatan."
+    },
+    {
+      "id": "04a-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Air menetes dari keran yang berada 5 m di atas lantai dengan selang waktu yang tetap. Tepat saat tetes pertama menyentuh lantai, tetes kelima mulai lepas dari keran. Jika g = 10 m/s² dan hambatan udara diabaikan, ketinggian tetes ketiga dari lantai saat itu adalah ....",
+      "opsi": [
+        "2,50 m",
+        "1,25 m",
+        "3,75 m",
+        "2,19 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Tetes pertama jatuh selama t = √(2 × 5 ÷ 10) = 1 s, dan di antara tetes pertama dan kelima ada 4 selang, jadi selangnya 0,25 s. Tetes ketiga sudah jatuh 2 × 0,25 = 0,5 s, sehingga telah turun ½ × 10 × 0,5² = 1,25 m dan berada 5 − 1,25 = 3,75 m di atas lantai. Nilai 2,50 m muncul jika jarak tetes dianggap sama rata, padahal tetes yang lebih lama jatuh bergerak lebih cepat."
+    },
+    {
+      "id": "04a-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah mobil melaju dengan kecepatan tetap 20 m/s melewati mobil polisi yang sedang diam. Mobil polisi mulai mengejar 2,5 s kemudian dengan percepatan tetap 5 m/s², tetapi kecepatan mobil polisi paling besar 40 m/s. Waktu sejak polisi mulai bergerak sampai menyusul mobil tersebut adalah ....",
+      "opsi": [
+        "10,5 s",
+        "10 s",
+        "8 s",
+        "13 s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Polisi mencapai 40 m/s setelah 40 ÷ 5 = 8 s dan menempuh ½ × 5 × 8² = 160 m. Saat itu mobil sudah menempuh 20 × (8 + 2,5) = 210 m, jadi masih unggul 50 m. Setelahnya polisi mendekat dengan kecepatan relatif 40 − 20 = 20 m/s, sehingga perlu 50 ÷ 20 = 2,5 s lagi; total 10,5 s. Jawaban 10 s muncul jika batas kecepatan diabaikan, padahal pada saat itu polisi harus melaju 50 m/s."
+    },
+    {
+      "id": "04a-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Seorang siswa melepas bola dari keadaan diam di bidang miring dan mengukur waktu tempuh untuk beberapa jarak.\ns (m): 0,25; 1,00; 2,25\nt (s): 0,5; 1,0; 1,5\nGrafik yang berupa garis lurus melalui titik asal dan nilai percepatan bola berturut-turut adalah ....",
+      "opsi": [
+        "grafik s terhadap t², a = 1 m/s²",
+        "grafik s terhadap t², a = 2 m/s²",
+        "grafik s terhadap t, a = 2 m/s²",
+        "grafik s terhadap t, a = 1 m/s²"
+      ],
+      "kunci": 1,
+      "pembahasan": "Nilai s ÷ t² = 0,25 ÷ 0,25 = 1,00 ÷ 1 = 2,25 ÷ 2,25 = 1 m/s² selalu tetap, sedangkan s ÷ t berubah (0,5; 1; 1,5). Jadi grafik s terhadap t² adalah garis lurus melalui titik asal. Karena s = ½at², kemiringannya sama dengan ½a, sehingga a = 2 × 1 = 2 m/s². Pengecoh a = 1 m/s² muncul jika kemiringan langsung dianggap sama dengan percepatan."
+    },
+    {
+      "id": "04a-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah batu dilempar vertikal ke atas. Batu melewati titik K dengan kelajuan v, lalu melewati titik L yang berada 15 m di atas K dengan kelajuan v/2. Jika g = 10 m/s² dan hambatan udara diabaikan, ketinggian maksimum batu diukur dari titik L adalah ....",
+      "opsi": [
+        "15 m",
+        "20 m",
+        "5 m",
+        "10 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Dari K ke L berlaku (v/2)² = v² − 2 × 10 × 15, sehingga ¾v² = 300, v² = 400, dan v = 20 m/s. Kelajuan di L = 10 m/s, sehingga batu masih naik setinggi 10² ÷ (2 × 10) = 5 m di atas L. Nilai 20 m adalah tinggi maksimum diukur dari K, bukan dari L."
+    },
+    {
+      "id": "04a-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Posisi sebuah benda yang bergerak lurus memenuhi x = 6 − 8t + 2t², dengan x dalam meter dan t dalam sekon. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Benda selalu bergerak ke arah sumbu x positif.",
+        "Percepatan benda berubah terhadap waktu.",
+        "Perpindahan benda selama 3 s pertama adalah 10 m.",
+        "Jarak tempuh benda selama 3 s pertama adalah 10 m."
+      ],
+      "kunci": 3,
+      "pembahasan": "Bandingkan dengan x = x₀ + v₀t + ½at²: x₀ = 6 m, v₀ = −8 m/s, dan a = 4 m/s² (tetap). Pernyataan (1) salah karena mula-mula benda bergerak ke arah negatif dan berbalik saat v = −8 + 4t = 0, yaitu t = 2 s. Pernyataan (2) salah karena percepatannya tetap 4 m/s². Posisi x(0) = 6 m, x(2) = −2 m, dan x(3) = 0 m. Pernyataan (3) salah karena perpindahannya 0 − 6 = −6 m. Pernyataan (4) benar: jarak = 8 + 2 = 10 m."
+    },
+    {
+      "id": "04a-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Dua bola yang dilepas tanpa kecepatan awal pada saat bersamaan dari ketinggian berbeda akan makin berjauhan selama keduanya jatuh.",
+      "alasan": "Selama jatuh bebas, bola yang dilepas dari tempat lebih tinggi selalu bergerak lebih cepat daripada bola yang lebih rendah.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: kedua bola dilepas bersamaan dan mengalami percepatan g yang sama, sehingga pada setiap saat kecepatannya sama dan jarak antara keduanya tetap. Alasan juga salah karena kecepatan pada jatuh bebas hanya bergantung pada lamanya jatuh (v = gt), bukan pada ketinggian awal. Jarak antarbola baru bertambah jika keduanya dilepas pada saat berbeda."
+    }
+  ]
+}

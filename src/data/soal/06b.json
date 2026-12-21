@@ -1,0 +1,678 @@
+{
+  "id": "06b",
+  "judul": "Gelombang Mekanik",
+  "soal": [
+    {
+      "id": "06b-01",
+      "level": "OSK",
+      "teks": "Perhatikan pasangan gelombang dan jenisnya berikut.\n(1) gelombang pada slinky yang didorong dan ditarik searah panjangnya: longitudinal\n(2) gelombang pada senar gitar yang dipetik: transversal\n(3) bunyi yang merambat di udara: transversal\n(4) cahaya Matahari: longitudinal\nPasangan yang benar adalah ....",
+      "opsi": [
+        "(1) dan (3)",
+        "(1) dan (2)",
+        "(2) dan (4)",
+        "(3) dan (4)"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada slinky yang didorong-tarik searah panjangnya, arah getar sejajar arah rambat, jadi longitudinal. Senar gitar bergetar tegak lurus arah rambat, jadi transversal. Bunyi di udara adalah gelombang longitudinal, sedangkan cahaya adalah gelombang elektromagnetik transversal, sehingga (3) dan (4) salah."
+    },
+    {
+      "id": "06b-02",
+      "level": "OSK",
+      "teks": "Ujung seutas tali digetarkan terus-menerus. Gambar menunjukkan bentuk tali tepat 0,6 s setelah sumber mulai bergetar. Cepat rambat gelombang pada tali adalah ....",
+      "opsi": [
+        "1,0 m/s",
+        "2,25 m/s",
+        "0,6 m/s",
+        "1,5 m/s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dalam 90 cm terdapat 1,5 gelombang, sehingga λ = 60 cm. Dalam 0,6 s sumber membuat 1,5 getaran, jadi f = 2,5 Hz dan v = λf = 0,6 × 2,5 = 1,5 m/s. Cara lain: muka gelombang menempuh 0,9 m dalam 0,6 s. Nilai 2,25 m/s muncul jika 90 cm dianggap satu panjang gelombang.",
+      "gambar": {
+        "file": "06b-02.png",
+        "alt": "Gelombang pada tali dari sumber di kiri, memuat satu setengah gelombang (dua bukit dan satu lembah) sepanjang 90 cm, lalu tali masih lurus di depannya"
+      }
+    },
+    {
+      "id": "06b-03",
+      "level": "OSK",
+      "teks": "Dua gabus P dan Q terapung di permukaan danau dan berjarak 1,2 m. Saat P berada di puncak gelombang, Q juga berada di puncak, dan di antara keduanya terdapat dua lembah. Masing-masing gabus naik turun 20 kali dalam 10 sekon. Cepat rambat gelombang air tersebut adalah ....",
+      "opsi": [
+        "1,2 m/s",
+        "2,4 m/s",
+        "0,6 m/s",
+        "0,3 m/s"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dari puncak ke puncak dengan dua lembah di antaranya terdapat dua panjang gelombang, jadi 2λ = 1,2 m dan λ = 0,6 m. Frekuensinya f = 20/10 = 2 Hz, sehingga v = λf = 0,6 × 2 = 1,2 m/s. Nilai 2,4 m/s muncul jika jarak 1,2 m dianggap satu panjang gelombang."
+    },
+    {
+      "id": "06b-04",
+      "level": "OSK",
+      "teks": "Gelombang air di sebuah kolam merambat dari bagian yang dalam ke bagian yang dangkal. Besaran gelombang yang tidak berubah adalah ....",
+      "opsi": [
+        "cepat rambat",
+        "panjang gelombang",
+        "frekuensi",
+        "arah rambat"
+      ],
+      "kunci": 2,
+      "pembahasan": "Frekuensi gelombang ditentukan oleh sumber getarnya, sehingga tetap saat gelombang pindah medium. Di air dangkal gelombang melambat, sehingga panjang gelombangnya memendek (λ = v/f) dan arah rambatnya bisa membelok (pembiasan)."
+    },
+    {
+      "id": "06b-05",
+      "level": "OSK",
+      "teks": "Sebuah botol plastik terapung di laut lepas ketika gelombang melewatinya. Gerakan botol yang paling tepat adalah ....",
+      "opsi": [
+        "terbawa searah rambatan gelombang dengan kelajuan yang sama dengan gelombang",
+        "bergerak berlawanan arah dengan rambatan gelombang",
+        "diam di tempat karena hanya energi yang berpindah",
+        "naik turun di sekitar posisinya dan tidak ikut terbawa jauh"
+      ],
+      "kunci": 3,
+      "pembahasan": "Gelombang memindahkan energi, bukan medium. Partikel air dan benda yang mengapung hanya bergetar (bergerak naik turun dan sedikit maju mundur) di sekitar posisinya. Botol tidak diam sama sekali, karena energi gelombang justru membuatnya bergetar."
+    },
+    {
+      "id": "06b-06",
+      "level": "OSK",
+      "teks": "Seseorang dapat mendengar suara temannya yang berada di balik tembok melalui pintu yang terbuka, tetapi tidak dapat melihatnya. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "bunyi merambat lebih cepat daripada cahaya sehingga dapat berbelok",
+        "panjang gelombang bunyi sebanding dengan lebar pintu, sedangkan panjang gelombang cahaya jauh lebih kecil, sehingga bunyi lebih mudah mengalami difraksi",
+        "bunyi adalah gelombang longitudinal sehingga dapat menembus tembok tebal",
+        "cahaya tidak dapat dipantulkan oleh dinding"
+      ],
+      "kunci": 1,
+      "pembahasan": "Difraksi (pelenturan) tampak jelas jika lebar celah kira-kira sama dengan panjang gelombang. Panjang gelombang bunyi percakapan sekitar 0,3 sampai 3 m, sebanding dengan lebar pintu, sedangkan cahaya sekitar 0,0000005 m. Cahaya jauh lebih cepat daripada bunyi, jadi alasan kecepatan jelas keliru."
+    },
+    {
+      "id": "06b-07",
+      "level": "OSP",
+      "teks": "Gelombang berjalan pada seutas tali memenuhi persamaan y = 0,04 sin(10πt − 2πx), dengan x dan y dalam meter dan t dalam sekon. Cepat rambat dan arah rambat gelombang tersebut adalah ....",
+      "opsi": [
+        "5 m/s ke arah sumbu x positif",
+        "5 m/s ke arah sumbu x negatif",
+        "0,2 m/s ke arah sumbu x positif",
+        "20 m/s ke arah sumbu x positif"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dari persamaan, ω = 10π rad/s dan k = 2π rad/m, sehingga v = ω/k = 5 m/s (atau f = 5 Hz dan λ = 1 m). Tanda negatif di depan kx menunjukkan gelombang merambat ke arah x positif. Nilai 0,2 m/s diperoleh jika pembagiannya terbalik (k/ω)."
+    },
+    {
+      "id": "06b-08",
+      "level": "OSP",
+      "teks": "Seutas dawai sepanjang 1 m bermassa 10 g ditegangkan dengan gaya 36 N. Salah satu ujungnya digetarkan dengan frekuensi 30 Hz. Panjang gelombang yang terbentuk pada dawai adalah ....",
+      "opsi": [
+        "0,5 m",
+        "1,2 m",
+        "2 m",
+        "0,2 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Massa per satuan panjang μ = 0,01 kg / 1 m = 0,01 kg/m. Cepat rambat v = √(F/μ) = √(36/0,01) = 60 m/s, sehingga λ = v/f = 60/30 = 2 m. Nilai 1,2 m muncul jika gaya tegang 36 N langsung dibagi frekuensi, seolah-olah gaya itu adalah cepat rambat."
+    },
+    {
+      "id": "06b-09",
+      "level": "OSP",
+      "teks": "Pada percobaan Melde, benang sepanjang 1,5 m digetarkan vibrator 50 Hz dan diberi tegangan 4 N sehingga terbentuk pola seperti gambar. Agar pada benang yang sama dan frekuensi yang sama terbentuk pola 2 perut, tegangan benang harus menjadi ....",
+      "opsi": [
+        "6 N",
+        "9 N",
+        "1,8 N",
+        "2,7 N"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pola awal memuat 3 perut, jadi 1,5 m = 3 × ½λ dan λ = 1 m. Untuk 2 perut, λ = 1,5 m. Karena f tetap, v sebanding dengan λ, sedangkan v = √(F/μ) sehingga F sebanding dengan v². F baru = 4 × (1,5/1)² = 9 N. Nilai 6 N muncul jika tegangan dianggap sebanding langsung dengan panjang gelombang.",
+      "gambar": {
+        "file": "06b-09.png",
+        "alt": "Percobaan Melde: benang sepanjang 1,5 m antara vibrator 50 Hz dan katrol berbeban membentuk gelombang stasioner dengan tiga perut"
+      }
+    },
+    {
+      "id": "06b-10",
+      "level": "OSP",
+      "teks": "Dua sumber gelombang di tangki riak bergetar sefase dan menghasilkan gelombang dengan panjang gelombang 2 cm. Titik P berjarak 10 cm dari sumber pertama dan 13 cm dari sumber kedua. Titik Q berjarak 8 cm dari sumber pertama dan 12 cm dari sumber kedua. Keadaan di titik P dan Q adalah ....",
+      "opsi": [
+        "P mengalami interferensi konstruktif, Q mengalami interferensi destruktif",
+        "P dan Q sama-sama mengalami interferensi konstruktif",
+        "P dan Q sama-sama mengalami interferensi destruktif",
+        "P mengalami interferensi destruktif, Q mengalami interferensi konstruktif"
+      ],
+      "kunci": 3,
+      "pembahasan": "Selisih lintasan di P adalah 3 cm = 1,5λ, yaitu kelipatan setengah ganjil, sehingga terjadi interferensi destruktif. Di Q selisihnya 4 cm = 2λ, kelipatan bulat, sehingga terjadi interferensi konstruktif. Yang menentukan adalah selisih jarak, bukan jarak masing-masing sumber."
+    },
+    {
+      "id": "06b-11",
+      "level": "OSP",
+      "teks": "Gelombang air di bagian dalam sebuah kolam memiliki cepat rambat 1,6 m/s dan panjang gelombang 0,8 m. Gelombang masuk ke bagian dangkal dengan sudut datang 53° dan panjang gelombangnya menjadi 0,5 m. Cepat rambat gelombang di bagian dangkal dan sudut biasnya adalah .... (sin 53° = 0,8)",
+      "opsi": [
+        "1,0 m/s dan 53°",
+        "2,56 m/s dan 30°",
+        "1,0 m/s dan 30°",
+        "1,6 m/s dan 37°"
+      ],
+      "kunci": 2,
+      "pembahasan": "Frekuensi tetap: f = 1,6/0,8 = 2 Hz, sehingga di bagian dangkal v = 0,5 × 2 = 1,0 m/s. Dari sin i / sin r = v₁/v₂ diperoleh sin r = (1,0/1,6) × 0,8 = 0,5, jadi r = 30°. Gelombang membelok mendekati garis normal karena melambat, sehingga sudut bias tidak mungkin tetap 53°."
+    },
+    {
+      "id": "06b-12",
+      "level": "OSP",
+      "teks": "Gambar menunjukkan bentuk tali pada suatu saat ketika gelombang merambat ke kanan. Titik yang pada saat itu sedang bergerak ke atas dengan kelajuan terbesar adalah ....",
+      "opsi": [
+        "titik R",
+        "titik P",
+        "titik Q",
+        "titik S"
+      ],
+      "kunci": 0,
+      "pembahasan": "Titik di puncak dan di lembah (Q dan S) sesaat diam, sedangkan titik di posisi setimbang (P dan R) bergerak paling cepat. Karena gelombang merambat ke kanan, bentuk tali di kiri titik akan tiba berikutnya: di kiri R ada puncak Q, jadi R akan naik. Di kiri P ada lembah, jadi P sedang bergerak ke bawah.",
+      "gambar": {
+        "file": "06b-12.png",
+        "alt": "Bentuk tali sinusoidal pada suatu saat dengan arah rambat ke kanan; titik P di posisi setimbang di lereng naik, Q di puncak, R di posisi setimbang di lereng turun, S di lembah"
+      }
+    },
+    {
+      "id": "06b-13",
+      "level": "OSN",
+      "teks": "Seutas tali homogen sepanjang 2,5 m digantung vertikal dan ujung bawahnya bebas. Tegangan tali di suatu titik sama dengan berat bagian tali di bawah titik itu, sehingga cepat rambat gelombang di titik yang berjarak y dari ujung bawah adalah v = √(gy). Ujung bawah tali disentak sehingga terbentuk pulsa yang merambat ke atas. Waktu yang diperlukan pulsa untuk mencapai ujung atas adalah .... (g = 10 m/s²)",
+      "opsi": [
+        "0,5 s",
+        "0,71 s",
+        "2,0 s",
+        "1,0 s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Hubungan v² = gy sama bentuknya dengan v² = 2ay pada gerak lurus berubah beraturan dari keadaan diam, dengan a = g/2 = 5 m/s². Jadi pulsa bergerak dipercepat beraturan dan t = √(2L/a) = √(2 × 2,5/5) = 1,0 s. Jawaban 0,5 s salah karena menganggap cepat rambatnya tetap √(gL) di sepanjang tali."
+    },
+    {
+      "id": "06b-14",
+      "level": "OSN",
+      "teks": "Dua sumber gelombang sefase di tangki riak berjarak 5 cm. Keduanya bergetar dengan frekuensi 15 Hz, dan cepat rambat gelombang di air 30 cm/s. Banyaknya garis simpul (garis interferensi destruktif) yang memotong ruas garis penghubung kedua sumber adalah ....",
+      "opsi": [
+        "5",
+        "4",
+        "2",
+        "3"
+      ],
+      "kunci": 1,
+      "pembahasan": "λ = v/f = 30/15 = 2 cm. Pada ruas penghubung kedua sumber, selisih lintasan berkisar dari −5 cm sampai 5 cm. Destruktif terjadi jika selisihnya ±1 cm atau ±3 cm (kelipatan setengah ganjil dari λ), sehingga ada 4 garis simpul. Jumlah 5 adalah banyaknya garis konstruktif (selisih 0, ±2, ±4 cm)."
+    },
+    {
+      "id": "06b-15",
+      "level": "OSN",
+      "teks": "Gelombang stasioner pada tali dengan ujung terikat di x = 0 memenuhi y = 0,1 sin(2πx) cos(20πt), dengan x dan y dalam meter dan t dalam sekon. Perhatikan pernyataan berikut.\n(1) Cepat rambat gelombang datang dan gelombang pantulnya 10 m/s.\n(2) Jarak dua simpul berdekatan 0,5 m.\n(3) Amplitudo titik yang berjarak 1/12 m dari ujung terikat adalah 0,05 m.\n(4) Amplitudo gelombang datang adalah 0,1 m.\nPernyataan yang benar adalah ....",
+      "opsi": [
+        "(1), (2), dan (3)",
+        "(1), (3), dan (4)",
+        "(2) dan (4)",
+        "(1), (2), (3), dan (4)"
+      ],
+      "kunci": 0,
+      "pembahasan": "Dari persamaan, k = 2π sehingga λ = 1 m, dan ω = 20π sehingga v = ω/k = 10 m/s. Jarak dua simpul berdekatan ½λ = 0,5 m. Amplitudo di x = 1/12 m adalah 0,1 sin(π/6) = 0,05 m. Angka 0,1 m adalah 2A, jadi amplitudo gelombang datang hanya 0,05 m dan pernyataan (4) salah."
+    },
+    {
+      "id": "06b-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Gelombang laut di sebuah pantai memiliki panjang gelombang 12 m dan periode 4 s. Cepat rambat gelombang tersebut adalah ....",
+      "opsi": [
+        "48 m/s",
+        "0,33 m/s",
+        "16 m/s",
+        "3 m/s"
+      ],
+      "kunci": 3,
+      "pembahasan": "v = λ ÷ T = 12 ÷ 4 = 3 m/s. Nilai 48 m/s muncul jika panjang gelombang dikalikan periode, padahal yang dikalikan dengan λ adalah frekuensi (f = 1/T). Nilai 0,33 m/s muncul jika pembagiannya terbalik."
+    },
+    {
+      "id": "06b-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ujung sebuah slinky didorong dan ditarik searah panjangnya sehingga dalam 5 s terbentuk 10 gelombang. Jarak antara pusat rapatan dan pusat regangan yang berdekatan 20 cm. Cepat rambat gelombang pada slinky adalah ....",
+      "opsi": [
+        "0,4 m/s",
+        "1,6 m/s",
+        "0,1 m/s",
+        "0,8 m/s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Jarak pusat rapatan ke pusat regangan yang berdekatan adalah ½λ, jadi λ = 40 cm = 0,4 m. Frekuensinya f = 10 ÷ 5 = 2 Hz, sehingga v = λf = 0,4 × 2 = 0,8 m/s. Nilai 0,4 m/s muncul jika jarak 20 cm dianggap satu panjang gelombang."
+    },
+    {
+      "id": "06b-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada gelombang longitudinal, satu panjang gelombang sama dengan jarak yang ditempati oleh ....",
+      "opsi": [
+        "satu rapatan saja tanpa regangan",
+        "dua rapatan dan dua regangan",
+        "satu rapatan dan satu regangan",
+        "setengah rapatan dan setengah regangan"
+      ],
+      "kunci": 2,
+      "pembahasan": "Satu panjang gelombang longitudinal terdiri atas satu rapatan dan satu regangan, sama dengan jarak dari pusat rapatan ke pusat rapatan berikutnya. Satu rapatan saja hanya setengah panjang gelombang, sedangkan dua rapatan dan dua regangan sama dengan dua panjang gelombang."
+    },
+    {
+      "id": "06b-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Gelombang berikut yang tidak dapat mengalami polarisasi adalah ....",
+      "opsi": [
+        "bunyi yang merambat di udara",
+        "gelombang pada tali yang digoyang",
+        "cahaya dari lampu senter",
+        "gelombang S pada gempa bumi"
+      ],
+      "kunci": 0,
+      "pembahasan": "Polarisasi adalah penyaringan arah getar sehingga gelombang hanya bergetar dalam satu arah, dan hanya mungkin pada gelombang transversal. Bunyi di udara adalah gelombang longitudinal yang arah getarnya hanya satu, yaitu sejajar arah rambat. Gelombang tali, cahaya, dan gelombang S termasuk gelombang transversal sehingga dapat dipolarisasi."
+    },
+    {
+      "id": "06b-20",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang gelombang berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Gelombang memindahkan energi dari satu tempat ke tempat lain.",
+        "Partikel medium ikut berpindah jauh bersama rambatan gelombang.",
+        "Gelombang P pada gempa bumi termasuk gelombang longitudinal.",
+        "Gelombang elektromagnetik memerlukan medium untuk merambat."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena yang dipindahkan gelombang adalah energi. Pernyataan (2) salah karena partikel medium hanya bergetar di sekitar posisi setimbangnya. Pernyataan (3) benar karena arah getar gelombang P sejajar dengan arah rambatnya. Pernyataan (4) salah karena gelombang elektromagnetik, misalnya cahaya Matahari, dapat merambat di ruang hampa."
+    },
+    {
+      "id": "06b-21",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang gelombang stasioner berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Simpul adalah titik yang selalu diam.",
+        "Jarak dua perut yang berdekatan sama dengan setengah panjang gelombang.",
+        "Pada ujung pantul yang terikat terbentuk simpul.",
+        "Pada ujung pantul yang bebas terbentuk perut."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena di simpul gelombang datang dan gelombang pantul selalu saling meniadakan. Pernyataan (2) benar karena jarak perut ke perut berdekatan ½λ, sama seperti jarak simpul ke simpul. Pernyataan (3) benar karena ujung terikat tidak dapat bergerak sehingga menjadi simpul. Pernyataan (4) benar karena pada ujung bebas gelombang pantul tidak berbalik fase sehingga terbentuk perut. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "06b-22",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Bunyi tidak dapat merambat di ruang hampa.",
+      "alasan": "Bunyi merupakan gelombang mekanik yang memerlukan medium untuk merambat.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar karena di ruang hampa tidak ada partikel yang dapat digetarkan. Alasan benar karena bunyi termasuk gelombang mekanik. Alasan menjelaskan pernyataan, sebab gelombang mekanik hanya dapat merambat jika ada medium."
+    },
+    {
+      "id": "06b-23",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Gelombang yang melewati celah yang jauh lebih lebar daripada panjang gelombangnya mengalami pelenturan yang sangat jelas.",
+      "alasan": "Difraksi tampak paling jelas jika lebar celah kira-kira sama dengan panjang gelombang atau lebih kecil.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah: pada celah yang jauh lebih lebar dari λ, gelombang hampir hanya merambat lurus dan pelenturannya kecil. Alasan benar, itulah syarat difraksi yang jelas, seperti bunyi yang melentur di ambang pintu."
+    },
+    {
+      "id": "06b-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Gelombang berjalan memenuhi persamaan y = 0,03 sin(8πt − 2πx), dengan x dan y dalam meter dan t dalam sekon. Frekuensi dan panjang gelombangnya adalah ....",
+      "opsi": [
+        "4 Hz dan 1 m",
+        "8 Hz dan 2 m",
+        "4 Hz dan 2 m",
+        "8 Hz dan 1 m"
+      ],
+      "kunci": 0,
+      "pembahasan": "ω = 8π rad/s, sehingga f = ω ÷ 2π = 4 Hz. k = 2π rad/m, sehingga λ = 2π ÷ k = 1 m. Nilai 8 Hz dan 2 m muncul jika koefisien t dan x dibaca langsung tanpa dibandingkan dengan 2π."
+    },
+    {
+      "id": "06b-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dawai P dan dawai Q diberi tegangan yang sama. Massa per satuan panjang dawai Q empat kali massa per satuan panjang dawai P. Perbandingan cepat rambat gelombang pada dawai P terhadap dawai Q adalah ....",
+      "opsi": [
+        "2 : 1",
+        "1 : 2",
+        "4 : 1",
+        "1 : 4"
+      ],
+      "kunci": 0,
+      "pembahasan": "Cepat rambat gelombang pada dawai v = √(F/μ). Dengan F sama, v berbanding terbalik dengan √μ, sehingga v P : v Q = √4 : √1 = 2 : 1. Dawai yang lebih berat merambatkan gelombang lebih lambat. Nilai 4 : 1 muncul jika lupa menarik akar."
+    },
+    {
+      "id": "06b-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Gelombang stasioner terbentuk pada tali yang salah satu ujungnya terikat, dengan panjang gelombang 1,2 m. Letak perut ketiga diukur dari ujung terikat adalah ....",
+      "opsi": [
+        "0,9 m",
+        "1,8 m",
+        "1,2 m",
+        "1,5 m"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada ujung terikat terbentuk simpul, sehingga perut berada pada x = ¼λ, ¾λ, 5/4 λ, dan seterusnya. Perut ketiga berada di x = 5 × ¼ × 1,2 = 1,5 m. Nilai 0,9 m adalah letak perut kedua, sedangkan 1,8 m adalah letak simpul keempat."
+    },
+    {
+      "id": "06b-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada pola interferensi dua sumber di tangki riak terdapat garis-garis tempat permukaan air selalu tenang. Garis tersebut terbentuk karena ....",
+      "opsi": [
+        "bukit dari kedua sumber selalu bertemu pada titik yang sama",
+        "bukit dari satu sumber selalu bertemu lembah dari sumber lain",
+        "gelombang dari kedua sumber saling memantul di garis itu",
+        "air di garis itu lebih dangkal sehingga gelombang melambat"
+      ],
+      "kunci": 1,
+      "pembahasan": "Garis tenang adalah garis simpul hasil interferensi destruktif: selisih jarak ke kedua sumber bernilai (n + ½)λ, sehingga bukit dari satu sumber selalu tiba bersama lembah dari sumber lain dan simpangannya saling meniadakan. Bukit yang bertemu bukit justru menghasilkan interferensi konstruktif dengan riak paling kuat."
+    },
+    {
+      "id": "06b-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Dua pulsa merambat berlawanan arah pada seutas tali. Pulsa pertama berupa bukit setinggi 3 cm, dan pulsa kedua berupa lembah sedalam 2 cm. Saat kedua pulsa tepat bertumpuk, simpangan tali di titik pertemuan adalah ....",
+      "opsi": [
+        "5 cm ke atas",
+        "1 cm ke atas",
+        "1 cm ke bawah",
+        "nol"
+      ],
+      "kunci": 1,
+      "pembahasan": "Menurut prinsip superposisi, simpangan total adalah jumlah simpangan masing-masing pulsa: +3 cm + (−2 cm) = +1 cm, yaitu 1 cm ke atas. Nilai 5 cm muncul jika arah simpangan diabaikan. Setelah bertumpuk, kedua pulsa melanjutkan perjalanan dengan bentuk semula."
+    },
+    {
+      "id": "06b-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Gelombang dengan panjang gelombang 80 cm merambat pada seutas tali. Beda fase antara dua titik pada tali yang berjarak 20 cm adalah ....",
+      "opsi": [
+        "½",
+        "¼",
+        "¾",
+        "4"
+      ],
+      "kunci": 1,
+      "pembahasan": "Beda fase Δφ = Δx ÷ λ = 20 ÷ 80 = ¼. Artinya, gerak kedua titik berselisih seperempat getaran (sudut fase 90°). Nilai 4 muncul jika pembagiannya terbalik, dan ½ berlaku jika jarak kedua titik setengah panjang gelombang."
+    },
+    {
+      "id": "06b-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Ujung sebuah tali digetarkan dengan amplitudo 4 cm dan frekuensi 5 Hz, dimulai dengan gerakan ke atas. Gelombang merambat ke arah sumbu x positif dengan cepat rambat 10 m/s. Persamaan simpangan gelombang tersebut (dalam SI) adalah ....",
+      "opsi": [
+        "y = 0,04 sin(10πt − πx)",
+        "y = 0,04 sin(10πt + πx)",
+        "y = −0,04 sin(10πt − πx)",
+        "y = 0,04 sin(5πt − 2πx)"
+      ],
+      "kunci": 0,
+      "pembahasan": "ω = 2πf = 10π rad/s dan λ = v ÷ f = 2 m, sehingga k = 2π ÷ λ = π rad/m. Sumber mulai ke atas, jadi tanda di depan amplitudo positif, dan gelombang merambat ke x positif, jadi tanda di depan kx negatif. Persamaan dengan +πx menggambarkan gelombang ke arah x negatif, sedangkan tanda negatif di depan amplitudo berarti sumber mulai bergerak ke bawah."
+    },
+    {
+      "id": "06b-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Gelombang pada tali memenuhi y = 0,05 sin(4πt − 0,5πx), dengan x dan y dalam meter dan t dalam sekon. Kecepatan getar maksimum partikel tali dan cepat rambat gelombang berturut-turut adalah ....",
+      "opsi": [
+        "8 m/s dan 0,2π m/s",
+        "0,2π m/s dan 0,125 m/s",
+        "0,2π m/s dan 8 m/s",
+        "0,8π² m/s dan 8 m/s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Kecepatan getar maksimum v maks = ωA = 4π × 0,05 = 0,2π m/s ≈ 0,63 m/s. Cepat rambat v = ω ÷ k = 4π ÷ 0,5π = 8 m/s. Kedua besaran ini berbeda: kecepatan partikel berubah terus dan arahnya naik turun, sedangkan cepat rambat tetap. Nilai 0,125 m/s muncul dari pembagian terbalik k ÷ ω, dan 0,8π² adalah percepatan maksimum partikel (dalam m/s²)."
+    },
+    {
+      "id": "06b-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Gelombang berjalan memenuhi y = 0,08 sin(5πt − 2πx), dengan x dan y dalam meter dan t dalam sekon. Simpangan titik yang berjarak 0,5 m dari sumber pada saat t = 0,1 s adalah ....",
+      "opsi": [
+        "−0,08 m",
+        "0,08 m",
+        "0 m",
+        "0,04 m"
+      ],
+      "kunci": 0,
+      "pembahasan": "Sudut fase θ = 5π(0,1) − 2π(0,5) = 0,5π − π = −0,5π. Simpangannya y = 0,08 sin(−0,5π) = −0,08 m, artinya titik itu sedang berada di lembah. Nilai 0,08 m muncul jika tanda negatif sudut fase diabaikan."
+    },
+    {
+      "id": "06b-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Gelombang stasioner pada tali dengan ujung bebas memenuhi y = 0,2 cos(4πx) sin(20πt), dengan x diukur dari ujung bebas dalam meter dan t dalam sekon. Letak simpul kedua dari ujung bebas adalah ....",
+      "opsi": [
+        "0,375 m",
+        "0,125 m",
+        "0,25 m",
+        "0,5 m"
+      ],
+      "kunci": 0,
+      "pembahasan": "k = 4π rad/m, sehingga λ = 0,5 m. Pada ujung bebas terbentuk perut, sehingga simpul berada di x = ¼λ, ¾λ, dan seterusnya. Simpul kedua berada di x = ¾ × 0,5 = 0,375 m. Nilai 0,125 m adalah simpul pertama, dan 0,25 m adalah letak perut kedua."
+    },
+    {
+      "id": "06b-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seutas dawai sepanjang 90 cm dengan kedua ujung terikat digetarkan pada frekuensi 100 Hz sehingga terbentuk gelombang stasioner dengan 3 perut. Cepat rambat gelombang pada dawai adalah ....",
+      "opsi": [
+        "90 m/s",
+        "30 m/s",
+        "60 m/s",
+        "180 m/s"
+      ],
+      "kunci": 2,
+      "pembahasan": "Tiga perut berarti dawai memuat 3 × ½λ, sehingga λ = 2 × 0,9 ÷ 3 = 0,6 m. Cepat rambat v = λf = 0,6 × 100 = 60 m/s. Nilai 90 m/s muncul jika panjang dawai dianggap satu panjang gelombang, dan 30 m/s muncul jika jarak antarsimpul (0,3 m) dianggap satu panjang gelombang."
+    },
+    {
+      "id": "06b-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Seutas kawat baja (ρ = 7.800 kg/m³) memiliki luas penampang 0,5 mm² dan diberi tegangan 39 N. Cepat rambat gelombang transversal pada kawat itu adalah ....",
+      "opsi": [
+        "10 m/s",
+        "100 m/s",
+        "1.000 m/s",
+        "10.000 m/s"
+      ],
+      "kunci": 1,
+      "pembahasan": "Massa per satuan panjang μ = ρA = 7.800 × 0,5 × 10⁻⁶ = 3,9 × 10⁻³ kg/m. Cepat rambat v = √(F/μ) = √(39 ÷ 0,0039) = √10.000 = 100 m/s. Nilai 10.000 m/s muncul jika lupa menarik akar, dan 10 m/s muncul jika 1 mm² dianggap sama dengan 10⁻⁴ m²."
+    },
+    {
+      "id": "06b-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada percobaan Melde, benang sepanjang 2 m dengan tegangan tetap membentuk 4 perut ketika vibrator bergetar 60 Hz. Agar terbentuk 6 perut tanpa mengganti benang dan tegangannya, frekuensi vibrator harus menjadi ....",
+      "opsi": [
+        "90 Hz",
+        "40 Hz",
+        "135 Hz",
+        "60 Hz"
+      ],
+      "kunci": 0,
+      "pembahasan": "Benang dan tegangan tetap, jadi cepat rambat v tetap. Dari f = nv ÷ 2L, frekuensi sebanding dengan jumlah perut: f = 60 × 6 ÷ 4 = 90 Hz. Nilai 40 Hz muncul dari perbandingan terbalik, dan 135 Hz muncul jika frekuensi dianggap sebanding dengan kuadrat jumlah perut."
+    },
+    {
+      "id": "06b-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Gelombang merambat dari titik P ke titik Q dengan cepat rambat 4 m/s dan frekuensi 5 Hz. Jarak PQ 1,4 m. Pada saat P berada di puncak gelombang, keadaan Q adalah ....",
+      "opsi": [
+        "di titik setimbang dan sedang bergerak ke atas",
+        "di lembah dan sesaat dalam keadaan diam",
+        "di puncak dan sesaat dalam keadaan diam",
+        "di titik setimbang dan sedang bergerak ke bawah"
+      ],
+      "kunci": 3,
+      "pembahasan": "λ = v ÷ f = 0,8 m, sehingga Q tertinggal 1,4 ÷ 0,8 = 1,75 getaran dari P, setara dengan tertinggal ¾ getaran. Jika P di puncak (sudut fase 90°), sudut fase Q = 90° − 270° = −180°, sehingga Q berada di titik setimbang. Kecepatannya sebanding dengan cos(−180°) = −1, jadi Q sedang bergerak ke bawah. Jawaban bergerak ke atas muncul jika Q dianggap mendahului P, bukan tertinggal."
+    },
+    {
+      "id": "06b-38",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Gelombang pada tali memenuhi y = 0,02 sin(10πt − 0,5πx), dengan x dan y dalam meter dan t dalam sekon. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Amplitudo gelombang 0,04 m.",
+        "Cepat rambat gelombang 20 m/s.",
+        "Gelombang merambat ke arah sumbu x negatif.",
+        "Kecepatan getar maksimum partikel tali 0,2π m/s."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah: amplitudonya 0,02 m, sedangkan 0,04 m adalah jarak puncak ke lembah. Pernyataan (2) benar: v = ω ÷ k = 10π ÷ 0,5π = 20 m/s. Pernyataan (3) salah: tanda negatif di depan kx menunjukkan rambatan ke arah x positif. Pernyataan (4) benar: v maks = ωA = 10π × 0,02 = 0,2π m/s."
+    },
+    {
+      "id": "06b-39",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang percobaan Melde berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Jika tegangan benang diperbesar empat kali, cepat rambat gelombang menjadi dua kali.",
+        "Jika beban diperbesar dengan frekuensi tetap, jumlah perut yang terbentuk berkurang.",
+        "Dengan tegangan dan frekuensi sama, benang yang lebih berat menghasilkan panjang gelombang lebih pendek.",
+        "Ujung benang di vibrator dan ujung benang di katrol menjadi perut."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar: v = √(F/μ), sehingga F empat kali membuat v dua kali. Pernyataan (2) benar: beban besar membuat v dan λ besar, sehingga jumlah setengah gelombang di sepanjang benang berkurang. Pernyataan (3) benar: μ besar membuat v kecil, dan dengan f tetap λ = v ÷ f menjadi pendek. Pernyataan (4) salah: kedua ujung benang praktis tidak bergerak sehingga menjadi simpul."
+    },
+    {
+      "id": "06b-40",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Pada gelombang stasioner, jarak dua simpul yang berdekatan sama dengan setengah panjang gelombang.",
+      "alasan": "Gelombang yang dipantulkan oleh ujung terikat mengalami pembalikan fase.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar, dan berlaku untuk ujung terikat maupun ujung bebas. Alasan juga benar: pada ujung terikat gelombang pantul berbalik fase sehingga ujung itu menjadi simpul. Namun alasan tidak menjelaskan pernyataan, karena jarak simpul ke simpul ½λ juga berlaku pada ujung bebas yang pantulannya tidak berbalik fase. Pembalikan fase hanya menentukan letak simpul pertama."
+    },
+    {
+      "id": "06b-41",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Menaikkan frekuensi vibrator pada percobaan Melde memperbesar cepat rambat gelombang pada benang.",
+      "alasan": "Cepat rambat gelombang pada benang berbanding lurus dengan frekuensi sumber getarnya.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: cepat rambat v = √(F/μ) hanya ditentukan oleh tegangan dan massa per satuan panjang benang, sedangkan frekuensi yang lebih tinggi hanya memperpendek panjang gelombang. Alasan juga salah: rumus v = λf tidak berarti v bergantung pada f, karena saat f naik, λ turun dengan perbandingan yang sama."
+    },
+    {
+      "id": "06b-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Dua sumber gelombang sefase di tangki riak bergetar dengan frekuensi 10 Hz, dan cepat rambat gelombang di air 20 cm/s. Titik P berjarak 15 cm dari sumber pertama dan 20 cm dari sumber kedua. Jika garis simpul pertama adalah garis simpul yang paling dekat dengan garis tengah, titik P terletak pada ....",
+      "opsi": [
+        "garis simpul kedua",
+        "garis perut kedua",
+        "garis perut ketiga",
+        "garis simpul ketiga"
+      ],
+      "kunci": 3,
+      "pembahasan": "λ = v ÷ f = 20 ÷ 10 = 2 cm. Selisih jarak Δs = 20 − 15 = 5 cm = 2,5λ, yaitu kelipatan setengah ganjil, sehingga P mengalami interferensi destruktif. Garis simpul berturut-turut memiliki Δs = 0,5λ; 1,5λ; 2,5λ, jadi P berada pada garis simpul ketiga. Garis perut memerlukan selisih jarak kelipatan bulat λ."
+    },
+    {
+      "id": "06b-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada percobaan Melde, benang dengan massa per satuan panjang 2,5 g/m dan panjang 1,25 m diberi beban 400 g, lalu digetarkan vibrator 80 Hz. Jika g = 10 m/s², banyaknya simpul yang terbentuk, termasuk kedua ujung benang, adalah ....",
+      "opsi": [
+        "5",
+        "6",
+        "4",
+        "10"
+      ],
+      "kunci": 1,
+      "pembahasan": "Tegangan F = 0,4 × 10 = 4 N, sehingga v = √(4 ÷ 0,0025) = 40 m/s dan λ = 40 ÷ 80 = 0,5 m. Benang memuat 1,25 ÷ 0,25 = 5 setengah gelombang, yaitu 5 perut. Banyak simpul selalu satu lebih banyak daripada banyak perut, jadi ada 6 simpul. Angka 5 adalah banyak perutnya."
+    },
+    {
+      "id": "06b-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Daya yang dibawa gelombang sinusoidal pada tali dinyatakan dengan P = ½μω²A²v. Seutas tali dengan μ = 0,01 kg/m dilalui gelombang berfrekuensi 10 Hz, beramplitudo 5 cm, dan bercepat rambat 20 m/s. Daya gelombang itu, dan dayanya jika amplitudo dijadikan 10 cm dengan frekuensi dan tegangan tetap, berturut-turut adalah .... (π² ≈ 10)",
+      "opsi": [
+        "1 W dan 2 W",
+        "2 W dan 8 W",
+        "1 W dan 4 W",
+        "0,5 W dan 2 W"
+      ],
+      "kunci": 2,
+      "pembahasan": "ω = 2π × 10 = 20π rad/s, sehingga ω² = 400π² ≈ 4.000. P = ½ × 0,01 × 4.000 × 0,05² × 20 = 1 W. Daya sebanding dengan A², jadi amplitudo dua kali lipat membuat daya empat kali lipat, yaitu 4 W. Pasangan 1 W dan 2 W muncul jika daya dianggap sebanding dengan amplitudo, dan 2 W dan 8 W muncul jika faktor ½ dilupakan."
+    },
+    {
+      "id": "06b-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Gelombang sinusoidal merambat ke kanan pada seutas tali dengan cepat rambat 40 m/s. Pada suatu saat, kemiringan tali di titik P (perubahan simpangan per perubahan jarak) adalah 0,03. Besar kecepatan getar partikel tali di titik P pada saat itu adalah ....",
+      "opsi": [
+        "0,6 m/s",
+        "1.333 m/s",
+        "7,5 × 10⁻⁴ m/s",
+        "1,2 m/s"
+      ],
+      "kunci": 3,
+      "pembahasan": "Untuk gelombang y = A sin(ωt − kx), kecepatan getar v y = ωA cos(ωt − kx) dan kemiringan tali ∂y/∂x = −kA cos(ωt − kx). Perbandingannya memberi v y = −(ω/k) × kemiringan = −v × kemiringan, sehingga besar v y = 40 × 0,03 = 1,2 m/s. Nilai 1.333 m/s dan 7,5 × 10⁻⁴ m/s muncul dari pembagian, padahal hubungannya perkalian."
+    },
+    {
+      "id": "06b-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Dua dawai dari bahan berbeda disambung menjadi satu dawai yang kedua ujungnya diikat, dengan tegangan 36 N di seluruh dawai. Bagian pertama sepanjang 0,6 m memiliki μ = 0,01 kg/m, dan bagian kedua sepanjang 0,3 m memiliki μ = 0,04 kg/m. Frekuensi terendah yang menghasilkan gelombang stasioner dengan simpul tepat di sambungan adalah ....",
+      "opsi": [
+        "33 Hz",
+        "17 Hz",
+        "50 Hz",
+        "100 Hz"
+      ],
+      "kunci": 2,
+      "pembahasan": "Cepat rambat di bagian pertama √(36 ÷ 0,01) = 60 m/s dan di bagian kedua √(36 ÷ 0,04) = 30 m/s. Setiap bagian berperilaku seperti dawai dengan simpul di kedua ujungnya: f = n₁ × 60 ÷ (2 × 0,6) = 50n₁ dan f = n₂ × 30 ÷ (2 × 0,3) = 50n₂. Frekuensi terendah yang memenuhi keduanya adalah 50 Hz (n₁ = n₂ = 1). Nilai 33 Hz muncul jika seluruh dawai dianggap seragam dengan μ = 0,01 kg/m dan panjang 0,9 m."
+    },
+    {
+      "id": "06b-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Dua sumber gelombang di tangki riak berjarak 7 cm dan bergetar dengan frekuensi sama tetapi berlawanan fase. Panjang gelombang yang dihasilkan 2 cm. Banyaknya titik interferensi konstruktif pada ruas garis penghubung kedua sumber, tidak termasuk titik sumber, adalah ....",
+      "opsi": [
+        "7",
+        "6",
+        "8",
+        "3"
+      ],
+      "kunci": 1,
+      "pembahasan": "Karena kedua sumber berlawanan fase, syaratnya terbalik: konstruktif jika selisih jarak (n + ½)λ dan destruktif jika selisih jarak nλ. Pada ruas penghubung, selisih jarak berkisar dari −7 cm sampai 7 cm, dan nilai ±1, ±3, dan ±5 cm memberi 6 titik konstruktif. Angka 7 adalah banyaknya titik destruktif (0, ±2, ±4, ±6 cm), yang menjadi jawaban jika sumber dianggap sefase."
+    },
+    {
+      "id": "06b-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Dua gelombang y₁ = 0,03 sin(10πt − 2πx) dan y₂ = 0,03 sin(10πt + 2πx), dalam SI, bersuperposisi pada seutas tali. Amplitudo getaran titik yang berada di x = 1/6 m adalah ....",
+      "opsi": [
+        "0,052 m",
+        "0,06 m",
+        "0,03 m",
+        "0,015 m"
+      ],
+      "kunci": 2,
+      "pembahasan": "Jumlah kedua gelombang y = 0,06 cos(2πx) sin(10πt), yaitu gelombang stasioner dengan perut di x = 0. Amplitudo di x = 1/6 m adalah 0,06 cos(π/3) = 0,06 × ½ = 0,03 m. Nilai 0,052 m muncul jika memakai sin(π/3), seolah x = 0 adalah simpul, dan 0,06 m adalah amplitudo di perut."
+    },
+    {
+      "id": "06b-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Seutas tali ringan disambung dengan tali yang lebih berat, dan keduanya memiliki tegangan yang sama. Gelombang periodik merambat dari tali ringan menuju tali berat. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Frekuensi gelombang di tali berat lebih kecil daripada di tali ringan.",
+        "Cepat rambat gelombang di tali berat lebih besar daripada di tali ringan.",
+        "Panjang gelombang di tali berat lebih besar daripada di tali ringan.",
+        "Gelombang yang dipantulkan di sambungan mengalami pembalikan fase."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena frekuensi ditentukan oleh sumber dan tidak berubah saat pindah medium. Pernyataan (2) salah karena v = √(F/μ), jadi μ yang besar membuat v lebih kecil. Pernyataan (3) salah karena dengan f tetap dan v lebih kecil, λ = v ÷ f menjadi lebih pendek. Pernyataan (4) benar karena tali berat sukar digerakkan sehingga sambungan berperilaku mirip ujung terikat, dan pantulannya berbalik fase."
+    },
+    {
+      "id": "06b-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Pada gelombang sinusoidal yang merambat di tali, elemen tali yang sedang melewati posisi setimbang memiliki energi kinetik terbesar.",
+      "alasan": "Elemen tali di posisi setimbang tidak teregang sama sekali sehingga energi potensialnya nol.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena di posisi setimbang kecepatan getar partikel maksimum, yaitu ωA. Alasan salah: pada gelombang berjalan, kemiringan tali paling besar justru di posisi setimbang (kemiringan = −v y ÷ v), sehingga elemen tali paling teregang dan energi potensialnya juga maksimum. Di puncak dan lembah elemen tali sesaat diam dan tidak teregang, sehingga energi kinetik dan energi potensialnya sama-sama nol."
+    }
+  ]
+}

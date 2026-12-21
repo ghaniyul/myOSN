@@ -1,0 +1,674 @@
+{
+  "id": "17a",
+  "judul": "Bioteknologi",
+  "soal": [
+    {
+      "id": "17a-01",
+      "level": "OSK",
+      "teks": "Pasangan produk bioteknologi konvensional dan mikroorganisme yang berperan berikut yang tepat adalah ...",
+      "opsi": [
+        "tempe dan Lactobacillus bulgaricus",
+        "nata de coco dan Acetobacter xylinum",
+        "yogurt dan Rhizopus oligosporus",
+        "kecap dan Acetobacter aceti"
+      ],
+      "kunci": 1,
+      "pembahasan": "Acetobacter xylinum membentuk lembaran selulosa kenyal di permukaan air kelapa yang menjadi nata de coco. Tempe dibuat dengan jamur Rhizopus, yogurt dengan Lactobacillus bulgaricus dan Streptococcus thermophilus, sedangkan kecap dengan Aspergillus. Acetobacter aceti dipakai untuk membuat cuka."
+    },
+    {
+      "id": "17a-02",
+      "level": "OSK",
+      "teks": "Susu yang difermentasi menjadi yogurt berubah menjadi kental dan asam. Penyebab utama perubahan ini adalah ...",
+      "opsi": [
+        "jamur mengubah lemak susu menjadi alkohol yang mengentalkan susu",
+        "bakteri menghasilkan gas CO₂ yang terperangkap di dalam susu sehingga susu mengembang dan mengental",
+        "bakteri menghasilkan lembaran selulosa yang membuat susu kenyal",
+        "bakteri mengubah laktosa menjadi asam laktat sehingga pH turun dan protein kasein menggumpal"
+      ],
+      "kunci": 3,
+      "pembahasan": "Lactobacillus bulgaricus dan Streptococcus thermophilus memfermentasi laktosa (gula susu) menjadi asam laktat. Asam ini menurunkan pH sehingga protein kasein menggumpal, susu mengental, dan rasanya asam. Gas CO₂ yang mengembangkan adonan adalah ciri fermentasi ragi pada roti, sedangkan lembaran selulosa adalah ciri nata de coco."
+    },
+    {
+      "id": "17a-03",
+      "level": "OSK",
+      "teks": "Berikut yang merupakan produk bioteknologi modern adalah ...",
+      "opsi": [
+        "tapai singkong yang dibuat dengan ragi",
+        "keju yang dibuat dengan bakteri asam laktat dan enzim renin",
+        "insulin yang dihasilkan bakteri yang telah disisipi gen insulin manusia",
+        "oncom yang dibuat dengan jamur Neurospora"
+      ],
+      "kunci": 2,
+      "pembahasan": "Bioteknologi modern memanipulasi materi genetik atau sel secara terarah, misalnya memindahkan gen insulin manusia ke bakteri sehingga terbentuk DNA rekombinan. Tapai, keju, dan oncom memakai mikroorganisme atau prosesnya apa adanya, sehingga termasuk bioteknologi konvensional."
+    },
+    {
+      "id": "17a-04",
+      "level": "OSK",
+      "teks": "Adonan roti yang diberi ragi (Saccharomyces cerevisiae) dan didiamkan beberapa jam akan mengembang. Penyebabnya adalah ...",
+      "opsi": [
+        "khamir memfermentasi gula dan menghasilkan gas CO₂ yang terperangkap di dalam adonan",
+        "khamir menghasilkan oksigen dari fotosintesis",
+        "khamir menghasilkan asam laktat yang membuat adonan menggembung",
+        "alkohol hasil fermentasi berubah menjadi uap yang mengisi adonan selama didiamkan"
+      ],
+      "kunci": 0,
+      "pembahasan": "Saccharomyces cerevisiae memfermentasi gula menjadi alkohol dan gas karbon dioksida. Gas CO₂ terperangkap dalam jaringan gluten sehingga adonan mengembang. Alkoholnya menguap saat roti dipanggang, bukan selama adonan didiamkan, dan khamir tidak berfotosintesis."
+    },
+    {
+      "id": "17a-05",
+      "level": "OSK",
+      "teks": "Dalam rekayasa genetika untuk membuat DNA rekombinan, fungsi enzim DNA ligase adalah ...",
+      "opsi": [
+        "menyambung potongan gen sisipan dengan DNA plasmid",
+        "memotong DNA pada urutan basa tertentu yang dikenali enzim",
+        "memperbanyak DNA hingga jutaan kali",
+        "membawa gen asing masuk ke sel inang"
+      ],
+      "kunci": 0,
+      "pembahasan": "DNA ligase berperan sebagai 'lem molekuler' yang menyambung ujung-ujung potongan DNA, misalnya gen insulin dengan plasmid, sehingga terbentuk DNA rekombinan. Pemotongan DNA dilakukan enzim restriksi, perbanyakan DNA dilakukan dengan PCR, dan pembawa gen ke sel inang adalah vektor seperti plasmid."
+    },
+    {
+      "id": "17a-06",
+      "level": "OSK",
+      "teks": "Kedelai yang sudah diberi ragi tempe dibungkus plastik. Agar tempe jadi dengan baik, plastik pembungkus perlu dilubangi. Alasannya adalah ...",
+      "opsi": [
+        "lubang diperlukan agar CO₂ masuk untuk fotosintesis jamur",
+        "lubang mencegah kedelai terkena bakteri asam laktat",
+        "jamur Rhizopus memerlukan oksigen untuk tumbuh membentuk miselium",
+        "jamur Rhizopus hanya dapat tumbuh pada suhu di bawah 10 °C"
+      ],
+      "kunci": 2,
+      "pembahasan": "Rhizopus oligosporus adalah jamur aerob yang memerlukan oksigen untuk tumbuh dan membentuk hifa yang merekatkan biji kedelai. Bungkus rapat tanpa lubang membuat oksigen kurang, sehingga miselium tidak tumbuh merata. Jamur tidak berfotosintesis, dan suhu yang baik untuk tempe adalah sekitar suhu ruang, kira-kira 30 °C."
+    },
+    {
+      "id": "17a-07",
+      "level": "OSP",
+      "teks": "Perhatikan langkah-langkah pembuatan insulin dengan teknik DNA rekombinan berikut.\n(1) Plasmid rekombinan dimasukkan ke dalam sel bakteri.\n(2) Gen insulin manusia dan plasmid dipotong dengan enzim restriksi yang sama.\n(3) Gen insulin disambung ke plasmid dengan DNA ligase.\n(4) Bakteri yang membawa gen insulin dikembangbiakkan dan insulinnya dipanen.\n(5) Gen insulin diisolasi dari sel manusia.\nUrutan yang benar adalah ...",
+      "opsi": [
+        "(2), (5), (3), (1), (4)",
+        "(5), (3), (2), (1), (4)",
+        "(5), (2), (1), (3), (4)",
+        "(5), (2), (3), (1), (4)"
+      ],
+      "kunci": 3,
+      "pembahasan": "Gen insulin diisolasi lebih dulu, kemudian gen dan plasmid dipotong dengan enzim restriksi yang sama sehingga ujung-ujungnya cocok. Setelah itu keduanya disambung dengan DNA ligase membentuk plasmid rekombinan, lalu dimasukkan ke bakteri. Bakteri yang membawa gen dikembangbiakkan sehingga menghasilkan insulin dalam jumlah besar. Penyambungan tidak dapat dilakukan sebelum pemotongan, dan plasmid harus disambung dulu sebelum dimasukkan ke bakteri."
+    },
+    {
+      "id": "17a-08",
+      "level": "OSP",
+      "teks": "Enzim restriksi EcoRI memotong DNA pada urutan GAATTC. Sebuah molekul DNA linear memiliki 3 situs EcoRI, dan sebuah plasmid (DNA sirkuler) juga memiliki 3 situs EcoRI. Jika keduanya dipotong sempurna, jumlah fragmen yang dihasilkan dari DNA linear dan dari plasmid berturut-turut adalah ...",
+      "opsi": [
+        "3 dan 3",
+        "4 dan 3",
+        "4 dan 4",
+        "3 dan 4"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pada DNA linear, setiap potongan menambah satu fragmen, sehingga 3 potongan menghasilkan 3 + 1 = 4 fragmen. Pada DNA sirkuler tidak ada ujung, sehingga potongan pertama hanya membuka lingkaran menjadi satu fragmen linear; 3 potongan menghasilkan 3 fragmen. Perbedaan ini penting saat membaca hasil elektroforesis plasmid."
+    },
+    {
+      "id": "17a-09",
+      "level": "OSP",
+      "teks": "Tanaman kapas Bt disisipi gen dari bakteri Bacillus thuringiensis. Perhatikan pernyataan berikut.\n(1) Tanaman menghasilkan protein yang beracun bagi larva serangga hama tertentu.\n(2) Penggunaan insektisida kimia dapat dikurangi.\n(3) Gen Bt membuat tanaman mampu mengikat nitrogen dari udara.\n(4) Penanaman terus-menerus dapat memunculkan hama yang tahan terhadap racun Bt.\nPernyataan yang benar adalah ...",
+      "opsi": [
+        "(1), (2), dan (3)",
+        "(2), (3), dan (4)",
+        "(1), (2), dan (4)",
+        "(1) dan (3)"
+      ],
+      "kunci": 2,
+      "pembahasan": "Gen Bt mengode protein kristal yang menjadi racun di saluran pencernaan larva serangga tertentu, sehingga petani dapat mengurangi penyemprotan insektisida. Penanaman tanaman Bt secara luas dan terus-menerus dapat menyeleksi hama yang kebal terhadap racun itu. Kemampuan mengikat nitrogen dimiliki bakteri Rhizobium pada bintil akar, bukan diberikan oleh gen Bt."
+    },
+    {
+      "id": "17a-10",
+      "level": "OSP",
+      "teks": "Sebuah perusahaan memperbanyak anggrek unggul melalui kultur jaringan dari potongan daun satu tanaman induk. Dasar teknik ini dan sifat bibit yang dihasilkan adalah ...",
+      "opsi": [
+        "totipotensi sel tumbuhan; bibit yang dihasilkan seragam secara genetik dengan induknya",
+        "totipotensi sel tumbuhan; bibit yang dihasilkan beragam karena terjadi pembuahan",
+        "mutasi buatan; bibit yang dihasilkan memiliki gen baru",
+        "rekayasa genetika; bibit yang dihasilkan memiliki gen dari spesies lain"
+      ],
+      "kunci": 0,
+      "pembahasan": "Kultur jaringan memanfaatkan totipotensi, yaitu kemampuan setiap sel tumbuhan hidup untuk tumbuh menjadi individu utuh karena membawa informasi genetik lengkap. Bibit berasal dari pembelahan mitosis sel induk tanpa pembuahan, sehingga seragam secara genetik dengan induknya. Teknik ini tidak menyisipkan gen dari spesies lain."
+    },
+    {
+      "id": "17a-11",
+      "level": "OSP",
+      "teks": "Dalam setiap siklus PCR, jumlah molekul DNA target menjadi dua kali lipat. Jika reaksi dimulai dengan 10 molekul DNA target dan berjalan sempurna selama 20 siklus, jumlah molekul DNA target yang dihasilkan sekitar ...",
+      "opsi": [
+        "1,05 × 10⁶",
+        "1,05 × 10⁷",
+        "400",
+        "2,10 × 10⁷"
+      ],
+      "kunci": 1,
+      "pembahasan": "Setelah n siklus, jumlah DNA = jumlah awal × 2ⁿ. Jadi 10 × 2²⁰ = 10 × 1.048.576 = 10.485.760 ≈ 1,05 × 10⁷ molekul. Angka 1,05 × 10⁶ lupa mengalikan dengan 10 molekul awal, sedangkan 400 didapat dari perkalian biasa (10 × 2 × 20), padahal penggandaan bersifat eksponensial."
+    },
+    {
+      "id": "17a-12",
+      "level": "OSP",
+      "teks": "Pada pembuatan domba Dolly, inti sel ambing domba Finn Dorset (berwajah putih) dimasukkan ke dalam sel telur domba Scottish Blackface (berwajah hitam) yang intinya telah dibuang. Embrio kemudian ditanam dalam rahim domba Scottish Blackface lain. Dolly berwajah putih karena ...",
+      "opsi": [
+        "Dolly mewarisi gen inti dari ketiga domba secara seimbang",
+        "sifat wajah ditentukan oleh induk pengganti yang mengandung Dolly",
+        "sitoplasma sel telur Scottish Blackface menentukan seluruh sifat Dolly",
+        "DNA inti Dolly berasal dari domba Finn Dorset pemberi inti sel ambing"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kloning transfer inti memindahkan inti sel somatik berisi seluruh DNA inti ke sel telur yang intinya sudah dibuang. Karena itu sifat Dolly, termasuk wajah putih, sama dengan domba pemberi inti. Induk pengganti hanya menyediakan tempat tumbuh, dan sel telur hanya menyumbang sitoplasma (termasuk sedikit DNA mitokondria), bukan gen inti."
+    },
+    {
+      "id": "17a-13",
+      "level": "OSN",
+      "teks": "Hasil sidik jari DNA seorang ibu, anaknya, dan tiga pria yang diduga sebagai ayah biologis anak tersebut ditunjukkan pada gambar. Setiap pita pada anak harus berasal dari ibu atau dari ayah biologisnya. Ayah biologis anak tersebut adalah ...",
+      "opsi": [
+        "Pria P",
+        "Pria R",
+        "belum dapat ditentukan karena setiap pria memiliki pita yang sama dengan anak",
+        "Pria Q"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pita anak yang sejajar dengan pita ibu, yaitu pita pertama, ketiga, dan kelima dari atas, berasal dari ibu. Tiga pita anak lainnya harus berasal dari ayah biologis. Hanya Pria Q yang memiliki ketiga pita tersebut. Pria P dan Pria R masing-masing hanya memiliki satu pita yang sama dengan pita dari ayah, sehingga keduanya bukan ayah biologis.",
+      "gambar": {
+        "file": "17a-13.png",
+        "alt": "Hasil elektroforesis sidik jari DNA lima lajur, yaitu Ibu, Anak, Pria P, Pria Q, dan Pria R, masing-masing dengan enam pita"
+      }
+    },
+    {
+      "id": "17a-14",
+      "level": "OSN",
+      "teks": "Susu yang sudah diberi biang yogurt dibagi ke empat wadah dan diperam pada suhu berbeda. pH susu diukur selama 10 jam, hasilnya seperti grafik. Kesimpulan yang paling tepat adalah ...",
+      "opsi": [
+        "Suhu 70 °C paling baik untuk membuat yogurt karena pH susu tetap stabil",
+        "Bakteri asam laktat paling aktif pada sekitar 43 °C, sedangkan pada 70 °C bakteri mati sehingga tidak terbentuk asam",
+        "pH pada 4 °C hampir tidak berubah karena semua bakteri mati pada suhu rendah",
+        "Pada 25 °C pH turun paling cepat karena suhu ruang paling cocok bagi bakteri yogurt yang biasa hidup di lingkungan sekitar"
+      ],
+      "kunci": 1,
+      "pembahasan": "Penurunan pH menunjukkan pembentukan asam laktat oleh bakteri. Pada 43 °C pH turun paling cepat dan paling rendah, sehingga suhu ini paling sesuai bagi bakteri yogurt. Pada 4 °C pH hampir tidak turun karena kerja enzim bakteri sangat lambat, tetapi bakterinya tidak mati; yogurt yang disimpan di lemari es tetap mengandung bakteri hidup. Pada 70 °C pH tidak berubah karena bakteri mati dan enzimnya rusak oleh panas.",
+      "gambar": {
+        "file": "17a-14.png",
+        "alt": "Grafik pH susu terhadap lama pemeraman 0 sampai 10 jam pada suhu 4 °C, 25 °C, 43 °C, dan 70 °C"
+      }
+    },
+    {
+      "id": "17a-15",
+      "level": "OSN",
+      "teks": "Sebuah DNA linear sepanjang 10 kb dipotong dengan enzim restriksi dengan hasil berikut.\nEcoRI saja: fragmen 3 kb dan 7 kb\nBamHI saja: fragmen 4 kb dan 6 kb\nEcoRI dan BamHI bersama: fragmen 3 kb, 3 kb, dan 4 kb\nJarak antara situs EcoRI dan situs BamHI pada DNA tersebut adalah ...",
+      "opsi": [
+        "3 kb",
+        "1 kb",
+        "4 kb",
+        "7 kb"
+      ],
+      "kunci": 0,
+      "pembahasan": "Misalkan situs EcoRI berada 3 kb dari ujung kiri. Situs BamHI berada 4 kb dari salah satu ujung, yaitu pada posisi 4 kb atau 6 kb dari kiri. Jika di posisi 4 kb, potongan ganda menghasilkan 3, 1, dan 6 kb, tidak sesuai data. Jika di posisi 6 kb, hasilnya 3, 3, dan 4 kb, sesuai data, sehingga jarak kedua situs adalah 6 − 3 = 3 kb."
+    },
+    {
+      "id": "17a-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Tapai singkong terasa manis dan sedikit beraroma alkohol. Proses yang menyebabkannya adalah ....",
+      "opsi": [
+        "protein singkong dipecah menjadi asam amino yang terasa manis dan gurih",
+        "bakteri membentuk lembaran selulosa manis di seluruh permukaan singkong",
+        "gula diubah menjadi asam laktat sehingga pH singkong turun dengan cepat",
+        "pati diubah menjadi gula, lalu sebagian gula difermentasi menjadi alkohol"
+      ],
+      "kunci": 3,
+      "pembahasan": "Mikroorganisme dalam ragi tapai, seperti Aspergillus dan Rhizopus, mengubah pati menjadi gula sehingga tapai manis. Khamir Saccharomyces cerevisiae lalu memfermentasi sebagian gula menjadi alkohol. Perombakan protein menjadi asam amino yang gurih terjadi pada kecap, lembaran selulosa pada nata de coco, dan asam laktat pada yogurt."
+    },
+    {
+      "id": "17a-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Mikroorganisme yang berperan dalam pembuatan oncom merah adalah ....",
+      "opsi": [
+        "Aspergillus oryzae",
+        "Neurospora sitophila",
+        "Rhizopus oligosporus",
+        "Acetobacter xylinum"
+      ],
+      "kunci": 1,
+      "pembahasan": "Oncom merah dibuat dari ampas tahu atau bungkil kacang dengan jamur Neurospora sitophila yang memberi warna jingga kemerahan. Aspergillus oryzae dipakai untuk kecap dan tauco, Rhizopus oligosporus untuk tempe dan oncom hitam, sedangkan Acetobacter xylinum untuk nata de coco."
+    },
+    {
+      "id": "17a-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pembuatan biogas dari kotoran ternak memanfaatkan aktivitas bakteri ....",
+      "opsi": [
+        "Rhizobium yang mengikat nitrogen udara",
+        "metanogen yang menghasilkan gas metana",
+        "Acetobacter yang menghasilkan asam asetat",
+        "Lactobacillus yang menghasilkan asam laktat"
+      ],
+      "kunci": 1,
+      "pembahasan": "Bakteri metanogen menguraikan bahan organik dalam kotoran ternak tanpa oksigen dan menghasilkan gas metana yang dapat dibakar sebagai bahan bakar. Rhizobium berperan sebagai pupuk hayati pada bintil akar, Acetobacter aceti dipakai dalam pembuatan cuka, dan Lactobacillus dalam pembuatan yogurt."
+    },
+    {
+      "id": "17a-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Enzim restriksi EcoRI disebut gunting molekuler karena enzim ini ....",
+      "opsi": [
+        "memotong DNA di sembarang tempat secara acak",
+        "menyambung potongan DNA yang ujungnya cocok",
+        "memotong DNA hanya pada urutan basa GAATTC",
+        "memperbanyak potongan DNA di dalam tabung"
+      ],
+      "kunci": 2,
+      "pembahasan": "Setiap enzim restriksi hanya mengenali dan memotong urutan basa tertentu; EcoRI memotong pada urutan GAATTC. Karena tempat potongnya pasti, gen yang sama dapat dipotong berulang kali dengan hasil yang sama. Penyambungan DNA dilakukan DNA ligase, sedangkan perbanyakan DNA dilakukan dengan PCR."
+    },
+    {
+      "id": "17a-20",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang bioteknologi konvensional dan modern berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Pembuatan kecap dengan Aspergillus oryzae termasuk bioteknologi konvensional.",
+        "Pembuatan insulin oleh bakteri transgenik termasuk bioteknologi konvensional.",
+        "Vaksin hepatitis B rekombinan dibuat dengan menyisipkan gen protein permukaan virus ke dalam ragi.",
+        "Pembuatan yogurt memerlukan enzim restriksi untuk memotong DNA bakteri."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena kecap dibuat dengan kapang apa adanya tanpa manipulasi gen. Pernyataan (2) salah karena bakteri penghasil insulin disisipi gen insulin manusia, sehingga termasuk bioteknologi modern. Pernyataan (3) benar; vaksin ini tidak mengandung virus utuh. Pernyataan (4) salah karena yogurt dibuat dengan bakteri asam laktat tanpa memotong DNA."
+    },
+    {
+      "id": "17a-21",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang perkakas rekayasa genetika berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Plasmid adalah DNA sirkuler kecil di luar kromosom bakteri.",
+        "Escherichia coli sering dipakai sebagai sel inang karena cepat membelah.",
+        "DNA rekombinan adalah gabungan DNA dari dua sumber yang berbeda.",
+        "Virus tidak dapat dipakai sebagai vektor dalam rekayasa genetika."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar; plasmid adalah vektor yang paling sering dipakai. Pernyataan (2) benar karena E. coli membelah sekitar 20 menit sekali. Pernyataan (3) benar, misalnya plasmid bakteri yang disisipi gen insulin manusia. Pernyataan (4) salah karena virus juga dapat menjadi vektor, misalnya pada terapi gen."
+    },
+    {
+      "id": "17a-22",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Memakan jagung transgenik akan memindahkan gen asing dari jagung itu ke dalam sel tubuh manusia.",
+      "alasan": "DNA dari makanan apa pun dicerna menjadi nukleotida di saluran pencernaan.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah: gen dari makanan, baik transgenik maupun bukan, tidak masuk dan menyatu ke dalam sel tubuh kita. Alasan benar karena DNA dalam makanan diuraikan enzim pencernaan menjadi nukleotida. Karena itu keamanan pangan transgenik dinilai dari protein dan zat yang dihasilkannya, bukan dari gennya."
+    },
+    {
+      "id": "17a-23",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Cuka dapat dibuat dari sari buah yang mengandung alkohol dengan bantuan bakteri Acetobacter aceti.",
+      "alasan": "Acetobacter aceti mengoksidasi alkohol menjadi asam asetat.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar: Acetobacter aceti dipakai untuk membuat cuka dari alkohol sari buah. Alasan juga benar, dan menjelaskan pernyataan, karena asam asetat yang dihasilkan dari oksidasi alkohol itulah yang membuat cuka berasa asam."
+    },
+    {
+      "id": "17a-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada tahap denaturasi PCR, suhu dinaikkan sampai sekitar 94 °C agar ....",
+      "opsi": [
+        "primer menempel pada ujung daerah yang diperbanyak",
+        "Taq polimerase menyambung nukleotida pada cetakan",
+        "enzim restriksi memotong DNA menjadi potongan kecil",
+        "ikatan hidrogen putus dan DNA untai ganda terpisah"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pada suhu sekitar 94 sampai 95 °C ikatan hidrogen antarbasa putus sehingga DNA untai ganda terpisah menjadi untai tunggal yang dapat menjadi cetakan. Penempelan primer terjadi pada suhu lebih rendah (50 sampai 65 °C), dan pemanjangan oleh Taq polimerase pada sekitar 72 °C. PCR tidak memakai enzim restriksi."
+    },
+    {
+      "id": "17a-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "DNA polimerase yang dipakai pada PCR diambil dari bakteri air panas Thermus aquaticus. Alasannya adalah ....",
+      "opsi": [
+        "enzimnya tahan panas sehingga tidak rusak saat tahap denaturasi",
+        "bakteri ini paling mudah dibiakkan di laboratorium sekolah",
+        "enzimnya mampu memotong DNA pada urutan basa tertentu",
+        "enzimnya bekerja paling baik pada suhu sekitar 4 °C"
+      ],
+      "kunci": 0,
+      "pembahasan": "Setiap siklus PCR memanaskan campuran sampai sekitar 94 °C. Enzim dari Thermus aquaticus (Taq polimerase) tetap aktif setelah pemanasan itu, sehingga tidak perlu ditambahkan ulang setiap siklus. DNA polimerase biasa akan rusak pada suhu tersebut. Enzim yang memotong DNA pada urutan tertentu adalah enzim restriksi."
+    },
+    {
+      "id": "17a-26",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada elektroforesis gel, pita DNA yang bergerak paling jauh dari sumur adalah ....",
+      "opsi": [
+        "potongan DNA yang paling panjang",
+        "potongan DNA yang paling pendek",
+        "potongan DNA yang bermuatan positif",
+        "potongan DNA yang paling banyak jumlahnya"
+      ],
+      "kunci": 1,
+      "pembahasan": "DNA bermuatan negatif sehingga bergerak menuju kutub positif. Gel bekerja seperti saringan: potongan pendek lebih mudah menembus pori gel sehingga bergerak paling jauh, sedangkan potongan panjang tertinggal dekat sumur. Semua potongan DNA bermuatan negatif, dan jumlah salinan hanya memengaruhi tebal tipisnya pita."
+    },
+    {
+      "id": "17a-27",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sel hibridoma penghasil antibodi monoklonal merupakan hasil fusi antara ....",
+      "opsi": [
+        "limfosit B dan sel kanker mieloma",
+        "limfosit T dan sel darah merah",
+        "sel telur dan sel ambing domba",
+        "limfosit B dan sel bakteri E. coli"
+      ],
+      "kunci": 0,
+      "pembahasan": "Limfosit B mampu membuat antibodi spesifik tetapi tidak dapat membelah terus di luar tubuh, sedangkan sel mieloma dapat membelah terus-menerus. Fusi keduanya menghasilkan hibridoma yang membuat satu jenis antibodi dan dapat dibiakkan tanpa batas. Limfosit T tidak menghasilkan antibodi, dan fusi sel telur dengan inti sel ambing adalah teknik kloning."
+    },
+    {
+      "id": "17a-28",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Padi emas (Golden Rice) direkayasa secara genetik agar ....",
+      "opsi": [
+        "tanamannya menghasilkan protein yang meracuni larva hama",
+        "tanamannya mampu mengikat nitrogen langsung dari udara",
+        "tanamannya tumbuh cepat karena disisipi gen hormon hewan",
+        "berasnya membentuk beta-karoten, bahan pembentuk vitamin A"
+      ],
+      "kunci": 3,
+      "pembahasan": "Padi emas disisipi gen dari jagung dan bakteri tanah sehingga beras membentuk beta-karoten yang diubah tubuh menjadi vitamin A. Warna kuning keemasan berasal dari beta-karoten itu. Protein racun larva hama adalah ciri tanaman Bt, dan kemampuan mengikat nitrogen dimiliki bakteri Rhizobium."
+    },
+    {
+      "id": "17a-29",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada kultur jaringan, kalus dipindahkan ke medium yang kadar sitokininnya jauh lebih tinggi daripada auksin. Kalus tersebut cenderung membentuk ....",
+      "opsi": [
+        "akar",
+        "biji",
+        "tunas",
+        "bunga"
+      ],
+      "kunci": 2,
+      "pembahasan": "Rasio sitokinin terhadap auksin yang tinggi mendorong kalus membentuk tunas. Sebaliknya, kadar auksin yang lebih tinggi mendorong pembentukan akar, sedangkan kadar keduanya yang seimbang mempertahankan pertumbuhan kalus. Biji dan bunga tidak terbentuk langsung dari kalus di medium kultur."
+    },
+    {
+      "id": "17a-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebelum ditanam di medium, eksplan kultur jaringan direndam alkohol dan larutan pemutih encer. Tujuan utama langkah ini adalah ....",
+      "opsi": [
+        "merangsang sel eksplan membelah membentuk kalus dalam waktu singkat",
+        "membunuh mikroba di permukaan eksplan agar medium bergula tidak tercemar",
+        "menggantikan fungsi hormon auksin dan sitokinin di dalam medium",
+        "mengubah sel eksplan yang sudah tua menjadi sel yang totipoten"
+      ],
+      "kunci": 1,
+      "pembahasan": "Medium kultur jaringan mengandung gula, mineral, dan vitamin, sehingga jamur dan bakteri tumbuh jauh lebih cepat daripada eksplan bila medium tercemar. Sterilisasi permukaan eksplan dengan alkohol dan pemutih encer membunuh mikroba tersebut. Pembentukan kalus diatur hormon, dan totipotensi adalah sifat bawaan sel tumbuhan hidup, bukan hasil sterilisasi."
+    },
+    {
+      "id": "17a-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Gen insulin yang disisipkan ke bakteri berupa cDNA, bukan gen yang diambil langsung dari kromosom manusia. Alasannya adalah ....",
+      "opsi": [
+        "bakteri tidak dapat membuang intron, sedangkan cDNA dibuat dari mRNA sehingga sudah tanpa intron",
+        "cDNA lebih panjang daripada gen asli sehingga lebih mudah dipotong oleh enzim restriksi",
+        "gen dari kromosom manusia akan dihancurkan oleh DNA ligase yang terdapat di sel bakteri",
+        "cDNA masih mengandung intron yang diperlukan bakteri untuk menjalankan proses translasi"
+      ],
+      "kunci": 0,
+      "pembahasan": "Gen manusia mengandung intron yang dibuang saat pengolahan mRNA, sedangkan bakteri tidak memiliki perangkat untuk membuang intron. cDNA dibuat dari mRNA insulin dengan enzim transkriptase balik, sehingga sudah tanpa intron dan dapat langsung diterjemahkan bakteri. cDNA justru lebih pendek daripada gen asli karena intronnya sudah tidak ada."
+    },
+    {
+      "id": "17a-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada suatu percobaan PCR, suhu tahap penempelan primer keliru diatur menjadi 94 °C, sama dengan suhu denaturasi. Akibat yang paling mungkin adalah ....",
+      "opsi": [
+        "DNA bertambah lebih cepat karena Taq polimerase bekerja lebih aktif pada suhu itu",
+        "Taq polimerase rusak sehingga enzim harus ditambahkan ulang pada setiap siklus",
+        "primer tidak dapat menempel pada cetakan sehingga DNA target tidak bertambah",
+        "primer menempel di sembarang tempat sehingga terbentuk banyak potongan berbeda"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pada 94 °C ikatan hidrogen antara primer dan cetakan tidak stabil, sehingga primer tidak menempel. Tanpa primer, Taq polimerase tidak memiliki titik awal untuk menyambung nukleotida, sehingga DNA target tidak diperbanyak. Taq polimerase tahan suhu 94 °C, dan penempelan di sembarang tempat justru terjadi bila suhu penempelan terlalu rendah."
+    },
+    {
+      "id": "17a-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Banyak situs pengenalan enzim restriksi bersifat palindrom, artinya urutan pada satu untai (dibaca 5' ke 3') sama dengan urutan pada untai pasangannya (juga dibaca 5' ke 3'). Urutan berikut yang bersifat palindrom adalah ....",
+      "opsi": [
+        "AAGCTT",
+        "GAACTC",
+        "GATTAC",
+        "GGTACT"
+      ],
+      "kunci": 0,
+      "pembahasan": "Untai pasangan AAGCTT adalah TTCGAA (dibaca 3' ke 5'), yang bila dibaca 5' ke 3' menjadi AAGCTT, sama dengan untai pertama. Urutan ini adalah situs enzim HindIII. Untai pasangan GAACTC bila dibaca 5' ke 3' adalah GAGTTC, GATTAC menjadi GTAATC, dan GGTACT menjadi AGTACC, sehingga ketiganya tidak palindrom."
+    },
+    {
+      "id": "17a-34",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang kloning domba Dolly berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Dolly berhasil lahir dari percobaan penggabungan sel yang pertama kali dilakukan.",
+        "DNA mitokondria Dolly sebagian besar berasal dari sel telur domba berwajah hitam.",
+        "Induk pengganti menyumbang separuh DNA inti Dolly.",
+        "Inti sel yang dipakai berasal dari sel somatik, yaitu sel ambing domba dewasa."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena Dolly berhasil dari 277 percobaan penggabungan sel. Pernyataan (2) benar karena mitokondria terdapat di sitoplasma sel telur domba berwajah hitam. Pernyataan (3) salah karena induk pengganti hanya menyediakan rahim, tanpa menyumbang DNA. Pernyataan (4) benar; Dolly adalah mamalia pertama yang dikloning dari sel tubuh hewan dewasa."
+    },
+    {
+      "id": "17a-35",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang PCR dan elektroforesis berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "DNA bergerak menuju kutub negatif saat elektroforesis.",
+        "Pada tahap pemanjangan, primer menempel pada cetakan pada suhu sekitar 72 °C.",
+        "PCR memotong DNA pada urutan tertentu sehingga dihasilkan banyak fragmen.",
+        "Pita DNA pada gel terlihat setelah diwarnai pewarna yang berpendar di bawah sinar UV."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena DNA bermuatan negatif sehingga bergerak ke kutub positif. Pernyataan (2) salah karena primer menempel pada tahap penempelan (50 sampai 65 °C), sedangkan pada 72 °C Taq polimerase memanjangkan untai baru. Pernyataan (3) salah karena PCR memperbanyak DNA, bukan memotongnya; pemotongan dilakukan enzim restriksi. Pernyataan (4) benar."
+    },
+    {
+      "id": "17a-36",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Dalam pembuatan DNA rekombinan, gen sisipan dan plasmid dipotong dengan enzim restriksi yang sama.",
+      "alasan": "Setiap enzim restriksi dapat memotong DNA pada urutan basa mana pun.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar: pemotongan dengan enzim yang sama menghasilkan ujung-ujung yang cocok sehingga gen dan plasmid dapat disambung ligase. Alasan salah karena setiap enzim restriksi hanya memotong urutan basa tertentu, misalnya EcoRI pada GAATTC. Justru karena urutannya khas, enzim yang sama perlu dipakai pada kedua DNA."
+    },
+    {
+      "id": "17a-37",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Kultur meristem dapat menghasilkan bibit yang bebas virus.",
+      "alasan": "Kultur jaringan dikerjakan di dalam laminar air flow yang beraliran udara steril.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar: jaringan meristem di ujung tunas membelah sangat cepat dan biasanya belum dicapai virus, sehingga bibit yang tumbuh darinya bebas virus. Alasan juga benar. Namun alasan tidak menjelaskan pernyataan, karena laminar air flow hanya mencegah pencemaran jamur dan bakteri dari udara, bukan menghilangkan virus yang sudah ada di dalam jaringan tanaman."
+    },
+    {
+      "id": "17a-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Perhatikan langkah pembuatan antibodi monoklonal berikut.\n(1) Limfosit B difusikan dengan sel mieloma.\n(2) Mencit disuntik antigen.\n(3) Antibodi monoklonal dipanen dari kultur hibridoma.\n(4) Limfosit B diambil dari limpa mencit.\n(5) Hibridoma penghasil antibodi yang diinginkan diseleksi lalu dibiakkan.\nUrutan yang benar adalah ....",
+      "opsi": [
+        "(4), (2), (1), (5), (3)",
+        "(2), (1), (4), (5), (3)",
+        "(2), (4), (1), (5), (3)",
+        "(2), (4), (5), (1), (3)"
+      ],
+      "kunci": 2,
+      "pembahasan": "Mencit disuntik antigen lebih dulu agar limfosit B-nya membentuk antibodi terhadap antigen itu. Limfosit B kemudian diambil dari limpa dan difusikan dengan sel mieloma. Hibridoma yang terbentuk diseleksi untuk memperoleh sel penghasil antibodi yang diinginkan, lalu dibiakkan dan antibodinya dipanen. Limfosit B yang diambil sebelum penyuntikan belum membentuk antibodi terhadap antigen tersebut, dan seleksi hibridoma tidak dapat dilakukan sebelum fusi."
+    },
+    {
+      "id": "17a-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Plasmid sirkuler berukuran 8 kb memiliki satu situs EcoRI dan satu situs BamHI. Jarak terpendek antara kedua situs adalah 3 kb. Jika plasmid dipotong dengan kedua enzim sekaligus, fragmen yang dihasilkan adalah ....",
+      "opsi": [
+        "3 kb dan 5 kb",
+        "3 kb dan 8 kb",
+        "3 kb, 5 kb, dan 8 kb",
+        "4 kb dan 4 kb"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pada DNA sirkuler, dua potongan menghasilkan dua fragmen. Jarak terpendek antarsitus 3 kb, sehingga satu fragmen berukuran 3 kb dan fragmen lainnya 8 − 3 = 5 kb. Fragmen 8 kb hanya muncul bila plasmid dipotong satu enzim saja, karena potongan tunggal pada lingkaran menghasilkan satu fragmen linear."
+    },
+    {
+      "id": "17a-40",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pasangan produk bioteknologi modern dan cara pembuatannya berikut yang tepat adalah ....",
+      "opsi": [
+        "tomat Flavr Savr: tomat disisipi gen cry dari Bacillus thuringiensis",
+        "vaksin hepatitis B: ragi disisipi gen protein permukaan virus",
+        "padi emas: tanaman padi disisipi gen insulin dari manusia",
+        "antibodi monoklonal: limfosit B difusikan dengan sel E. coli"
+      ],
+      "kunci": 1,
+      "pembahasan": "Vaksin hepatitis B rekombinan dibuat oleh ragi yang disisipi gen protein permukaan virus, sehingga vaksin tidak mengandung virus utuh. Tomat Flavr Savr dibuat dengan menghambat gen pelunak buah, bukan dengan gen cry. Padi emas disisipi gen pembentuk beta-karoten, dan antibodi monoklonal dibuat dari fusi limfosit B dengan sel mieloma."
+    },
+    {
+      "id": "17a-41",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Satu sel E. coli yang membawa gen insulin membelah setiap 20 menit. Dalam kondisi ideal, jumlah sel setelah 4 jam adalah ....",
+      "opsi": [
+        "2.048",
+        "4.096",
+        "24",
+        "8.192"
+      ],
+      "kunci": 1,
+      "pembahasan": "Dalam 4 jam (240 menit) terjadi 240 ÷ 20 = 12 kali pembelahan. Setiap pembelahan menggandakan jumlah sel, sehingga jumlahnya 2¹² = 4.096 sel. Jawaban 24 didapat dari perkalian biasa 12 × 2, padahal pertumbuhan bakteri bersifat eksponensial; 2.048 dan 8.192 salah menghitung jumlah pembelahan."
+    },
+    {
+      "id": "17a-42",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Gen tahan herbisida dari tanaman produk rekayasa genetik dikhawatirkan menyebar ke gulma kerabat liarnya. Proses yang paling mungkin menyebabkan penyebaran itu adalah ....",
+      "opsi": [
+        "gulma menyerap gen dari sisa daun tanaman transgenik yang membusuk",
+        "herbisida memicu gulma membentuk sendiri gen tahan yang sama persis",
+        "gen terbawa air irigasi lalu masuk ke sel semua jenis tumbuhan di sana",
+        "serbuk sari tanaman transgenik menyerbuki kerabat liar yang masih dekat"
+      ],
+      "kunci": 3,
+      "pembahasan": "Gen dapat berpindah antartumbuhan melalui penyerbukan, sehingga serbuk sari tanaman transgenik dapat membuahi kerabat liar yang masih dapat disilangkan. Keturunannya membawa gen tahan herbisida. Gulma tidak menyerap gen dari daun membusuk, dan herbisida tidak memicu mutasi yang terarah; mutasi bersifat acak."
+    },
+    {
+      "id": "17a-43",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sampel darah di tempat kejadian dan sampel tiga tersangka dipotong enzim restriksi yang sama lalu dielektroforesis.\nTempat kejadian: pita 2,0 kb; 3,5 kb; 6,0 kb\nTersangka P: pita 2,0 kb; 3,5 kb; 5,0 kb\nTersangka Q: pita 2,0 kb; 3,5 kb; 6,0 kb\nTersangka R: pita 1,5 kb; 3,5 kb; 6,0 kb\nTersangka yang pola pitanya sama dan pita sampel tempat kejadian yang bergerak paling jauh dari sumur berturut-turut adalah ....",
+      "opsi": [
+        "Q; pita 6,0 kb",
+        "R; pita 1,5 kb",
+        "P; pita 2,0 kb",
+        "Q; pita 2,0 kb"
+      ],
+      "kunci": 3,
+      "pembahasan": "Hanya pola pita tersangka Q yang sama persis dengan sampel tempat kejadian (2,0; 3,5; dan 6,0 kb). Pita yang bergerak paling jauh dari sumur adalah potongan terpendek, yaitu 2,0 kb. Tersangka P dan R masing-masing hanya cocok pada dua pita, dan pita 6,0 kb justru bergerak paling dekat dengan sumur."
+    },
+    {
+      "id": "17a-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Gen sisipan 1 kb memiliki satu situs BamHI yang berjarak 0,2 kb dari ujung kirinya. Gen ini disisipkan pada satu-satunya situs EcoRI pada plasmid 5 kb. Plasmid itu juga memiliki satu situs BamHI yang berjarak 0,5 kb dari situs EcoRI. Gen dapat masuk dalam dua arah: arah I bila ujung kiri gen berdekatan dengan situs BamHI plasmid, dan arah II bila ujung kanan gen yang berdekatan. Jika gen masuk dengan arah II, potongan BamHI pada plasmid rekombinan menghasilkan fragmen ....",
+      "opsi": [
+        "0,7 kb dan 5,3 kb",
+        "1,3 kb dan 3,7 kb",
+        "1,3 kb dan 4,7 kb",
+        "0,5 kb, 1,0 kb, dan 4,5 kb"
+      ],
+      "kunci": 2,
+      "pembahasan": "Plasmid rekombinan berukuran 5 + 1 = 6 kb dan memiliki dua situs BamHI, sehingga terpotong menjadi dua fragmen. Pada arah II, ujung kanan gen berdekatan dengan situs BamHI plasmid, dan situs BamHI gen berjarak 1 − 0,2 = 0,8 kb dari ujung kanan. Jarak kedua situs = 0,8 + 0,5 = 1,3 kb, sehingga fragmen lainnya 6 − 1,3 = 4,7 kb. Fragmen 0,7 dan 5,3 kb adalah hasil arah I, sedangkan 3,7 kb muncul bila ukuran gen sisipan lupa ditambahkan."
+    },
+    {
+      "id": "17a-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Untuk menguji keberadaan gen cry pada jagung, dilakukan PCR dengan dua pasang primer sekaligus: primer gen cry (hasil 700 pb) dan primer gen asli jagung sebagai kontrol (hasil 300 pb). Hasil elektroforesis:\nSampel 1: pita 300 pb dan 700 pb\nSampel 2: pita 300 pb saja\nSampel 3: tidak ada pita\nKesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "sampel 1 transgenik, sampel 2 bukan transgenik, dan sampel 3 belum dapat disimpulkan",
+        "sampel 1 transgenik, sedangkan sampel 2 dan sampel 3 pasti bukan jagung transgenik",
+        "sampel 2 transgenik karena memiliki pita 300 pb, sedangkan sampel 1 bukan transgenik",
+        "sampel 3 paling murni karena tidak mengandung DNA asing maupun DNA jagung sama sekali"
+      ],
+      "kunci": 0,
+      "pembahasan": "Pita kontrol 300 pb membuktikan bahwa DNA jagung ada dan reaksi PCR berjalan. Sampel 1 memiliki pita kontrol dan pita gen cry, sehingga transgenik; sampel 2 hanya memiliki pita kontrol, sehingga bukan transgenik. Sampel 3 tidak memiliki pita kontrol, berarti reaksinya gagal atau DNA-nya rusak, sehingga tidak adanya pita 700 pb tidak dapat dijadikan bukti bahwa jagung itu bukan transgenik."
+    },
+    {
+      "id": "17a-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Kalus tembakau ditanam pada tiga medium dengan kadar hormon (mg/L) berbeda.\nMedium 1: auksin 2, sitokinin 0,2, membentuk akar\nMedium 2: auksin 1, sitokinin 1, kalus terus membesar\nMedium 3: auksin 0,2, sitokinin 2, membentuk tunas\nSeorang peneliti ingin memperoleh planlet lengkap dari kalus. Langkah yang paling tepat adalah ....",
+      "opsi": [
+        "membiarkan kalus tetap di medium 2 sampai planlet terbentuk",
+        "memindahkan kalus ke medium 1, lalu akarnya ke medium 2 saja",
+        "memindahkan kalus ke medium 3, lalu tunas yang terbentuk ke medium 1",
+        "memindahkan kalus ke medium tanpa hormon agar sel totipoten"
+      ],
+      "kunci": 2,
+      "pembahasan": "Planlet memerlukan tunas dan akar. Data menunjukkan rasio sitokinin tinggi (medium 3) membentuk tunas, dan rasio auksin tinggi (medium 1) membentuk akar, sehingga kalus dipindah ke medium 3 lalu tunasnya ke medium 1 untuk diakarkan. Medium 2 dengan rasio seimbang hanya memperbesar kalus tanpa diferensiasi. Sel kalus sudah totipoten; yang mengarahkan diferensiasinya adalah perbandingan hormon."
+    },
+    {
+      "id": "17a-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Empat tabung berisi larutan dan ditutup balon, lalu didiamkan 1 jam.\nTabung 1: larutan gula dan ragi roti, 30 °C\nTabung 2: air tanpa gula dan ragi roti, 30 °C\nTabung 3: larutan gula dan ragi roti, 4 °C\nTabung 4: larutan gula dan ragi roti yang telah direbus, 30 °C\nPasangan tabung yang tepat untuk membuktikan bahwa gas berasal dari aktivitas khamir hidup, bukan dari larutan gula itu sendiri, adalah ....",
+      "opsi": [
+        "tabung 1 dan tabung 4",
+        "tabung 1 dan tabung 2",
+        "tabung 1 dan tabung 3",
+        "tabung 2 dan tabung 4"
+      ],
+      "kunci": 0,
+      "pembahasan": "Tabung 1 dan tabung 4 sama-sama berisi gula pada 30 °C dan hanya berbeda pada keadaan ragi: hidup atau mati karena direbus. Jika hanya balon tabung 1 yang mengembang, gas pasti berasal dari khamir hidup. Pasangan tabung 1 dan 2 menguji perlunya gula, pasangan tabung 1 dan 3 menguji pengaruh suhu, sedangkan tabung 2 dan 4 berbeda pada dua variabel sekaligus."
+    },
+    {
+      "id": "17a-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah plasmid membawa gen tahan ampisilin (ampᴿ) dan gen tahan tetrasiklin (tetᴿ). Gen sisipan dimasukkan ke situs BamHI yang terletak di tengah gen tetᴿ. Setelah transformasi, bakteri ditumbuhkan pada medium ampisilin, lalu koloninya dicetak ulang ke medium tetrasiklin. Koloni yang membawa plasmid rekombinan adalah koloni yang ....",
+      "opsi": [
+        "tumbuh di medium ampisilin dan juga tumbuh di medium tetrasiklin",
+        "tidak tumbuh di medium ampisilin, tetapi tumbuh di medium tetrasiklin",
+        "tidak tumbuh di medium ampisilin maupun di medium tetrasiklin",
+        "tumbuh di medium ampisilin, tetapi tidak tumbuh di medium tetrasiklin"
+      ],
+      "kunci": 3,
+      "pembahasan": "Bakteri yang membawa plasmid, dengan atau tanpa sisipan, memiliki gen ampᴿ sehingga tumbuh di medium ampisilin; bakteri tanpa plasmid mati. Pada plasmid rekombinan, gen tetᴿ terputus oleh sisipan sehingga bakterinya tidak tahan tetrasiklin. Koloni yang tumbuh di kedua medium membawa plasmid tanpa sisipan. Prinsipnya sama dengan seleksi biru-putih, yaitu gen penanda yang rusak karena disisipi."
+    },
+    {
+      "id": "17a-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Gen sisipan dimasukkan ke situs kloning di dalam gen lacZ pada plasmid yang juga membawa gen tahan ampisilin. Hasil ligasi ditransformasikan ke E. coli yang semula peka ampisilin, lalu disebar pada medium berisi ampisilin dan X-gal. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Bakteri yang tidak menerima plasmid tidak membentuk koloni.",
+        "Koloni biru membawa plasmid yang menutup kembali tanpa sisipan.",
+        "Koloni putih membawa plasmid yang gen lacZ-nya terputus oleh sisipan.",
+        "Jika X-gal lupa ditambahkan, koloni pembawa plasmid rekombinan tidak dapat dibedakan dari koloni pembawa plasmid tanpa sisipan."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena bakteri tanpa plasmid tidak memiliki gen tahan ampisilin sehingga mati. Pernyataan (2) benar karena gen lacZ yang utuh menghasilkan enzim yang memecah X-gal menjadi warna biru. Pernyataan (3) benar karena sisipan memutus gen lacZ sehingga X-gal tidak dipecah. Pernyataan (4) benar karena warna biru hanya muncul bila ada X-gal; tanpa X-gal semua koloni yang tumbuh berwarna sama. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "17a-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "DNA mitokondria Dolly identik sepenuhnya dengan DNA mitokondria domba Finn Dorset pemberi inti.",
+      "alasan": "Mitokondria embrio hasil transfer inti seluruhnya berasal dari induk pengganti.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah: DNA mitokondria Dolly sebagian besar berasal dari sitoplasma sel telur domba berwajah hitam, bukan dari domba pemberi inti. Alasan juga salah karena induk pengganti hanya menyediakan rahim untuk perkembangan embrio dan tidak menyumbang mitokondria. Yang identik dengan domba Finn Dorset hanyalah DNA inti Dolly."
+    }
+  ]
+}

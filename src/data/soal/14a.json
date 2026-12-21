@@ -1,0 +1,674 @@
+{
+  "id": "14a",
+  "judul": "Jaringan dan Organ Tumbuhan",
+  "soal": [
+    {
+      "id": "14a-01",
+      "level": "OSK",
+      "teks": "Batang pohon mangga dari tahun ke tahun bertambah besar (diameternya bertambah), sedangkan batang jagung hampir tidak bertambah besar. Perbedaan ini terutama disebabkan oleh ....",
+      "opsi": [
+        "aktivitas meristem apikal di ujung batang yang hanya dimiliki batang mangga",
+        "jaringan epidermis batang mangga yang terus membelah setiap tahun",
+        "xilem batang jagung yang tidak dapat mengangkut air",
+        "aktivitas kambium pembuluh pada batang mangga yang tidak dimiliki batang jagung"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pertumbuhan membesar (sekunder) terjadi karena kambium pembuluh membentuk xilem sekunder ke arah dalam dan floem sekunder ke arah luar. Mangga adalah tumbuhan dikotil berkayu yang memiliki kambium, sedangkan jagung adalah monokotil yang tidak memiliki kambium di antara berkas pengangkutnya. Meristem apikal dimiliki keduanya dan berperan dalam pertumbuhan memanjang."
+    },
+    {
+      "id": "14a-02",
+      "level": "OSK",
+      "teks": "Pada penampang melintang sebuah batang muda terlihat berkas pengangkut yang tersebar tidak teratur, tidak terdapat kambium di antara xilem dan floem, dan tidak ada batas jelas antara korteks dan empulur. Batang tersebut paling mungkin berasal dari ....",
+      "opsi": [
+        "tanaman kacang tanah",
+        "tanaman jagung",
+        "tanaman bunga matahari",
+        "pohon jati"
+      ],
+      "kunci": 1,
+      "pembahasan": "Berkas pengangkut yang tersebar dan tanpa kambium adalah ciri batang monokotil seperti jagung. Batang dikotil (kacang tanah, bunga matahari, jati) memiliki berkas pengangkut yang tersusun melingkar dengan kambium di antara xilem dan floem, serta batas korteks dan empulur yang jelas."
+    },
+    {
+      "id": "14a-03",
+      "level": "OSK",
+      "teks": "Pada pagi hari yang cerah, ion K⁺ masuk ke dalam sel penjaga stomata. Akibat yang terjadi adalah ....",
+      "opsi": [
+        "air keluar dari sel penjaga sehingga stomata membuka",
+        "air masuk ke sel penjaga sehingga sel menggembung dan stomata menutup",
+        "air masuk ke sel penjaga sehingga sel menjadi turgid dan stomata membuka",
+        "air keluar dari sel penjaga sehingga sel mengendur dan celah stomata menutup"
+      ],
+      "kunci": 2,
+      "pembahasan": "Masuknya K⁺ menurunkan potensial air sel penjaga, sehingga air masuk secara osmosis dari sel di sekitarnya. Sel penjaga menjadi turgid dan melengkung karena dinding sel sisi celah lebih tebal, sehingga celah stomata membuka. Sel penjaga yang kehilangan air justru mengendur dan stomata menutup."
+    },
+    {
+      "id": "14a-04",
+      "level": "OSK",
+      "teks": "Kulit batang sebuah pohon dikerat melingkar (dibuang selebar 3 cm sampai kambium), tetapi kayunya tidak dirusak. Beberapa minggu kemudian, bagian kulit di atas keratan tampak membengkak. Penyebabnya adalah ....",
+      "opsi": [
+        "floem ikut terbuang sehingga hasil fotosintesis dari daun tertahan dan menumpuk di atas keratan",
+        "xilem ikut terbuang sehingga air dan mineral dari akar menumpuk di atas keratan",
+        "air dan mineral dari daun tidak dapat turun ke akar sehingga tertahan di atas keratan",
+        "akar membentuk zat makanan yang naik melalui kulit batang dan menumpuk di atas keratan"
+      ],
+      "kunci": 0,
+      "pembahasan": "Floem terletak di kulit batang sehingga ikut terbuang ketika kulit dikerat, sedangkan xilem berada di bagian kayu yang tidak dirusak. Gula hasil fotosintesis yang diangkut floem dari daun ke bawah tertahan dan menumpuk di atas keratan, sehingga bagian itu membengkak. Air tetap dapat naik melalui xilem, dan air tidak diangkut dari daun ke akar."
+    },
+    {
+      "id": "14a-05",
+      "level": "OSK",
+      "teks": "Sebuah bunga memiliki kelopak, benang sari, dan putik, tetapi tidak memiliki mahkota. Bunga tersebut tergolong ....",
+      "opsi": [
+        "bunga lengkap tetapi tidak sempurna",
+        "bunga lengkap dan sempurna",
+        "bunga sempurna tetapi tidak lengkap",
+        "bunga tidak lengkap dan tidak sempurna"
+      ],
+      "kunci": 2,
+      "pembahasan": "Bunga lengkap memiliki keempat bagian: kelopak, mahkota, benang sari, dan putik. Bunga sempurna cukup memiliki alat kelamin jantan (benang sari) dan betina (putik). Bunga ini tidak bermahkota sehingga tidak lengkap, tetapi memiliki benang sari dan putik sehingga sempurna. Istilah lengkap dan sempurna sering dianggap sama, padahal berbeda."
+    },
+    {
+      "id": "14a-06",
+      "level": "OSK",
+      "teks": "Dari sepotong kecil jaringan daun anggrek, laboratorium kultur jaringan dapat menumbuhkan ribuan tanaman anggrek baru yang utuh. Sifat sel tumbuhan yang mendasari teknik ini adalah ....",
+      "opsi": [
+        "totipotensi, yaitu kemampuan satu sel tumbuh menjadi tumbuhan utuh",
+        "plasmolisis, yaitu lepasnya membran sel dari dinding sel",
+        "dormansi, yaitu kemampuan sel beristirahat dalam waktu lama",
+        "diferensiasi, yaitu sel menjadi khusus dan tidak dapat membelah lagi"
+      ],
+      "kunci": 0,
+      "pembahasan": "Setiap sel tumbuhan hidup menyimpan seluruh informasi genetik untuk membentuk tumbuhan utuh. Pada medium dan hormon yang sesuai, sel dapat kembali membelah dan membentuk akar, batang, dan daun. Kemampuan ini disebut totipotensi. Diferensiasi justru proses sel menjadi khusus, sedangkan kultur jaringan memanfaatkan kemampuan sel untuk berdediferensiasi."
+    },
+    {
+      "id": "14a-07",
+      "level": "OSP",
+      "teks": "Air dari tanah diserap rambut akar lalu bergerak ke xilem akar. Sebagian air bergerak melalui dinding sel dan ruang antarsel (jalur apoplas). Pada lapisan tertentu, air harus masuk ke dalam sitoplasma sel (jalur simplas) karena dinding selnya mengandung pita Kaspari. Lapisan tersebut dan urutan jaringan yang dilalui air adalah ....",
+      "opsi": [
+        "perisikel; epidermis → endodermis → korteks → perisikel → xilem",
+        "endodermis; epidermis → korteks → endodermis → perisikel → xilem",
+        "korteks; epidermis → perisikel → korteks → endodermis → xilem",
+        "endodermis; epidermis → korteks → perisikel → endodermis → xilem"
+      ],
+      "kunci": 1,
+      "pembahasan": "Air masuk melalui epidermis (rambut akar), menyeberangi korteks, lalu sampai di endodermis. Dinding sel endodermis memiliki pita Kaspari dari suberin yang kedap air, sehingga air harus melewati membran dan sitoplasma sel endodermis. Dengan cara ini sel dapat menyaring zat yang masuk. Setelah itu air melewati perisikel dan masuk ke xilem. Perisikel terletak di dalam endodermis, bukan di luarnya."
+    },
+    {
+      "id": "14a-08",
+      "level": "OSP",
+      "teks": "Seorang siswa menanam potongan jaringan tembakau pada empat medium kultur dengan kadar hormon berbeda.\nMedium 1: auksin 2,0 mg/L, sitokinin 0,2 mg/L\nMedium 2: auksin 0,2 mg/L, sitokinin 2,0 mg/L\nMedium 3: auksin 1,0 mg/L, sitokinin 1,0 mg/L\nMedium 4: tanpa auksin dan sitokinin\nMedium yang paling tepat untuk merangsang pembentukan akar adalah ....",
+      "opsi": [
+        "medium 2",
+        "medium 3",
+        "medium 4",
+        "medium 1"
+      ],
+      "kunci": 3,
+      "pembahasan": "Arah pertumbuhan jaringan dalam kultur ditentukan oleh perbandingan auksin dan sitokinin. Perbandingan auksin terhadap sitokinin yang tinggi merangsang pembentukan akar, perbandingan yang rendah (sitokinin lebih banyak) merangsang pembentukan tunas, dan perbandingan seimbang cenderung menghasilkan kalus. Medium 1 memiliki auksin 10 kali sitokinin, sehingga paling tepat untuk akar."
+    },
+    {
+      "id": "14a-09",
+      "level": "OSP",
+      "teks": "Daun teratai mengapung di permukaan air dan memiliki stomata hampir seluruhnya di permukaan atas daun, berbeda dengan kebanyakan tumbuhan darat yang stomatanya lebih banyak di permukaan bawah. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "Permukaan bawah daun menempel pada air, jadi pertukaran gas dengan udara hanya mungkin di permukaan atas",
+        "Teratai perlu mengurangi penguapan sehingga stomata ditempatkan di permukaan atas yang terkena cahaya",
+        "Stomata di permukaan atas membantu teratai menyerap air hujan dan embun dari udara secara langsung ke daun",
+        "Permukaan atas teratai lebih teduh sehingga stomata lebih aman dari cahaya"
+      ],
+      "kunci": 0,
+      "pembahasan": "Permukaan bawah daun teratai bersentuhan dengan air, sehingga stomata di sana tidak dapat bertukar gas dengan udara. Stomata di permukaan atas memungkinkan CO₂ masuk dan O₂ serta uap air keluar. Teratai tidak kekurangan air sehingga tidak perlu menekan penguapan; tumbuhan darat menempatkan stomata di bawah justru untuk mengurangi penguapan."
+    },
+    {
+      "id": "14a-10",
+      "level": "OSP",
+      "teks": "Seorang siswa mengamati sayatan epidermis bawah daun dengan mikroskop. Diameter bidang pandang adalah 0,5 mm dan di dalamnya terhitung 40 stomata. Kerapatan stomata daun tersebut adalah sekitar ....",
+      "opsi": [
+        "51 stomata per mm²",
+        "80 stomata per mm²",
+        "160 stomata per mm²",
+        "204 stomata per mm²"
+      ],
+      "kunci": 3,
+      "pembahasan": "Luas bidang pandang = π r² dengan r = 0,25 mm, yaitu 3,14 × 0,0625 ≈ 0,196 mm². Kerapatan = 40 ÷ 0,196 ≈ 204 stomata per mm². Nilai 51 diperoleh jika diameter dipakai sebagai jari-jari, 80 jika jumlah stomata dibagi diameter, dan 160 jika luas dihitung sebagai diameter kuadrat tanpa π."
+    },
+    {
+      "id": "14a-11",
+      "level": "OSP",
+      "teks": "Grafik berikut menunjukkan lebar lingkaran tahun sebuah pohon dari daerah dengan musim hujan dan kemarau yang jelas, setiap tahun membentuk satu lingkaran. Tahun-tahun yang kemungkinan besar mengalami kemarau panjang dan alasannya adalah ....",
+      "opsi": [
+        "2012 dan 2017, karena lingkaran yang lebar menunjukkan sel xilem membesar saat kemarau",
+        "2015 dan 2019, karena kekurangan air membuat kambium membentuk lebih sedikit sel xilem",
+        "2015 dan 2019, karena floem berhenti mengangkut air sehingga xilem tidak terbentuk",
+        "2012 dan 2017, karena kambium paling aktif saat kemarau"
+      ],
+      "kunci": 1,
+      "pembahasan": "Lebar lingkaran tahun menunjukkan banyaknya xilem yang dibentuk kambium dalam setahun. Saat air cukup, kambium aktif membentuk banyak sel berukuran besar sehingga lingkarannya lebar. Pada tahun 2015 dan 2019 lingkarannya sangat sempit, menunjukkan pertumbuhan terhambat karena kekeringan. Floem tidak mengangkut air, dan kambium justru kurang aktif saat kemarau.",
+      "gambar": {
+        "file": "14a-11.png",
+        "alt": "Diagram batang lebar lingkaran tahun dari 2010 sampai 2021, sebagian besar sekitar 4 mm, tetapi tahun 2015 sekitar 1,6 mm dan 2019 sekitar 1,9 mm"
+      }
+    },
+    {
+      "id": "14a-12",
+      "level": "OSP",
+      "teks": "Akar cabang tumbuh dari bagian dalam akar utama lalu menembus korteks dan epidermis keluar. Jaringan asal akar cabang tersebut adalah ....",
+      "opsi": [
+        "epidermis",
+        "korteks",
+        "perisikel",
+        "endodermis"
+      ],
+      "kunci": 2,
+      "pembahasan": "Akar cabang dibentuk oleh sel-sel perisikel (perikambium), lapisan paling luar silinder pusat yang tetap mampu membelah. Karena berasal dari dalam (endogen), akar cabang harus menembus endodermis, korteks, dan epidermis untuk keluar. Epidermis akar hanya membentuk rambut akar, sedangkan korteks berfungsi sebagai tempat penyimpanan dan jalur air."
+    },
+    {
+      "id": "14a-13",
+      "level": "OSN",
+      "teks": "Peneliti mengukur kadar ion K⁺ di dalam sel penjaga dan lebar celah stomata pada daun yang disinari cahaya terang.\nTanpa perlakuan: K⁺ tinggi, celah 8 µm\nDiberi hormon asam absisat (ABA): K⁺ rendah, celah 1 µm\nTumbuhan yang kekeringan diketahui menghasilkan ABA dalam jumlah besar. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "ABA menyebabkan K⁺ keluar sehingga air masuk ke sel penjaga, sel menggembung, dan stomata menutup",
+        "ABA menebalkan dinding sel penjaga sehingga celah stomata tertutup walaupun sel penjaga tetap turgid dan K⁺ tetap tinggi",
+        "ABA menghentikan fotosintesis di sel penjaga sehingga ion K⁺ terurai, air menguap, dan stomata menutup",
+        "ABA membuat K⁺ keluar dari sel penjaga, air ikut keluar, sel mengendur, dan stomata menutup sehingga air dihemat"
+      ],
+      "kunci": 3,
+      "pembahasan": "Dengan ABA, K⁺ di sel penjaga turun. Berkurangnya zat terlarut menaikkan potensial air sel penjaga, sehingga air keluar secara osmosis, sel kehilangan turgor, dan celah menutup. Bagi tumbuhan yang kekeringan, penutupan stomata mengurangi penguapan. Air bergerak menuju tempat yang kadar zat terlarutnya lebih tinggi, jadi air tidak mungkin masuk ketika K⁺ keluar, dan ion K⁺ tidak dapat terurai."
+    },
+    {
+      "id": "14a-14",
+      "level": "OSN",
+      "teks": "Sebuah ranting berdaun dipasang pada potometer. Pergeseran gelembung udara di dalam pipa kapiler diukur pada dua kondisi: I tanpa angin dan II diberi angin dari kipas, seperti grafik berikut. Diameter dalam pipa kapiler 1,0 mm. Laju penyerapan air ranting pada kondisi II adalah sekitar ....",
+      "opsi": [
+        "14,1 mm³/menit",
+        "4,5 mm³/menit",
+        "3,5 mm³/menit",
+        "1,6 mm³/menit"
+      ],
+      "kunci": 2,
+      "pembahasan": "Dari grafik, gelembung pada kondisi II bergeser 45 mm dalam 10 menit, yaitu 4,5 mm/menit. Volume air = luas penampang × panjang = π × (0,5 mm)² × 4,5 mm/menit ≈ 3,5 mm³/menit. Nilai 14,1 diperoleh jika diameter dipakai sebagai jari-jari, 4,5 jika lupa mengalikan luas penampang, dan 1,6 adalah laju kondisi I. Angin menyingkirkan uap air di sekitar daun sehingga penguapan dan penyerapan air meningkat.",
+      "gambar": {
+        "file": "14a-14.png",
+        "alt": "Grafik jarak pergeseran gelembung potometer terhadap waktu: garis I mencapai 20 mm dan garis II mencapai 45 mm pada menit ke-10"
+      }
+    },
+    {
+      "id": "14a-15",
+      "level": "OSN",
+      "teks": "Sebuah perkebunan pisang seluas ratusan hektare ditanami bibit hasil kultur jaringan yang berasal dari satu tanaman induk unggul. Beberapa tahun kemudian jamur Fusarium menyerang dan hampir seluruh tanaman layu dan mati dalam waktu singkat. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "Kultur jaringan menghasilkan tanaman tanpa jaringan pengangkut yang sempurna sehingga mudah layu saat diserang",
+        "Seluruh tanaman identik secara genetik sehingga tidak ada individu yang memiliki ketahanan berbeda terhadap jamur",
+        "Hormon dari medium kultur tersisa di dalam jaringan tanaman dan memicu pertumbuhan jamur Fusarium",
+        "Tanaman hasil kultur jaringan tidak dapat berfotosintesis dengan baik sehingga tumbuh lemah dan mudah sakit"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kultur jaringan menghasilkan klon yang sifat genetiknya sama dengan induknya. Keseragaman ini menguntungkan untuk mutu panen, tetapi menjadi kelemahan karena jika satu tanaman rentan terhadap penyakit, semua tanaman sama rentannya. Pada populasi yang beragam secara genetik, biasanya ada sebagian individu yang tahan. Tanaman hasil kultur jaringan tetap memiliki jaringan pengangkut dan dapat berfotosintesis normal."
+    },
+    {
+      "id": "14a-16",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Ciri sel jaringan meristem yang tepat adalah ....",
+      "opsi": [
+        "berukuran kecil, berdinding tipis, berinti besar, dan bervakuola kecil",
+        "berukuran besar, berdinding tebal, berinti kecil, dan bervakuola besar",
+        "sel mati berdinding lignin yang berongga di bagian tengahnya",
+        "tersusun renggang dengan banyak ruang antarsel berisi udara"
+      ],
+      "kunci": 0,
+      "pembahasan": "Sel meristem kecil, berdinding tipis, tersusun rapat, bersitoplasma pekat dengan inti besar, dan vakuolanya kecil atau belum ada, karena seluruh energinya dipakai untuk membelah. Sel mati berdinding lignin adalah ciri sklerenkim atau trakea. Ruang antarsel berisi udara adalah ciri aerenkim, bukan meristem."
+    },
+    {
+      "id": "14a-17",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Rumput di lapangan sekolah dipangkas setiap minggu dengan mesin, tetapi selalu tumbuh kembali. Jaringan yang paling berperan dalam pertumbuhan kembali tersebut adalah ....",
+      "opsi": [
+        "meristem apikal di ujung daun yang terpotong",
+        "kambium vaskuler yang membesarkan batang",
+        "meristem interkalar di pangkal ruas",
+        "kambium gabus yang membentuk lapisan pelindung"
+      ],
+      "kunci": 2,
+      "pembahasan": "Rumput memiliki meristem interkalar di pangkal ruas dan pelepah daun yang tidak ikut terpangkas, sehingga daun dapat memanjang kembali. Ujung daun yang membawa bagian atas sudah terpotong, jadi pertumbuhan tidak berasal dari ujung. Rumput adalah monokotil yang umumnya tidak memiliki kambium."
+    },
+    {
+      "id": "14a-18",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Sebuah paku ditancapkan pada batang pohon mangga muda setinggi 1 m dari tanah. Lima tahun kemudian pohon itu tumbuh 3 m lebih tinggi. Letak paku tersebut dari tanah sekarang adalah sekitar ....",
+      "opsi": [
+        "4 m",
+        "1 m",
+        "2,5 m",
+        "3 m"
+      ],
+      "kunci": 1,
+      "pembahasan": "Pertumbuhan memanjang hanya terjadi di daerah dekat ujung batang oleh meristem apikal, sedangkan bagian batang yang sudah dewasa tidak memanjang lagi. Karena itu paku tetap berada sekitar 1 m dari tanah. Jawaban 4 m muncul dari anggapan keliru bahwa seluruh batang ikut memanjang."
+    },
+    {
+      "id": "14a-19",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "\"Benang\" yang dapat ditarik dari tangkai daun seledri tersusun atas jaringan penguat yang selnya hidup dan dindingnya menebal tidak merata di sudut-sudut sel. Jaringan tersebut adalah ....",
+      "opsi": [
+        "sklerenkim",
+        "parenkim",
+        "epidermis",
+        "kolenkim"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kolenkim adalah jaringan penguat yang selnya hidup dengan penebalan selulosa dan pektin di sudut sel, sehingga kuat tetapi lentur. Jaringan ini terdapat pada organ muda seperti tangkai daun seledri. Sklerenkim juga penguat, tetapi selnya umumnya mati dengan dinding berlignin yang tebal merata."
+    },
+    {
+      "id": "14a-20",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Tangkai daun eceng gondok menggelembung dan ringan sehingga tumbuhan ini dapat mengapung di permukaan air. Jaringan yang menyebabkan hal tersebut adalah ....",
+      "opsi": [
+        "parenkim penimbun",
+        "parenkim air",
+        "parenkim udara (aerenkim)",
+        "sklerenkim serabut"
+      ],
+      "kunci": 2,
+      "pembahasan": "Aerenkim adalah parenkim dengan ruang antarsel besar berisi udara, sehingga organ menjadi ringan dan dapat mengapung. Parenkim penimbun menyimpan pati, dan parenkim air menyimpan air seperti pada lidah buaya. Sklerenkim justru membuat organ keras dan berat."
+    },
+    {
+      "id": "14a-21",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Unsur pengangkut xilem (trakea dan trakeid) pada tumbuhan dewasa merupakan sel mati. Keuntungan keadaan ini bagi pengangkutan air adalah ....",
+      "opsi": [
+        "isi selnya hilang sehingga menjadi pipa kosong yang lancar dialiri air",
+        "sel mati dapat membelah lebih cepat untuk membentuk xilem baru",
+        "sel mati menghasilkan gula yang ikut terangkut bersama aliran air",
+        "sel mati memiliki pelat tapis untuk menyaring air dari dalam tanah"
+      ],
+      "kunci": 0,
+      "pembahasan": "Setelah dinding berlignin terbentuk, isi sel trakea dan trakeid hilang sehingga terbentuk saluran kosong yang tidak menghalangi aliran air. Sel mati tidak dapat membelah dan tidak menghasilkan gula. Pelat tapis adalah ciri pembuluh tapis pada floem, bukan xilem."
+    },
+    {
+      "id": "14a-22",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Duri pada batang mawar mudah dipatahkan dan tidak mengandung berkas pengangkut. Duri mawar merupakan ....",
+      "opsi": [
+        "modifikasi daun, seperti duri yang terdapat pada kaktus",
+        "modifikasi batang, seperti duri yang terdapat pada jeruk",
+        "trikoma, rambut halus yang tersusun dari satu sel epidermis",
+        "emergensia, tonjolan dari epidermis dan jaringan di bawahnya"
+      ],
+      "kunci": 3,
+      "pembahasan": "Duri mawar adalah emergensia, yaitu tonjolan yang dibentuk epidermis bersama jaringan di bawahnya, sehingga mudah dipatahkan dan tidak berisi berkas pengangkut. Duri kaktus adalah modifikasi daun yang berhubungan dengan berkas pengangkut. Trikoma jauh lebih kecil dan hanya berasal dari sel epidermis."
+    },
+    {
+      "id": "14a-23",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada ujung batang, meristem primer terbagi menjadi protoderm, meristem dasar, dan prokambium. Protoderm akan berkembang menjadi ....",
+      "opsi": [
+        "korteks dan empulur di bagian dalam batang",
+        "epidermis beserta stomata dan trikomanya",
+        "xilem primer dan floem primer pada berkas",
+        "kambium gabus beserta lapisan periderm"
+      ],
+      "kunci": 1,
+      "pembahasan": "Protoderm (dermatogen) adalah lapisan terluar yang berkembang menjadi epidermis dan derivatnya, seperti stomata, trikoma, dan rambut akar. Meristem dasar membentuk korteks dan empulur, sedangkan prokambium membentuk xilem primer, floem primer, dan kambium vaskuler. Kambium gabus baru terbentuk saat pertumbuhan sekunder."
+    },
+    {
+      "id": "14a-24",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Saat dikunyah, daging buah pir terasa sedikit berpasir. Butiran tersebut adalah sel yang dindingnya tebal dan berlignin, yaitu ....",
+      "opsi": [
+        "sklereid (sel batu)",
+        "kolenkim sudut",
+        "parenkim penimbun",
+        "trikoma kelenjar"
+      ],
+      "kunci": 0,
+      "pembahasan": "Butiran berpasir pada buah pir adalah sklereid atau sel batu, yaitu sklerenkim pendek dengan dinding tebal berlignin. Kolenkim tidak berlignin dan selnya hidup, sedangkan parenkim penimbun berdinding tipis. Trikoma terdapat di permukaan, bukan di dalam daging buah."
+    },
+    {
+      "id": "14a-25",
+      "level": "OSK",
+      "tipe": "pg",
+      "teks": "Pada kulit batang pohon yang sudah tua terlihat bintik-bintik menonjol yang disebut lentisel. Fungsi lentisel adalah ....",
+      "opsi": [
+        "tempat keluarnya getah untuk melindungi batang dari hama",
+        "tempat masuknya air hujan ke dalam xilem batang",
+        "tempat pertukaran gas antara jaringan batang dan udara",
+        "tempat tumbuhnya akar cabang dari dalam batang"
+      ],
+      "kunci": 2,
+      "pembahasan": "Lentisel adalah bagian periderm tempat sel gabus tersusun longgar, sehingga udara dapat keluar masuk ke jaringan hidup di dalam batang. Lapisan gabus lainnya kedap gas karena dindingnya bersuberin. Lentisel tidak berfungsi memasukkan air, dan akar cabang tumbuh dari perisikel akar."
+    },
+    {
+      "id": "14a-26",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang jaringan pengangkut berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Xilem mengangkut air dan ion mineral dari akar ke daun.",
+        "Pembuluh tapis adalah sel mati yang tidak memiliki sitoplasma.",
+        "Floem dapat mengangkut sukrosa ke atas maupun ke bawah.",
+        "Trakea adalah sel hidup yang memiliki inti besar."
+      ],
+      "kunci": 1,
+      "pembahasan": "Pernyataan (1) benar karena xilem mengangkut air dan mineral satu arah ke atas. Pernyataan (2) salah karena pembuluh tapis adalah sel hidup walaupun kehilangan inti, dan dibantu sel pengiring. Pernyataan (3) benar karena floem mengangkut dari sumber ke lubuk, ke atas maupun ke bawah. Pernyataan (4) salah karena trakea adalah sel mati tanpa isi. Jadi yang benar (1) dan (3)."
+    },
+    {
+      "id": "14a-27",
+      "level": "OSK",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang epidermis dan derivatnya berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Rambut akar adalah tonjolan sel epidermis akar.",
+        "Sel penjaga stomata memiliki kloroplas.",
+        "Trikoma termasuk derivat epidermis.",
+        "Stomata selalu hanya terdapat di permukaan bawah daun."
+      ],
+      "kunci": 0,
+      "pembahasan": "Pernyataan (1) benar karena rambut akar bukan sel tersendiri, melainkan perpanjangan sel epidermis. Pernyataan (2) benar karena sel penjaga berbeda dari sel epidermis biasa dan memiliki kloroplas. Pernyataan (3) benar karena trikoma adalah rambut yang tumbuh dari epidermis. Pernyataan (4) salah karena banyak daun memiliki stomata di kedua permukaan, dan daun teratai justru di permukaan atas. Jadi yang benar (1), (2), dan (3)."
+    },
+    {
+      "id": "14a-28",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Bibit yang dicabut dengan kasar dari persemaian sering layu setelah dipindahkan.",
+      "alasan": "Banyak rambut akar putus sehingga luas permukaan penyerapan air berkurang.",
+      "kunci": 0,
+      "pembahasan": "Pernyataan benar karena bibit yang dicabut kasar sering layu beberapa hari setelah ditanam. Alasan benar karena rambut akar halus mudah putus, padahal penyerapan air terbesar terjadi di daerah rambut akar. Hilangnya rambut akar membuat penyerapan air tidak dapat mengimbangi penguapan, jadi alasan menjelaskan pernyataan."
+    },
+    {
+      "id": "14a-29",
+      "level": "OSK",
+      "tipe": "sebab",
+      "teks": "Batang pohon kelapa terus bertambah besar setiap tahun karena aktivitas kambium.",
+      "alasan": "Kelapa termasuk tumbuhan monokotil.",
+      "kunci": 3,
+      "pembahasan": "Pernyataan salah karena kelapa tidak memiliki kambium; batangnya sudah lebar sejak muda berkat meristem penebalan primer di dekat pucuk, lalu diameternya hampir tidak bertambah. Alasan benar karena kelapa memang monokotil. Sifat monokotil inilah yang menunjukkan bahwa kelapa umumnya tidak mengalami pertumbuhan sekunder."
+    },
+    {
+      "id": "14a-30",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Kambium vaskuler pada batang pohon membelah ke arah dalam dan ke arah luar. Sebagian besar batang pohon yang sudah tua berupa kayu karena ....",
+      "opsi": [
+        "kambium hanya membentuk xilem dan tidak pernah membentuk floem sama sekali",
+        "floem sekunder berubah menjadi xilem sekunder setelah berumur beberapa tahun",
+        "kambium gabus membentuk kayu ke arah dalam batang sepanjang tahun",
+        "kambium membentuk xilem sekunder jauh lebih banyak daripada floem sekunder"
+      ],
+      "kunci": 3,
+      "pembahasan": "Kambium membentuk xilem sekunder (kayu) ke dalam dan floem sekunder ke luar, tetapi xilem yang dibentuk jauh lebih banyak. Floem lama juga terdesak dan hancur di bagian kulit, sehingga sebagian besar batang berupa kayu. Kambium tetap membentuk floem, dan kambium gabus membentuk gabus, bukan kayu."
+    },
+    {
+      "id": "14a-31",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada penampang melintang sebuah akar terlihat xilem berbentuk bintang dengan 4 lengan di pusat, floem terletak di antara lengan-lengan xilem, dan tidak terdapat empulur. Kesimpulan yang tepat adalah ....",
+      "opsi": [
+        "akar monokotil dengan berkas pengangkut tipe radial",
+        "akar dikotil dengan berkas pengangkut tipe radial",
+        "akar dikotil dengan berkas pengangkut kolateral terbuka",
+        "akar monokotil dengan berkas pengangkut kolateral tertutup"
+      ],
+      "kunci": 1,
+      "pembahasan": "Xilem dan floem yang berselang-seling pada jari-jari berbeda adalah tipe radial, yang khas untuk akar. Jumlah lengan xilem sedikit (4) dan tidak ada empulur menunjukkan akar dikotil, sedangkan akar monokotil umumnya memiliki banyak lengan xilem dan empulur yang lebar. Tipe kolateral terdapat pada batang."
+    },
+    {
+      "id": "14a-32",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada suatu tanaman, pita Kaspari di endodermis akarnya rusak karena kelainan genetik. Jika tanaman ini tumbuh di tanah yang banyak mengandung ion Na⁺, akibat yang paling mungkin adalah ....",
+      "opsi": [
+        "air sama sekali tidak dapat masuk ke dalam xilem akar tanaman itu",
+        "ion Na⁺ tertahan di epidermis sehingga tidak dapat masuk ke korteks",
+        "ion Na⁺ lebih mudah masuk ke xilem lewat dinding sel tanpa disaring",
+        "akar berhenti membentuk rambut akar karena kekurangan zat suberin"
+      ],
+      "kunci": 2,
+      "pembahasan": "Pita Kaspari menyumbat jalur apoplas di endodermis, sehingga zat harus melewati membran sel yang dapat memilih ion. Tanpa pita Kaspari, ion Na⁺ dapat mengalir lewat dinding sel langsung ke xilem tanpa disaring. Air justru tetap dapat masuk, bahkan lebih mudah, dan pita Kaspari tidak berhubungan dengan pembentukan rambut akar."
+    },
+    {
+      "id": "14a-33",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada penampang batang labu kuning terlihat floem di sisi luar dan sisi dalam xilem, dengan kambium di antara xilem dan floem sisi luar. Tipe berkas pengangkut tersebut adalah ....",
+      "opsi": [
+        "bikolateral",
+        "kolateral tertutup",
+        "konsentris amfikribral",
+        "radial"
+      ],
+      "kunci": 0,
+      "pembahasan": "Berkas bikolateral memiliki floem di sisi luar dan sisi dalam xilem, dan khas pada suku labu-labuan (Cucurbitaceae). Kolateral tertutup hanya memiliki floem di sisi luar tanpa kambium, seperti batang jagung. Amfikribral memiliki xilem di tengah yang dikelilingi floem, sedangkan radial terdapat pada akar muda."
+    },
+    {
+      "id": "14a-34",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Sebuah pohon besar yang bagian tengah batangnya sudah lapuk dan berongga ternyata tetap hidup dan berdaun lebat. Penjelasan yang paling tepat adalah ....",
+      "opsi": [
+        "bagian tengah batang adalah floem yang tidak lagi diperlukan oleh pohon dewasa",
+        "kayu gubal di bagian luar masih mengangkut air, sedangkan kayu teras tidak lagi",
+        "air dapat naik dengan mudah melalui rongga kosong di bagian tengah batang",
+        "pohon dewasa memperoleh air dari daun sehingga tidak lagi memerlukan xilem"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kayu teras di bagian tengah sudah tidak mengangkut air; yang masih aktif mengangkut adalah kayu gubal di lingkaran-lingkaran terluar. Selama kayu gubal, kambium, dan floem di kulit batang utuh, pohon tetap hidup. Bagian tengah batang adalah xilem tua, bukan floem, dan rongga kosong tidak dapat mengangkut air ke atas."
+    },
+    {
+      "id": "14a-35",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Penampang batang sebuah pohon jati menunjukkan 24 pita terang dan 24 pita gelap yang tersusun berselang-seling. Jari-jari batang 12 cm. Umur pohon dan rata-rata pertambahan jari-jari per tahun adalah ....",
+      "opsi": [
+        "48 tahun; 0,25 cm per tahun",
+        "24 tahun; 1 cm per tahun",
+        "12 tahun; 1 cm per tahun",
+        "24 tahun; 0,5 cm per tahun"
+      ],
+      "kunci": 3,
+      "pembahasan": "Satu lingkaran tahun terdiri atas sepasang pita, yaitu satu pita terang (kayu awal) dan satu pita gelap (kayu akhir), jadi 24 pasang berarti 24 tahun. Pertambahan jari-jari = 12 cm ÷ 24 tahun = 0,5 cm per tahun. Jawaban 48 tahun menghitung setiap pita sebagai satu tahun, sedangkan 1 cm per tahun adalah pertambahan diameter."
+    },
+    {
+      "id": "14a-36",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Media Murashige-Skoog untuk kultur jaringan diberi sukrosa sekitar 30 g/L. Alasan penambahan sukrosa adalah ....",
+      "opsi": [
+        "sukrosa berfungsi sebagai pemadat media agar eksplan tidak tenggelam ke dasar",
+        "sukrosa mengatur perbandingan auksin dan sitokinin di dalam media kultur",
+        "eksplan belum mampu berfotosintesis dengan baik sehingga perlu sumber energi",
+        "sukrosa membunuh bakteri dan jamur yang mencemari media kultur jaringan"
+      ],
+      "kunci": 2,
+      "pembahasan": "Potongan jaringan di dalam botol belum memiliki daun yang berfotosintesis dengan baik, sehingga memerlukan gula sebagai sumber energi dan bahan pembangun. Pemadat media adalah agar, bukan sukrosa. Gula justru dapat menjadi makanan bakteri dan jamur, sehingga sterilisasi sangat penting."
+    },
+    {
+      "id": "14a-37",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Untuk mendapatkan bibit kentang yang bebas virus dari tanaman induk yang sudah terinfeksi, bagian yang paling tepat dipakai sebagai eksplan adalah ....",
+      "opsi": [
+        "ujung meristem pucuk, karena virus belum menyebar ke sel yang paling muda",
+        "potongan daun tua, karena daun tua sudah kebal terhadap serangan virus",
+        "potongan umbi, karena umbi menyimpan banyak cadangan makanan bagi eksplan",
+        "potongan batang berkayu, karena selnya sudah mati sehingga tidak berisi virus"
+      ],
+      "kunci": 0,
+      "pembahasan": "Virus menyebar melalui jaringan pengangkut, sedangkan sel paling muda di ujung meristem belum dicapai virus. Karena itu kultur ujung meristem menghasilkan bibit bebas virus. Daun tua dan umbi dari tanaman terinfeksi justru mengandung virus, dan sel mati tidak dapat ditumbuhkan menjadi tanaman."
+    },
+    {
+      "id": "14a-38",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Pada satu bidang pandang sayatan epidermis daun terhitung 40 stomata dan 160 sel epidermis lain. Indeks stomata daun tersebut adalah ....",
+      "opsi": [
+        "25%",
+        "80%",
+        "4%",
+        "20%"
+      ],
+      "kunci": 3,
+      "pembahasan": "Indeks stomata = jumlah stomata ÷ (jumlah stomata + jumlah sel epidermis lain) × 100% = 40 ÷ (40 + 160) × 100% = 20%. Jawaban 25% diperoleh jika stomata hanya dibagi jumlah sel epidermis lain (40 ÷ 160). Nilai 80% adalah persentase sel epidermis lain."
+    },
+    {
+      "id": "14a-39",
+      "level": "OSP",
+      "tipe": "pg",
+      "teks": "Penampang daun oleander menunjukkan kutikula tebal, epidermis berlapis-lapis, dan stomata yang tenggelam di dalam lekukan berambut. Kesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "daun ini teradaptasi untuk mengapung karena lekukan berambut menyimpan udara",
+        "daun ini teradaptasi untuk lingkungan kering karena ciri itu mengurangi penguapan",
+        "daun ini milik tumbuhan C4 karena memiliki sarung berkas yang berkloroplas",
+        "daun ini teradaptasi untuk tempat teduh karena kutikula tebal menangkap cahaya"
+      ],
+      "kunci": 1,
+      "pembahasan": "Kutikula tebal dan epidermis berlapis mengurangi penguapan melalui permukaan, sedangkan stomata tenggelam di lekukan berambut (kriptus) menahan uap air di sekitar celah. Semua ciri ini menandakan daun xerofit. Daun yang mengapung memiliki kutikula tipis dan aerenkim luas, dan data tidak menyebutkan anatomi Kranz."
+    },
+    {
+      "id": "14a-40",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang batang dikotil dan monokotil berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Batang jagung memiliki kambium di antara xilem dan floem.",
+        "Berkas pengangkut batang bunga matahari tersusun dalam satu lingkaran.",
+        "Batas korteks dan stele pada batang monokotil terlihat jelas.",
+        "Berkas pengangkut batang monokotil sering dibungkus sarung sklerenkim."
+      ],
+      "kunci": 2,
+      "pembahasan": "Pernyataan (1) salah karena jagung monokotil dengan berkas kolateral tertutup tanpa kambium. Pernyataan (2) benar karena batang dikotil seperti bunga matahari memiliki berkas yang tersusun melingkar. Pernyataan (3) salah karena pada monokotil berkas tersebar sehingga batas korteks dan stele tidak jelas. Pernyataan (4) benar karena berkas monokotil sering dikelilingi sarung sklerenkim. Jadi yang benar (2) dan (4)."
+    },
+    {
+      "id": "14a-41",
+      "level": "OSP",
+      "tipe": "kompleks",
+      "teks": "Perhatikan pernyataan tentang periderm berikut. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Kambium gabus membentuk feloderm ke arah luar dan felem ke arah dalam.",
+        "Sel felem (gabus) adalah sel hidup berdinding tipis.",
+        "Kulit kayu hanya terdiri atas lapisan gabus yang mati.",
+        "Lentisel adalah celah pada periderm yang memungkinkan pertukaran gas."
+      ],
+      "kunci": 3,
+      "pembahasan": "Pernyataan (1) salah karena arahnya terbalik: felem dibentuk ke luar dan feloderm ke dalam. Pernyataan (2) salah karena sel gabus adalah sel mati berdinding suberin. Pernyataan (3) salah karena kulit kayu mencakup semua jaringan di luar kambium vaskuler, termasuk floem yang hidup. Pernyataan (4) benar karena sel gabus di lentisel tersusun longgar. Jadi hanya (4) yang benar."
+    },
+    {
+      "id": "14a-42",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Stomata membuka ketika sel penjaga menyerap air dan menjadi turgid.",
+      "alasan": "Dinding sel penjaga yang menghadap celah lebih tipis daripada dinding luarnya.",
+      "kunci": 2,
+      "pembahasan": "Pernyataan benar karena sel penjaga yang menggembung melengkung menjauh sehingga celah terbuka. Alasan salah karena dinding yang menghadap celah justru lebih tebal. Saat air masuk, dinding luar yang tipis meregang lebih jauh dan menarik dinding dalam, ditambah susunan mikrofibril selulosa yang melingkar, sehingga sel melengkung."
+    },
+    {
+      "id": "14a-43",
+      "level": "OSP",
+      "tipe": "sebab",
+      "teks": "Tanaman hasil kultur jaringan memiliki sifat yang sama dengan induknya.",
+      "alasan": "Media kultur jaringan mengandung agar sebagai bahan pemadat.",
+      "kunci": 1,
+      "pembahasan": "Pernyataan benar karena kultur jaringan adalah perbanyakan vegetatif melalui pembelahan mitosis, sehingga menghasilkan klon. Alasan juga benar karena agar menahan eksplan di permukaan media. Namun agar tidak ada hubungannya dengan kesamaan sifat genetik, jadi keduanya tidak berhubungan sebab akibat."
+    },
+    {
+      "id": "14a-44",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Pada perbesaran lensa objektif 10×, diameter bidang pandang sebuah mikroskop adalah 2,0 mm. Seorang siswa mengganti lensa objektif menjadi 40× lalu menghitung 49 stomata dalam satu bidang pandang. Dengan π = 3,14, kerapatan stomata daun tersebut adalah sekitar ....",
+      "opsi": [
+        "62 stomata per mm²",
+        "16 stomata per mm²",
+        "250 stomata per mm²",
+        "196 stomata per mm²"
+      ],
+      "kunci": 2,
+      "pembahasan": "Perbesaran objektif naik 4 kali, sehingga diameter bidang pandang menjadi 2,0 ÷ 4 = 0,5 mm dan jari-jarinya 0,25 mm. Luasnya 3,14 × 0,25² ≈ 0,196 mm², sehingga kerapatan = 49 ÷ 0,196 ≈ 250 stomata per mm². Nilai 62 diperoleh jika diameter dipakai sebagai jari-jari, 16 jika memakai luas bidang pandang perbesaran 10×, dan 196 jika luas dihitung sebagai diameter kuadrat tanpa π."
+    },
+    {
+      "id": "14a-45",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Hanjuang (Cordyline) dan Dracaena termasuk monokotil, tetapi batangnya diketahui terus bertambah besar dari tahun ke tahun. Pernyataan yang paling tepat adalah ....",
+      "opsi": [
+        "tumbuhan ini membentuk kambium khusus sebagai pengecualian di antara monokotil",
+        "tumbuhan ini sebenarnya dikotil karena hanya dikotil yang batangnya dapat membesar",
+        "batangnya membesar karena meristem apikal di pucuk membelah ke arah samping",
+        "batangnya membesar karena sel parenkim menyerap air hingga ukurannya berlipat"
+      ],
+      "kunci": 0,
+      "pembahasan": "Hanjuang dan Dracaena adalah pengecualian di antara monokotil karena membentuk kambium khusus yang menghasilkan berkas pengangkut baru, sehingga batangnya membesar. Pada tumbuhan ini terdapat pula berkas konsentris amfivasal. Ciri lain tetap monokotil, jadi tidak tepat menggolongkannya sebagai dikotil. Meristem apikal menambah panjang, dan penyerapan air tidak menghasilkan pertumbuhan diameter yang terus-menerus."
+    },
+    {
+      "id": "14a-46",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Sebuah laboratorium ingin memperbanyak anggrek dari potongan daun dalam jumlah besar. Urutan perlakuan yang paling tepat adalah ....",
+      "opsi": [
+        "media auksin tinggi (akar) → sitokinin tinggi (tunas) → aklimatisasi → auksin dan sitokinin seimbang (kalus)",
+        "media auksin dan sitokinin seimbang (kalus) → sitokinin tinggi (tunas) → auksin tinggi (akar) → aklimatisasi",
+        "aklimatisasi → media sitokinin tinggi (tunas) → auksin tinggi (akar) → auksin dan sitokinin seimbang (kalus)",
+        "media sitokinin tinggi (kalus) → auksin tinggi (tunas) → auksin dan sitokinin seimbang (akar) → aklimatisasi"
+      ],
+      "kunci": 1,
+      "pembahasan": "Perbandingan auksin dan sitokinin yang seimbang merangsang kalus, yaitu kumpulan sel yang dapat diperbanyak. Sitokinin yang lebih tinggi merangsang tunas, lalu auksin yang lebih tinggi merangsang akar pada tunas itu. Aklimatisasi dilakukan terakhir, setelah planlet lengkap, agar planlet menyesuaikan diri dengan udara luar. Urutan yang menukar pengaruh sitokinin dan auksin keliru menilai fungsi kedua hormon."
+    },
+    {
+      "id": "14a-47",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Akar sebuah tanaman direndam dalam larutan pewarna yang dapat bergerak melalui dinding sel tetapi tidak dapat menembus membran sel. Setelah beberapa jam, pewarna ditemukan di dinding sel epidermis dan korteks, tetapi tidak di xilem. Pada akar yang endodermisnya sengaja dilukai, pewarna ditemukan di xilem. Kesimpulan yang paling tepat adalah ....",
+      "opsi": [
+        "pewarna tidak masuk ke xilem karena xilem tersusun atas sel hidup bermembran utuh",
+        "korteks menyerap seluruh pewarna sehingga tidak ada yang tersisa untuk xilem",
+        "perisikel memompa pewarna keluar dari akar dan mengembalikannya ke larutan",
+        "pita Kaspari di endodermis memutus jalur apoplas sehingga zat harus melewati membran"
+      ],
+      "kunci": 3,
+      "pembahasan": "Pewarna hanya dapat bergerak lewat jalur apoplas (dinding sel dan ruang antarsel). Pergerakannya berhenti di endodermis karena pita Kaspari dari suberin menyumbat dinding sel, dan ketika endodermis dilukai sumbatan itu hilang sehingga pewarna sampai ke xilem. Xilem justru tersusun atas sel mati, dan jika korteks menyerap habis pewarna, perlakuan pelukaan tidak akan mengubah hasil."
+    },
+    {
+      "id": "14a-48",
+      "level": "OSN",
+      "tipe": "pg",
+      "teks": "Penampang melintang daun suatu tumbuhan rumput menunjukkan berkas pengangkut yang dikelilingi sel sarung berkas besar berkloroplas, sel mesofil yang tersusun melingkar di sekeliling sarung berkas, serta sel kipas di epidermis atas. Daun tersebut paling mungkin berasal dari ....",
+      "opsi": [
+        "jagung, karena sarung berkas berkloroplas menandakan anatomi Kranz",
+        "padi, karena keberadaan sel kipas hanya dijumpai pada daun padi",
+        "teratai, karena mesofil yang melingkar merupakan bentuk aerenkim",
+        "mangga, karena berkas pengangkutnya dikelilingi oleh sel sarung"
+      ],
+      "kunci": 0,
+      "pembahasan": "Sarung berkas besar berkloroplas yang dikelilingi mesofil seperti karangan bunga adalah anatomi Kranz, ciri tumbuhan C4 seperti jagung dan tebu. Sel kipas dimiliki banyak rumput, termasuk padi dan jagung, sehingga tidak dapat dipakai untuk memilih padi. Padi tidak memiliki anatomi Kranz, sedangkan teratai dan mangga bukan rumput."
+    },
+    {
+      "id": "14a-49",
+      "level": "OSN",
+      "tipe": "kompleks",
+      "teks": "Hasil pengamatan penampang melintang akar suatu tumbuhan: xilem membentuk 3 lengan di pusat, floem terletak di antara lengan xilem, tidak terdapat empulur, endodermis memiliki pita Kaspari, dan di antara xilem dan floem terdapat sel-sel kambium. Pernyataan yang benar adalah ....",
+      "pernyataan": [
+        "Akar ini berasal dari tumbuhan dikotil.",
+        "Akar ini dapat mengalami pertumbuhan sekunder.",
+        "Akar cabang pada akar ini akan tumbuh dari perisikel.",
+        "Berkas pengangkut akar ini bertipe radial."
+      ],
+      "kunci": 4,
+      "pembahasan": "Pernyataan (1) benar karena lengan xilem sedikit, tanpa empulur, dan berkambium adalah ciri akar dikotil. Pernyataan (2) benar karena adanya kambium memungkinkan akar membesar. Pernyataan (3) benar karena akar cabang selalu tumbuh secara endogen dari perisikel. Pernyataan (4) benar karena xilem dan floem berselang-seling pada jari-jari berbeda. Jadi semua pernyataan benar."
+    },
+    {
+      "id": "14a-50",
+      "level": "OSN",
+      "tipe": "sebab",
+      "teks": "Semua sel tumbuhan dewasa, termasuk trakea dan serabut sklerenkim, dapat ditumbuhkan menjadi tanaman utuh melalui kultur jaringan.",
+      "alasan": "Trakea dan serabut sklerenkim dewasa masih memiliki inti dan sitoplasma yang aktif.",
+      "kunci": 4,
+      "pembahasan": "Pernyataan salah karena totipotensi hanya dimiliki sel hidup yang intinya lengkap; trakea, trakeid, dan serabut sklerenkim dewasa adalah sel mati. Alasan juga salah karena sel-sel tersebut sudah kehilangan inti dan sitoplasma. Jadi pernyataan dan alasan keduanya salah."
+    }
+  ]
+}
